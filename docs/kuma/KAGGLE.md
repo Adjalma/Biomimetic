@@ -54,8 +54,9 @@ checkpoint periódico limita o retrabalho após interrupção, mas arquivos em
 disco temporário não são um backup permanente. O código não controla a cota
 da conta nem garante que os outputs sejam preservados pela plataforma.
 
-Os limites de 30 horas semanais e 12 horas por sessão foram informados pelo
-usuário; não foram consultados na conta. Reservar tempo para salvar outputs,
+O diálogo do Kaggle confirmou 30 horas semanais e 30 horas restantes antes do
+primeiro piloto. O limite de 12 horas por sessão foi informado pelo usuário.
+Reservar tempo para salvar outputs,
 sem configurar o processo para ocupar todo o limite da sessão. DataParallel
 pode ser mais lento em redes pequenas; medir antes de consumir a cota inteira.
 
@@ -63,8 +64,9 @@ pode ser mais lento em redes pequenas; medir antes de consumir a cota inteira.
 
 Os 66 testes selecionados passaram localmente, e todas as células de código
 do notebook executaram em CPU, incluindo treino e retomada. Há teste de operações
-com precisão reduzida em CPU, mas isso não equivale a validar FP16/DataParallel
-em T4. A primeira execução no Kaggle é obrigatória para essa confirmação.
+com precisão reduzida em CPU. Depois, o piloto real com FP16/DataParallel em
+duas T4 terminou com sucesso, incluindo retomada de checkpoint. Veja a
+[evidência e os limites do piloto](KAGGLE_RESULTADO_PILOTO.md).
 
 O objetivo é [especialização em ET e PPU](ESPECIALIZACAO_ET_PPU.md). O tamanho
 do modelo será escolhido por evidência. A configuração do piloto maior tem
