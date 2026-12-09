@@ -98,6 +98,7 @@ class NativeLM(nn.Module):
     def __init__(self, cfg: ModelConfig = ModelConfig()) -> None:
         super().__init__()
         self.cfg = cfg
+        self.gradient_checkpointing = False
         self.embedding = nn.Embedding(cfg.vocab, cfg.width)
         self.blocks = nn.ModuleList(Block(cfg) for _ in range(cfg.layers))
         self.norm = RMSNorm(cfg.width)
@@ -114,7 +115,11 @@ class NativeLM(nn.Module):
             raise ValueError("Sequência vazia, dimensão inválida ou contexto excedido")
         x = self.embedding(ids)
         for block in self.blocks:
-            x = block(x)
+            if self.training and self.gradient_checkpointing:
+                from torch.utils.checkpoint import checkpoint
+                x = checkpoint(block, x, use_reentrant=False)
+            else:
+                x = block(x)
         return self.output(self.norm(x))
 
     @torch.no_grad()
