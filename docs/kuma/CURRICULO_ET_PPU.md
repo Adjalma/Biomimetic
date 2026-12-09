@@ -60,3 +60,11 @@ e falhar em validação, diversificar fontes/casos e linguagem. Se falhar nos do
 investigar capacidade, tokenização e otimização. O teste reservado só deve ser
 usado depois de escolher o candidato. É necessária revisão técnica independente
 e uma base muito mais variada antes de produzir ETs completas confiáveis.
+
+## Verificações locais antes do envio
+
+Sete testes passaram (currículo e piloto), incluindo hashes, separação por
+família, dados ausentes, retirada de serviço e retomada. O ZIP foi conferido
+contra o manifesto e não contém exemplos de teste. Um passo de engenharia
+em CPU com o par mais longo e a arquitetura de 1.870.656 parâmetros também
+concluiu sem truncamento; esse passo não é o treinamento técnico no Kaggle.
