@@ -95,7 +95,7 @@ META_LEARNING_AVAILABLE = True
 
 HIGHER_AVAILABLE = False
 try:
-    import higher  # noqa: F401 — FOMAML (gradientes através do inner loop)
+    import higher  # noqa: F401 — preserva seleção histórica do algoritmo
     HIGHER_AVAILABLE = True
 except ImportError:
     logger.info(
@@ -109,7 +109,8 @@ class BiomimeticMetaLearner:
     Meta-learner biomimético (aprender a aprender).
 
     - Com `higher`: **FOMAML** (first-order MAML) — gradiente do erro na *query* passa aos
-      pesos meta iniciais (inner loop diferenciável).
+      pesos meta iniciais por transferência explícita dos gradientes de primeira ordem.
+      A presença do pacote preserva a seleção histórica; o cálculo usa PyTorch.
     - Sem `higher`: **Reptile** — após adaptação por SGD num clone, θ ← θ + ε(θ_adapt − θ).
 
     Tarefas: tuplas (support_x, support_y, query_x, query_y) ou legado (x, y) repartido ao meio.
@@ -151,27 +152,42 @@ class BiomimeticMetaLearner:
     def _fomaml_step(
         self, tasks: List[Tuple[torch.Tensor, ...]]
     ) -> float:
-        import higher as higher_pkg
-
+        # First-order MAML: adaptação no clone e gradientes de query transferidos
+        # explicitamente ao modelo meta. O antigo higher.innerloop_ctx com
+        # copy_initial_weights=True desconectava os pesos do meta_optimizer.
+        if not tasks:
+            raise ValueError("FOMAML requer pelo menos uma tarefa")
         self.model.train()
         self.meta_optimizer.zero_grad()
-        total_q = None
-        n = 0
+        losses = []
         for raw in tasks:
             sx, sy, qx, qy = self._normalize_task(raw)
-            inner_opt = torch.optim.SGD(self.model.parameters(), lr=self.inner_lr)
-            with higher_pkg.innerloop_ctx(self.model, inner_opt) as (fmodel, diffopt):
-                for _ in range(self.adaptation_steps):
-                    loss_s = F.cross_entropy(fmodel(sx), sy)
-                    diffopt.step(loss_s)
-                loss_q = F.cross_entropy(fmodel(qx), qy)
-            n += 1
-            total_q = loss_q if total_q is None else total_q + loss_q
-        assert total_q is not None
-        total_q = total_q / n
-        total_q.backward()
+            if sx.size(0) == 0 or qx.size(0) == 0:
+                raise ValueError("Support e query devem conter exemplos")
+            adapted = copy.deepcopy(self.model)
+            inner_opt = torch.optim.SGD(adapted.parameters(), lr=self.inner_lr)
+            for _ in range(self.adaptation_steps):
+                inner_opt.zero_grad()
+                loss_s = F.cross_entropy(adapted(sx), sy)
+                loss_s.backward()
+                inner_opt.step()
+            adapted.zero_grad()
+            loss_q = F.cross_entropy(adapted(qx), qy)
+            if not torch.isfinite(loss_q):
+                raise ValueError("Perda query não finita")
+            loss_q.backward()
+            for base, fast in zip(self.model.parameters(), adapted.parameters()):
+                if fast.grad is not None:
+                    grad = fast.grad.detach() / len(tasks)
+                    if not torch.isfinite(grad).all():
+                        raise ValueError("Gradiente query não finito")
+                    if base.grad is None:
+                        base.grad = grad.clone()
+                    else:
+                        base.grad.add_(grad)
+            losses.append(float(loss_q.detach()))
         self.meta_optimizer.step()
-        loss_val = float(total_q.detach().item())
+        loss_val = sum(losses) / len(losses)
         self.meta_history.append(
             {
                 "timestamp": datetime.now().isoformat(),
@@ -214,7 +230,7 @@ class BiomimeticMetaLearner:
 
     def meta_train_step(self, tasks: List[Tuple[torch.Tensor, ...]]) -> float:
         """
-        Um passo de meta-treino: FOMAML (higher) ou Reptile.
+        Um passo de meta-treino: FOMAML explícito ou Reptile (seleção legada).
         """
         if not tasks:
             return 0.0
@@ -1766,4 +1782,4 @@ def main():
     print("✅ Pronto para análise de contratos e justificativas!")
 
 if __name__ == "__main__":
-    main() 
+    main()
