@@ -62,7 +62,7 @@ def rotary(x: torch.Tensor) -> torch.Tensor:
     phase = torch.arange(x.shape[-2], device=x.device).float()[:, None] * inv
     a, b = x[..., 0::2], x[..., 1::2]
     return torch.stack((a * phase.cos() - b * phase.sin(),
-                        a * phase.sin() + b * phase.cos()), dim=-1).flatten(-2)
+                        a * phase.sin() + b * phase.cos()), dim=-1).flatten(-2).to(x.dtype)
 
 
 class Block(nn.Module):

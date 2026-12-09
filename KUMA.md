@@ -14,6 +14,8 @@ projeto nos documentos históricos não significam componentes diferentes.
 - [Resultados reproduzíveis](docs/kuma/RESULTADOS.md)
 - [Medição longitudinal de retenção](docs/kuma/RETENCAO_EXPERIMENTAL.md)
 - [Crescimento autônomo limitado e melhoria do treinamento](docs/kuma/CRESCIMENTO.md)
+- [Piloto recuperável no Kaggle](docs/kuma/KAGGLE.md)
+- [Meta de especialização em ET e PPU](docs/kuma/ESPECIALIZACAO_ET_PPU.md)
 
 ## O que funciona nesta etapa
 
