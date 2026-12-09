@@ -89,6 +89,10 @@ após a mudança de nome.
 
 ## Retenção: o que ainda precisa ser demonstrado
 
+Atualização: foi realizado um [ensaio longitudinal sintético em três seeds](RETENCAO_EXPERIMENTAL.md).
+O replay reduziu o esquecimento médio nesse cenário, mas a precisão final
+permaneceu baixa. A suíte selecionada ampliada passou com 56 testes.
+
 Os testes comprovam preservação de arquivos, revisão de episódios e rejeição
 de regressões medidas. Ainda não há benchmark longitudinal de contratos reais
 mostrando quanto a KUMA esquece após sucessivas especializações.

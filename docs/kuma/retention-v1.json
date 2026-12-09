@@ -1,0 +1,983 @@
+{
+  "model": "KUMA",
+  "benchmark": "synthetic_continual_learning_v1",
+  "production_ready": false,
+  "domain_competence_measured": false,
+  "query_trained": false,
+  "config": {
+    "width": 64,
+    "layers": 2,
+    "heads": 4,
+    "hidden": 192,
+    "context": 256,
+    "vocab": 259
+  },
+  "seeds": [
+    23,
+    37,
+    53
+  ],
+  "steps_per_stage": 160,
+  "lr": 0.15,
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "task_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "dataset_sha256": "14750f7c3e7b93cf887707565bfb1e868e931957748f0aa391388e4b991bd775",
+  "elapsed_seconds": 16.68136355200113,
+  "summary": {
+    "sequential": {
+      "final_mean_accuracy": {
+        "mean": 0.05555555555555555,
+        "min": 0.0,
+        "max": 0.16666666666666666
+      },
+      "old_tasks_mean_forgetting": {
+        "mean": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      }
+    },
+    "replay": {
+      "final_mean_accuracy": {
+        "mean": 0.2222222222222222,
+        "min": 0.0,
+        "max": 0.3333333333333333
+      },
+      "old_tasks_mean_forgetting": {
+        "mean": 0.25,
+        "min": 0.0,
+        "max": 0.5
+      }
+    }
+  },
+  "runs": [
+    {
+      "method": "sequential",
+      "stages": [
+        {
+          "learned_task": "A",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2240,
+          "scores": {
+            "A": {
+              "query_loss": 0.01160612516105175,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "B",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2880,
+          "scores": {
+            "A": {
+              "query_loss": 2.887775421142578,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "unidade",
+                  "exact_match": false
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "evia",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.3777138590812683,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "unide",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "evidencidencia",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "C",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 3.230377674102783,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "e",
+                  "exact_match": false
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "exce",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 4.668055534362793,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "ade",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "eite",
+                  "exact_match": false
+                }
+              ]
+            },
+            "C": {
+              "query_loss": 0.5888239145278931,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "C-query-0",
+                  "expected": "aceite",
+                  "generated": "eite",
+                  "exact_match": false
+                },
+                {
+                  "id": "C-query-1",
+                  "expected": "exclusao",
+                  "generated": "exclexclusao",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "final_mean_accuracy": 0.0,
+      "old_tasks_mean_forgetting": 0.5,
+      "forgetting_by_task": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "production_ready": false,
+      "seed": 23
+    },
+    {
+      "method": "replay",
+      "stages": [
+        {
+          "learned_task": "A",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2240,
+          "scores": {
+            "A": {
+              "query_loss": 0.01160612516105175,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "B",
+          "optimizer_steps": 160,
+          "new_steps": 80,
+          "replay_steps": 80,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 0.04656476154923439,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.3572341203689575,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "unide",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "evidencidencia",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "C",
+          "optimizer_steps": 160,
+          "new_steps": 80,
+          "replay_steps": 80,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 0.20023022592067719,
+              "exact_match": 0.5,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "esco",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.7815312743186951,
+              "exact_match": 0.5,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "unidade",
+                  "exact_match": true
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "e",
+                  "exact_match": false
+                }
+              ]
+            },
+            "C": {
+              "query_loss": 0.7685595154762268,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "C-query-0",
+                  "expected": "aceite",
+                  "generated": "eite",
+                  "exact_match": false
+                },
+                {
+                  "id": "C-query-1",
+                  "expected": "exclusao",
+                  "generated": "exclexclusao",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "final_mean_accuracy": 0.3333333333333333,
+      "old_tasks_mean_forgetting": 0.25,
+      "forgetting_by_task": {
+        "A": 0.5,
+        "B": 0.0
+      },
+      "production_ready": false,
+      "seed": 23
+    },
+    {
+      "method": "sequential",
+      "stages": [
+        {
+          "learned_task": "A",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2240,
+          "scores": {
+            "A": {
+              "query_loss": 0.01616186462342739,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "B",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2880,
+          "scores": {
+            "A": {
+              "query_loss": 1.7503061294555664,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "o",
+                  "exact_match": false
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "evia",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.4554443955421448,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "uniade",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "encidaaa",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "C",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 3.9625773429870605,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "e",
+                  "exact_match": false
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "acea",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 4.619691848754883,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "e",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "ea",
+                  "exact_match": false
+                }
+              ]
+            },
+            "C": {
+              "query_loss": 0.1225670576095581,
+              "exact_match": 0.5,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "C-query-0",
+                  "expected": "aceite",
+                  "generated": "aceiteiteite",
+                  "exact_match": false
+                },
+                {
+                  "id": "C-query-1",
+                  "expected": "exclusao",
+                  "generated": "exclusao",
+                  "exact_match": true
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "final_mean_accuracy": 0.16666666666666666,
+      "old_tasks_mean_forgetting": 0.5,
+      "forgetting_by_task": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "production_ready": false,
+      "seed": 37
+    },
+    {
+      "method": "replay",
+      "stages": [
+        {
+          "learned_task": "A",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2240,
+          "scores": {
+            "A": {
+              "query_loss": 0.01616186462342739,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "B",
+          "optimizer_steps": 160,
+          "new_steps": 80,
+          "replay_steps": 80,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 0.02903677709400654,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.3590049743652344,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "unidad",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "evidadade",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "C",
+          "optimizer_steps": 160,
+          "new_steps": 80,
+          "replay_steps": 80,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 0.03012007847428322,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 1.448966383934021,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "e",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "e",
+                  "exact_match": false
+                }
+              ]
+            },
+            "C": {
+              "query_loss": 0.41173115372657776,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "C-query-0",
+                  "expected": "aceite",
+                  "generated": "ao",
+                  "exact_match": false
+                },
+                {
+                  "id": "C-query-1",
+                  "expected": "exclusao",
+                  "generated": "e",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "final_mean_accuracy": 0.3333333333333333,
+      "old_tasks_mean_forgetting": 0.0,
+      "forgetting_by_task": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "production_ready": false,
+      "seed": 37
+    },
+    {
+      "method": "sequential",
+      "stages": [
+        {
+          "learned_task": "A",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2240,
+          "scores": {
+            "A": {
+              "query_loss": 0.011489815078675747,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "B",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2880,
+          "scores": {
+            "A": {
+              "query_loss": 2.6922240257263184,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "unidade",
+                  "exact_match": false
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "evia",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.8149117231369019,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "unide",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "encidevide",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "C",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 4.281651496887207,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "e",
+                  "exact_match": false
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "aceite",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 4.587480068206787,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "a",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "eiteisao",
+                  "exact_match": false
+                }
+              ]
+            },
+            "C": {
+              "query_loss": 1.1032692193984985,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "C-query-0",
+                  "expected": "aceite",
+                  "generated": "ece",
+                  "exact_match": false
+                },
+                {
+                  "id": "C-query-1",
+                  "expected": "exclusao",
+                  "generated": "e",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "final_mean_accuracy": 0.0,
+      "old_tasks_mean_forgetting": 0.5,
+      "forgetting_by_task": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "production_ready": false,
+      "seed": 53
+    },
+    {
+      "method": "replay",
+      "stages": [
+        {
+          "learned_task": "A",
+          "optimizer_steps": 160,
+          "new_steps": 160,
+          "replay_steps": 0,
+          "target_tokens_seen": 2240,
+          "scores": {
+            "A": {
+              "query_loss": 0.011489815078675747,
+              "exact_match": 1.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "escopo",
+                  "exact_match": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "B",
+          "optimizer_steps": 160,
+          "new_steps": 80,
+          "replay_steps": 80,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 0.1450539380311966,
+              "exact_match": 0.5,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objeto",
+                  "exact_match": true
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "esco",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.5436820387840271,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "unide",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "e",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "learned_task": "C",
+          "optimizer_steps": 160,
+          "new_steps": 80,
+          "replay_steps": 80,
+          "target_tokens_seen": 2560,
+          "scores": {
+            "A": {
+              "query_loss": 0.44385379552841187,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "A-query-0",
+                  "expected": "objeto",
+                  "generated": "objobje",
+                  "exact_match": false
+                },
+                {
+                  "id": "A-query-1",
+                  "expected": "escopo",
+                  "generated": "esco",
+                  "exact_match": false
+                }
+              ]
+            },
+            "B": {
+              "query_loss": 0.7608855962753296,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "B-query-0",
+                  "expected": "unidade",
+                  "generated": "unide",
+                  "exact_match": false
+                },
+                {
+                  "id": "B-query-1",
+                  "expected": "evidencia",
+                  "generated": "evidenc",
+                  "exact_match": false
+                }
+              ]
+            },
+            "C": {
+              "query_loss": 0.8747532963752747,
+              "exact_match": 0.0,
+              "examples": 2,
+              "predictions": [
+                {
+                  "id": "C-query-0",
+                  "expected": "aceite",
+                  "generated": "eite",
+                  "exact_match": false
+                },
+                {
+                  "id": "C-query-1",
+                  "expected": "exclusao",
+                  "generated": "excetexclusao",
+                  "exact_match": false
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "final_mean_accuracy": 0.0,
+      "old_tasks_mean_forgetting": 0.5,
+      "forgetting_by_task": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "production_ready": false,
+      "seed": 53
+    }
+  ]
+}

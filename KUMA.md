@@ -12,6 +12,7 @@ projeto nos documentos históricos não significam componentes diferentes.
 - [Como instalar, treinar e executar localmente](docs/kuma/TREINAMENTO_LOCAL.md)
 - [Evolução biomimética: implementado e planejado](docs/kuma/EVOLUCAO.md)
 - [Resultados reproduzíveis](docs/kuma/RESULTADOS.md)
+- [Medição longitudinal de retenção](docs/kuma/RETENCAO_EXPERIMENTAL.md)
 
 ## O que funciona nesta etapa
 
