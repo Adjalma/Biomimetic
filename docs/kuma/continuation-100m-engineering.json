@@ -1,0 +1,115 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "meta": {
+        "task_updates": 2,
+        "replay_updates": 2,
+        "language_updates": 2,
+        "tasks": 2,
+        "delta_l2": 0.0002045200236904612
+      },
+      "decision": {
+        "accepted": false,
+        "relative_gain": 0.0016980940794808948,
+        "regressions": []
+      },
+      "initial_guard": {
+        "accepted": false,
+        "relative_gain": 0.0016980940794808948,
+        "regressions": []
+      },
+      "growth_reason": "plateau_candidate",
+      "growth_attempted": true,
+      "growth_accepted": false,
+      "growth_checks": [
+        {
+          "accepted": false,
+          "relative_gain": 0.0017103226447783236,
+          "regressions": [
+            "language"
+          ]
+        },
+        {
+          "accepted": false,
+          "relative_gain": 9.779759809099089e-06,
+          "regressions": []
+        },
+        {
+          "accepted": false,
+          "relative_gain": 0.0017103226447783236,
+          "regressions": [
+            "language"
+          ]
+        }
+      ],
+      "control_meta": {
+        "task_updates": 2,
+        "replay_updates": 2,
+        "language_updates": 2,
+        "tasks": 2,
+        "delta_l2": 0.00020429099526240955
+      },
+      "growth_meta": {
+        "task_updates": 2,
+        "replay_updates": 2,
+        "language_updates": 2,
+        "tasks": 2,
+        "delta_l2": 0.0002042902322626426
+      },
+      "selected_parameters": 99507456
+    }
+  ],
+  "initial": {
+    "families": {
+      "toy-c": {
+        "before": 6.508965492248535,
+        "after": 6.44696044921875
+      }
+    },
+    "language_loss": 5.516311168670654,
+    "after_mean": 6.44696044921875
+  },
+  "selected": {
+    "families": {
+      "toy-c": {
+        "before": 6.508965492248535,
+        "after": 6.44696044921875
+      }
+    },
+    "language_loss": 5.516311168670654,
+    "after_mean": 6.44696044921875
+  },
+  "parameters": 99507456,
+  "elapsed_seconds": 24.55175960899942,
+  "identity": {
+    "parent": "9dfb9d8ee8704ce512c23f78953baaf393ae9af68b10fcc19025da16cbf44fe8",
+    "dataset": "74610f32caf0ec9c217befd492023b63de49d6b31715c9090042f35af13bf315",
+    "language": "a23a39aa86776025e39986be28c4b5cc7598343347192a669a7a85e0934cca9d",
+    "plan": {
+      "batch_size": 1,
+      "tasks_per_round": 2,
+      "inner_steps": 3,
+      "inner_lr": 0.001,
+      "meta_lr": 0.1,
+      "adaptation_steps": 1,
+      "min_gain": 0.9,
+      "seed": 42,
+      "language_context": 8,
+      "language_batches": 1
+    },
+    "policy": {
+      "window": 2,
+      "plateau_tolerance": 0.01,
+      "minimum_loss": 0.05,
+      "extra_hidden": 64,
+      "max_parameters": 105000000,
+      "max_attempts": 1
+    },
+    "device": "cpu"
+  },
+  "production_ready": false,
+  "gps_modified": false,
+  "test_used": false,
+  "validation_is_calibration": true
+}
