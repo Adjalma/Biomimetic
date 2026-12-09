@@ -1,0 +1,183 @@
+{
+  "model": "KUMA",
+  "production_ready": false,
+  "gps_modified": false,
+  "test_used_for_selection": false,
+  "policy": {
+    "window": 3,
+    "plateau_tolerance": 0.01,
+    "minimum_loss": 0.05,
+    "extra_hidden": 64,
+    "max_parameters": 500000,
+    "max_attempts": 1
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "baseline_decision": {
+        "stage": "research_selection_only",
+        "production_ready": false,
+        "model_updated": false,
+        "test_used_for_selection": false,
+        "structural_comparison": false,
+        "eligible_for_research": true,
+        "reasons": [],
+        "relative_gain": 0.26539682649381086,
+        "min_relative_gain": 0.01,
+        "max_family_regression": 0.0,
+        "adaptation_steps": 3,
+        "families": [
+          {
+            "family": "toy-c",
+            "incumbent": {
+              "query_loss_before": 0.39104071259498596,
+              "query_loss_after": 0.41398054361343384,
+              "tasks": 1
+            },
+            "candidate": {
+              "query_loss_before": 0.3286243975162506,
+              "query_loss_after": 0.30411142110824585,
+              "tasks": 1
+            },
+            "regressed_metrics": []
+          }
+        ]
+      },
+      "growth_reason": "insufficient_history",
+      "growth_attempted": false,
+      "growth_accepted": false,
+      "selected_parameters": 139968
+    },
+    {
+      "round": 2,
+      "baseline_decision": {
+        "stage": "research_selection_only",
+        "production_ready": false,
+        "model_updated": false,
+        "test_used_for_selection": false,
+        "structural_comparison": false,
+        "eligible_for_research": true,
+        "reasons": [],
+        "relative_gain": 0.047628516096079626,
+        "min_relative_gain": 0.01,
+        "max_family_regression": 0.0,
+        "adaptation_steps": 3,
+        "families": [
+          {
+            "family": "toy-c",
+            "incumbent": {
+              "query_loss_before": 0.3286243975162506,
+              "query_loss_after": 0.30411142110824585,
+              "tasks": 1
+            },
+            "candidate": {
+              "query_loss_before": 0.03506743535399437,
+              "query_loss_after": 0.2896270453929901,
+              "tasks": 1
+            },
+            "regressed_metrics": []
+          }
+        ]
+      },
+      "growth_reason": "loss_already_below_threshold",
+      "growth_attempted": false,
+      "growth_accepted": false,
+      "selected_parameters": 139968
+    },
+    {
+      "round": 3,
+      "baseline_decision": {
+        "stage": "research_selection_only",
+        "production_ready": false,
+        "model_updated": false,
+        "test_used_for_selection": false,
+        "structural_comparison": false,
+        "eligible_for_research": true,
+        "reasons": [],
+        "relative_gain": 0.9747443645711259,
+        "min_relative_gain": 0.01,
+        "max_family_regression": 0.0,
+        "adaptation_steps": 3,
+        "families": [
+          {
+            "family": "toy-c",
+            "incumbent": {
+              "query_loss_before": 0.03506743535399437,
+              "query_loss_after": 0.2896270453929901,
+              "tasks": 1
+            },
+            "candidate": {
+              "query_loss_before": 0.007546823937445879,
+              "query_loss_after": 0.007314715068787336,
+              "tasks": 1
+            },
+            "regressed_metrics": []
+          }
+        ]
+      },
+      "growth_reason": "loss_already_below_threshold",
+      "growth_attempted": false,
+      "growth_accepted": false,
+      "selected_parameters": 139968
+    },
+    {
+      "round": 4,
+      "baseline_decision": {
+        "stage": "research_selection_only",
+        "production_ready": false,
+        "model_updated": false,
+        "test_used_for_selection": false,
+        "structural_comparison": false,
+        "eligible_for_research": true,
+        "reasons": [],
+        "relative_gain": 0.5621154285291577,
+        "min_relative_gain": 0.01,
+        "max_family_regression": 0.0,
+        "adaptation_steps": 3,
+        "families": [
+          {
+            "family": "toy-c",
+            "incumbent": {
+              "query_loss_before": 0.007546823937445879,
+              "query_loss_after": 0.007314715068787336,
+              "tasks": 1
+            },
+            "candidate": {
+              "query_loss_before": 0.003644174663349986,
+              "query_loss_after": 0.0032030008733272552,
+              "tasks": 1
+            },
+            "regressed_metrics": []
+          }
+        ]
+      },
+      "growth_reason": "loss_already_below_threshold",
+      "growth_attempted": false,
+      "growth_accepted": false,
+      "selected_parameters": 139968
+    }
+  ],
+  "steps_per_round": 20,
+  "lr": 0.001,
+  "initial_parameters": 139968,
+  "selected_parameters": 139968,
+  "growth_attempts": 0,
+  "initial_checkpoint_sha256": "f1d4f2d5373673ea08d0fc5b97f368b02544804f619270f62010eff0fd77352d",
+  "sources_sha256": [
+    "13b83e0f16295972ad5c039f20179aab26036137d3fa19be948b45107721b0c2",
+    "1bc4d30fef3fdc269d561930326bd54ab72ce8a578cd824b130c9c6aae6a2708",
+    "39bf5bb3f13a7e5b5f56ca8cd0b73cfa473c219e623ad1e66c87c2402d3bf8a4",
+    "4c4069d5b780a17d03b8061242bf3599ee86bdc3b7262d9658c7fed46c405330",
+    "6ba68e3f553d222987e2a6823fefb6a94420267aa17bf39db5a0dff04ffdde82",
+    "80c7cb1b092138f538b8be257d84ca7dc3d3312c7f63c59ee885c46d6a014386",
+    "8d5ac4bc951d85f65ed71ed03fee56f8b0695080847df309c317626d3f0b0126",
+    "9dafd17f845c6e7e4a8b2b7f175cb4e954c530f9e46ff950c2665054c099b956",
+    "9e17651267006c674ef87fe91cee79054ff2a9044c80ec0975cb7739a7857bb8",
+    "9f54ac09f4045f802eccaa6f7837945dcbf74a43b2e940877e9ebe7e4aae752e",
+    "bc822131f875b82955ea6064a89e3a9f3f1161d006ea52fef4a813a2bd43af3a",
+    "d5c7ae0a0ffb16c85430a188431a184ead8c25b9e0df076c0403f79657006240"
+  ],
+  "seed": 42,
+  "dataset_sha256": "202769319e2cd272ce27dc1cb0b5c1ae59457333a0857f39947aef68fcde43e0",
+  "parent_checkpoint_sha256": "7f81555c1a4d5bc158a4f26f5ba798d30549b6248e9fcacb08e8c537ab0e2a59"
+}

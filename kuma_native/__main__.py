@@ -4,6 +4,7 @@ import argparse
 from dataclasses import asdict
 from hashlib import sha256
 import json
+import math
 from pathlib import Path
 import random
 import sys
@@ -13,11 +14,12 @@ import torch
 
 from .data import episodes, read_examples
 from .gguf_export import export_gguf
-from .learning import adapt, evaluate, reptile_step
+from .learning import adapt, evaluate, reptile_step, optimizer_for, supervised_step
 from .model import ModelConfig, NativeLM
 from .memory import snapshot, with_replay
 from .selection import compare
 from .vault import inventory
+from .growth import evolve, GrowthPolicy
 
 
 def deny_network(event: str, args: tuple) -> None:
@@ -52,7 +54,8 @@ def main() -> None:
     train.add_argument("--hidden", type=int, default=192)
     train.add_argument("--device", choices=["auto", "cpu", "cuda"], default="auto")
     train.add_argument("--allow-synthetic-test", action="store_true")
-    train.add_argument("--method", choices=["reptile", "supervised"], default="reptile")
+    train.add_argument("--method", choices=["reptile", "supervised", "supervised-adamw"], default="reptile")
+    train.add_argument("--learning-rate", type=float)
     export = sub.add_parser("export")
     export.add_argument("--checkpoint", type=Path, required=True)
     export.add_argument("--output", type=Path, required=True)
@@ -77,8 +80,30 @@ def main() -> None:
     freeze.add_argument("--source-root", type=Path, required=True)
     freeze.add_argument("--output", type=Path, required=True)
     freeze.add_argument("--allow-synthetic-test", action="store_true")
+    evolution = sub.add_parser("evolve", help="Experimento limitado de crescimento autônomo")
+    evolution.add_argument("--checkpoint", type=Path, required=True)
+    evolution.add_argument("--dataset", type=Path, required=True)
+    evolution.add_argument("--source-root", type=Path, required=True)
+    evolution.add_argument("--output", type=Path, required=True)
+    evolution.add_argument("--rounds", type=int, default=4)
+    evolution.add_argument("--steps-per-round", type=int, default=20)
+    evolution.add_argument("--max-parameters", type=int, default=500_000)
+    evolution.add_argument("--seed", type=int, default=42)
+    evolution.add_argument("--allow-synthetic-test", action="store_true")
     args = parser.parse_args()
     sys.addaudithook(deny_network)
+    if args.command == "evolve":
+        torch.set_num_threads(2)
+        torch.manual_seed(args.seed)
+        model, _ = NativeLM.load(args.checkpoint)
+        examples = read_examples(args.dataset, args.source_root, args.allow_synthetic_test)
+        report = evolve(model, examples, args.output, GrowthPolicy(max_parameters=args.max_parameters),
+                        args.rounds, args.steps_per_round)
+        report.update(seed=args.seed, dataset_sha256=sha256(args.dataset.read_bytes()).hexdigest(),
+                      parent_checkpoint_sha256=sha256(args.checkpoint.read_bytes()).hexdigest())
+        (args.output / "report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+        print(json.dumps(report))
+        return
     if args.command == "snapshot":
         print(json.dumps(snapshot(args.dataset, args.source_root, args.output,
                                   args.allow_synthetic_test), ensure_ascii=False))
@@ -119,6 +144,9 @@ def main() -> None:
         parser.error("iterations, inner-steps e threads devem ser positivos")
     if bool(args.replay_dataset) != bool(args.replay_source_root):
         parser.error("Replay exige dataset e source-root juntos")
+    lr = args.learning_rate if args.learning_rate is not None else (0.001 if args.method == "supervised-adamw" else 0.1)
+    if not math.isfinite(lr) or lr <= 0:
+        parser.error("learning-rate deve ser finita e positiva")
     # Não sobrescreve uma execução anterior nem publica novos pesos no GPS.
     args.output.mkdir(parents=True, exist_ok=False)
     torch.set_num_threads(args.threads)
@@ -147,19 +175,27 @@ def main() -> None:
     initial = evaluate(model, validation, args.inner_steps)
     start = time.monotonic()
     history = []
+    optimizer = optimizer_for(model, "adamw", lr) if args.method == "supervised-adamw" else None
     for iteration in range(args.iterations):
         if args.method == "reptile":
-            metrics = reptile_step(model, tasks, args.inner_steps)
+            metrics = reptile_step(model, tasks, args.inner_steps, inner_lr=lr)
+        elif optimizer is not None:
+            last_loss = 0.0
+            for support, _ in tasks:
+                for _ in range(args.inner_steps):
+                    last_loss = supervised_step(model, support, optimizer)
+            metrics = {"algorithm": "supervised-adamw", "tasks": len(tasks), "last_loss": last_loss}
         else:
             # Baseline tem o mesmo número de passos internos por iteração.
             for support, _ in tasks:
-                candidate = adapt(model, support, args.inner_steps, 0.1)
+                candidate = adapt(model, support, args.inner_steps, lr)
                 model.load_state_dict(candidate.state_dict())
             metrics = {"algorithm": "supervised", "tasks": len(tasks)}
         history.append({"iteration": iteration + 1, **metrics})
     report = {"stage": "experimental_not_contract_generator", "production_ready": False,
               "pretrained_weights": False, "network": "python_socket_audit_guard",
               "method": args.method, "seed": args.seed, "config": asdict(model.cfg),
+              "learning_rate": lr,
               "device": device, "torch_version": str(torch.__version__),
               "parameters": sum(p.numel() for p in model.parameters()),
               "dataset_sha256": sha256(args.dataset.read_bytes()).hexdigest(),

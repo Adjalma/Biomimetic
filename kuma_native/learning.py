@@ -36,6 +36,30 @@ def adapt(model: NativeLM, support: list[Example], steps: int, lr: float) -> Nat
     return candidate
 
 
+def optimizer_for(model: NativeLM, name: str, lr: float) -> torch.optim.Optimizer:
+    """Otimizador explícito; AdamW mantém momentos durante a sequência de treino."""
+    if not math.isfinite(lr) or lr <= 0:
+        raise ValueError("Taxa de aprendizado deve ser finita e positiva")
+    if name == "sgd":
+        return torch.optim.SGD(model.parameters(), lr=lr)
+    if name == "adamw":
+        return torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.01)
+    raise ValueError("Otimizador não suportado")
+
+
+def supervised_step(model: NativeLM, support: list[Example], optimizer: torch.optim.Optimizer) -> float:
+    """Atualiza somente support de treino; query não pode alimentar otimização."""
+    if not support or any(e.split != "train" or e.role != "support" for e in support):
+        raise ValueError("Atualização supervisionada exige support de treino")
+    model.train()
+    optimizer.zero_grad(set_to_none=True)
+    value = loss(model, support)
+    value.backward()
+    torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0, error_if_nonfinite=True)
+    optimizer.step()
+    return float(value.detach())
+
+
 def evaluate(model: NativeLM, tasks: list[tuple[list[Example], list[Example]]],
              steps: int = 3, lr: float = 0.1) -> dict:
     """Avalia query antes/depois de adaptação apenas no support."""

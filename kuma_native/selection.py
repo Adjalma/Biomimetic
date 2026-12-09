@@ -9,7 +9,7 @@ from .model import NativeLM
 
 def compare(incumbent: NativeLM, candidate: NativeLM, examples: list[Example],
             min_relative_gain: float = 0.01, max_family_regression: float = 0.0,
-            adaptation_steps: int = 3) -> dict:
+            adaptation_steps: int = 3, allow_structural_growth: bool = False) -> dict:
     """Compara somente validação, mantendo teste final fora da seleção.
 
     Perda de tokens é uma medida de engenharia, não de correção contratual.
@@ -20,8 +20,10 @@ def compare(incumbent: NativeLM, candidate: NativeLM, examples: list[Example],
             or not math.isfinite(max_family_regression)
             or not 0 <= max_family_regression < 1):
         raise ValueError("Ganho deve estar em (0,1); tolerância em [0,1)")
-    if incumbent.cfg != candidate.cfg:
+    if incumbent.cfg != candidate.cfg and not allow_structural_growth:
         raise ValueError("Esta comparação requer configurações idênticas")
+    if (incumbent.cfg.vocab, incumbent.cfg.context) != (candidate.cfg.vocab, candidate.cfg.context):
+        raise ValueError("Crescimento não pode alterar vocabulário ou contexto da avaliação")
     validation = [e for e in examples if e.split == "validation"]
     families = sorted({e.family for e in validation})
     if not families:
@@ -45,6 +47,7 @@ def compare(incumbent: NativeLM, candidate: NativeLM, examples: list[Example],
         reasons.append("family_regression")
     return {"stage": "research_selection_only", "production_ready": False,
             "model_updated": False, "test_used_for_selection": False,
+            "structural_comparison": incumbent.cfg != candidate.cfg,
             "eligible_for_research": not reasons, "reasons": reasons,
             "relative_gain": relative_gain, "min_relative_gain": min_relative_gain,
             "max_family_regression": max_family_regression,

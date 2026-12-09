@@ -36,14 +36,15 @@ consolidação e seleção. Não significa consciência nem inteligência bioló
 | Comparação por família e rejeição de regressões | Implementada para perda de tokens em validação |
 | Avaliação técnica completa de ET/PPU | A construir com exemplos reais revisados |
 | EWC, escolha automática da memória e memória episódica integrada | Planejados |
-| Ampliação/poda de rede com ganho comprovado | Não implementada |
+| Ampliação da FFN | Implementada em experimento limitado; ganho em contratos ainda não demonstrado |
+| Poda, novos blocos de atenção ou crescimento permanente em segundo plano | Não implementados |
 | Autorreescrita de código e publicação autônoma | Não implementada |
 | Operação autônoma no GPS | Não habilitada |
 
 ## A avaliação atual
 
 `kuma_native compare` mede perda de tokens em query antes e depois da adaptação
-no support de cada família de **validação**. Exige configurações iguais, ganho
+no support de cada família de **validação**. Por padrão exige configurações iguais, ganho
 relativo mínimo de 1% na média após adaptação e, por padrão, nenhuma regressão
 nas perdas antes ou depois da adaptação de qualquer família avaliada.
 
@@ -75,7 +76,7 @@ automática de versão dentro do GPS.
 
 **Exemplos:** `--replay-dataset` revisita dados antigos junto com os novos em
 cada iteração. Todos os episódios têm o mesmo peso no Reptile; o baseline
-supervisionado percorre dados novos e depois memória. A quantidade de famílias
+supervisionado percorre o conjunto combinado por ordem de família. A quantidade de famílias
 de cada grupo influencia sua participação. Não há amostragem adaptativa ou
 promessa de que essa proporção seja ideal para todos os domínios.
 
@@ -99,3 +100,7 @@ idêntico. Parafraseados e rotulagem incorreta ainda exigem curadoria.
 
 Essas regras definem o futuro benchmark técnico; não há afirmação de que o
 modelo atual já as cumpra em geração livre.
+
+O comando experimental `evolve` pode comparar arquiteturas diferentes, mantendo
+tokenizer e contexto iguais, para testar expansão com um controle menor sob
+orçamento de treino equivalente. Leia os limites em [crescimento](CRESCIMENTO.md).

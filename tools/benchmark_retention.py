@@ -44,7 +44,7 @@ def make_tasks(root: Path):
             for name, _ in definitions], dataset
 
 
-def run(output: Path, seeds: list[int], steps: int = 160, lr: float = 0.15) -> dict:
+def run(output: Path, seeds: list[int], steps: int = 160, lr: float = 0.15, optimizer_name: str = "sgd") -> dict:
     if not seeds or len(seeds) != len(set(seeds)) or steps < 1:
         raise ValueError("Seeds únicas e passos positivos são obrigatórios")
     output.mkdir(parents=True, exist_ok=False)
@@ -56,7 +56,7 @@ def run(output: Path, seeds: list[int], steps: int = 160, lr: float = 0.15) -> d
         torch.manual_seed(seed)
         initial = NativeLM(config)
         for replay in (False, True):
-            result = trajectory(initial, tasks, steps, lr, replay)
+            result = trajectory(initial, tasks, steps, lr, replay, optimizer_name)
             result["seed"] = seed
             runs.append(result)
             print(json.dumps({"seed": seed, "method": result["method"],
@@ -73,6 +73,7 @@ def run(output: Path, seeds: list[int], steps: int = 160, lr: float = 0.15) -> d
               "production_ready": False, "domain_competence_measured": False,
               "query_trained": False, "config": asdict(config), "seeds": seeds,
               "steps_per_stage": steps, "lr": lr, "device": "cpu",
+              "optimizer": optimizer_name,
               "torch_version": str(torch.__version__), "task_order": [t[0] for t in tasks],
               "dataset_sha256": sha256(dataset.read_bytes()).hexdigest(),
               "elapsed_seconds": time.monotonic() - started, "summary": summaries, "runs": runs}
@@ -85,8 +86,11 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--seeds", type=int, nargs="+", default=[23, 37, 53])
     parser.add_argument("--steps", type=int, default=160)
+    parser.add_argument("--optimizer", choices=["sgd", "adamw"], default="sgd")
+    parser.add_argument("--learning-rate", type=float)
     args = parser.parse_args()
     sys.addaudithook(deny_network)
     torch.set_num_threads(2)
-    result = run(args.output, args.seeds, args.steps)
+    lr = args.learning_rate if args.learning_rate is not None else (0.001 if args.optimizer == "adamw" else 0.15)
+    result = run(args.output, args.seeds, args.steps, lr, args.optimizer)
     print(json.dumps(result["summary"], indent=2))

@@ -13,18 +13,21 @@ projeto nos documentos históricos não significam componentes diferentes.
 - [Evolução biomimética: implementado e planejado](docs/kuma/EVOLUCAO.md)
 - [Resultados reproduzíveis](docs/kuma/RESULTADOS.md)
 - [Medição longitudinal de retenção](docs/kuma/RETENCAO_EXPERIMENTAL.md)
+- [Crescimento autônomo limitado e melhoria do treinamento](docs/kuma/CRESCIMENTO.md)
 
 ## O que funciona nesta etapa
 
 - Decoder causal pequeno: 139.968 parâmetros na configuração padrão, tokenizer
   UTF-8 por bytes, RMSNorm, RoPE e SwiGLU. Arquitetura baseada em técnicas conhecidas.
 - Treinamento supervisionado e Reptile com mudanças efetivas nos pesos.
+- Opção de treinamento supervisionado AdamW com estado persistente durante a execução.
 - Adaptação em cópias: a avaliação não modifica os pesos originais.
 - Fontes identificadas por hash e separação por família/contrato entre conjuntos.
 - Inventário somente leitura de um cofre local do Obsidian.
 - Snapshots locais das fontes e exemplos, sem sobrescrever versões anteriores.
 - Treino continuado com revisão de exemplos antigos (replay) e vínculo ao checkpoint pai.
 - Comparação de candidatos por família, sem promoção automática para produção.
+- Experimento de expansão automática da FFN, limitado por orçamento e validação.
 - Checkpoints próprios, exportação GGUF e leitor de metadados com código reutilizado.
 - CLI local: `python -m kuma_native --help`.
 
