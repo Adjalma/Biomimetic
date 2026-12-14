@@ -1,0 +1,284 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "temporal_sha256": "050100aae7ceac79efa7e1ef6313ae5fbf09d7bfa9150c6be6aff8cfc3150f9b",
+  "challenge_sha256": "d406881d7fb79237cb89a04b8e13052df82251075122035f3021858468db59d7",
+  "reference_sha256": "4d4c3ac6d0313b058c3ac138985076efa827ac8dd4724be455c297abffaad9ca",
+  "updates_per_family": 4,
+  "support": {
+    "controle de chaves": [
+      [
+        "A portaria encerrou o turno. Qual chave ficou na gaveta?",
+        true
+      ],
+      [
+        "Em qual gaveta o procedimento manda guardar a chave?",
+        false
+      ]
+    ],
+    "lavagem de reservatório": [
+      [
+        "Qual volume a equipe esvaziou na lavagem passada?",
+        true
+      ],
+      [
+        "Qual volume a especificação admite no reservatório antes da lavagem?",
+        false
+      ]
+    ],
+    "condicionamento de arquivos": [
+      [
+        "Quantas folhas a equipe guardou no lote concluído?",
+        true
+      ],
+      [
+        "Quantas folhas cabem por envelope segundo a especificação?",
+        false
+      ]
+    ],
+    "mapa de sinalização": [
+      [
+        "Em quais corredores os técnicos instalaram as placas na semana passada?",
+        true
+      ],
+      [
+        "Em quais corredores a planta prevê as placas futuras?",
+        false
+      ]
+    ]
+  },
+  "cases": [
+    {
+      "family": "controle de chaves",
+      "question": "Em que hora o responsável devolveu a chave do almoxarifado?",
+      "actual_execution": true,
+      "other_support_family": "lavagem de reservatório",
+      "sequential_before": true,
+      "sequential_within": false,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": false,
+      "reptile_cross": true
+    },
+    {
+      "family": "controle de chaves",
+      "question": "Que registro o responsável precisa preencher ao devolver a chave?",
+      "actual_execution": false,
+      "other_support_family": "lavagem de reservatório",
+      "sequential_before": false,
+      "sequential_within": false,
+      "sequential_cross": false,
+      "reptile_before": false,
+      "reptile_within": false,
+      "reptile_cross": false
+    },
+    {
+      "family": "controle de chaves",
+      "question": "O manual exige conferência. Quem conferiu as chaves na troca de turno?",
+      "actual_execution": true,
+      "other_support_family": "lavagem de reservatório",
+      "sequential_before": true,
+      "sequential_within": false,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": false,
+      "reptile_cross": true
+    },
+    {
+      "family": "controle de chaves",
+      "question": "A chave foi devolvida ontem. Qual prazo o procedimento prevê para a próxima devolução?",
+      "actual_execution": false,
+      "other_support_family": "lavagem de reservatório",
+      "sequential_before": false,
+      "sequential_within": false,
+      "sequential_cross": false,
+      "reptile_before": false,
+      "reptile_within": false,
+      "reptile_cross": false
+    },
+    {
+      "family": "lavagem de reservatório",
+      "question": "De que forma foi retirado o sedimento que a equipe encontrou?",
+      "actual_execution": true,
+      "other_support_family": "condicionamento de arquivos",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": true
+    },
+    {
+      "family": "lavagem de reservatório",
+      "question": "Qual método a ET indica para a remoção do sedimento?",
+      "actual_execution": false,
+      "other_support_family": "condicionamento de arquivos",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": false,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": false
+    },
+    {
+      "family": "lavagem de reservatório",
+      "question": "O roteiro prevê isolamento. Quanto durou a interdição durante a lavagem anterior?",
+      "actual_execution": true,
+      "other_support_family": "condicionamento de arquivos",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": true
+    },
+    {
+      "family": "lavagem de reservatório",
+      "question": "A interrupção de ontem terminou. Qual duração a ET prevê para a próxima?",
+      "actual_execution": false,
+      "other_support_family": "condicionamento de arquivos",
+      "sequential_before": false,
+      "sequential_within": false,
+      "sequential_cross": false,
+      "reptile_before": false,
+      "reptile_within": false,
+      "reptile_cross": false
+    },
+    {
+      "family": "condicionamento de arquivos",
+      "question": "Em quais caixas os envelopes foram armazenados na sexta?",
+      "actual_execution": true,
+      "other_support_family": "mapa de sinalização",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": true
+    },
+    {
+      "family": "condicionamento de arquivos",
+      "question": "Em quais caixas o procedimento manda armazenar os envelopes?",
+      "actual_execution": false,
+      "other_support_family": "mapa de sinalização",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": false,
+      "reptile_cross": false
+    },
+    {
+      "family": "condicionamento de arquivos",
+      "question": "O roteiro prevê conferência. Qual caixa saiu sem rótulo no lote anterior?",
+      "actual_execution": true,
+      "other_support_family": "mapa de sinalização",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": true
+    },
+    {
+      "family": "condicionamento de arquivos",
+      "question": "O lote anterior saiu etiquetado. Que código deve constar no lote seguinte?",
+      "actual_execution": false,
+      "other_support_family": "mapa de sinalização",
+      "sequential_before": false,
+      "sequential_within": false,
+      "sequential_cross": false,
+      "reptile_before": false,
+      "reptile_within": false,
+      "reptile_cross": false
+    },
+    {
+      "family": "mapa de sinalização",
+      "question": "Que placa a equipe retirou para corrigir o mapa pronto?",
+      "actual_execution": true,
+      "other_support_family": "controle de chaves",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": false,
+      "reptile_before": true,
+      "reptile_within": false,
+      "reptile_cross": false
+    },
+    {
+      "family": "mapa de sinalização",
+      "question": "Qual placa o projeto indica para o corredor de serviço?",
+      "actual_execution": false,
+      "other_support_family": "controle de chaves",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": false
+    },
+    {
+      "family": "mapa de sinalização",
+      "question": "O plano prevê três saídas indicadas. Quantas já receberam placa?",
+      "actual_execution": true,
+      "other_support_family": "controle de chaves",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": true
+    },
+    {
+      "family": "mapa de sinalização",
+      "question": "Duas placas foram fixadas ontem. Qual posição o mapa define para a última?",
+      "actual_execution": false,
+      "other_support_family": "controle de chaves",
+      "sequential_before": true,
+      "sequential_within": true,
+      "sequential_cross": true,
+      "reptile_before": true,
+      "reptile_within": true,
+      "reptile_cross": true
+    }
+  ],
+  "metrics": {
+    "sequential": {
+      "before": {
+        "correct": 12,
+        "missed_execution": 0,
+        "false_execution": 4
+      },
+      "within": {
+        "correct": 10,
+        "missed_execution": 2,
+        "false_execution": 4
+      },
+      "cross": {
+        "correct": 12,
+        "missed_execution": 1,
+        "false_execution": 3
+      }
+    },
+    "reptile": {
+      "before": {
+        "correct": 12,
+        "missed_execution": 0,
+        "false_execution": 4
+      },
+      "within": {
+        "correct": 10,
+        "missed_execution": 3,
+        "false_execution": 3
+      },
+      "cross": {
+        "correct": 14,
+        "missed_execution": 1,
+        "false_execution": 1
+      }
+    }
+  },
+  "scope": "New fictional families, support and queries with identical local updates.",
+  "replication_sha256": "43a10c36868577551334f2fdeb5438f998cd095633f4c732134a4637c61dc339"
+}

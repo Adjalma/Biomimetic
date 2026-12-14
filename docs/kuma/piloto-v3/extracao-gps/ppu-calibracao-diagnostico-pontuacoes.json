@@ -1,0 +1,801 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "35b160e4c08d772471566148180d511556fee8b2505b5c63f89109c10add1e4c",
+  "model_report_sha256": "a5f55028245f65a7bb931b7771105d4400bc91bf50a09487c99f7b26b76f9940",
+  "totals": {
+    "cases": 16,
+    "scored_change_higher": 16,
+    "largest_negative_is_lexical": 16,
+    "flip_without_lexical": 12,
+    "same_formats_numbers_ordering": 16
+  },
+  "cases": [
+    {
+      "arm": "binary_sequential",
+      "reference": "Lavagem de mostruários com solução neutra antes da desmontagem",
+      "confirmed_equivalent": "Aplicar lavagem neutra nos mostruários previamente à desmontagem",
+      "confirmed_scope_change": "Lavar os mostruários com solvente forte antes de desmontar",
+      "probabilities": [
+        0.47838711738586426,
+        0.779305636882782
+      ],
+      "logit_gap": -1.3481301069259644,
+      "contributions": {
+        "neural_product": -0.0009179646149277687,
+        "neural_distance": 0.13385212421417236,
+        "lexical_overlap": -0.9829195737838745,
+        "neural_cosine": -0.1369033306837082,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": -0.36124134063720703,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.20000000298023224
+        ],
+        "neural_cosine": [
+          0.8162879943847656,
+          0.654657244682312
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          0.0,
+          1.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": false
+    },
+    {
+      "arm": "binary_sequential",
+      "reference": "Secagem de mapas por 36 horas sem calor direto",
+      "confirmed_equivalent": "Deixar secar os mapas por 36 horas sem aquecimento direto",
+      "confirmed_scope_change": "Usar soprador quente para secar os mapas por 36 horas",
+      "probabilities": [
+        0.5677873492240906,
+        0.6707206964492798
+      ],
+      "logit_gap": -0.438617467880249,
+      "contributions": {
+        "neural_product": -0.0003809373010881245,
+        "neural_distance": 0.13515809178352356,
+        "lexical_overlap": -0.7446359992027283,
+        "neural_cosine": -0.18999992311000824,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.36124134063720703,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.27272728085517883
+        ],
+        "neural_cosine": [
+          0.9540718197822571,
+          0.7297542095184326
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "binary_sequential",
+      "reference": "Etiquetagem de gavetas com código de coleção e posição",
+      "confirmed_equivalent": "Identificar as gavetas com etiquetas que indiquem coleção e posição",
+      "confirmed_scope_change": "Identificar as gavetas somente pelo nome do responsável",
+      "probabilities": [
+        0.693729817867279,
+        0.789307177066803
+      ],
+      "logit_gap": -0.5031393766403198,
+      "contributions": {
+        "neural_product": 0.0010267606703564525,
+        "neural_distance": 0.3846868872642517,
+        "lexical_overlap": -0.9010095596313477,
+        "neural_cosine": -0.34908509254455566,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.36124134063720703,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.10000000149011612
+        ],
+        "neural_cosine": [
+          0.898492157459259,
+          0.4863554835319519
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "binary_sequential",
+      "reference": "Conferência tátil de amostras antes do lacre",
+      "confirmed_equivalent": "Realizar exame tátil das amostras previamente ao lacre",
+      "confirmed_scope_change": "Examinar as amostras com lupa antes de lacrar",
+      "probabilities": [
+        0.6720895171165466,
+        0.6900683641433716
+      ],
+      "logit_gap": -0.08278799057006836,
+      "contributions": {
+        "neural_product": -0.0003827174659818411,
+        "neural_distance": 0.15183159708976746,
+        "lexical_overlap": -0.4095498025417328,
+        "neural_cosine": -0.1859283298254013,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.36124134063720703,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.25
+        ],
+        "neural_cosine": [
+          0.9072220325469971,
+          0.6877114176750183
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "binary_reptile",
+      "reference": "Lavagem de mostruários com solução neutra antes da desmontagem",
+      "confirmed_equivalent": "Aplicar lavagem neutra nos mostruários previamente à desmontagem",
+      "confirmed_scope_change": "Lavar os mostruários com solvente forte antes de desmontar",
+      "probabilities": [
+        0.4878801703453064,
+        0.5880269408226013
+      ],
+      "logit_gap": -0.404303640127182,
+      "contributions": {
+        "neural_product": -0.000371981761418283,
+        "neural_distance": 0.05318688973784447,
+        "lexical_overlap": -0.29816514253616333,
+        "neural_cosine": -0.046187903732061386,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": -0.11276547610759735,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.20000000298023224
+        ],
+        "neural_cosine": [
+          0.8162879943847656,
+          0.654657244682312
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          0.0,
+          1.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": false
+    },
+    {
+      "arm": "binary_reptile",
+      "reference": "Secagem de mapas por 36 horas sem calor direto",
+      "confirmed_equivalent": "Deixar secar os mapas por 36 horas sem aquecimento direto",
+      "confirmed_scope_change": "Usar soprador quente para secar os mapas por 36 horas",
+      "probabilities": [
+        0.5172053575515747,
+        0.5486816763877869
+      ],
+      "logit_gap": -0.1264970600605011,
+      "contributions": {
+        "neural_product": -0.0001355988351861015,
+        "neural_distance": 0.05085723102092743,
+        "lexical_overlap": -0.2258826643228531,
+        "neural_cosine": -0.06410142034292221,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.11276547610759735,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.27272728085517883
+        ],
+        "neural_cosine": [
+          0.9540718197822571,
+          0.7297542095184326
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "binary_reptile",
+      "reference": "Etiquetagem de gavetas com código de coleção e posição",
+      "confirmed_equivalent": "Identificar as gavetas com etiquetas que indiquem coleção e posição",
+      "confirmed_scope_change": "Identificar as gavetas somente pelo nome do responsável",
+      "probabilities": [
+        0.5575746297836304,
+        0.5886332392692566
+      ],
+      "logit_gap": -0.1269935965538025,
+      "contributions": {
+        "neural_product": 0.00021505806944333017,
+        "neural_distance": 0.15111680328845978,
+        "lexical_overlap": -0.27331802248954773,
+        "neural_cosine": -0.11777294427156448,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.11276547610759735,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.10000000149011612
+        ],
+        "neural_cosine": [
+          0.898492157459259,
+          0.4863554835319519
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "binary_reptile",
+      "reference": "Conferência tátil de amostras antes do lacre",
+      "confirmed_equivalent": "Realizar exame tátil das amostras previamente ao lacre",
+      "confirmed_scope_change": "Examinar as amostras com lupa antes de lacrar",
+      "probabilities": [
+        0.5501059293746948,
+        0.5534243583679199
+      ],
+      "logit_gap": -0.013417601585388184,
+      "contributions": {
+        "neural_product": -0.0003742371336556971,
+        "neural_distance": 0.06115445867180824,
+        "lexical_overlap": -0.12423546612262726,
+        "neural_cosine": -0.06272776424884796,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.11276547610759735,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.25
+        ],
+        "neural_cosine": [
+          0.9072220325469971,
+          0.6877114176750183
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "pairwise_sequential",
+      "reference": "Lavagem de mostruários com solução neutra antes da desmontagem",
+      "confirmed_equivalent": "Aplicar lavagem neutra nos mostruários previamente à desmontagem",
+      "confirmed_scope_change": "Lavar os mostruários com solvente forte antes de desmontar",
+      "probabilities": [
+        0.5077952742576599,
+        0.8226142525672913
+      ],
+      "logit_gap": -1.502976894378662,
+      "contributions": {
+        "neural_product": -0.0007310076616704464,
+        "neural_distance": 0.12706977128982544,
+        "lexical_overlap": -1.147802710533142,
+        "neural_cosine": -0.15201570093631744,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": -0.32949748635292053,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.20000000298023224
+        ],
+        "neural_cosine": [
+          0.8162879943847656,
+          0.654657244682312
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          0.0,
+          1.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": false
+    },
+    {
+      "arm": "pairwise_sequential",
+      "reference": "Secagem de mapas por 36 horas sem calor direto",
+      "confirmed_equivalent": "Deixar secar os mapas por 36 horas sem aquecimento direto",
+      "confirmed_scope_change": "Usar soprador quente para secar os mapas por 36 horas",
+      "probabilities": [
+        0.5832927227020264,
+        0.7272840738296509
+      ],
+      "logit_gap": -0.6445813179016113,
+      "contributions": {
+        "neural_product": -0.0004836670123040676,
+        "neural_distance": 0.10692572593688965,
+        "lexical_overlap": -0.8695474863052368,
+        "neural_cosine": -0.21097345650196075,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.32949748635292053,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.27272728085517883
+        ],
+        "neural_cosine": [
+          0.9540718197822571,
+          0.7297542095184326
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "pairwise_sequential",
+      "reference": "Etiquetagem de gavetas com código de coleção e posição",
+      "confirmed_equivalent": "Identificar as gavetas com etiquetas que indiquem coleção e posição",
+      "confirmed_scope_change": "Identificar as gavetas somente pelo nome do responsável",
+      "probabilities": [
+        0.7240091562271118,
+        0.8478154540061951
+      ],
+      "logit_gap": -0.7531325817108154,
+      "contributions": {
+        "neural_product": 0.00043714939965866506,
+        "neural_distance": 0.3567052185535431,
+        "lexical_overlap": -1.0521525144577026,
+        "neural_cosine": -0.38761958479881287,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.32949748635292053,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.10000000149011612
+        ],
+        "neural_cosine": [
+          0.898492157459259,
+          0.4863554835319519
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "pairwise_sequential",
+      "reference": "Conferência tátil de amostras antes do lacre",
+      "confirmed_equivalent": "Realizar exame tátil das amostras previamente ao lacre",
+      "confirmed_scope_change": "Examinar as amostras com lupa antes de lacrar",
+      "probabilities": [
+        0.7033873200416565,
+        0.7450229525566101
+      ],
+      "logit_gap": -0.20876049995422363,
+      "contributions": {
+        "neural_product": -0.0005003314581699669,
+        "neural_distance": 0.1469457894563675,
+        "lexical_overlap": -0.4782511293888092,
+        "neural_cosine": -0.206452414393425,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.32949748635292053,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.25
+        ],
+        "neural_cosine": [
+          0.9072220325469971,
+          0.6877114176750183
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "pairwise_reptile",
+      "reference": "Lavagem de mostruários com solução neutra antes da desmontagem",
+      "confirmed_equivalent": "Aplicar lavagem neutra nos mostruários previamente à desmontagem",
+      "confirmed_scope_change": "Lavar os mostruários com solvente forte antes de desmontar",
+      "probabilities": [
+        0.5030280947685242,
+        0.6424487829208374
+      ],
+      "logit_gap": -0.573896050453186,
+      "contributions": {
+        "neural_product": -0.000391845969716087,
+        "neural_distance": 0.0551769994199276,
+        "lexical_overlap": -0.40497249364852905,
+        "neural_cosine": -0.06473854929208755,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": -0.15897028148174286,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.20000000298023224
+        ],
+        "neural_cosine": [
+          0.8162879943847656,
+          0.654657244682312
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          0.0,
+          1.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": false
+    },
+    {
+      "arm": "pairwise_reptile",
+      "reference": "Secagem de mapas por 36 horas sem calor direto",
+      "confirmed_equivalent": "Deixar secar os mapas por 36 horas sem aquecimento direto",
+      "confirmed_scope_change": "Usar soprador quente para secar os mapas por 36 horas",
+      "probabilities": [
+        0.5374813675880432,
+        0.5867665410041809
+      ],
+      "logit_gap": -0.20040714740753174,
+      "contributions": {
+        "neural_product": -0.0001878984330687672,
+        "neural_distance": 0.03745457902550697,
+        "lexical_overlap": -0.3067973256111145,
+        "neural_cosine": -0.08984674513339996,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.15897028148174286,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.5,
+          0.27272728085517883
+        ],
+        "neural_cosine": [
+          0.9540718197822571,
+          0.7297542095184326
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "pairwise_reptile",
+      "reference": "Etiquetagem de gavetas com código de coleção e posição",
+      "confirmed_equivalent": "Identificar as gavetas com etiquetas que indiquem coleção e posição",
+      "confirmed_scope_change": "Identificar as gavetas somente pelo nome do responsável",
+      "probabilities": [
+        0.5937961339950562,
+        0.6473401784896851
+      ],
+      "logit_gap": -0.22768718004226685,
+      "contributions": {
+        "neural_product": 0.00012816226808354259,
+        "neural_distance": 0.14951364696025848,
+        "lexical_overlap": -0.3712247610092163,
+        "neural_cosine": -0.16507458686828613,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.15897028148174286,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.10000000149011612
+        ],
+        "neural_cosine": [
+          0.898492157459259,
+          0.4863554835319519
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    },
+    {
+      "arm": "pairwise_reptile",
+      "reference": "Conferência tátil de amostras antes do lacre",
+      "confirmed_equivalent": "Realizar exame tátil das amostras previamente ao lacre",
+      "confirmed_scope_change": "Examinar as amostras com lupa antes de lacrar",
+      "probabilities": [
+        0.584107518196106,
+        0.594250500202179
+      ],
+      "logit_gap": -0.04190683364868164,
+      "contributions": {
+        "neural_product": -0.0004073845921084285,
+        "neural_distance": 0.05619024485349655,
+        "lexical_overlap": -0.16873852908611298,
+        "neural_cosine": -0.0879213809967041,
+        "formats": 0.0,
+        "numbers": 0.0,
+        "polarity": 0.15897028148174286,
+        "ordering": 0.0
+      },
+      "explicit_signals": {
+        "lexical_overlap": [
+          0.375,
+          0.25
+        ],
+        "neural_cosine": [
+          0.9072220325469971,
+          0.6877114176750183
+        ],
+        "formats": [
+          1.0,
+          1.0
+        ],
+        "numbers": [
+          1.0,
+          1.0
+        ],
+        "polarity": [
+          1.0,
+          0.0
+        ],
+        "ordering": [
+          1.0,
+          1.0
+        ]
+      },
+      "leading_negative": "lexical_overlap",
+      "would_flip_without_lexical_overlap": true
+    }
+  ]
+}

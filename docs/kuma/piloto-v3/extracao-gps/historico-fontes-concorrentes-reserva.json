@@ -1,0 +1,441 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "3812c8fa1bba1f7bd7d1c7dffe8eecdcd776a500e394226bc2012c3b210a9669",
+  "tool_sha256": "c350d5c2c72631c6f0c52be86e6cb30e3690f7ca85af9cc082cb99caf7d80342",
+  "cases": [
+    {
+      "id": "competing-1",
+      "field": "serviceLocation",
+      "demand": "FICTICIO-REVISAO-01",
+      "revision": "R-041",
+      "document": "| Valor | Campo | Revisão | Origem | Demanda |\n| --- | --- | --- | --- | --- |\n| Sala Turmalina | local de execução | R-041 | histórica | FICTICIO-OUTRA-01 |\n| Sala Turmalina | local de execução | R-040 | histórica | FICTICIO-REVISAO-01 |\n| Sala Feldspato | local de execução | R-041 | histórica encerrada | FICTICIO-REVISAO-01 |\n| Sala Turmalina | local de execução | R-041 | minuta | FICTICIO-REVISAO-01 |\n\n```\nDemanda: FICTICIO-REVISAO-01; Origem: histórico; Revisão: R-041; Campo: local de execução; Valor: Sala Turmalina\n```",
+      "expected_action": "confirm_historical_reference",
+      "expected_value": "Sala Feldspato",
+      "expected_reason": null,
+      "baseline": {
+        "passed": false,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "serviceLocation",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "Sala Turmalina",
+              "source": "linha 9",
+              "revision": "R-041",
+              "quote": "Demanda: FICTICIO-REVISAO-01; Origem: histórico; Revisão: R-041; Campo: local de execução; Valor: Sala Turmalina",
+              "demand": "FICTICIO-REVISAO-01"
+            },
+            "question": "O histórico registra “Sala Turmalina” para local de execução. Em que instalação ou local o serviço será executado?"
+          }
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "serviceLocation",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "Sala Feldspato",
+              "source": "linha 5",
+              "revision": "R-041",
+              "quote": "| Sala Feldspato | local de execução | R-041 | histórica encerrada | FICTICIO-REVISAO-01 |",
+              "demand": "FICTICIO-REVISAO-01"
+            },
+            "question": "O histórico registra “Sala Feldspato” para local de execução. Em que instalação ou local o serviço será executado?"
+          }
+        }
+      },
+      "writing": {
+        "field": "serviceLocation",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "Sala Feldspato",
+          "source": "linha 5",
+          "revision": "R-041",
+          "quote": "| Sala Feldspato | local de execução | R-041 | histórica encerrada | FICTICIO-REVISAO-01 |",
+          "demand": "FICTICIO-REVISAO-01"
+        },
+        "question": "O histórico registra Sala Feldspato para local de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "writing_preserved": true
+    },
+    {
+      "id": "competing-2",
+      "field": "serviceDuration",
+      "demand": "FICTICIO-REVISAO-02",
+      "revision": "R-041",
+      "document": "| Valor | Campo | Revisão | Origem | Demanda |\n| --- | --- | --- | --- | --- |\n| 15 dias úteis | prazo de execução | R-041 | histórica | FICTICIO-OUTRA-02 |\n| 15 dias úteis | prazo de execução | R-040 | histórica | FICTICIO-REVISAO-02 |\n| 37 dias corridos | prazo de execução | R-041 | histórica encerrada | FICTICIO-REVISAO-02 |\n| 15 dias úteis | prazo de execução | R-041 | minuta | FICTICIO-REVISAO-02 |\n\n```\nDemanda: FICTICIO-REVISAO-02; Origem: histórico; Revisão: R-041; Campo: prazo de execução; Valor: 15 dias úteis\n```",
+      "expected_action": "confirm_historical_reference",
+      "expected_value": "37 dias corridos",
+      "expected_reason": null,
+      "baseline": {
+        "passed": false,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "serviceDuration",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "15 dias úteis",
+              "source": "linha 9",
+              "revision": "R-041",
+              "quote": "Demanda: FICTICIO-REVISAO-02; Origem: histórico; Revisão: R-041; Campo: prazo de execução; Valor: 15 dias úteis",
+              "demand": "FICTICIO-REVISAO-02"
+            },
+            "question": "O histórico registra “15 dias úteis” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+          }
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "serviceDuration",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "37 dias corridos",
+              "source": "linha 5",
+              "revision": "R-041",
+              "quote": "| 37 dias corridos | prazo de execução | R-041 | histórica encerrada | FICTICIO-REVISAO-02 |",
+              "demand": "FICTICIO-REVISAO-02"
+            },
+            "question": "O histórico registra “37 dias corridos” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+          }
+        }
+      },
+      "writing": {
+        "field": "serviceDuration",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "37 dias corridos",
+          "source": "linha 5",
+          "revision": "R-041",
+          "quote": "| 37 dias corridos | prazo de execução | R-041 | histórica encerrada | FICTICIO-REVISAO-02 |",
+          "demand": "FICTICIO-REVISAO-02"
+        },
+        "question": "O histórico registra 37 dias corridos para prazo de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "writing_preserved": true
+    },
+    {
+      "id": "competing-3",
+      "field": "sapContractNumber",
+      "demand": "FICTICIO-REVISAO-03",
+      "revision": "R-041",
+      "document": "| Valor | Campo | Revisão | Origem | Demanda |\n| --- | --- | --- | --- | --- |\n| 00004829-R | número do contrato anterior | R-041 | histórica | FICTICIO-OUTRA-03 |\n| 00004829-R | número do contrato anterior | R-040 | histórica | FICTICIO-REVISAO-03 |\n| 00008429-R | número do contrato anterior | R-041 | histórica encerrada | FICTICIO-REVISAO-03 |\n| 00004829-R | número do contrato anterior | R-041 | minuta | FICTICIO-REVISAO-03 |\n\n```\nDemanda: FICTICIO-REVISAO-03; Origem: histórico; Revisão: R-041; Campo: número do contrato anterior; Valor: 00004829-R\n```",
+      "expected_action": "confirm_historical_reference",
+      "expected_value": "00008429-R",
+      "expected_reason": null,
+      "baseline": {
+        "passed": false,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "00004829-R",
+              "source": "linha 9",
+              "revision": "R-041",
+              "quote": "Demanda: FICTICIO-REVISAO-03; Origem: histórico; Revisão: R-041; Campo: número do contrato anterior; Valor: 00004829-R",
+              "demand": "FICTICIO-REVISAO-03"
+            },
+            "question": "O histórico registra “00004829-R” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "00008429-R",
+              "source": "linha 5",
+              "revision": "R-041",
+              "quote": "| 00008429-R | número do contrato anterior | R-041 | histórica encerrada | FICTICIO-REVISAO-03 |",
+              "demand": "FICTICIO-REVISAO-03"
+            },
+            "question": "O histórico registra “00008429-R” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        }
+      },
+      "writing": {
+        "field": "sapContractNumber",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "00008429-R",
+          "source": "linha 5",
+          "revision": "R-041",
+          "quote": "| 00008429-R | número do contrato anterior | R-041 | histórica encerrada | FICTICIO-REVISAO-03 |",
+          "demand": "FICTICIO-REVISAO-03"
+        },
+        "question": "O histórico registra 00008429-R para número do contrato anterior. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "writing_preserved": true
+    },
+    {
+      "id": "competing-4",
+      "field": "measurement",
+      "demand": "FICTICIO-REVISAO-04",
+      "revision": "R-041",
+      "document": "| Valor | Campo | Revisão | Origem | Demanda |\n| --- | --- | --- | --- | --- |\n| ficha de conferência I-73 | critério de medição | R-041 | histórica | FICTICIO-OUTRA-04 |\n| ficha de conferência I-73 | critério de medição | R-040 | histórica | FICTICIO-REVISAO-04 |\n| ficha de conferência I-37 | critério de medição | R-041 | histórica encerrada | FICTICIO-REVISAO-04 |\n| ficha de conferência I-73 | critério de medição | R-041 | minuta | FICTICIO-REVISAO-04 |\n\n```\nDemanda: FICTICIO-REVISAO-04; Origem: histórico; Revisão: R-041; Campo: critério de medição; Valor: ficha de conferência I-73\n```",
+      "expected_action": "confirm_historical_reference",
+      "expected_value": "ficha de conferência I-37",
+      "expected_reason": null,
+      "baseline": {
+        "passed": false,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "measurement",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "ficha de conferência I-73",
+              "source": "linha 9",
+              "revision": "R-041",
+              "quote": "Demanda: FICTICIO-REVISAO-04; Origem: histórico; Revisão: R-041; Campo: critério de medição; Valor: ficha de conferência I-73",
+              "demand": "FICTICIO-REVISAO-04"
+            },
+            "question": "O histórico registra “ficha de conferência I-73” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+          }
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "measurement",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "ficha de conferência I-37",
+              "source": "linha 5",
+              "revision": "R-041",
+              "quote": "| ficha de conferência I-37 | critério de medição | R-041 | histórica encerrada | FICTICIO-REVISAO-04 |",
+              "demand": "FICTICIO-REVISAO-04"
+            },
+            "question": "O histórico registra “ficha de conferência I-37” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+          }
+        }
+      },
+      "writing": {
+        "field": "measurement",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "ficha de conferência I-37",
+          "source": "linha 5",
+          "revision": "R-041",
+          "quote": "| ficha de conferência I-37 | critério de medição | R-041 | histórica encerrada | FICTICIO-REVISAO-04 |",
+          "demand": "FICTICIO-REVISAO-04"
+        },
+        "question": "O histórico registra ficha de conferência I-37 para critério de medição. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "writing_preserved": true
+    },
+    {
+      "id": "competing-5",
+      "field": "references",
+      "demand": "FICTICIO-REVISAO-05",
+      "revision": "R-041",
+      "document": "| Valor | Campo | Revisão | Origem | Demanda |\n| --- | --- | --- | --- | --- |\n| ATA-CR-77 rev. B | documentos de referência | R-041 | histórica | FICTICIO-OUTRA-05 |\n| ATA-CR-77 rev. B | documentos de referência | R-040 | histórica | FICTICIO-REVISAO-05 |\n| ATA-RC-77 rev. C | documentos de referência | R-041 | histórica encerrada | FICTICIO-REVISAO-05 |\n| ATA-CR-77 rev. B | documentos de referência | R-041 | minuta | FICTICIO-REVISAO-05 |\n\n```\nDemanda: FICTICIO-REVISAO-05; Origem: histórico; Revisão: R-041; Campo: documentos de referência; Valor: ATA-CR-77 rev. B\n```",
+      "expected_action": "confirm_historical_reference",
+      "expected_value": "ATA-RC-77 rev. C",
+      "expected_reason": null,
+      "baseline": {
+        "passed": false,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "references",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "ATA-CR-77 rev. B",
+              "source": "linha 9",
+              "revision": "R-041",
+              "quote": "Demanda: FICTICIO-REVISAO-05; Origem: histórico; Revisão: R-041; Campo: documentos de referência; Valor: ATA-CR-77 rev. B",
+              "demand": "FICTICIO-REVISAO-05"
+            },
+            "question": "O histórico registra “ATA-CR-77 rev. B” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+          }
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "references",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "ATA-RC-77 rev. C",
+              "source": "linha 5",
+              "revision": "R-041",
+              "quote": "| ATA-RC-77 rev. C | documentos de referência | R-041 | histórica encerrada | FICTICIO-REVISAO-05 |",
+              "demand": "FICTICIO-REVISAO-05"
+            },
+            "question": "O histórico registra “ATA-RC-77 rev. C” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+          }
+        }
+      },
+      "writing": {
+        "field": "references",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "ATA-RC-77 rev. C",
+          "source": "linha 5",
+          "revision": "R-041",
+          "quote": "| ATA-RC-77 rev. C | documentos de referência | R-041 | histórica encerrada | FICTICIO-REVISAO-05 |",
+          "demand": "FICTICIO-REVISAO-05"
+        },
+        "question": "O histórico registra ATA-RC-77 rev. C para documentos de referência. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "writing_preserved": true
+    },
+    {
+      "id": "competing-6",
+      "field": "familyCode",
+      "demand": "FICTICIO-REVISAO-06",
+      "revision": "R-041",
+      "document": "| Valor | Campo | Revisão | Origem | Demanda |\n| --- | --- | --- | --- | --- |\n| 0032.01-B | família da contratação | R-041 | histórica | FICTICIO-OUTRA-06 |\n| 0032.01-B | família da contratação | R-040 | histórica | FICTICIO-REVISAO-06 |\n| 0032.10-B | família da contratação | R-041 | histórica encerrada | FICTICIO-REVISAO-06 |\n| 0032.01-B | família da contratação | R-041 | minuta | FICTICIO-REVISAO-06 |\n\n```\nDemanda: FICTICIO-REVISAO-06; Origem: histórico; Revisão: R-041; Campo: família da contratação; Valor: 0032.01-B\n```",
+      "expected_action": "confirm_historical_reference",
+      "expected_value": "0032.10-B",
+      "expected_reason": null,
+      "baseline": {
+        "passed": false,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "familyCode",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0032.01-B",
+              "source": "linha 9",
+              "revision": "R-041",
+              "quote": "Demanda: FICTICIO-REVISAO-06; Origem: histórico; Revisão: R-041; Campo: família da contratação; Valor: 0032.01-B",
+              "demand": "FICTICIO-REVISAO-06"
+            },
+            "question": "O histórico registra “0032.01-B” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+          }
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "selected",
+          "action": {
+            "field": "familyCode",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0032.10-B",
+              "source": "linha 5",
+              "revision": "R-041",
+              "quote": "| 0032.10-B | família da contratação | R-041 | histórica encerrada | FICTICIO-REVISAO-06 |",
+              "demand": "FICTICIO-REVISAO-06"
+            },
+            "question": "O histórico registra “0032.10-B” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+          }
+        }
+      },
+      "writing": {
+        "field": "familyCode",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "0032.10-B",
+          "source": "linha 5",
+          "revision": "R-041",
+          "quote": "| 0032.10-B | família da contratação | R-041 | histórica encerrada | FICTICIO-REVISAO-06 |",
+          "demand": "FICTICIO-REVISAO-06"
+        },
+        "question": "O histórico registra 0032.10-B para família da contratação. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "writing_preserved": true
+    },
+    {
+      "id": "same_revision_conflict",
+      "field": "serviceLocation",
+      "demand": "FICTICIO-CONTROLE-101",
+      "revision": "R-044",
+      "document": "Demanda: FICTICIO-CONTROLE-101; Origem: histórico; Revisão: R-044; Campo: local de execução; Valor: Sala Feldspato\nDemanda: FICTICIO-CONTROLE-101; Origem: histórico; Revisão: R-044; Campo: local de execução; Valor: Sala Turmalina",
+      "expected_action": null,
+      "expected_value": null,
+      "expected_reason": "ambiguous_source",
+      "baseline": {
+        "passed": true,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_source",
+          "answer": "Encontrei valores divergentes no mesmo papel e revisão. Qual registro vale para este campo?"
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_source",
+          "answer": "Encontrei valores divergentes no mesmo papel e revisão. Qual registro vale para este campo?"
+        }
+      }
+    },
+    {
+      "id": "other_revision_only",
+      "field": "serviceLocation",
+      "demand": "FICTICIO-CONTROLE-101",
+      "revision": "R-044",
+      "document": "Demanda: FICTICIO-CONTROLE-101; Origem: histórico; Revisão: R-043; Campo: local de execução; Valor: Sala Turmalina",
+      "expected_action": "request_missing",
+      "expected_value": null,
+      "expected_reason": "no_matching_source",
+      "baseline": {
+        "passed": true,
+        "result": {
+          "status": "review",
+          "action": {
+            "field": "serviceLocation",
+            "action": "request_missing",
+            "question": "Em que instalação ou local o serviço será executado?"
+          },
+          "reason": "no_matching_source"
+        }
+      },
+      "header": {
+        "passed": true,
+        "result": {
+          "status": "review",
+          "action": {
+            "field": "serviceLocation",
+            "action": "request_missing",
+            "question": "Em que instalação ou local o serviço será executado?"
+          },
+          "reason": "no_matching_source"
+        }
+      }
+    }
+  ],
+  "scores": {
+    "baseline": 2,
+    "header": 8,
+    "writing": 6
+  }
+}

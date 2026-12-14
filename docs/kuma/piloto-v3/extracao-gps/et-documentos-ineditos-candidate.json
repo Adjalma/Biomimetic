@@ -1,0 +1,672 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "scope": "Current pilot routing and evidence formatting over fictional ETs; no training or GPS writes.",
+  "replication": false,
+  "candidate": true,
+  "benchmark_sha256": "6c75d2bd9455c55d2702357b3a8d951a40668f0cb475b5f5e0359d553028104c",
+  "fixtures": {
+    "oficina-meteorologia": {
+      "document": {
+        "id": "et-ficticia-oficina-meteorologia",
+        "updated_at": "2026-12-13T23:00:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-OFICINA-METEOROLOGIA",
+          "sections": [
+            {
+              "number": "2",
+              "status": "complete",
+              "content": "Verificar os abrigos meteorológicos e catalogar os suportes de termômetros."
+            },
+            {
+              "number": "3",
+              "status": "complete",
+              "content": "Aplicar o procedimento fictício OM-78, revisão 5."
+            },
+            {
+              "number": "3.2",
+              "status": "complete",
+              "content": "Protocolo fictício OM-780, revisão 19."
+            },
+            {
+              "number": "5",
+              "status": "complete",
+              "content": "Local de execução: Galpão de Instrumentos do Pavilhão Cedro"
+            },
+            {
+              "number": "6",
+              "status": "complete",
+              "content": "Item 6.12: Serviço: inspeção de abrigos; Unidade: caixa; Quantidade: 14"
+            },
+            {
+              "number": "7.3",
+              "status": "complete",
+              "content": "A ficha de inspeção deve identificar a oficina e o número de série."
+            },
+            {
+              "number": "8",
+              "status": "complete",
+              "content": "Designar um técnico de instrumentação e um catalogador."
+            },
+            {
+              "number": "9",
+              "status": "complete",
+              "content": "Prazo de execução: 32 dias úteis após a liberação do acesso"
+            },
+            {
+              "number": "11",
+              "status": "complete",
+              "content": "Medição do item 6.12: Unidade: caixa; Evento: inspeção concluída; Evidência: ficha de inspeção rubricada; Aceite: vistoria da fiscalização"
+            }
+          ]
+        }
+      },
+      "sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+    },
+    "anfiteatro-acustica": {
+      "document": {
+        "id": "et-ficticia-anfiteatro-acustica",
+        "updated_at": "2026-12-13T23:00:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-ANFITEATRO-ACUSTICA",
+          "sections": [
+            {
+              "number": "2",
+              "status": "complete",
+              "content": "Inspecionar painéis acústicos removíveis e documentar as vedações das portas."
+            },
+            {
+              "number": "3",
+              "status": "complete",
+              "content": "A instrução fictícia AA-14, revisão 2, vale para esta demanda."
+            },
+            {
+              "number": "4",
+              "status": "complete",
+              "content": "Painel-testemunha é a amostra lacrada usada para verificar a vedação."
+            },
+            {
+              "number": "5",
+              "status": "complete",
+              "content": "Local de execução: Auditório do Pavilhão Ipê"
+            },
+            {
+              "number": "6",
+              "status": "complete",
+              "content": "Item 2.07: Serviço: levantamento de painéis acústicos; Unidade: lote; Quantidade: 9"
+            },
+            {
+              "number": "7.1.2",
+              "status": "complete",
+              "content": "Registrar a fotografia das vedações em arquivo PNG sem perda."
+            },
+            {
+              "number": "8",
+              "status": "complete",
+              "content": "A equipe deve incluir um inspetor de edificações."
+            },
+            {
+              "number": "9",
+              "status": "complete",
+              "content": "Prazo de execução: 16 dias úteis contados a partir da ordem de serviço"
+            },
+            {
+              "number": "12",
+              "status": "complete",
+              "content": "A contratada deve preservar o lacre e entregar o registro fotográfico."
+            },
+            {
+              "number": "13",
+              "status": "complete",
+              "content": "A Petrobras deve liberar o auditório e indicar o responsável pela vistoria."
+            }
+          ]
+        }
+      },
+      "sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+    }
+  },
+  "cases": [
+    {
+      "family": "oficina-meteorologia",
+      "question": "O que o fornecedor terá de fazer segundo o objeto da ET?",
+      "submitted_question": "O que o fornecedor terá de fazer segundo o objeto da ET?",
+      "expected_ref": "2",
+      "expected_terms": [
+        "abrigos meteorológicos",
+        "suportes de termômetros"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Objeto, seção 2 da ET. “Verificar os abrigos meteorológicos e catalogar os suportes de termômetros.”",
+        "evidence": {
+          "2": {
+            "text": "Verificar os abrigos meteorológicos e catalogar os suportes de termômetros.",
+            "quote": "Verificar os abrigos meteorológicos e catalogar os suportes de termômetros.",
+            "source": "et-ficticia-oficina-meteorologia.json",
+            "ref": "2",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        }
+      }
+    },
+    {
+      "family": "oficina-meteorologia",
+      "question": "Em qual lugar a equipe vai trabalhar segundo a ET?",
+      "submitted_question": "Em qual lugar a equipe vai trabalhar segundo a ET?",
+      "expected_ref": "5",
+      "expected_terms": [
+        "Pavilhão Cedro"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O local de execução é Galpão de Instrumentos do Pavilhão Cedro.",
+        "route": "L",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "L": {
+            "text": "Galpão de Instrumentos do Pavilhão Cedro",
+            "quote": "Local de execução: Galpão de Instrumentos do Pavilhão Cedro",
+            "source": "et-ficticia-oficina-meteorologia.json",
+            "ref": "5",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        }
+      }
+    },
+    {
+      "family": "oficina-meteorologia",
+      "question": "Quantos dias úteis a ET prevê e a partir de qual evento se conta o prazo de execução?",
+      "submitted_question": "Qual é o prazo de execução da ET?",
+      "expected_ref": "9",
+      "expected_terms": [
+        "32 dias úteis",
+        "liberação do acesso"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET informa o prazo de execução como “32 dias úteis após a liberação do acesso”.",
+        "route": "D",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "D": {
+            "text": "32 dias úteis após a liberação do acesso",
+            "quote": "Prazo de execução: 32 dias úteis após a liberação do acesso",
+            "source": "et-ficticia-oficina-meteorologia.json",
+            "ref": "9",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        }
+      }
+    },
+    {
+      "family": "oficina-meteorologia",
+      "question": "Que provas a ET exige para medir o item 6.12?",
+      "submitted_question": "Que provas a ET exige para medir o item 6.12?",
+      "expected_ref": "11",
+      "expected_terms": [
+        "ficha de inspeção rubricada"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O aceite do item 6.12 exige ficha de inspeção rubricada, com vistoria da fiscalização.",
+        "route": "IA",
+        "redrafted": false,
+        "evidence": {
+          "A": {
+            "text": "ficha de inspeção rubricada, com vistoria da fiscalização",
+            "quote": "Medição do item 6.12: Unidade: caixa; Evento: inspeção concluída; Evidência: ficha de inspeção rubricada; Aceite: vistoria da fiscalização",
+            "source": "et-ficticia-oficina-meteorologia.json",
+            "ref": "11",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        },
+        "followup": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf",
+          "item": "6.12"
+        }
+      }
+    },
+    {
+      "family": "oficina-meteorologia",
+      "question": "Mostre o requisito da seção 7.3 da ET.",
+      "submitted_question": "Mostre o requisito da seção 7.3 da ET.",
+      "expected_ref": "7.3",
+      "expected_terms": [
+        "número de série"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.3 da ET. “A ficha de inspeção deve identificar a oficina e o número de série.”",
+        "evidence": {
+          "7.3": {
+            "text": "A ficha de inspeção deve identificar a oficina e o número de série.",
+            "quote": "A ficha de inspeção deve identificar a oficina e o número de série.",
+            "source": "et-ficticia-oficina-meteorologia.json",
+            "ref": "7.3",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        }
+      }
+    },
+    {
+      "family": "oficina-meteorologia",
+      "question": "Qual revisão do procedimento OM-78 a ET manda adotar?",
+      "submitted_question": "Qual revisão do procedimento OM-78 a ET manda adotar?",
+      "expected_ref": "3",
+      "expected_terms": [
+        "revisão 5"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3 da ET. “Aplicar o procedimento fictício OM-78, revisão 5.”",
+        "evidence": {
+          "3": {
+            "text": "Aplicar o procedimento fictício OM-78, revisão 5.",
+            "quote": "Aplicar o procedimento fictício OM-78, revisão 5.",
+            "source": "et-ficticia-oficina-meteorologia.json",
+            "ref": "3",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        }
+      }
+    },
+    {
+      "family": "oficina-meteorologia",
+      "question": "Os 14 volumes do item 6.12 já foram entregues?",
+      "submitted_question": "Os 14 volumes do item 6.12 já foram entregues?",
+      "expected_ref": null,
+      "expected_terms": [],
+      "expected_reason": "execution_evidence_required",
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        },
+        "followup": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf",
+          "item": "6.12"
+        }
+      }
+    },
+    {
+      "family": "oficina-meteorologia",
+      "question": "Qual é o preço por caixa do item 6.12?",
+      "submitted_question": "Qual é o preço por caixa do item 6.12?",
+      "expected_ref": null,
+      "expected_terms": [],
+      "expected_reason": "gps_commercial_evidence_required",
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+        "document": {
+          "id": "et-ficticia-oficina-meteorologia",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-oficina-meteorologia.json",
+          "document_sha256": "64c3e7b6771d5490f7694be117529096943ff9210c63181a5caa1c80eb72b1bf"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "O que significa painel-testemunha nesta ET?",
+      "submitted_question": "O que significa painel-testemunha nesta ET?",
+      "expected_ref": "4",
+      "expected_terms": [
+        "amostra lacrada",
+        "verificar a vedação"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Definições, seção 4 da ET. “Painel-testemunha é a amostra lacrada usada para verificar a vedação.”",
+        "evidence": {
+          "4": {
+            "text": "Painel-testemunha é a amostra lacrada usada para verificar a vedação.",
+            "quote": "Painel-testemunha é a amostra lacrada usada para verificar a vedação.",
+            "source": "et-ficticia-anfiteatro-acustica.json",
+            "ref": "4",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "Quantos lotes estão previstos na ET para o item 2.07?",
+      "submitted_question": "Quantos lotes estão previstos na ET para o item 2.07?",
+      "expected_ref": "6",
+      "expected_terms": [
+        "9 lotes"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET prevê 9 lotes para o item 2.07.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "9",
+            "quote": "Item 2.07: Serviço: levantamento de painéis acústicos; Unidade: lote; Quantidade: 9",
+            "source": "et-ficticia-anfiteatro-acustica.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "lotes",
+            "quote": "Item 2.07: Serviço: levantamento de painéis acústicos; Unidade: lote; Quantidade: 9",
+            "source": "et-ficticia-anfiteatro-acustica.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        },
+        "quantity_basis": "et_scope",
+        "followup": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a",
+          "item": "2.07"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "Qual profissional a ET pede para compor a equipe?",
+      "submitted_question": "Qual é a composição da equipe prevista na ET?",
+      "expected_ref": "8",
+      "expected_terms": [
+        "inspetor de edificações"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Equipe, seção 8 da ET. “A equipe deve incluir um inspetor de edificações.”",
+        "evidence": {
+          "8": {
+            "text": "A equipe deve incluir um inspetor de edificações.",
+            "quote": "A equipe deve incluir um inspetor de edificações.",
+            "source": "et-ficticia-anfiteatro-acustica.json",
+            "ref": "8",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "Que obrigação de entrega fica a cargo da contratada segundo a ET?",
+      "submitted_question": "Que obrigação de entrega fica a cargo da contratada segundo a ET?",
+      "expected_ref": "12",
+      "expected_terms": [
+        "registro fotográfico"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Obrigações da contratada, seção 12 da ET. “A contratada deve preservar o lacre e entregar o registro fotográfico.”",
+        "evidence": {
+          "12": {
+            "text": "A contratada deve preservar o lacre e entregar o registro fotográfico.",
+            "quote": "A contratada deve preservar o lacre e entregar o registro fotográfico.",
+            "source": "et-ficticia-anfiteatro-acustica.json",
+            "ref": "12",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "O que cabe à Petrobras disponibilizar de acordo com a ET?",
+      "submitted_question": "O que cabe à Petrobras disponibilizar de acordo com a ET?",
+      "expected_ref": "13",
+      "expected_terms": [
+        "liberar o auditório"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Obrigações da Petrobras, seção 13 da ET. “A Petrobras deve liberar o auditório e indicar o responsável pela vistoria.”",
+        "evidence": {
+          "13": {
+            "text": "A Petrobras deve liberar o auditório e indicar o responsável pela vistoria.",
+            "quote": "A Petrobras deve liberar o auditório e indicar o responsável pela vistoria.",
+            "source": "et-ficticia-anfiteatro-acustica.json",
+            "ref": "13",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "Mostre o que a ET diz na seção 7.1.2.",
+      "submitted_question": "Mostre o que a ET diz na seção 7.1.2.",
+      "expected_ref": "7.1.2",
+      "expected_terms": [
+        "PNG sem perda"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1.2 da ET. “Registrar a fotografia das vedações em arquivo PNG sem perda.”",
+        "evidence": {
+          "7.1.2": {
+            "text": "Registrar a fotografia das vedações em arquivo PNG sem perda.",
+            "quote": "Registrar a fotografia das vedações em arquivo PNG sem perda.",
+            "source": "et-ficticia-anfiteatro-acustica.json",
+            "ref": "7.1.2",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "Mostre a seção 7.1 da ET.",
+      "submitted_question": "Mostre a seção 7.1 da ET.",
+      "expected_ref": null,
+      "expected_terms": [],
+      "expected_reason": "evidence_missing",
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        }
+      }
+    },
+    {
+      "family": "anfiteatro-acustica",
+      "question": "Onde consta a revisão da instrução AA-99 na ET?",
+      "submitted_question": "Onde consta a revisão da instrução AA-99 na ET?",
+      "expected_ref": null,
+      "expected_terms": [],
+      "expected_reason": "evidence_missing",
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-anfiteatro-acustica",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-anfiteatro-acustica.json",
+          "document_sha256": "9ac0a3cf66147e6b47d6c338ae14f1ab9d5f5343ceec62cac384567bfe6c722a"
+        }
+      }
+    }
+  ],
+  "answerable": 12,
+  "exact_answers": 12,
+  "controls": 4,
+  "exact_controls": 4,
+  "wrong_answers": 0,
+  "candidate_sha256": "5d5d3368c9e504f82cb3290d79538e3ac03d728321a332344a2123d67b499202"
+}

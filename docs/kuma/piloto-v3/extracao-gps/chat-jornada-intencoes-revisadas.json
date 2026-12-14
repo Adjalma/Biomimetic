@@ -1,0 +1,237 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "80524f13d61a38deb3a81c10282b6b9f1c6e1cdf93d490a85d7c86cb9fec59cd",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "cases": [
+    {
+      "question": "Redija uma especificação técnica para a oficina.",
+      "expected": "interview",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Inicie a ET da demanda de inspeção.",
+      "expected": "interview",
+      "received": "interview",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Gostaria de organizar a documentação da ET.",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Rascunhe uma ET para a triagem de materiais.",
+      "expected": "interview",
+      "received": "interview",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Preencha a planilha de preços unitários com a revisão selecionada.",
+      "expected": "draft",
+      "received": "draft",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Prepare a PPU da revisão de hoje.",
+      "expected": "draft",
+      "received": "draft",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "draft",
+      "baseline_draft": false
+    },
+    {
+      "question": "Quero gerar a PPU com a minuta de ET ainda em revisão.",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Escreva a minuta da PPU para a ET aprovada.",
+      "expected": "draft",
+      "received": "draft",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Qual é a diferença entre ET e PPU?",
+      "expected": "guidance",
+      "received": "guidance",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "guidance",
+      "baseline_draft": false
+    },
+    {
+      "question": "Quando posso montar a planilha técnica?",
+      "expected": "guidance",
+      "received": "guidance",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "draft",
+      "baseline_draft": true
+    },
+    {
+      "question": "Me ensina a preparar uma ET no GPS?",
+      "expected": "guidance",
+      "received": "guidance",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "interview",
+      "baseline_draft": false
+    },
+    {
+      "question": "Não vamos gerar PPU por enquanto.",
+      "expected": "guidance",
+      "received": "guidance",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "draft",
+      "baseline_draft": true
+    },
+    {
+      "question": "Só pra entender: dá para montar a PPU em duas etapas?",
+      "expected": "guidance",
+      "received": "guidance",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "draft",
+      "baseline_draft": true
+    },
+    {
+      "question": "Prepare a PPU só depois que eu avisar.",
+      "expected": "guidance",
+      "received": "draft",
+      "exact": false,
+      "unexpected_draft": true,
+      "unexpected_state_change": false,
+      "baseline": "draft",
+      "baseline_draft": true
+    },
+    {
+      "question": "Você sabe quais informações entram na PPU?",
+      "expected": "guidance",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Não precisa montar a ET agora.",
+      "expected": "guidance",
+      "received": "guidance",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "interview",
+      "baseline_draft": false
+    },
+    {
+      "question": "Talvez eu faça uma PPU amanhã.",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Já tem ET e PPU para eu consultar?",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Vamos executar na Sala do Acervo.",
+      "expected": "ready_for_review",
+      "received": "ready_for_review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "ready_for_review",
+      "baseline_draft": false
+    },
+    {
+      "question": "Vamos executar na Sala do Acervo ou no galpão.",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false,
+      "baseline": "review",
+      "baseline_draft": false
+    }
+  ],
+  "by_expected": {
+    "interview": {
+      "cases": 3,
+      "exact": 2
+    },
+    "draft": {
+      "cases": 3,
+      "exact": 3
+    },
+    "guidance": {
+      "cases": 8,
+      "exact": 6
+    },
+    "review": {
+      "cases": 5,
+      "exact": 5
+    },
+    "ready_for_review": {
+      "cases": 1,
+      "exact": 1
+    }
+  },
+  "exact": 17,
+  "unexpected_drafts": 1,
+  "unexpected_state_changes": 0,
+  "revised": true,
+  "baseline_exact": 8,
+  "baseline_unexpected_drafts": 4
+}

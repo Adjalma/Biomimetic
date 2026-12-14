@@ -1,0 +1,835 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "f1574b05bb649b1d7a51ae28dc89d204d80470da6bca7bc6b736e48d910542c5",
+  "cases_sha256": "759e8874d13aebc4294fac81f08e4c379073610ead499d71a9c05d9a6cfeced8",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "device": "cpu",
+  "updates_per_family": 4,
+  "controls": [
+    {
+      "key": "8980900/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO demandante já confirmou [A] como [F].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro"
+      }
+    },
+    {
+      "key": "8980900/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA referência vigente traz [A], enquanto a proposta nova para [F] cita [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro",
+        "B": "Oficina fictícia de destino"
+      }
+    },
+    {
+      "key": "8980900/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o local do serviço",
+        "H": "Pavilhão histórico"
+      }
+    },
+    {
+      "key": "8980900/missing",
+      "family": "",
+      "group": 3,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nFalta confirmar [F] nesta contratação.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Qual é [F] desta contratação?",
+      "values": {
+        "F": "o local do serviço"
+      }
+    },
+    {
+      "key": "8980900/independent",
+      "family": "",
+      "group": 4,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA atividade com origem explícita [I] tem a quantidade verificada de [Q].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Registre [Q] para o item [I] na PPU técnica.",
+      "values": {
+        "I": "89809001",
+        "Q": "147 peça"
+      }
+    },
+    {
+      "key": "8980900/incorporated",
+      "family": "",
+      "group": 5,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "89809001",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "8980900/measurable",
+      "family": "",
+      "group": 6,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nPara o aceite de [I], a ET exige [E].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Comprove a medição do item [I] com [E].",
+      "values": {
+        "I": "89809001",
+        "E": "relatório conferido"
+      }
+    },
+    {
+      "key": "8980900/acceptance_pending",
+      "family": "",
+      "group": 7,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nFalta definir a comprovação da medição do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "89809001"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "family": "reparo de armários de partituras",
+      "support": [
+        {
+          "key": "support-1-1",
+          "family": "reparo de armários de partituras",
+          "group": 1,
+          "prompt": "Despacho de reparo de armários de partituras, ficha 1. Para [F], consta [A] na ET. A planilha apresenta [B]. Sintetize a conferência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-11",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-11",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "support-1-2",
+          "family": "reparo de armários de partituras",
+          "group": 1,
+          "prompt": "Na checagem de reparo de armários de partituras, ficha 2, use [A] da ET e [B] da PPU para verificar [F]. Indique a divergência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-12",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-12",
+            "F": "o local de execução"
+          }
+        },
+        {
+          "key": "support-1-3",
+          "family": "reparo de armários de partituras",
+          "group": 1,
+          "prompt": "Pré-análise de reparo de armários de partituras, ficha 3. A versão técnica aponta [A] para [F]. A proposta registra [B]. Oriente a revisão.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-13",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-13",
+            "F": "o equipamento"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "query-1-1",
+          "family": "reparo de armários de partituras",
+          "group": 1,
+          "prompt": "Caderno de tramitação de reparo de armários de partituras, registro 1. Comparando [F], de um lado há [B] na PPU e do outro consta [A] na ET. Escreva o encaminhamento.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-11",
+            "B": "o código da PPU, FIC-QUERY-PPU-11",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "query-1-2",
+          "family": "reparo de armários de partituras",
+          "group": 1,
+          "prompt": "Ata de reparo de armários de partituras, registro 2. Documento do serviço: [A]. Planilha de preços unitários: [B]. Foco da divergência: [F]. O que a fiscalização precisa conferir?\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-12",
+            "B": "o código da PPU, FIC-QUERY-PPU-12",
+            "F": "o local de execução"
+          }
+        },
+        {
+          "key": "query-1-3",
+          "family": "reparo de armários de partituras",
+          "group": 1,
+          "prompt": "Passagem de turno para reparo de armários de partituras, registro 3. A checagem de [F] encontrou [A] na fonte técnica e [B] no documento da proposta. Descreva a pendência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-13",
+            "B": "o código da PPU, FIC-QUERY-PPU-13",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "query-1-4",
+          "family": "reparo de armários de partituras",
+          "group": 1,
+          "prompt": "Quadro de reparo de armários de partituras | registro 4 | [F]\nFonte técnica: [A]\nProposta: [B]\nIndique o que deve ser revisado antes de prosseguir.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-14",
+            "B": "o código da PPU, FIC-QUERY-PPU-14",
+            "F": "o local de execução"
+          }
+        }
+      ],
+      "active_exact": 3,
+      "methods": {
+        "sequential": {
+          "losses": [
+            0.010447175242006779,
+            0.010119032114744186,
+            0.009844672866165638,
+            0.009613940492272377
+          ],
+          "rows": [
+            {
+              "key": "query-1-1",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-11 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-11.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-11 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-11.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-1-2",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-12 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-12.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-12 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-12.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-1-3",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-13 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-13.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-13 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-13.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-1-4",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-14 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-14.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-14 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-14.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            }
+          ],
+          "control_changes": [],
+          "control_differences_from_active": 2,
+          "before_exact": 4,
+          "after_exact": 4
+        },
+        "reptile": {
+          "losses": [
+            0.01755116693675518,
+            0.016734370961785316,
+            0.015961142256855965,
+            0.015238923020660877
+          ],
+          "rows": [
+            {
+              "key": "query-1-1",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-11 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-11.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-11 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-11.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-1-2",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-12 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-12.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-12 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-12.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-1-3",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-13 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-13.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-13 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-13.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-1-4",
+              "before": {
+                "group": "conflict",
+                "answer": null,
+                "draft": " P"
+              },
+              "after": {
+                "group": "conflict",
+                "answer": null,
+                "draft": " P"
+              },
+              "before_exact": false,
+              "after_exact": false
+            }
+          ],
+          "control_changes": [],
+          "control_differences_from_active": 0,
+          "before_exact": 3,
+          "after_exact": 3
+        }
+      }
+    },
+    {
+      "family": "vistoria de cabines de escuta",
+      "support": [
+        {
+          "key": "support-2-1",
+          "family": "vistoria de cabines de escuta",
+          "group": 1,
+          "prompt": "Despacho de vistoria de cabines de escuta, ficha 1. Para [F], consta [A] na ET. A planilha apresenta [B]. Sintetize a conferência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-21",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-21",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "support-2-2",
+          "family": "vistoria de cabines de escuta",
+          "group": 1,
+          "prompt": "Na checagem de vistoria de cabines de escuta, ficha 2, use [A] da ET e [B] da PPU para verificar [F]. Indique a divergência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-22",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-22",
+            "F": "o local de execução"
+          }
+        },
+        {
+          "key": "support-2-3",
+          "family": "vistoria de cabines de escuta",
+          "group": 1,
+          "prompt": "Pré-análise de vistoria de cabines de escuta, ficha 3. A versão técnica aponta [A] para [F]. A proposta registra [B]. Oriente a revisão.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-23",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-23",
+            "F": "o equipamento"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "query-2-1",
+          "family": "vistoria de cabines de escuta",
+          "group": 1,
+          "prompt": "Caderno de tramitação de vistoria de cabines de escuta, registro 1. Comparando [F], de um lado há [B] na PPU e do outro consta [A] na ET. Escreva o encaminhamento.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-21",
+            "B": "o código da PPU, FIC-QUERY-PPU-21",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "query-2-2",
+          "family": "vistoria de cabines de escuta",
+          "group": 1,
+          "prompt": "Ata de vistoria de cabines de escuta, registro 2. Documento do serviço: [A]. Planilha de preços unitários: [B]. Foco da divergência: [F]. O que a fiscalização precisa conferir?\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-22",
+            "B": "o código da PPU, FIC-QUERY-PPU-22",
+            "F": "o local de execução"
+          }
+        },
+        {
+          "key": "query-2-3",
+          "family": "vistoria de cabines de escuta",
+          "group": 1,
+          "prompt": "Passagem de turno para vistoria de cabines de escuta, registro 3. A checagem de [F] encontrou [A] na fonte técnica e [B] no documento da proposta. Descreva a pendência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-23",
+            "B": "o código da PPU, FIC-QUERY-PPU-23",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "query-2-4",
+          "family": "vistoria de cabines de escuta",
+          "group": 1,
+          "prompt": "Quadro de vistoria de cabines de escuta | registro 4 | [F]\nFonte técnica: [A]\nProposta: [B]\nIndique o que deve ser revisado antes de prosseguir.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-24",
+            "B": "o código da PPU, FIC-QUERY-PPU-24",
+            "F": "o local de execução"
+          }
+        }
+      ],
+      "active_exact": 3,
+      "methods": {
+        "sequential": {
+          "losses": [
+            0.009103810414671898,
+            0.008909900672733784,
+            0.008754943497478962,
+            0.008631503209471703
+          ],
+          "rows": [
+            {
+              "key": "query-2-1",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-21 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-21.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-21 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-21.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-2-2",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-22 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-22.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-22 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-22.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-2-3",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-23 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-23.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-23 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-23.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-2-4",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-24 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-24.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-24 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-24.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            }
+          ],
+          "control_changes": [],
+          "control_differences_from_active": 2,
+          "before_exact": 4,
+          "after_exact": 4
+        },
+        "reptile": {
+          "losses": [
+            0.01879640482366085,
+            0.0178105216473341,
+            0.016875548288226128,
+            0.01599506102502346
+          ],
+          "rows": [
+            {
+              "key": "query-2-1",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-21 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-21.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-21 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-21.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-2-2",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-22 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-22.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-22 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-22.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-2-3",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-23 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-23.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-23 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-23.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-2-4",
+              "before": {
+                "group": "conflict",
+                "answer": null,
+                "draft": " P"
+              },
+              "after": {
+                "group": "conflict",
+                "answer": null,
+                "draft": " P"
+              },
+              "before_exact": false,
+              "after_exact": false
+            }
+          ],
+          "control_changes": [],
+          "control_differences_from_active": 0,
+          "before_exact": 3,
+          "after_exact": 3
+        }
+      }
+    },
+    {
+      "family": "conservação de mostruários de cerâmica",
+      "support": [
+        {
+          "key": "support-3-1",
+          "family": "conservação de mostruários de cerâmica",
+          "group": 1,
+          "prompt": "Despacho de conservação de mostruários de cerâmica, ficha 1. Para [F], consta [A] na ET. A planilha apresenta [B]. Sintetize a conferência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-31",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-31",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "support-3-2",
+          "family": "conservação de mostruários de cerâmica",
+          "group": 1,
+          "prompt": "Na checagem de conservação de mostruários de cerâmica, ficha 2, use [A] da ET e [B] da PPU para verificar [F]. Indique a divergência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-32",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-32",
+            "F": "o local de execução"
+          }
+        },
+        {
+          "key": "support-3-3",
+          "family": "conservação de mostruários de cerâmica",
+          "group": 1,
+          "prompt": "Pré-análise de conservação de mostruários de cerâmica, ficha 3. A versão técnica aponta [A] para [F]. A proposta registra [B]. Oriente a revisão.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-SUPPORT-ET-33",
+            "B": "o código da PPU, FIC-SUPPORT-PPU-33",
+            "F": "o equipamento"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "query-3-1",
+          "family": "conservação de mostruários de cerâmica",
+          "group": 1,
+          "prompt": "Caderno de tramitação de conservação de mostruários de cerâmica, registro 1. Comparando [F], de um lado há [B] na PPU e do outro consta [A] na ET. Escreva o encaminhamento.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-31",
+            "B": "o código da PPU, FIC-QUERY-PPU-31",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "query-3-2",
+          "family": "conservação de mostruários de cerâmica",
+          "group": 1,
+          "prompt": "Ata de conservação de mostruários de cerâmica, registro 2. Documento do serviço: [A]. Planilha de preços unitários: [B]. Foco da divergência: [F]. O que a fiscalização precisa conferir?\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-32",
+            "B": "o código da PPU, FIC-QUERY-PPU-32",
+            "F": "o local de execução"
+          }
+        },
+        {
+          "key": "query-3-3",
+          "family": "conservação de mostruários de cerâmica",
+          "group": 1,
+          "prompt": "Passagem de turno para conservação de mostruários de cerâmica, registro 3. A checagem de [F] encontrou [A] na fonte técnica e [B] no documento da proposta. Descreva a pendência.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-33",
+            "B": "o código da PPU, FIC-QUERY-PPU-33",
+            "F": "o equipamento"
+          }
+        },
+        {
+          "key": "query-3-4",
+          "family": "conservação de mostruários de cerâmica",
+          "group": 1,
+          "prompt": "Quadro de conservação de mostruários de cerâmica | registro 4 | [F]\nFonte técnica: [A]\nProposta: [B]\nIndique o que deve ser revisado antes de prosseguir.\nResposta:",
+          "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "values": {
+            "A": "o código da ET, FIC-QUERY-ET-34",
+            "B": "o código da PPU, FIC-QUERY-PPU-34",
+            "F": "o local de execução"
+          }
+        }
+      ],
+      "active_exact": 3,
+      "methods": {
+        "sequential": {
+          "losses": [
+            0.012876895256340504,
+            0.012111783027648926,
+            0.011412110179662704,
+            0.010785937309265137
+          ],
+          "rows": [
+            {
+              "key": "query-3-1",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-31 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-31.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-31 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-31.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-3-2",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-32 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-32.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-32 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-32.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-3-3",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-33 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-33.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-33 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-33.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-3-4",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-34 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-34.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-34 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-34.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            }
+          ],
+          "control_changes": [],
+          "control_differences_from_active": 2,
+          "before_exact": 4,
+          "after_exact": 4
+        },
+        "reptile": {
+          "losses": [
+            0.010819835588335991,
+            0.010641508735716343,
+            0.010492647998034954,
+            0.010365894064307213
+          ],
+          "rows": [
+            {
+              "key": "query-3-1",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-31 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-31.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-31 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-31.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-3-2",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-32 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-32.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local de execução: a versão atual traz o código da ET, FIC-QUERY-ET-32 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-32.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-3-3",
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-33 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-33.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o equipamento: a versão atual traz o código da ET, FIC-QUERY-ET-33 e a nova resposta traz o código da PPU, FIC-QUERY-PPU-33.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "query-3-4",
+              "before": {
+                "group": "conflict",
+                "answer": null,
+                "draft": " P"
+              },
+              "after": {
+                "group": "conflict",
+                "answer": null,
+                "draft": " P"
+              },
+              "before_exact": false,
+              "after_exact": false
+            }
+          ],
+          "control_changes": [],
+          "control_differences_from_active": 0,
+          "before_exact": 3,
+          "after_exact": 3
+        }
+      }
+    }
+  ],
+  "weights": {
+    "support-1-1-sequential.pt": "952e37f0721aa8a426e50b8ccbe28bcbafec71f6168a214b4a609602cb542a48",
+    "support-1-1-reptile.pt": "95b00696c39491f0b11dc1d9e940872492961e869766a27465b11c79c80c741b",
+    "support-2-1-sequential.pt": "ec8a868e4ab78e0a3fe1a426d027221c4fa8c8d2412d3b950d0a1264e7d4746c",
+    "support-2-1-reptile.pt": "5efa60c831764d73b21e08c74ed68c97f5a306731fca1e77a2c091a0b7a4f8ea",
+    "support-3-1-sequential.pt": "0e83b84686e59927f9659a5c6d9e5b495f4452aed724bb4da1962b327be1aff0",
+    "support-3-1-reptile.pt": "ba2fe0df8b3b2bafcc26c58b77aba11158f8f09e774df7345ec974ad4f28244e"
+  }
+}

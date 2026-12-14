@@ -1,0 +1,56 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "installer_sha256": "d966ffd69fa10f341c8b98b5ee4c080d9809f5c813a06855a610d6c05398ac8f",
+  "fixture_sha256": "52aaa13991c7db986e35a3adb09401509b24c3c14358dc6b4975572a60de6f5b",
+  "checks": {
+    "listed_et_and_ppu": true,
+    "et_with_citation": true,
+    "pair_two_differences": true,
+    "pair_one_match": true,
+    "pair_six_citations": true,
+    "authorized_reads": true,
+    "token_absent_from_output": true
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/documents/",
+      "authorized": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/documents/et-ficticia",
+      "authorized": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/documents/et-ficticia",
+      "authorized": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/documents/et-ficticia",
+      "authorized": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/documents/ppu-ficticia",
+      "authorized": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/documents/et-ficticia",
+      "authorized": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/documents/ppu-ficticia",
+      "authorized": true
+    }
+  ],
+  "lookup": "ID da ET ou PPU no GPS (Enter para listar): 1. ET-FICTICIA-13 · ET fictícia de inventário\n2. PPU-FICTICIA-13 · PPU fictícia de inventário\nNúmero do documento: Carregando a Kuma 500M v3...\nDocumento selecionado. Pressione Enter sem escrever para sair.\n\nPergunta: A ET prevê 4 lotes para o item 2.04.\nSeção ou item 6 · Item 2.04: Serviço: conferência de plantas; Unidade: lote; Quantidade: 4\nSeção ou item 6 · Item 2.04: Serviço: conferência de plantas; Unidade: lote; Quantidade: 4\n\nPergunta: ",
+  "pair": "ID da ET no GPS: ID da PPU no GPS: Item(ns) da ET e da PPU, separados por vírgula: Para o item 2.40, a ET prevê 3 lotes na seção 6 e a PPU propõe 3 lotes. Os quantitativos coincidem. Para o item 2.04, a ET prevê 4 lotes na seção 6 e a PPU propõe 6 lotes. Os quantitativos divergem. Revise a PPU com base na ET. Para o item 2.4, a ET prevê 6 lotes na seção 6 e a PPU propõe 4 lotes. Os quantitativos divergem. Revise a PPU com base na ET.\nET · 6 · Item 2.40: Serviço: inventário de vitrines; Unidade: lote; Quantidade: 3\nPPU · Item 2.40 / quantidade · 3\nET · 6 · Item 2.04: Serviço: conferência de plantas; Unidade: lote; Quantidade: 4\nPPU · Item 2.04 / quantidade · 6\nET · 6 · Item 2.4: Serviço: catalogação de fotografias; Unidade: lote; Quantidade: 6\nPPU · Item 2.4 / quantidade · 4\n"
+}

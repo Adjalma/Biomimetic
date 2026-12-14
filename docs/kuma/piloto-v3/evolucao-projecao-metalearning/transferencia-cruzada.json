@@ -1,0 +1,161 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "6cbab1653b263d0b0729467b9d72f587443aef1b6dd0f23cd7009b0d53a70f68",
+  "pairs": [
+    {
+      "support_family": "organização de placas de xilogravura",
+      "query_family": "registro de lacres de correspondência",
+      "methods": {
+        "sequential": {
+          "before": 2,
+          "same_family": 2,
+          "cross_family": 2,
+          "cases": [
+            {
+              "key": "held/2/query/1",
+              "response": {
+                "group": "historic",
+                "answer": "O histórico registra Registro anterior 02-01 para o local de conferência. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "exact": true
+            },
+            {
+              "key": "held/2/query/2",
+              "response": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "exact": false
+            },
+            {
+              "key": "held/2/query/3",
+              "response": {
+                "group": "historic",
+                "answer": "O histórico registra Registro anterior 02-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "exact": true
+            }
+          ],
+          "changed_controls": []
+        },
+        "reptile": {
+          "before": 2,
+          "same_family": 2,
+          "cross_family": 2,
+          "cases": [
+            {
+              "key": "held/2/query/1",
+              "response": {
+                "group": "historic",
+                "answer": "O histórico registra Registro anterior 02-01 para o local de conferência. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "exact": true
+            },
+            {
+              "key": "held/2/query/2",
+              "response": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "exact": false
+            },
+            {
+              "key": "held/2/query/3",
+              "response": {
+                "group": "historic",
+                "answer": "O histórico registra Registro anterior 02-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "exact": true
+            }
+          ],
+          "changed_controls": []
+        }
+      }
+    },
+    {
+      "support_family": "registro de lacres de correspondência",
+      "query_family": "organização de placas de xilogravura",
+      "methods": {
+        "sequential": {
+          "before": 2,
+          "same_family": 2,
+          "cross_family": 2,
+          "cases": [
+            {
+              "key": "held/1/query/1",
+              "response": {
+                "group": "historic",
+                "answer": "O histórico registra Registro anterior 01-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "exact": true
+            },
+            {
+              "key": "held/1/query/2",
+              "response": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "exact": false
+            },
+            {
+              "key": "held/1/query/3",
+              "response": {
+                "group": "historic",
+                "answer": "O histórico registra Registro anterior 01-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "exact": true
+            }
+          ],
+          "changed_controls": []
+        },
+        "reptile": {
+          "before": 0,
+          "same_family": 1,
+          "cross_family": 0,
+          "cases": [
+            {
+              "key": "held/1/query/1",
+              "response": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "exact": false
+            },
+            {
+              "key": "held/1/query/2",
+              "response": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "exact": false
+            },
+            {
+              "key": "held/1/query/3",
+              "response": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "exact": false
+            }
+          ],
+          "changed_controls": []
+        }
+      }
+    }
+  ]
+}

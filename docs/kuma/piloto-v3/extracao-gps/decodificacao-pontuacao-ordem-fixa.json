@@ -1,0 +1,402 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "63e6a4a0ff9eaa806160f6a2fa0481bb6342f3860205c5fa9c722b3a3dcf978e",
+  "fixtures_sha256": "9c23441d165bc044b5c5c1c9df1c440eef2f0ab854d4ddf57718605dc2df7bc8",
+  "results": {
+    "fixed": {
+      "accepted": 17,
+      "matches_projection": 12
+    },
+    "base_writer": {
+      "accepted": 17,
+      "matches_projection": 7
+    },
+    "installed_projection": {
+      "accepted": 17,
+      "matches_projection": 17
+    }
+  },
+  "controls_rejected": {
+    "missing": 68,
+    "extra": 34
+  },
+  "cases": [
+    {
+      "key": "21313000/historic",
+      "decisions": {
+        "fixed": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313001/historic",
+      "decisions": {
+        "fixed": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+        "installed_projection": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313003/historic",
+      "decisions": {
+        "fixed": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313004/historic",
+      "decisions": {
+        "fixed": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+        "installed_projection": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado."
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": false,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313004/incorporated",
+      "decisions": {
+        "fixed": "Inclua a conferência dos materiais na entrega do item 213130041, como atividade incorporada.",
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal."
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": false,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313005/historic",
+      "decisions": {
+        "fixed": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313007/historic",
+      "decisions": {
+        "fixed": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313008/historic",
+      "decisions": {
+        "fixed": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313009/historic",
+      "decisions": {
+        "fixed": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+        "installed_projection": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313010/historic",
+      "decisions": {
+        "fixed": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313011/historic",
+      "decisions": {
+        "fixed": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+        "base_writer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+        "installed_projection": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313012/historic",
+      "decisions": {
+        "fixed": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora."
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": false,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313012/incorporated",
+      "decisions": {
+        "fixed": "Inclua a conferência dos materiais na entrega do item 213130121, como atividade incorporada.",
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal."
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": false,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313013/historic",
+      "decisions": {
+        "fixed": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "base_writer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313015/historic",
+      "decisions": {
+        "fixed": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313016/incorporated",
+      "decisions": {
+        "fixed": "Inclua a conferência dos materiais na entrega do item 213130161, como atividade incorporada.",
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal."
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": false,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    },
+    {
+      "key": "21313017/historic",
+      "decisions": {
+        "fixed": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?"
+      },
+      "accepted": {
+        "fixed": true,
+        "base_writer": true,
+        "installed_projection": true
+      },
+      "matches_projection": {
+        "fixed": true,
+        "base_writer": false,
+        "installed_projection": true
+      },
+      "evidence_controls": {
+        "missing": 4,
+        "extra": 2
+      }
+    }
+  ]
+}

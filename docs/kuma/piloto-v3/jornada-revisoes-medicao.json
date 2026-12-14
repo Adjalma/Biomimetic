@@ -1,0 +1,262 @@
+{
+  "stale_rejected": true,
+  "states": {
+    "divergencia": {
+      "item": {
+        "item": "1.1",
+        "status": "quantity_conflict",
+        "et": {
+          "service": {
+            "text": "Capacitação em Excel",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+            "ref": "6",
+            "page": null
+          },
+          "quantity": {
+            "text": "8",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "turma",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "ppu": {
+          "quantity": {
+            "text": "11",
+            "quote": "11",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-ppu.json",
+            "ref": "Item 1.1 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "turmas",
+            "quote": "TURMA",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-ppu.json",
+            "ref": "Item 1.1 / unidade",
+            "page": null
+          }
+        },
+        "measurement": {
+          "unit": {
+            "text": "TURMA",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "event": {
+            "text": "carga horária integral",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "evidence": {
+            "text": "lista de presença e registro de aula",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "acceptance": {
+            "text": "a confirmar",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+            "ref": "11",
+            "page": null
+          }
+        }
+      },
+      "issues": [
+        {
+          "code": "quantity_conflict",
+          "item": "1.1",
+          "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        },
+        {
+          "code": "incomplete_measurement",
+          "item": "1.1",
+          "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/divergencia-et.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "acceptance"
+          ]
+        }
+      ]
+    },
+    "corrigido-aguardando-aceite": {
+      "item": {
+        "item": "1.1",
+        "status": "matched_quantity",
+        "et": {
+          "service": {
+            "text": "Capacitação em Excel",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+            "ref": "6",
+            "page": null
+          },
+          "quantity": {
+            "text": "8",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "turma",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "ppu": {
+          "quantity": {
+            "text": "8",
+            "quote": "8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-ppu.json",
+            "ref": "Item 1.1 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "turmas",
+            "quote": "TURMA",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-ppu.json",
+            "ref": "Item 1.1 / unidade",
+            "page": null
+          }
+        },
+        "measurement": {
+          "unit": {
+            "text": "TURMA",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "event": {
+            "text": "carga horária integral",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "evidence": {
+            "text": "lista de presença e registro de aula",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "acceptance": {
+            "text": "a confirmar",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: a confirmar",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+            "ref": "11",
+            "page": null
+          }
+        }
+      },
+      "issues": [
+        {
+          "code": "incomplete_measurement",
+          "item": "1.1",
+          "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/corrigido-aguardando-aceite-et.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "acceptance"
+          ]
+        }
+      ]
+    },
+    "criterio-conferido": {
+      "item": {
+        "item": "1.1",
+        "status": "matched_quantity",
+        "et": {
+          "service": {
+            "text": "Capacitação em Excel",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-et.json",
+            "ref": "6",
+            "page": null
+          },
+          "quantity": {
+            "text": "8",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-et.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "turma",
+            "quote": "Item 1.1: Serviço: Capacitação em Excel; Unidade: TURMA; Quantidade: 8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-et.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "ppu": {
+          "quantity": {
+            "text": "8",
+            "quote": "8",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-ppu.json",
+            "ref": "Item 1.1 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "turmas",
+            "quote": "TURMA",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-ppu.json",
+            "ref": "Item 1.1 / unidade",
+            "page": null
+          }
+        },
+        "measurement": {
+          "unit": {
+            "text": "TURMA",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: conferência pela fiscalização",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "event": {
+            "text": "carga horária integral",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: conferência pela fiscalização",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "evidence": {
+            "text": "lista de presença e registro de aula",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: conferência pela fiscalização",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-et.json",
+            "ref": "11",
+            "page": null
+          },
+          "acceptance": {
+            "text": "conferência pela fiscalização",
+            "quote": "Medição do item 1.1: Unidade: TURMA; Evento: carga horária integral; Evidência: lista de presença e registro de aula; Aceite: conferência pela fiscalização",
+            "source": "/workspace/kuma-research/overnight-2026-12-13/gps-jornada-et-ppu-medicao/criterio-conferido-et.json",
+            "ref": "11",
+            "page": null
+          }
+        }
+      },
+      "issues": []
+    }
+  }
+}

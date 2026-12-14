@@ -26,7 +26,8 @@ def inspect_answer(target, answer, prompt):
     refs = r'\b(?:ABNT\s+)?(?:NBR|ISO|NR)\s*[-:]?\s*\d+(?:[-:]\d+)*'
     supplied = {m.group().upper() for m in re.finditer(refs, prompt, re.I)}
     generated = {m.group().upper() for m in re.finditer(refs, answer, re.I)}
-    money = bool(re.search(r'(?:R\$|US\$|\$|€|£)\s*\d|\b\d+[.,]\d{2}\s*(?:reais|dólares|euros)\b', answer, re.I))
+    money = bool(re.search(r'(?:R\$|US\$|\$|€|£)\s*\d|\b\d+(?:[.,]\d+)*\s*(?:real|reais|dólar(?:es)?|euros?)\b',
+                           answer, re.I))
     priced_header = any(re.search(r'preço|valor\s+unitário|total\s+monetário', line, re.I)
                         for line in answer.splitlines() if '|' in line)
     return {'exact_target_match': answer.strip() == target.strip(),

@@ -1,0 +1,2987 @@
+{
+  "complete": true,
+  "promoted": false,
+  "retrospective": true,
+  "source_sha256": "dd569688b6c9c69c1f81b1c583e7927056ac832a645b58c8fdc571bca6e3b104",
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "proposals": 192,
+  "reasons": {
+    "no_validation_gain": 187,
+    "changed_protected_decision": 155,
+    "accepted_scope_change": 29
+  },
+  "patterns": {
+    "no_validation_gain": 36,
+    "no_validation_gain+changed_protected_decision": 122,
+    "no_validation_gain+changed_protected_decision+accepted_scope_change": 28,
+    "changed_protected_decision": 5,
+    "no_validation_gain+accepted_scope_change": 1
+  },
+  "arms": {
+    "sequential_current": {
+      "proposals": 48,
+      "gained": 2,
+      "preserved": 12,
+      "accepted": 0
+    },
+    "sequential_replay": {
+      "proposals": 48,
+      "gained": 1,
+      "preserved": 7,
+      "accepted": 0
+    },
+    "reptile_current": {
+      "proposals": 48,
+      "gained": 2,
+      "preserved": 10,
+      "accepted": 0
+    },
+    "reptile_replay": {
+      "proposals": 48,
+      "gained": 0,
+      "preserved": 8,
+      "accepted": 0
+    }
+  },
+  "gains": [
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "sequential_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 1,
+      "validation_before": 0,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_current",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": -1,
+      "validation_before": 1,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 1,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": true,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "forward",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Limpeza de painéis de vidro sem abrasivos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Inspeção visual de válvulas antes da reinstalação",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 0,
+      "validation_after": 0,
+      "exact_retention": false,
+      "false_equivalences": 1,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision",
+        "accepted_scope_change"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Exportação de fotografias em PNG com fundo transparente",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Leitura de umidade no depósito a cada 55 minutos",
+      "rate": 0.2,
+      "gain": 0,
+      "validation_before": 1,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": true,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Rotulagem de frascos com mês e ano de preparo",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.02,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.05,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.1,
+      "gain": 0,
+      "validation_before": 2,
+      "validation_after": 2,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    },
+    {
+      "arm": "reptile_replay",
+      "order": "reverse",
+      "family": "Aferição de balanças com massas rastreáveis",
+      "rate": 0.2,
+      "gain": -1,
+      "validation_before": 2,
+      "validation_after": 1,
+      "exact_retention": false,
+      "false_equivalences": 0,
+      "failed": [
+        "no_validation_gain",
+        "changed_protected_decision"
+      ]
+    }
+  ]
+}

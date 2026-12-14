@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "scope": "Isolated CLI invocations over three fictional interview snapshots and simulated ET approval.",
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "revisions": [
+    {
+      "interview_id": "et-ficticia-laboratorio-catalogacao",
+      "revision": 1,
+      "sha256": "da1576156d18b9cf2a9da1580deb2e5aa861458a02a1d19d11e2c1701b05d21b",
+      "previous_sha256": null
+    },
+    {
+      "interview_id": "et-ficticia-laboratorio-catalogacao",
+      "revision": 2,
+      "sha256": "13d94568b4bef66b89ac037546587b41fa82b62f952f9ccf308716779951c2a3",
+      "previous_sha256": "da1576156d18b9cf2a9da1580deb2e5aa861458a02a1d19d11e2c1701b05d21b"
+    },
+    {
+      "interview_id": "et-ficticia-laboratorio-catalogacao",
+      "revision": 3,
+      "sha256": "e517c71c38e57d177e39d6abc1eb5130d86dae51564d11c12143751d6791c77c",
+      "previous_sha256": "13d94568b4bef66b89ac037546587b41fa82b62f952f9ccf308716779951c2a3"
+    }
+  ],
+  "checks": {
+    "old_snapshot": true,
+    "pending_hidden": true,
+    "confirmed_in_current": true,
+    "changed_content_same_timestamp": true,
+    "stale_rejected": true,
+    "right_quantity_and_reference": true,
+    "approved_revision_cited": true,
+    "wrong_checkpoint_rejected": true
+  },
+  "draft_sections_6": [
+    {
+      "number": "6",
+      "status": "draft",
+      "content": "Item 9.03: Serviço: catalogação de amostras; Unidade: lote; Quantidade: 12"
+    },
+    {
+      "number": "6",
+      "status": "pending",
+      "content": ""
+    },
+    {
+      "number": "6",
+      "status": "draft",
+      "content": "Item 9.03: Serviço: catalogação de amostras; Unidade: lote; Quantidade: 15"
+    }
+  ],
+  "stale_approval": {
+    "status": "review",
+    "reason": "current_revision_approval_required",
+    "answer": "Preciso da aprovação da revisão atual da ET para montar a PPU."
+  },
+  "ppu": {
+    "document": {
+      "id": "ppu-chat-ficticia",
+      "updated_at": "2026-12-13T19:00:00Z",
+      "document_type": "PPU",
+      "status": "draft",
+      "content": {
+        "contract_number": "FICTICIO-LABORATORIO-CATALOGACAO",
+        "ppu_items": [
+          {
+            "itemNumber": "9.03",
+            "description": "catalogação de amostras",
+            "unit": "lotes",
+            "quantity": "15",
+            "sourceSection6Excerpt": "Item 9.03: Serviço: catalogação de amostras; Unidade: lote; Quantidade: 15"
+          }
+        ]
+      }
+    },
+    "source_et": {
+      "id": "et-ficticia-laboratorio-catalogacao",
+      "updated_at": "2026-12-14T03:00:00Z",
+      "status": "approved",
+      "source": "ET fictícia aprovada",
+      "document_sha256": "dbace6320e5479a075a15e8a88246e83b2e0fcb9f1142f432196ac4fc34a309f"
+    },
+    "pending": []
+  }
+}

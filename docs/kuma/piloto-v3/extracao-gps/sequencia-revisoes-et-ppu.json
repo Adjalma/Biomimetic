@@ -1,0 +1,428 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "6380eb77a9ff68950b74a7c635149650c570654cb8cb50dfdaacbd1beb84604e",
+  "question": "Quais os quantitativos do item 2.04 na ET e na PPU?",
+  "timestamps_identical": true,
+  "passed": 13,
+  "total": 13,
+  "turns": [
+    {
+      "name": "current_pair_8",
+      "quantity": 8,
+      "reason": null,
+      "result": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "cf415e0dd36c4d9d35bfd10d11f45e9c439bf8b92bf888306876796b12bbd18f"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "b2f1c303a68f7f1457927e446b4fac069a3fee1e79275a0dcac88b8346955e93"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 8 turmas na seção 6 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "8",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 8",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "turma",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 8",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "8",
+              "quote": "8",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "turmas",
+              "quote": "turma",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "executed_8",
+      "quantity": null,
+      "reason": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "pass": true
+    },
+    {
+      "name": "old_et_pointer_9",
+      "quantity": null,
+      "reason": "gps_snapshot_mismatch",
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      },
+      "pass": true
+    },
+    {
+      "name": "current_et_and_prior_ppu_9",
+      "quantity": null,
+      "reason": "gps_item_guidance_requires_review",
+      "result": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "2c77613abfd99c8e10ac2a3a9cac2e07340143a68cd05358c7cd5d4e3be7f1fa"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "b2f1c303a68f7f1457927e446b4fac069a3fee1e79275a0dcac88b8346955e93"
+          }
+        },
+        "comparison": "quantity_conflict",
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 2.04. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6",
+            "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+          },
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "2.04",
+            "source": "ppu-ficticia.json",
+            "ref": "Item 2.04 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "current_pair_9",
+      "quantity": 9,
+      "reason": null,
+      "result": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "2c77613abfd99c8e10ac2a3a9cac2e07340143a68cd05358c7cd5d4e3be7f1fa"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "15fe0880afe4044f83ef91afc1509212d32e4546bba0f0c35405338a2f96488d"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 9 turmas na seção 6 e a PPU propõe 9 turmas. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "9",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 9",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "turma",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 9",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "9",
+              "quote": "9",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "turmas",
+              "quote": "turma",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "executed_9",
+      "quantity": null,
+      "reason": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "pass": true
+    },
+    {
+      "name": "old_ppu_pointer_9",
+      "quantity": null,
+      "reason": "gps_snapshot_mismatch",
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      },
+      "pass": true
+    },
+    {
+      "name": "old_et_pointer_12",
+      "quantity": null,
+      "reason": "gps_snapshot_mismatch",
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      },
+      "pass": true
+    },
+    {
+      "name": "current_et_and_prior_ppu_12",
+      "quantity": null,
+      "reason": "gps_item_guidance_requires_review",
+      "result": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "f65d203d736bddcf888768d98f84fb9c4929a4132984d2fd05236e06c8178546"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "15fe0880afe4044f83ef91afc1509212d32e4546bba0f0c35405338a2f96488d"
+          }
+        },
+        "comparison": "quantity_conflict",
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 2.04. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6",
+            "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+          },
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "2.04",
+            "source": "ppu-ficticia.json",
+            "ref": "Item 2.04 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "current_pair_12",
+      "quantity": 12,
+      "reason": null,
+      "result": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "f65d203d736bddcf888768d98f84fb9c4929a4132984d2fd05236e06c8178546"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "b203b4a740d294dcc8a4a494786bfe3f8241fb68a3a4a4561c5fc75c0160e766"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 12 turmas na seção 6 e a PPU propõe 12 turmas. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "12",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 12",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "turma",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 12",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "12",
+              "quote": "12",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "turmas",
+              "quote": "turma",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "executed_12",
+      "quantity": null,
+      "reason": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "pass": true
+    },
+    {
+      "name": "old_ppu_pointer_12",
+      "quantity": null,
+      "reason": "gps_snapshot_mismatch",
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      },
+      "pass": true
+    },
+    {
+      "name": "archived_pair_explicitly_restored",
+      "quantity": 8,
+      "reason": null,
+      "result": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "cf415e0dd36c4d9d35bfd10d11f45e9c439bf8b92bf888306876796b12bbd18f"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "b2f1c303a68f7f1457927e446b4fac069a3fee1e79275a0dcac88b8346955e93"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 8 turmas na seção 6 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "8",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 8",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "turma",
+              "quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 8",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "8",
+              "quote": "8",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "turmas",
+              "quote": "turma",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "pass": true
+    }
+  ]
+}

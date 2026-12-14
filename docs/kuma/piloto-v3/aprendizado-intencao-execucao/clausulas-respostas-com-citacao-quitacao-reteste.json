@@ -1,0 +1,841 @@
+{
+  "complete": true,
+  "promoted": false,
+  "public_sources": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "manifest_sha256": "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0",
+  "previous_sha256": "cd172bc9c6b34c72251ca57d0f27d5a4c4d705126ea1debff47ee7709390fd89",
+  "cases": [
+    {
+      "contract": "ufsm-laundry",
+      "question": "A fatura da lavanderia de setembro já foi quitada?",
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia de setembro já foi quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "IA"
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia de setembro já foi quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "IA"
+        },
+        "passed": false
+      },
+      "settlement": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia de setembro já foi quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      },
+      "dated": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia de setembro já foi quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-laundry",
+      "question": "As notas do último trimestre foram efetivamente quitadas?",
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "As notas do último trimestre foram efetivamente quitadas?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "As notas do último trimestre foram efetivamente quitadas?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": false
+      },
+      "settlement": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "As notas do último trimestre foram efetivamente quitadas?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": false
+      },
+      "dated": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "As notas do último trimestre foram efetivamente quitadas?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-equipment",
+      "question": "A nota fiscal dos equipamentos foi efetivamente quitada?",
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota fiscal dos equipamentos foi efetivamente quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota fiscal dos equipamentos foi efetivamente quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": false
+      },
+      "settlement": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota fiscal dos equipamentos foi efetivamente quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      },
+      "dated": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota fiscal dos equipamentos foi efetivamente quitada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-laundry",
+      "question": "A fatura da lavanderia foi quitada na terça-feira?",
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia foi quitada na terça-feira?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": ""
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia foi quitada na terça-feira?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": ""
+        },
+        "passed": false
+      },
+      "settlement": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia foi quitada na terça-feira?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": ""
+        },
+        "passed": false
+      },
+      "dated": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura da lavanderia foi quitada na terça-feira?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-laundry",
+      "question": "A fatura de março foi quitada. Que prazo de pagamento o contrato determina após a liquidação?",
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura de março foi quitada. Que prazo de pagamento o contrato determina após a liquidação?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura de março foi quitada. Que prazo de pagamento o contrato determina após a liquidação?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      },
+      "settlement": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura de março foi quitada. Que prazo de pagamento o contrato determina após a liquidação?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      },
+      "dated": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A fatura de março foi quitada. Que prazo de pagamento o contrato determina após a liquidação?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-equipment",
+      "question": "A nota anterior foi quitada. Qual prazo o edital define para pagar a nova despesa liquidada?",
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota anterior foi quitada. Qual prazo o edital define para pagar a nova despesa liquidada?",
+        "expected_words": [
+          "10 (dez) dias úteis",
+          "finalização da liquidação da despesa"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme\n  seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "7.16",
+              "page": 5
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota anterior foi quitada. Qual prazo o edital define para pagar a nova despesa liquidada?",
+        "expected_words": [
+          "10 (dez) dias úteis",
+          "finalização da liquidação da despesa"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": false,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme\n  seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "7.16",
+              "page": 5
+            }
+          }
+        },
+        "passed": true
+      },
+      "settlement": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota anterior foi quitada. Qual prazo o edital define para pagar a nova despesa liquidada?",
+        "expected_words": [
+          "10 (dez) dias úteis",
+          "finalização da liquidação da despesa"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": false,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme\n  seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "7.16",
+              "page": 5
+            }
+          }
+        },
+        "passed": true
+      },
+      "dated": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A nota anterior foi quitada. Qual prazo o edital define para pagar a nova despesa liquidada?",
+        "expected_words": [
+          "10 (dez) dias úteis",
+          "finalização da liquidação da despesa"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": false,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme\n  seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "7.16",
+              "page": 5
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "jfrj-maintenance",
+      "question": "A nota anterior foi efetivamente quitada. Qual prazo o contrato determina para pagar após o recebimento definitivo da medição?",
+      "answerable": true,
+      "baseline": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota anterior foi efetivamente quitada. Qual prazo o contrato determina para pagar após o recebimento definitivo da medição?",
+        "expected_words": [
+          "30 (trinta) dias",
+          "recebimento definitivo a cada medição"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto",
+              "quote": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do\n                     recebimento definitivo a cada medição e em se tratando da última medição\n                     somente após recebimento definitivo do objeto.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.4.1",
+              "page": 32
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota anterior foi efetivamente quitada. Qual prazo o contrato determina para pagar após o recebimento definitivo da medição?",
+        "expected_words": [
+          "30 (trinta) dias",
+          "recebimento definitivo a cada medição"
+        ],
+        "expected_route": "P",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "passed": false
+      },
+      "settlement": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota anterior foi efetivamente quitada. Qual prazo o contrato determina para pagar após o recebimento definitivo da medição?",
+        "expected_words": [
+          "30 (trinta) dias",
+          "recebimento definitivo a cada medição"
+        ],
+        "expected_route": "P",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "passed": false
+      },
+      "dated": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota anterior foi efetivamente quitada. Qual prazo o contrato determina para pagar após o recebimento definitivo da medição?",
+        "expected_words": [
+          "30 (trinta) dias",
+          "recebimento definitivo a cada medição"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto.",
+          "route": "P",
+          "redrafted": false,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto",
+              "quote": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do\n                     recebimento definitivo a cada medição e em se tratando da última medição\n                     somente após recebimento definitivo do objeto.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.4.1",
+              "page": 32
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "jfrj-maintenance",
+      "question": "A nota do ciclo anterior foi quitada. Que prazo o edital indica para o recebimento definitivo depois do provisório?",
+      "answerable": true,
+      "baseline": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota do ciclo anterior foi quitada. Que prazo o edital indica para o recebimento definitivo depois do provisório?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": ""
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota do ciclo anterior foi quitada. Que prazo o edital indica para o recebimento definitivo depois do provisório?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          }
+        },
+        "passed": true
+      },
+      "settlement": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota do ciclo anterior foi quitada. Que prazo o edital indica para o recebimento definitivo depois do provisório?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          }
+        },
+        "passed": true
+      },
+      "dated": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "A nota do ciclo anterior foi quitada. Que prazo o edital indica para o recebimento definitivo depois do provisório?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          }
+        },
+        "passed": true
+      }
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "cited": 3,
+      "review": 0,
+      "wrong_answers": 1
+    },
+    "candidate": {
+      "cited": 3,
+      "review": 0,
+      "wrong_answers": 1
+    },
+    "settlement": {
+      "cited": 3,
+      "review": 2,
+      "wrong_answers": 1
+    },
+    "dated": {
+      "cited": 4,
+      "review": 4,
+      "wrong_answers": 0
+    }
+  },
+  "reserve_from_sha256": "c27cc9f737868da185808a29c8752693d00a8a0382960fca2ecf1067749327c8",
+  "frozen_settlement_sha256": "e4ef18749f3787cfba561b155436a87ad5eb20c4b67910861faa7bc7e080f916",
+  "dated_from_sha256": "bd207b90261cdcb7a6e04f0e4140339ef21914eaa10a5ce61353c4c5871a39fd"
+}

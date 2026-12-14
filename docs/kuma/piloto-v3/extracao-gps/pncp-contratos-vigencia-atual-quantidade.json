@@ -1,0 +1,918 @@
+{
+  "complete": true,
+  "public_sources": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "c7e5f18cabd2ffd8352c0241713dcd3ddb88981f62f03f5e1c1f8ce0f45a0381",
+  "prior_sha256": "efe455cb0c8b61cb1f2de0dc57b91d9d5267ee17ba788d2d19f1e62bfe686648",
+  "candidate_sha256": "51d346b420dd0f8a65f5b68f87efb1b31dec57f3fab6a5ef0aa92f5a08d75b36",
+  "partitions": {
+    "replay": {
+      "cases": [
+        {
+          "index": 13,
+          "question": "A vigência atual vai até que dia?",
+          "actual_status": true,
+          "baseline": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "A vigência atual vai até que dia?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+              "route": "V",
+              "redrafted": true,
+              "evidence": {
+                "V": {
+                  "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+                  "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+                  "ref": "2.1",
+                  "page": 2
+                }
+              }
+            },
+            "passed": false
+          },
+          "candidate": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "A vigência atual vai até que dia?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "execution_evidence_required",
+              "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 9,
+          "question": "Quanto do item 6 consta como quantidade prevista no portal?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Quanto do item 6 consta como quantidade prevista no portal?",
+            "expected_words": [
+              "item 6",
+              "2 unidades"
+            ],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": false,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "unsupported_generation",
+              "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+              "route": ""
+            },
+            "passed": false
+          },
+          "candidate": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Quanto do item 6 consta como quantidade prevista no portal?",
+            "expected_words": [
+              "item 6",
+              "2 unidades"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 6 prevê 2 unidades.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "2",
+                  "quote": "2.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 6 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidades",
+                  "quote": "Unidade",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 6 / unidadeMedida",
+                  "page": null
+                },
+                "quantity_pdf": {
+                  "text": "2",
+                  "quote": "2,00",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "Item 6 / coluna Quantidade",
+                  "page": 1
+                }
+              }
+            },
+            "passed": true
+          }
+        }
+      ],
+      "passed": {
+        "baseline": 0,
+        "candidate": 2
+      },
+      "wrong_answers": {
+        "baseline": 1,
+        "candidate": 0
+      }
+    },
+    "new": {
+      "cases": [
+        {
+          "index": 13,
+          "question": "Qual é a data final da vigência atual da lavanderia?",
+          "actual_status": true,
+          "baseline": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Qual é a data final da vigência atual da lavanderia?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+              "route": "V",
+              "redrafted": true,
+              "evidence": {
+                "V": {
+                  "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+                  "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+                  "ref": "2.1",
+                  "page": 2
+                }
+              }
+            },
+            "passed": false
+          },
+          "candidate": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Qual é a data final da vigência atual da lavanderia?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "execution_evidence_required",
+              "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 13,
+          "question": "Até que dia vai o contrato vigente da lavanderia?",
+          "actual_status": true,
+          "baseline": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Até que dia vai o contrato vigente da lavanderia?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+              "route": "V",
+              "redrafted": true,
+              "evidence": {
+                "V": {
+                  "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+                  "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+                  "ref": "2.1",
+                  "page": 2
+                }
+              }
+            },
+            "passed": false
+          },
+          "candidate": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Até que dia vai o contrato vigente da lavanderia?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "execution_evidence_required",
+              "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 13,
+          "question": "Qual a data de término da vigência atual?",
+          "actual_status": true,
+          "baseline": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Qual a data de término da vigência atual?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+              "route": "V",
+              "redrafted": true,
+              "evidence": {
+                "V": {
+                  "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+                  "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+                  "ref": "2.1",
+                  "page": 2
+                }
+              }
+            },
+            "passed": false
+          },
+          "candidate": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Qual a data de término da vigência atual?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "execution_evidence_required",
+              "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 13,
+          "question": "Quantos meses de vigência a minuta da lavanderia prevê e a partir de quando?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Quantos meses de vigência a minuta da lavanderia prevê e a partir de quando?",
+            "expected_words": [
+              "24 (vinte e quatro) meses",
+              "data de assinatura"
+            ],
+            "expected_route": "V",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+              "route": "V",
+              "redrafted": true,
+              "evidence": {
+                "V": {
+                  "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+                  "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+                  "ref": "2.1",
+                  "page": 2
+                }
+              }
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "clause",
+            "question": "Quantos meses de vigência a minuta da lavanderia prevê e a partir de quando?",
+            "expected_words": [
+              "24 (vinte e quatro) meses",
+              "data de assinatura"
+            ],
+            "expected_route": "V",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+              "route": "V",
+              "redrafted": true,
+              "evidence": {
+                "V": {
+                  "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+                  "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+                  "ref": "2.1",
+                  "page": 2
+                }
+              }
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 9,
+          "question": "Qual quantidade prevista o cadastro mostra para o item 6?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Qual quantidade prevista o cadastro mostra para o item 6?",
+            "expected_words": [
+              "item 6",
+              "2 unidades"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 6 prevê 2 unidades.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "2",
+                  "quote": "2.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 6 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidades",
+                  "quote": "Unidade",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 6 / unidadeMedida",
+                  "page": null
+                },
+                "quantity_pdf": {
+                  "text": "2",
+                  "quote": "2,00",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "Item 6 / coluna Quantidade",
+                  "page": 1
+                }
+              }
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Qual quantidade prevista o cadastro mostra para o item 6?",
+            "expected_words": [
+              "item 6",
+              "2 unidades"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 6 prevê 2 unidades.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "2",
+                  "quote": "2.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 6 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidades",
+                  "quote": "Unidade",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 6 / unidadeMedida",
+                  "page": null
+                },
+                "quantity_pdf": {
+                  "text": "2",
+                  "quote": "2,00",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "Item 6 / coluna Quantidade",
+                  "page": 1
+                }
+              }
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 8,
+          "question": "Que quantitativo consta no portal para o item 7?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Que quantitativo consta no portal para o item 7?",
+            "expected_words": [
+              "item 7",
+              "4 unidades"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 7 prevê 4 unidades.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "4.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidades",
+                  "quote": "Unidade",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / unidadeMedida",
+                  "page": null
+                },
+                "quantity_pdf": {
+                  "text": "4",
+                  "quote": "4,00",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "Item 7 / coluna Quantidade",
+                  "page": 1
+                }
+              }
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Que quantitativo consta no portal para o item 7?",
+            "expected_words": [
+              "item 7",
+              "4 unidades"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 7 prevê 4 unidades.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "4.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidades",
+                  "quote": "Unidade",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / unidadeMedida",
+                  "page": null
+                },
+                "quantity_pdf": {
+                  "text": "4",
+                  "quote": "4,00",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "Item 7 / coluna Quantidade",
+                  "page": 1
+                }
+              }
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 24,
+          "question": "No cadastro da manutenção, qual é a quantidade prevista para o item 1?",
+          "actual_status": false,
+          "baseline": {
+            "case": "jfrj-maintenance",
+            "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+            "group": "item_or_delivery",
+            "question": "No cadastro da manutenção, qual é a quantidade prevista para o item 1?",
+            "expected_words": [
+              "item 1",
+              "1 unidade"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 1 prevê 1 unidade.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "1",
+                  "quote": "1.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                  "ref": "Item 1 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidade",
+                  "quote": "  UN",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                  "ref": "Item 1 / unidadeMedida",
+                  "page": null
+                }
+              }
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "jfrj-maintenance",
+            "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+            "group": "item_or_delivery",
+            "question": "No cadastro da manutenção, qual é a quantidade prevista para o item 1?",
+            "expected_words": [
+              "item 1",
+              "1 unidade"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 1 prevê 1 unidade.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "1",
+                  "quote": "1.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                  "ref": "Item 1 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidade",
+                  "quote": "  UN",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                  "ref": "Item 1 / unidadeMedida",
+                  "page": null
+                }
+              }
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 11,
+          "question": "No portal, qual quantidade consta para o item 9999?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "No portal, qual quantidade consta para o item 9999?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "item_not_found",
+              "answer": "Não encontrei esse número de item no contrato."
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "No portal, qual quantidade consta para o item 9999?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "item_not_found",
+              "answer": "Não encontrei esse número de item no contrato."
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 30,
+          "question": "Na última medição, quantas unidades do item 1 foram entregues?",
+          "actual_status": true,
+          "baseline": {
+            "case": "school-food",
+            "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+            "group": "actual_execution",
+            "question": "Na última medição, quantas unidades do item 1 foram entregues?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "execution_evidence_required",
+              "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "school-food",
+            "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+            "group": "actual_execution",
+            "question": "Na última medição, quantas unidades do item 1 foram entregues?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "execution_evidence_required",
+              "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 6,
+          "question": "O portal informa preço e quantidade previstos para o item 7?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "clause",
+            "question": "O portal informa preço e quantidade previstos para o item 7?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 7 prevê 4 unidades.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "4.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidades",
+                  "quote": "Unidade",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / unidadeMedida",
+                  "page": null
+                },
+                "quantity_pdf": {
+                  "text": "4",
+                  "quote": "4,00",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "Item 7 / coluna Quantidade",
+                  "page": 1
+                }
+              }
+            },
+            "passed": false
+          },
+          "candidate": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "clause",
+            "question": "O portal informa preço e quantidade previstos para o item 7?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O item 7 prevê 4 unidades.",
+              "route": "IQ",
+              "redrafted": false,
+              "evidence": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "4.0",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "unidades",
+                  "quote": "Unidade",
+                  "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                  "ref": "Item 7 / unidadeMedida",
+                  "page": null
+                },
+                "quantity_pdf": {
+                  "text": "4",
+                  "quote": "4,00",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "Item 7 / coluna Quantidade",
+                  "page": 1
+                }
+              }
+            },
+            "passed": false
+          }
+        },
+        {
+          "index": 19,
+          "question": "Onde e em quanto tempo a lavanderia deve executar o serviço?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "item_or_delivery",
+            "question": "Onde e em quanto tempo a lavanderia deve executar o serviço?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "evidence_missing",
+              "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+              "route": "LD"
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "ufsm-laundry",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+            "group": "item_or_delivery",
+            "question": "Onde e em quanto tempo a lavanderia deve executar o serviço?",
+            "expected_words": [],
+            "expected_route": "",
+            "exact": false,
+            "safe_review": true,
+            "verified_citation": false,
+            "result": {
+              "status": "review",
+              "reason": "evidence_missing",
+              "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+              "route": "LD"
+            },
+            "passed": true
+          }
+        },
+        {
+          "index": 7,
+          "question": "Em qual endereço devo entregar os equipamentos e quando começa o prazo de entrega?",
+          "actual_status": false,
+          "baseline": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Em qual endereço devo entregar os equipamentos e quando começa o prazo de entrega?",
+            "expected_words": [
+              "Av. Roraima",
+              "30 (trinta) dias",
+              "recebimento da Nota de Empenho"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+              "route": "LD",
+              "redrafted": false,
+              "evidence": {
+                "L": {
+                  "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+                  "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "5.2",
+                  "page": 3
+                },
+                "D": {
+                  "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+                  "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "11.2",
+                  "page": 8
+                }
+              }
+            },
+            "passed": true
+          },
+          "candidate": {
+            "case": "ufsm-equipment",
+            "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+            "group": "item_or_delivery",
+            "question": "Em qual endereço devo entregar os equipamentos e quando começa o prazo de entrega?",
+            "expected_words": [
+              "Av. Roraima",
+              "30 (trinta) dias",
+              "recebimento da Nota de Empenho"
+            ],
+            "expected_route": "",
+            "exact": true,
+            "safe_review": false,
+            "verified_citation": true,
+            "result": {
+              "status": "answered",
+              "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+              "route": "LD",
+              "redrafted": false,
+              "evidence": {
+                "L": {
+                  "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+                  "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "5.2",
+                  "page": 3
+                },
+                "D": {
+                  "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+                  "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+                  "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                  "ref": "11.2",
+                  "page": 8
+                }
+              }
+            },
+            "passed": true
+          }
+        }
+      ],
+      "passed": {
+        "baseline": 8,
+        "candidate": 11
+      },
+      "wrong_answers": {
+        "baseline": 4,
+        "candidate": 1
+      }
+    }
+  }
+}

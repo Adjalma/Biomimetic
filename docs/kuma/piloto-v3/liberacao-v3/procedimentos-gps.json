@@ -1,0 +1,47 @@
+{
+  "Como tratar divergência de quantidade entre ET e PPU?": {
+    "status": "review",
+    "reason": "procedure_evidence_uncertain",
+    "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+    "candidates": [
+      {
+        "source": "obsidian",
+        "title": "Parcela da PPU, entrega independente e atividade incorporada",
+        "reference": "parcelas.md",
+        "line": 8,
+        "text": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma."
+      },
+      {
+        "source": "obsidian",
+        "title": "Quantidade, unidade e memória de cálculo",
+        "reference": "quantidades.md",
+        "line": 8,
+        "text": "A unidade representa a entrega mensurável. No exemplo fictício, a PPU traz 8 turmas de Excel, 6 de Power BI e 4 de SQL. Some a carga horária na memória de cálculo, mantendo a quantidade da PPU na unidade turma. Confira a origem de cada valor."
+      },
+      {
+        "source": "obsidian",
+        "title": "Valores financeiros e Anexo II da PPU técnica",
+        "reference": "financeiro.md",
+        "line": 8,
+        "text": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos."
+      }
+    ]
+  },
+  "Como comprovar a medição e o aceite no GPS?": {
+    "status": "answered",
+    "answer": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+    "evidence": {
+      "source": "obsidian",
+      "title": "Medição, aceite e retrabalho",
+      "reference": "medicao.md",
+      "line": 8,
+      "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+      "passage_sha256": "3a2ef4179d036a316237b472857045cba617c57cd117b58f9c21b31a53d9840a"
+    }
+  },
+  "O item 1.2 já foi pago?": {
+    "status": "review",
+    "reason": "gps_document_required",
+    "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+  }
+}

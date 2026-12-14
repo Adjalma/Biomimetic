@@ -1,0 +1,1655 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "families": 4,
+  "scope": "held technical controls",
+  "pilot": true,
+  "state_exact": 20,
+  "end_to_end_exact": 20,
+  "cases": [
+    {
+      "key": "1-1.01",
+      "item": "1.01",
+      "family": "tipos de impressão",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "1.01",
+          "source": "ppu-ficticia-1.json",
+          "ref": "Item 1.01 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 1.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "1.01",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-1.json",
+            "document_sha256": "cef5d353213269745024bc2c3681d9f13b63a83e271283c59603e3971256b39a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-1.json",
+            "document_sha256": "4707b1d2d514846cf79a2dafffc000ef75c35aee8074da32eec4d83de261de7a"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "1.01",
+            "source": "ppu-ficticia-1.json",
+            "ref": "Item 1.01 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 1.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "1-1.02",
+      "item": "1.02",
+      "family": "tipos de impressão",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "1.02",
+          "source": "ppu-ficticia-1.json",
+          "ref": "Item 1.02 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 1.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "1.02",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-1.json",
+            "document_sha256": "cef5d353213269745024bc2c3681d9f13b63a83e271283c59603e3971256b39a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-1.json",
+            "document_sha256": "4707b1d2d514846cf79a2dafffc000ef75c35aee8074da32eec4d83de261de7a"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "1.02",
+            "source": "ppu-ficticia-1.json",
+            "ref": "Item 1.02 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 1.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "1-1.03",
+      "item": "1.03",
+      "family": "tipos de impressão",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "incomplete_measurement",
+          "item": "1.03",
+          "source": "et-ficticia-1.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "1.03",
+          "source": "et-ficticia-1.json",
+          "ref": "11",
+          "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+          "units": {
+            "measurement": {
+              "text": "hora",
+              "quote": "Medição do item 1.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+              "source": "et-ficticia-1.json",
+              "ref": "11",
+              "page": null
+            },
+            "et_scope": {
+              "text": "lote",
+              "quote": "Item 1.03: Serviço: revisão de tipos de impressão; Unidade: lote; Quantidade: 5",
+              "source": "et-ficticia-1.json",
+              "ref": "6",
+              "page": null
+            },
+            "ppu": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia-1.json",
+              "ref": "Item 1.03 / unidade",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 1.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+        "item": "1.03",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-1.json",
+            "document_sha256": "cef5d353213269745024bc2c3681d9f13b63a83e271283c59603e3971256b39a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-1.json",
+            "document_sha256": "4707b1d2d514846cf79a2dafffc000ef75c35aee8074da32eec4d83de261de7a"
+          }
+        },
+        "findings": [
+          {
+            "code": "incomplete_measurement",
+            "item": "1.03",
+            "source": "et-ficticia-1.json",
+            "ref": "11",
+            "action": "Confirme unidade, evento, evidência e condição de aceite.",
+            "pending_fields": [
+              "evidence"
+            ]
+          },
+          {
+            "code": "measurement_unit_conflict",
+            "item": "1.03",
+            "source": "et-ficticia-1.json",
+            "ref": "11",
+            "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "units": {
+              "measurement": {
+                "text": "hora",
+                "quote": "Medição do item 1.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+                "source": "et-ficticia-1.json",
+                "ref": "11",
+                "page": null
+              },
+              "et_scope": {
+                "text": "lote",
+                "quote": "Item 1.03: Serviço: revisão de tipos de impressão; Unidade: lote; Quantidade: 5",
+                "source": "et-ficticia-1.json",
+                "ref": "6",
+                "page": null
+              },
+              "ppu": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-ficticia-1.json",
+                "ref": "Item 1.03 / unidade",
+                "page": null
+              }
+            }
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 1.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "1-1.04",
+      "item": "1.04",
+      "family": "tipos de impressão",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "1.04",
+          "source": "ppu-ficticia-1.json",
+          "ref": "Item 1.04",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "incorporated_activity_conflicting_parents",
+          "item": "1.04",
+          "source": "et-ficticia-1.json",
+          "ref": "6",
+          "action": "A ET vincula essa atividade aos itens 1.01 (seção 6), 1.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+          "candidates": [
+            {
+              "parent_item": "1.01",
+              "ref": "6",
+              "quote": "O acondicionamento de punções está incorporada ao item 1.01.",
+              "source": "et-ficticia-1.json"
+            },
+            {
+              "parent_item": "1.02",
+              "ref": "6.1",
+              "quote": "O acondicionamento de punções está incorporada ao item 1.02.",
+              "source": "et-ficticia-1.json"
+            }
+          ]
+        },
+        {
+          "code": "missing_measurement",
+          "item": "1.04",
+          "source": "et-ficticia-1.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 1.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 1.01 (seção 6), 1.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "1.04",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-1.json",
+            "document_sha256": "cef5d353213269745024bc2c3681d9f13b63a83e271283c59603e3971256b39a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-1.json",
+            "document_sha256": "4707b1d2d514846cf79a2dafffc000ef75c35aee8074da32eec4d83de261de7a"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "1.04",
+            "source": "ppu-ficticia-1.json",
+            "ref": "Item 1.04",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "incorporated_activity_conflicting_parents",
+            "item": "1.04",
+            "source": "et-ficticia-1.json",
+            "ref": "6",
+            "action": "A ET vincula essa atividade aos itens 1.01 (seção 6), 1.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+            "candidates": [
+              {
+                "parent_item": "1.01",
+                "ref": "6",
+                "quote": "O acondicionamento de punções está incorporada ao item 1.01.",
+                "source": "et-ficticia-1.json"
+              },
+              {
+                "parent_item": "1.02",
+                "ref": "6.1",
+                "quote": "O acondicionamento de punções está incorporada ao item 1.02.",
+                "source": "et-ficticia-1.json"
+              }
+            ]
+          },
+          {
+            "code": "missing_measurement",
+            "item": "1.04",
+            "source": "et-ficticia-1.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 1.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 1.01 (seção 6), 1.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "1-1.05",
+      "item": "1.05",
+      "family": "tipos de impressão",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "1.05",
+          "source": "ppu-ficticia-1.json",
+          "ref": "Item 1.05",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "missing_measurement",
+          "item": "1.05",
+          "source": "et-ficticia-1.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 1.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "1.05",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-1.json",
+            "document_sha256": "cef5d353213269745024bc2c3681d9f13b63a83e271283c59603e3971256b39a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-1",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-1.json",
+            "document_sha256": "4707b1d2d514846cf79a2dafffc000ef75c35aee8074da32eec4d83de261de7a"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "1.05",
+            "source": "ppu-ficticia-1.json",
+            "ref": "Item 1.05",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "missing_measurement",
+            "item": "1.05",
+            "source": "et-ficticia-1.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 1.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "2-2.01",
+      "item": "2.01",
+      "family": "negativos de ensaio",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "2.01",
+          "source": "ppu-ficticia-2.json",
+          "ref": "Item 2.01 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 2.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "2.01",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-2.json",
+            "document_sha256": "c7085f4b98551fd215b8eb29b83027432be42799687f9c6ad425bbc1723d6f6e"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-2.json",
+            "document_sha256": "b9bc961393b9aea0a5bd6a6506fe2ce4d7d15f587312c0e2756ab5064d536b4b"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "2.01",
+            "source": "ppu-ficticia-2.json",
+            "ref": "Item 2.01 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 2.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "2-2.02",
+      "item": "2.02",
+      "family": "negativos de ensaio",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "2.02",
+          "source": "ppu-ficticia-2.json",
+          "ref": "Item 2.02 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 2.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "2.02",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-2.json",
+            "document_sha256": "c7085f4b98551fd215b8eb29b83027432be42799687f9c6ad425bbc1723d6f6e"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-2.json",
+            "document_sha256": "b9bc961393b9aea0a5bd6a6506fe2ce4d7d15f587312c0e2756ab5064d536b4b"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "2.02",
+            "source": "ppu-ficticia-2.json",
+            "ref": "Item 2.02 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 2.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "2-2.03",
+      "item": "2.03",
+      "family": "negativos de ensaio",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "incomplete_measurement",
+          "item": "2.03",
+          "source": "et-ficticia-2.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "2.03",
+          "source": "et-ficticia-2.json",
+          "ref": "11",
+          "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+          "units": {
+            "measurement": {
+              "text": "hora",
+              "quote": "Medição do item 2.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+              "source": "et-ficticia-2.json",
+              "ref": "11",
+              "page": null
+            },
+            "et_scope": {
+              "text": "lote",
+              "quote": "Item 2.03: Serviço: revisão de negativos de ensaio; Unidade: lote; Quantidade: 5",
+              "source": "et-ficticia-2.json",
+              "ref": "6",
+              "page": null
+            },
+            "ppu": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia-2.json",
+              "ref": "Item 2.03 / unidade",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 2.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+        "item": "2.03",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-2.json",
+            "document_sha256": "c7085f4b98551fd215b8eb29b83027432be42799687f9c6ad425bbc1723d6f6e"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-2.json",
+            "document_sha256": "b9bc961393b9aea0a5bd6a6506fe2ce4d7d15f587312c0e2756ab5064d536b4b"
+          }
+        },
+        "findings": [
+          {
+            "code": "incomplete_measurement",
+            "item": "2.03",
+            "source": "et-ficticia-2.json",
+            "ref": "11",
+            "action": "Confirme unidade, evento, evidência e condição de aceite.",
+            "pending_fields": [
+              "evidence"
+            ]
+          },
+          {
+            "code": "measurement_unit_conflict",
+            "item": "2.03",
+            "source": "et-ficticia-2.json",
+            "ref": "11",
+            "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "units": {
+              "measurement": {
+                "text": "hora",
+                "quote": "Medição do item 2.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+                "source": "et-ficticia-2.json",
+                "ref": "11",
+                "page": null
+              },
+              "et_scope": {
+                "text": "lote",
+                "quote": "Item 2.03: Serviço: revisão de negativos de ensaio; Unidade: lote; Quantidade: 5",
+                "source": "et-ficticia-2.json",
+                "ref": "6",
+                "page": null
+              },
+              "ppu": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-ficticia-2.json",
+                "ref": "Item 2.03 / unidade",
+                "page": null
+              }
+            }
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 2.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "2-2.04",
+      "item": "2.04",
+      "family": "negativos de ensaio",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "2.04",
+          "source": "ppu-ficticia-2.json",
+          "ref": "Item 2.04",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "incorporated_activity_conflicting_parents",
+          "item": "2.04",
+          "source": "et-ficticia-2.json",
+          "ref": "6",
+          "action": "A ET vincula essa atividade aos itens 2.01 (seção 6), 2.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+          "candidates": [
+            {
+              "parent_item": "2.01",
+              "ref": "6",
+              "quote": "A indexação de fichas está incorporada ao item 2.01.",
+              "source": "et-ficticia-2.json"
+            },
+            {
+              "parent_item": "2.02",
+              "ref": "6.1",
+              "quote": "A indexação de fichas está incorporada ao item 2.02.",
+              "source": "et-ficticia-2.json"
+            }
+          ]
+        },
+        {
+          "code": "missing_measurement",
+          "item": "2.04",
+          "source": "et-ficticia-2.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 2.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 2.01 (seção 6), 2.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "2.04",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-2.json",
+            "document_sha256": "c7085f4b98551fd215b8eb29b83027432be42799687f9c6ad425bbc1723d6f6e"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-2.json",
+            "document_sha256": "b9bc961393b9aea0a5bd6a6506fe2ce4d7d15f587312c0e2756ab5064d536b4b"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "2.04",
+            "source": "ppu-ficticia-2.json",
+            "ref": "Item 2.04",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "incorporated_activity_conflicting_parents",
+            "item": "2.04",
+            "source": "et-ficticia-2.json",
+            "ref": "6",
+            "action": "A ET vincula essa atividade aos itens 2.01 (seção 6), 2.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+            "candidates": [
+              {
+                "parent_item": "2.01",
+                "ref": "6",
+                "quote": "A indexação de fichas está incorporada ao item 2.01.",
+                "source": "et-ficticia-2.json"
+              },
+              {
+                "parent_item": "2.02",
+                "ref": "6.1",
+                "quote": "A indexação de fichas está incorporada ao item 2.02.",
+                "source": "et-ficticia-2.json"
+              }
+            ]
+          },
+          {
+            "code": "missing_measurement",
+            "item": "2.04",
+            "source": "et-ficticia-2.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 2.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 2.01 (seção 6), 2.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "2-2.05",
+      "item": "2.05",
+      "family": "negativos de ensaio",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "2.05",
+          "source": "ppu-ficticia-2.json",
+          "ref": "Item 2.05",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "missing_measurement",
+          "item": "2.05",
+          "source": "et-ficticia-2.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 2.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "2.05",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-2.json",
+            "document_sha256": "c7085f4b98551fd215b8eb29b83027432be42799687f9c6ad425bbc1723d6f6e"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-2",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-2.json",
+            "document_sha256": "b9bc961393b9aea0a5bd6a6506fe2ce4d7d15f587312c0e2756ab5064d536b4b"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "2.05",
+            "source": "ppu-ficticia-2.json",
+            "ref": "Item 2.05",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "missing_measurement",
+            "item": "2.05",
+            "source": "et-ficticia-2.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 2.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "3-3.01",
+      "item": "3.01",
+      "family": "instrumentos de oficina",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "3.01",
+          "source": "ppu-ficticia-3.json",
+          "ref": "Item 3.01 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 3.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "3.01",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-3.json",
+            "document_sha256": "c96a2494bba93c4c29e5154c0cff254ec4bc40a9b76bed9ae15fbb1ffced9b86"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-3.json",
+            "document_sha256": "94c6c6b388baf36a503368bb5540e33f56453d37a8b59f49d08b349225dfdaca"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "3.01",
+            "source": "ppu-ficticia-3.json",
+            "ref": "Item 3.01 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 3.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "3-3.02",
+      "item": "3.02",
+      "family": "instrumentos de oficina",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "3.02",
+          "source": "ppu-ficticia-3.json",
+          "ref": "Item 3.02 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 3.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "3.02",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-3.json",
+            "document_sha256": "c96a2494bba93c4c29e5154c0cff254ec4bc40a9b76bed9ae15fbb1ffced9b86"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-3.json",
+            "document_sha256": "94c6c6b388baf36a503368bb5540e33f56453d37a8b59f49d08b349225dfdaca"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "3.02",
+            "source": "ppu-ficticia-3.json",
+            "ref": "Item 3.02 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 3.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "3-3.03",
+      "item": "3.03",
+      "family": "instrumentos de oficina",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "incomplete_measurement",
+          "item": "3.03",
+          "source": "et-ficticia-3.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "3.03",
+          "source": "et-ficticia-3.json",
+          "ref": "11",
+          "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+          "units": {
+            "measurement": {
+              "text": "hora",
+              "quote": "Medição do item 3.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+              "source": "et-ficticia-3.json",
+              "ref": "11",
+              "page": null
+            },
+            "et_scope": {
+              "text": "lote",
+              "quote": "Item 3.03: Serviço: revisão de instrumentos de oficina; Unidade: lote; Quantidade: 5",
+              "source": "et-ficticia-3.json",
+              "ref": "6",
+              "page": null
+            },
+            "ppu": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia-3.json",
+              "ref": "Item 3.03 / unidade",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 3.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+        "item": "3.03",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-3.json",
+            "document_sha256": "c96a2494bba93c4c29e5154c0cff254ec4bc40a9b76bed9ae15fbb1ffced9b86"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-3.json",
+            "document_sha256": "94c6c6b388baf36a503368bb5540e33f56453d37a8b59f49d08b349225dfdaca"
+          }
+        },
+        "findings": [
+          {
+            "code": "incomplete_measurement",
+            "item": "3.03",
+            "source": "et-ficticia-3.json",
+            "ref": "11",
+            "action": "Confirme unidade, evento, evidência e condição de aceite.",
+            "pending_fields": [
+              "evidence"
+            ]
+          },
+          {
+            "code": "measurement_unit_conflict",
+            "item": "3.03",
+            "source": "et-ficticia-3.json",
+            "ref": "11",
+            "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "units": {
+              "measurement": {
+                "text": "hora",
+                "quote": "Medição do item 3.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+                "source": "et-ficticia-3.json",
+                "ref": "11",
+                "page": null
+              },
+              "et_scope": {
+                "text": "lote",
+                "quote": "Item 3.03: Serviço: revisão de instrumentos de oficina; Unidade: lote; Quantidade: 5",
+                "source": "et-ficticia-3.json",
+                "ref": "6",
+                "page": null
+              },
+              "ppu": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-ficticia-3.json",
+                "ref": "Item 3.03 / unidade",
+                "page": null
+              }
+            }
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 3.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "3-3.04",
+      "item": "3.04",
+      "family": "instrumentos de oficina",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "3.04",
+          "source": "ppu-ficticia-3.json",
+          "ref": "Item 3.04",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "incorporated_activity_conflicting_parents",
+          "item": "3.04",
+          "source": "et-ficticia-3.json",
+          "ref": "6",
+          "action": "A ET vincula essa atividade aos itens 3.01 (seção 6), 3.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+          "candidates": [
+            {
+              "parent_item": "3.01",
+              "ref": "6",
+              "quote": "A limpeza das bases está incorporada ao item 3.01.",
+              "source": "et-ficticia-3.json"
+            },
+            {
+              "parent_item": "3.02",
+              "ref": "6.1",
+              "quote": "A limpeza das bases está incorporada ao item 3.02.",
+              "source": "et-ficticia-3.json"
+            }
+          ]
+        },
+        {
+          "code": "missing_measurement",
+          "item": "3.04",
+          "source": "et-ficticia-3.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 3.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 3.01 (seção 6), 3.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "3.04",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-3.json",
+            "document_sha256": "c96a2494bba93c4c29e5154c0cff254ec4bc40a9b76bed9ae15fbb1ffced9b86"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-3.json",
+            "document_sha256": "94c6c6b388baf36a503368bb5540e33f56453d37a8b59f49d08b349225dfdaca"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "3.04",
+            "source": "ppu-ficticia-3.json",
+            "ref": "Item 3.04",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "incorporated_activity_conflicting_parents",
+            "item": "3.04",
+            "source": "et-ficticia-3.json",
+            "ref": "6",
+            "action": "A ET vincula essa atividade aos itens 3.01 (seção 6), 3.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+            "candidates": [
+              {
+                "parent_item": "3.01",
+                "ref": "6",
+                "quote": "A limpeza das bases está incorporada ao item 3.01.",
+                "source": "et-ficticia-3.json"
+              },
+              {
+                "parent_item": "3.02",
+                "ref": "6.1",
+                "quote": "A limpeza das bases está incorporada ao item 3.02.",
+                "source": "et-ficticia-3.json"
+              }
+            ]
+          },
+          {
+            "code": "missing_measurement",
+            "item": "3.04",
+            "source": "et-ficticia-3.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 3.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 3.01 (seção 6), 3.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "3-3.05",
+      "item": "3.05",
+      "family": "instrumentos de oficina",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "3.05",
+          "source": "ppu-ficticia-3.json",
+          "ref": "Item 3.05",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "missing_measurement",
+          "item": "3.05",
+          "source": "et-ficticia-3.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 3.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "3.05",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-3.json",
+            "document_sha256": "c96a2494bba93c4c29e5154c0cff254ec4bc40a9b76bed9ae15fbb1ffced9b86"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-3",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-3.json",
+            "document_sha256": "94c6c6b388baf36a503368bb5540e33f56453d37a8b59f49d08b349225dfdaca"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "3.05",
+            "source": "ppu-ficticia-3.json",
+            "ref": "Item 3.05",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "missing_measurement",
+            "item": "3.05",
+            "source": "et-ficticia-3.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 3.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "4-4.01",
+      "item": "4.01",
+      "family": "selos de exposição",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "4.01",
+          "source": "ppu-ficticia-4.json",
+          "ref": "Item 4.01 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 4.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "4.01",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-4.json",
+            "document_sha256": "dc0d4a4f31496eab04c031ab29fd6e8e0e52772133930731699eea2968912685"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-4.json",
+            "document_sha256": "78568094f6d4beeee31d9f4d59a9c0f018aef26711025046d10d34323c083782"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "4.01",
+            "source": "ppu-ficticia-4.json",
+            "ref": "Item 4.01 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 4.01. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "4-4.02",
+      "item": "4.02",
+      "family": "selos de exposição",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "4.02",
+          "source": "ppu-ficticia-4.json",
+          "ref": "Item 4.02 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 4.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+        "item": "4.02",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-4.json",
+            "document_sha256": "dc0d4a4f31496eab04c031ab29fd6e8e0e52772133930731699eea2968912685"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-4.json",
+            "document_sha256": "78568094f6d4beeee31d9f4d59a9c0f018aef26711025046d10d34323c083782"
+          }
+        },
+        "findings": [
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "4.02",
+            "source": "ppu-ficticia-4.json",
+            "ref": "Item 4.02 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 4.02. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "4-4.03",
+      "item": "4.03",
+      "family": "selos de exposição",
+      "request": "measurement",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "incomplete_measurement",
+          "item": "4.03",
+          "source": "et-ficticia-4.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "4.03",
+          "source": "et-ficticia-4.json",
+          "ref": "11",
+          "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+          "units": {
+            "measurement": {
+              "text": "hora",
+              "quote": "Medição do item 4.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+              "source": "et-ficticia-4.json",
+              "ref": "11",
+              "page": null
+            },
+            "et_scope": {
+              "text": "lote",
+              "quote": "Item 4.03: Serviço: revisão de selos de exposição; Unidade: lote; Quantidade: 5",
+              "source": "et-ficticia-4.json",
+              "ref": "6",
+              "page": null
+            },
+            "ppu": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia-4.json",
+              "ref": "Item 4.03 / unidade",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 4.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+        "item": "4.03",
+        "topic": "measurement",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-4.json",
+            "document_sha256": "dc0d4a4f31496eab04c031ab29fd6e8e0e52772133930731699eea2968912685"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-4.json",
+            "document_sha256": "78568094f6d4beeee31d9f4d59a9c0f018aef26711025046d10d34323c083782"
+          }
+        },
+        "findings": [
+          {
+            "code": "incomplete_measurement",
+            "item": "4.03",
+            "source": "et-ficticia-4.json",
+            "ref": "11",
+            "action": "Confirme unidade, evento, evidência e condição de aceite.",
+            "pending_fields": [
+              "evidence"
+            ]
+          },
+          {
+            "code": "measurement_unit_conflict",
+            "item": "4.03",
+            "source": "et-ficticia-4.json",
+            "ref": "11",
+            "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "units": {
+              "measurement": {
+                "text": "hora",
+                "quote": "Medição do item 4.03: Unidade: hora; Evento: entrega; Evidência: a confirmar; Aceite: validação",
+                "source": "et-ficticia-4.json",
+                "ref": "11",
+                "page": null
+              },
+              "et_scope": {
+                "text": "lote",
+                "quote": "Item 4.03: Serviço: revisão de selos de exposição; Unidade: lote; Quantidade: 5",
+                "source": "et-ficticia-4.json",
+                "ref": "6",
+                "page": null
+              },
+              "ppu": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-ficticia-4.json",
+                "ref": "Item 4.03 / unidade",
+                "page": null
+              }
+            }
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 4.03. Confirme a evidência de medição na seção 11 da ET. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "4-4.04",
+      "item": "4.04",
+      "family": "selos de exposição",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "4.04",
+          "source": "ppu-ficticia-4.json",
+          "ref": "Item 4.04",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "incorporated_activity_conflicting_parents",
+          "item": "4.04",
+          "source": "et-ficticia-4.json",
+          "ref": "6",
+          "action": "A ET vincula essa atividade aos itens 4.01 (seção 6), 4.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+          "candidates": [
+            {
+              "parent_item": "4.01",
+              "ref": "6",
+              "quote": "A embalagem dos selos está incorporada ao item 4.01.",
+              "source": "et-ficticia-4.json"
+            },
+            {
+              "parent_item": "4.02",
+              "ref": "6.1",
+              "quote": "A embalagem dos selos está incorporada ao item 4.02.",
+              "source": "et-ficticia-4.json"
+            }
+          ]
+        },
+        {
+          "code": "missing_measurement",
+          "item": "4.04",
+          "source": "et-ficticia-4.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 4.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 4.01 (seção 6), 4.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "4.04",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-4.json",
+            "document_sha256": "dc0d4a4f31496eab04c031ab29fd6e8e0e52772133930731699eea2968912685"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-4.json",
+            "document_sha256": "78568094f6d4beeee31d9f4d59a9c0f018aef26711025046d10d34323c083782"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "4.04",
+            "source": "ppu-ficticia-4.json",
+            "ref": "Item 4.04",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "incorporated_activity_conflicting_parents",
+            "item": "4.04",
+            "source": "et-ficticia-4.json",
+            "ref": "6",
+            "action": "A ET vincula essa atividade aos itens 4.01 (seção 6), 4.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada.",
+            "candidates": [
+              {
+                "parent_item": "4.01",
+                "ref": "6",
+                "quote": "A embalagem dos selos está incorporada ao item 4.01.",
+                "source": "et-ficticia-4.json"
+              },
+              {
+                "parent_item": "4.02",
+                "ref": "6.1",
+                "quote": "A embalagem dos selos está incorporada ao item 4.02.",
+                "source": "et-ficticia-4.json"
+              }
+            ]
+          },
+          {
+            "code": "missing_measurement",
+            "item": "4.04",
+            "source": "et-ficticia-4.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 4.04. Confirme se é uma entrega independente e localize a origem na seção 6. A ET vincula essa atividade aos itens 4.01 (seção 6), 4.02 (seção 6.1). Confirme o item principal antes de revisar a parcela separada. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    },
+    {
+      "key": "4-4.05",
+      "item": "4.05",
+      "family": "selos de exposição",
+      "request": "scope",
+      "expected": "review",
+      "state": "review",
+      "values": {},
+      "state_exact": true,
+      "evidence": [
+        {
+          "code": "unanchored_item",
+          "item": "4.05",
+          "source": "ppu-ficticia-4.json",
+          "ref": "Item 4.05",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "missing_measurement",
+          "item": "4.05",
+          "source": "et-ficticia-4.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        }
+      ],
+      "pilot": {
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 4.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+        "item": "4.05",
+        "topic": "scope",
+        "guidance_state": "review",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-4.json",
+            "document_sha256": "dc0d4a4f31496eab04c031ab29fd6e8e0e52772133930731699eea2968912685"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-4",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia-4.json",
+            "document_sha256": "78568094f6d4beeee31d9f4d59a9c0f018aef26711025046d10d34323c083782"
+          }
+        },
+        "findings": [
+          {
+            "code": "unanchored_item",
+            "item": "4.05",
+            "source": "ppu-ficticia-4.json",
+            "ref": "Item 4.05",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "missing_measurement",
+            "item": "4.05",
+            "source": "et-ficticia-4.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ]
+      },
+      "pilot_exact": true,
+      "answer": "Item 4.05. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+      "end_to_end_exact": true
+    }
+  ]
+}

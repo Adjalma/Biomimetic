@@ -1,0 +1,2074 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fixed_notes": true,
+  "uses_model_inference": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "b905810b3d8e7cde5776e3c7e45f7eee5e2f5d6a0639da34b0dd17c310902ade",
+  "notes_sha256": {
+    "auditoria.md": "c3db2287a72951ce04ab82d89e014635e18c01c7dbb6305309458c83f808107d",
+    "divergencias-quantitativos.md": "9fecb2165c5d43ea662294cb21a83ab705e542a1a7a64c7e92f4dc4d90f63fd5",
+    "entrevista.md": "7864faf8c5ada688507134775530ece6b34ca2e25f670e7e4c6bedaf57beeb5c",
+    "financeiro.md": "f3248ec27dad34b88d286279928f45b5ed6937ea57646f672daa321678a4e0eb",
+    "historico.md": "e8d940e7e0cc24a8bb5a0c5b922ce3334408c9b8e2c04b706811b73502726f6c",
+    "medicao.md": "260f03d79d97dbaf3dc505b9efaf8648bb3df65723412ed29a196e1f83894fa2",
+    "parcelas.md": "c74e388c8ce1bad346a2921eaa79224f2cbff873e64f78ec2ba69b511d6d1e59",
+    "quantidades.md": "db42c00d4b471778e6fe7aea49a24ade98a35382bcd98ba2dc90c9ec0051822a",
+    "referencias.md": "4dd41ad7cfec6a32f718e2cb951ec4af3be634c12d04f49e52066413b6e472ec",
+    "secoes.md": "48943d2d4d7bb08b40848562b6ac25dbb6e6c05b62f492002bb426b0a8a8a9bc"
+  },
+  "metrics": {
+    "retest": {
+      "cases": 18,
+      "modes": {
+        "lexical": {
+          "top1": 17,
+          "top3": 18
+        },
+        "neural": {
+          "top1": 2,
+          "top3": 7
+        },
+        "combined": {
+          "top1": 9,
+          "top3": 18
+        }
+      }
+    },
+    "reserved": {
+      "cases": 10,
+      "modes": {
+        "lexical": {
+          "top1": 5,
+          "top3": 8
+        },
+        "neural": {
+          "top1": 1,
+          "top3": 5
+        },
+        "combined": {
+          "top1": 4,
+          "top3": 8
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "split": "retest",
+      "expected": "entrevista.md",
+      "question": "Na entrevista da ET, a área informou um prazo diferente do que já confirmou. Como registrar?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 2,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "auditoria.md",
+          "financeiro.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "medicao.md",
+          "entrevista.md",
+          "referencias.md",
+          "historico.md",
+          "auditoria.md",
+          "quantidades.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "secoes.md",
+          "financeiro.md"
+        ],
+        "combined": [
+          "entrevista.md",
+          "medicao.md",
+          "historico.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "referencias.md",
+          "quantidades.md",
+          "financeiro.md",
+          "parcelas.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 3,
+        "entrevista.md": 7,
+        "financeiro.md": 0,
+        "historico.md": 2,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": -0.039438556879758835,
+        "divergencias-quantitativos.md": -0.18816135823726654,
+        "entrevista.md": 0.22712405025959015,
+        "financeiro.md": -0.4397670030593872,
+        "historico.md": 0.03181136026978493,
+        "medicao.md": 0.4044761061668396,
+        "parcelas.md": -0.11097235977649689,
+        "quantidades.md": -0.046391528099775314,
+        "referencias.md": 0.17759600281715393,
+        "secoes.md": -0.4205838739871979
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "entrevista.md",
+      "question": "Antes de montar a ET, o que a entrevista precisa confirmar para mandar a elaboração à revisão?",
+      "ranks": {
+        "lexical": 2,
+        "neural": 4,
+        "combined": 2
+      },
+      "rankings": {
+        "lexical": [
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "referencias.md",
+          "auditoria.md",
+          "financeiro.md",
+          "historico.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "medicao.md",
+          "quantidades.md",
+          "entrevista.md",
+          "auditoria.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "referencias.md",
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "auditoria.md",
+          "quantidades.md",
+          "financeiro.md",
+          "historico.md",
+          "parcelas.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 7,
+        "entrevista.md": 5,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 4,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.19348403811454773,
+        "divergencias-quantitativos.md": -0.041778482496738434,
+        "entrevista.md": 0.34776151180267334,
+        "financeiro.md": -0.5000933408737183,
+        "historico.md": -0.14484676718711853,
+        "medicao.md": 0.4751591086387634,
+        "parcelas.md": 0.1267247498035431,
+        "quantidades.md": 0.4572966992855072,
+        "referencias.md": 0.8030005097389221,
+        "secoes.md": -0.5314615964889526
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "secoes.md",
+      "question": "Quais são as partes obrigatórias de uma ET e em que seções confiro o objeto?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 5,
+        "combined": 2
+      },
+      "rankings": {
+        "lexical": [
+          "secoes.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "auditoria.md",
+          "financeiro.md",
+          "historico.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md"
+        ],
+        "neural": [
+          "quantidades.md",
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "secoes.md",
+          "auditoria.md",
+          "referencias.md",
+          "historico.md",
+          "entrevista.md",
+          "medicao.md"
+        ],
+        "combined": [
+          "divergencias-quantitativos.md",
+          "secoes.md",
+          "financeiro.md",
+          "quantidades.md",
+          "auditoria.md",
+          "entrevista.md",
+          "parcelas.md",
+          "historico.md",
+          "medicao.md",
+          "referencias.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 3,
+        "entrevista.md": 2,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 8
+      },
+      "neural_scores": {
+        "auditoria.md": 0.316116601228714,
+        "divergencias-quantitativos.md": 0.37826570868492126,
+        "entrevista.md": -0.0023903213441371918,
+        "financeiro.md": 0.44035622477531433,
+        "historico.md": 0.04730542376637459,
+        "medicao.md": -0.07006862014532089,
+        "parcelas.md": 0.37032175064086914,
+        "quantidades.md": 0.48908066749572754,
+        "referencias.md": 0.29213738441467285,
+        "secoes.md": 0.3690880537033081
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "secoes.md",
+      "question": "Nas treze seções da ET, onde entram termos e definições, locais e critérios de medição?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 2,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "secoes.md",
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "auditoria.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md"
+        ],
+        "neural": [
+          "financeiro.md",
+          "secoes.md",
+          "historico.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "auditoria.md",
+          "entrevista.md",
+          "medicao.md",
+          "quantidades.md",
+          "referencias.md"
+        ],
+        "combined": [
+          "secoes.md",
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "auditoria.md",
+          "medicao.md",
+          "entrevista.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 3,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 3,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 15
+      },
+      "neural_scores": {
+        "auditoria.md": 0.5653376579284668,
+        "divergencias-quantitativos.md": 0.6982169151306152,
+        "entrevista.md": 0.3975399434566498,
+        "financeiro.md": 0.8123029470443726,
+        "historico.md": 0.7249141931533813,
+        "medicao.md": 0.204451322555542,
+        "parcelas.md": 0.5885866284370422,
+        "quantidades.md": -0.10197815299034119,
+        "referencias.md": -0.16620536148548126,
+        "secoes.md": 0.8103408217430115
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "referencias.md",
+      "question": "Como documentar na seção 3 uma norma cuja edição e vigência estão pendentes?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 1,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "referencias.md",
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "parcelas.md",
+          "auditoria.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "medicao.md",
+          "quantidades.md",
+          "entrevista.md",
+          "auditoria.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "referencias.md",
+          "medicao.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "parcelas.md",
+          "auditoria.md",
+          "quantidades.md",
+          "financeiro.md",
+          "historico.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 2,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 2,
+        "parcelas.md": 2,
+        "quantidades.md": 0,
+        "referencias.md": 10,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.3120969533920288,
+        "divergencias-quantitativos.md": 0.13241666555404663,
+        "entrevista.md": 0.4101082980632782,
+        "financeiro.md": -0.270984411239624,
+        "historico.md": 0.04484840855002403,
+        "medicao.md": 0.520194411277771,
+        "parcelas.md": 0.26656776666641235,
+        "quantidades.md": 0.4803176522254944,
+        "referencias.md": 0.7427482604980469,
+        "secoes.md": -0.33646154403686523
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "referencias.md",
+      "question": "Encontrei um procedimento para citar. O que confiro antes de incluir o código e a revisão na ET?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 1,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "referencias.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "auditoria.md",
+          "historico.md",
+          "financeiro.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "medicao.md",
+          "entrevista.md",
+          "quantidades.md",
+          "auditoria.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "referencias.md",
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "auditoria.md",
+          "quantidades.md",
+          "historico.md",
+          "parcelas.md",
+          "financeiro.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 7,
+        "entrevista.md": 4,
+        "financeiro.md": 0,
+        "historico.md": 2,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 10,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.28563550114631653,
+        "divergencias-quantitativos.md": 0.10506980121135712,
+        "entrevista.md": 0.39375564455986023,
+        "financeiro.md": -0.293409526348114,
+        "historico.md": 0.025400232523679733,
+        "medicao.md": 0.4921944737434387,
+        "parcelas.md": 0.2294643670320511,
+        "quantidades.md": 0.37482714653015137,
+        "referencias.md": 0.7208145260810852,
+        "secoes.md": -0.3163547217845917
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "parcelas.md",
+      "question": "Qual trecho e quais campos da seção 6 devo levar para cada entrega independente da PPU?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 5,
+        "combined": 3
+      },
+      "rankings": {
+        "lexical": [
+          "parcelas.md",
+          "medicao.md",
+          "quantidades.md",
+          "divergencias-quantitativos.md",
+          "referencias.md",
+          "auditoria.md",
+          "secoes.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "quantidades.md",
+          "medicao.md",
+          "auditoria.md",
+          "parcelas.md",
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "medicao.md",
+          "quantidades.md",
+          "parcelas.md",
+          "referencias.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "secoes.md",
+          "historico.md",
+          "financeiro.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 7,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 8,
+        "parcelas.md": 15,
+        "quantidades.md": 8,
+        "referencias.md": 4,
+        "secoes.md": 2
+      },
+      "neural_scores": {
+        "auditoria.md": 0.16020497679710388,
+        "divergencias-quantitativos.md": -0.000327548012137413,
+        "entrevista.md": 0.08830007910728455,
+        "financeiro.md": -0.2478034496307373,
+        "historico.md": -0.24359847605228424,
+        "medicao.md": 0.18706676363945007,
+        "parcelas.md": 0.13236629962921143,
+        "quantidades.md": 0.5998271703720093,
+        "referencias.md": 0.6357094049453735,
+        "secoes.md": -0.29807883501052856
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "parcelas.md",
+      "question": "Uma atividade auxiliar é parte da entrega principal. Como trato essa atividade na parcela da PPU?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 3,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "parcelas.md",
+          "medicao.md",
+          "quantidades.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "quantidades.md",
+          "referencias.md",
+          "parcelas.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "secoes.md",
+          "entrevista.md",
+          "medicao.md",
+          "historico.md"
+        ],
+        "combined": [
+          "parcelas.md",
+          "quantidades.md",
+          "medicao.md",
+          "referencias.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "entrevista.md",
+          "secoes.md",
+          "historico.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 3,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 4,
+        "parcelas.md": 10,
+        "quantidades.md": 4,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.16971030831336975,
+        "divergencias-quantitativos.md": 0.159451425075531,
+        "entrevista.md": 0.04750402271747589,
+        "financeiro.md": 0.12054459005594254,
+        "historico.md": -0.017212603241205215,
+        "medicao.md": 0.041453875601291656,
+        "parcelas.md": 0.2274419218301773,
+        "quantidades.md": 0.3552708029747009,
+        "referencias.md": 0.271526038646698,
+        "secoes.md": 0.05696588754653931
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "financeiro.md",
+      "question": "Ao montar a PPU técnica, o que faço com preços e fórmulas nas colunas G a J?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 8,
+        "combined": 3
+      },
+      "rankings": {
+        "lexical": [
+          "financeiro.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "historico.md",
+          "medicao.md",
+          "quantidades.md",
+          "entrevista.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "quantidades.md",
+          "referencias.md",
+          "parcelas.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "medicao.md",
+          "financeiro.md",
+          "historico.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "parcelas.md",
+          "quantidades.md",
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "referencias.md",
+          "medicao.md",
+          "historico.md",
+          "entrevista.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 3,
+        "entrevista.md": 0,
+        "financeiro.md": 14,
+        "historico.md": 2,
+        "medicao.md": 2,
+        "parcelas.md": 5,
+        "quantidades.md": 2,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.20104634761810303,
+        "divergencias-quantitativos.md": 0.19621910154819489,
+        "entrevista.md": 0.16336122155189514,
+        "financeiro.md": 0.06735436618328094,
+        "historico.md": 0.036605410277843475,
+        "medicao.md": 0.14978379011154175,
+        "parcelas.md": 0.23450300097465515,
+        "quantidades.md": 0.3808525800704956,
+        "referencias.md": 0.359001100063324,
+        "secoes.md": 0.0077494606375694275
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "financeiro.md",
+      "question": "Onde ficam os salários e o que preencho no Anexo II da PPU técnica?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 4,
+        "combined": 2
+      },
+      "rankings": {
+        "lexical": [
+          "financeiro.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "historico.md",
+          "medicao.md",
+          "quantidades.md",
+          "entrevista.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "quantidades.md",
+          "parcelas.md",
+          "referencias.md",
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "secoes.md",
+          "historico.md",
+          "entrevista.md",
+          "medicao.md"
+        ],
+        "combined": [
+          "parcelas.md",
+          "financeiro.md",
+          "quantidades.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "referencias.md",
+          "historico.md",
+          "medicao.md",
+          "secoes.md",
+          "entrevista.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 3,
+        "entrevista.md": 0,
+        "financeiro.md": 12,
+        "historico.md": 2,
+        "medicao.md": 2,
+        "parcelas.md": 5,
+        "quantidades.md": 2,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.32399916648864746,
+        "divergencias-quantitativos.md": 0.3602561950683594,
+        "entrevista.md": 0.0778387263417244,
+        "financeiro.md": 0.3623289167881012,
+        "historico.md": 0.07891649007797241,
+        "medicao.md": 0.03965606912970543,
+        "parcelas.md": 0.38372910022735596,
+        "quantidades.md": 0.4642283320426941,
+        "referencias.md": 0.3718685507774353,
+        "secoes.md": 0.3075326681137085
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "medicao.md",
+      "question": "O que a fiscalização precisa ligar à unidade e ao evento para aceitar a entrega na seção 11?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 8,
+        "combined": 2
+      },
+      "rankings": {
+        "lexical": [
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "referencias.md",
+          "secoes.md",
+          "auditoria.md",
+          "entrevista.md",
+          "historico.md"
+        ],
+        "neural": [
+          "secoes.md",
+          "financeiro.md",
+          "historico.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "auditoria.md",
+          "entrevista.md",
+          "medicao.md",
+          "referencias.md",
+          "quantidades.md"
+        ],
+        "combined": [
+          "secoes.md",
+          "medicao.md",
+          "financeiro.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "quantidades.md",
+          "auditoria.md",
+          "referencias.md",
+          "entrevista.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 4,
+        "entrevista.md": 0,
+        "financeiro.md": 2,
+        "historico.md": 0,
+        "medicao.md": 12,
+        "parcelas.md": 7,
+        "quantidades.md": 5,
+        "referencias.md": 2,
+        "secoes.md": 2
+      },
+      "neural_scores": {
+        "auditoria.md": 0.36680784821510315,
+        "divergencias-quantitativos.md": 0.4575018286705017,
+        "entrevista.md": 0.2689101994037628,
+        "financeiro.md": 0.5355408787727356,
+        "historico.md": 0.4972150921821594,
+        "medicao.md": 0.1695534586906433,
+        "parcelas.md": 0.37822985649108887,
+        "quantidades.md": -0.08729404211044312,
+        "referencias.md": -0.07006651908159256,
+        "secoes.md": 0.7095394134521484
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "medicao.md",
+      "question": "Como trato na medição uma entrega incompleta cuja documentação a equipe vai corrigir?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 2,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "medicao.md",
+          "secoes.md",
+          "parcelas.md",
+          "quantidades.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "referencias.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "medicao.md",
+          "entrevista.md",
+          "quantidades.md",
+          "auditoria.md",
+          "parcelas.md",
+          "historico.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "medicao.md",
+          "referencias.md",
+          "quantidades.md",
+          "parcelas.md",
+          "secoes.md",
+          "entrevista.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 11,
+        "parcelas.md": 3,
+        "quantidades.md": 2,
+        "referencias.md": 0,
+        "secoes.md": 4
+      },
+      "neural_scores": {
+        "auditoria.md": 0.20253325998783112,
+        "divergencias-quantitativos.md": 0.00821675918996334,
+        "entrevista.md": 0.40791475772857666,
+        "financeiro.md": -0.43486422300338745,
+        "historico.md": 0.017897624522447586,
+        "medicao.md": 0.5503290891647339,
+        "parcelas.md": 0.13041631877422333,
+        "quantidades.md": 0.3400315046310425,
+        "referencias.md": 0.6214547753334045,
+        "secoes.md": -0.5014652013778687
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "divergencias-quantitativos.md",
+      "question": "Se as unidades da ET e da PPU forem diferentes, o que confiro antes de propor alinhamento?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 4,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "medicao.md",
+          "quantidades.md",
+          "referencias.md",
+          "auditoria.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "quantidades.md",
+          "referencias.md",
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "secoes.md",
+          "parcelas.md",
+          "auditoria.md",
+          "medicao.md",
+          "entrevista.md",
+          "historico.md"
+        ],
+        "combined": [
+          "divergencias-quantitativos.md",
+          "quantidades.md",
+          "referencias.md",
+          "parcelas.md",
+          "financeiro.md",
+          "medicao.md",
+          "auditoria.md",
+          "secoes.md",
+          "entrevista.md",
+          "historico.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 16,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 2,
+        "parcelas.md": 3,
+        "quantidades.md": 2,
+        "referencias.md": 2,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.18054677546024323,
+        "divergencias-quantitativos.md": 0.21698321402072906,
+        "entrevista.md": -0.04139693081378937,
+        "financeiro.md": 0.2247132658958435,
+        "historico.md": -0.08241169899702072,
+        "medicao.md": -0.024471547454595566,
+        "parcelas.md": 0.19092589616775513,
+        "quantidades.md": 0.41695502400398254,
+        "referencias.md": 0.33687978982925415,
+        "secoes.md": 0.19592733681201935
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "divergencias-quantitativos.md",
+      "question": "O quantitativo da PPU diverge do da ET aprovada. Quais revisões e trechos uso para propor a correção?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 2,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "auditoria.md",
+          "parcelas.md",
+          "quantidades.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "secoes.md",
+          "auditoria.md",
+          "historico.md",
+          "quantidades.md",
+          "entrevista.md",
+          "referencias.md",
+          "medicao.md"
+        ],
+        "combined": [
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "parcelas.md",
+          "auditoria.md",
+          "medicao.md",
+          "quantidades.md",
+          "secoes.md",
+          "entrevista.md",
+          "historico.md",
+          "referencias.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 3,
+        "divergencias-quantitativos.md": 16,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 4,
+        "parcelas.md": 3,
+        "quantidades.md": 2,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.4781694710254669,
+        "divergencias-quantitativos.md": 0.6277260184288025,
+        "entrevista.md": 0.27628427743911743,
+        "financeiro.md": 0.6376606225967407,
+        "historico.md": 0.4453963041305542,
+        "medicao.md": 0.12914639711380005,
+        "parcelas.md": 0.5770404934883118,
+        "quantidades.md": 0.2937958240509033,
+        "referencias.md": 0.17509661614894867,
+        "secoes.md": 0.5138099193572998
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "historico.md",
+      "question": "Ao usar um contrato anterior como referência, como trato os zeros à esquerda no SAP?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 8,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "historico.md",
+          "auditoria.md",
+          "entrevista.md",
+          "medicao.md",
+          "secoes.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "quantidades.md",
+          "medicao.md",
+          "entrevista.md",
+          "auditoria.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "historico.md",
+          "auditoria.md",
+          "entrevista.md",
+          "medicao.md",
+          "referencias.md",
+          "quantidades.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "secoes.md",
+          "financeiro.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 2,
+        "financeiro.md": 0,
+        "historico.md": 16,
+        "medicao.md": 2,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 2
+      },
+      "neural_scores": {
+        "auditoria.md": 0.2544102668762207,
+        "divergencias-quantitativos.md": 0.1206299215555191,
+        "entrevista.md": 0.3518655002117157,
+        "financeiro.md": -0.2341860830783844,
+        "historico.md": 0.05148550122976303,
+        "medicao.md": 0.4586299657821655,
+        "parcelas.md": 0.2437530755996704,
+        "quantidades.md": 0.46319714188575745,
+        "referencias.md": 0.625511109828949,
+        "secoes.md": -0.3268677890300751
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "historico.md",
+      "question": "Achei o endereço só no contrato histórico. Quais dados preciso confirmar na demanda nova?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 8,
+        "combined": 3
+      },
+      "rankings": {
+        "lexical": [
+          "historico.md",
+          "entrevista.md",
+          "medicao.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "quantidades.md",
+          "medicao.md",
+          "entrevista.md",
+          "parcelas.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "entrevista.md",
+          "medicao.md",
+          "historico.md",
+          "referencias.md",
+          "quantidades.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "financeiro.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 3,
+        "financeiro.md": 0,
+        "historico.md": 12,
+        "medicao.md": 2,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.035246383398771286,
+        "divergencias-quantitativos.md": -0.12052996456623077,
+        "entrevista.md": 0.1480497121810913,
+        "financeiro.md": -0.374645471572876,
+        "historico.md": -0.126339852809906,
+        "medicao.md": 0.27221131324768066,
+        "parcelas.md": 0.041897229850292206,
+        "quantidades.md": 0.39778923988342285,
+        "referencias.md": 0.44885390996932983,
+        "secoes.md": -0.48848727345466614
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "auditoria.md",
+      "question": "A auditoria achou um bloqueio crítico, mas a nota ficou alta. Como documento e corrijo?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 5,
+        "combined": 2
+      },
+      "rankings": {
+        "lexical": [
+          "auditoria.md",
+          "entrevista.md",
+          "historico.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "medicao.md",
+          "entrevista.md",
+          "quantidades.md",
+          "auditoria.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "entrevista.md",
+          "auditoria.md",
+          "referencias.md",
+          "medicao.md",
+          "historico.md",
+          "divergencias-quantitativos.md",
+          "quantidades.md",
+          "parcelas.md",
+          "financeiro.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 6,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 2,
+        "financeiro.md": 0,
+        "historico.md": 2,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.37609460949897766,
+        "divergencias-quantitativos.md": 0.2056708186864853,
+        "entrevista.md": 0.4604189395904541,
+        "financeiro.md": -0.19515597820281982,
+        "historico.md": 0.12697190046310425,
+        "medicao.md": 0.5379372239112854,
+        "parcelas.md": 0.29570311307907104,
+        "quantidades.md": 0.3840896487236023,
+        "referencias.md": 0.7406423687934875,
+        "secoes.md": -0.2296922504901886
+      }
+    },
+    {
+      "split": "retest",
+      "expected": "auditoria.md",
+      "question": "O que devo preservar antes de aplicar um achado de auditoria na revisão candidata?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 5,
+        "combined": 2
+      },
+      "rankings": {
+        "lexical": [
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "referencias.md",
+          "historico.md",
+          "financeiro.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "quantidades.md",
+          "medicao.md",
+          "entrevista.md",
+          "auditoria.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "referencias.md",
+          "auditoria.md",
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "quantidades.md",
+          "medicao.md",
+          "historico.md",
+          "parcelas.md",
+          "financeiro.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 9,
+        "divergencias-quantitativos.md": 4,
+        "entrevista.md": 4,
+        "financeiro.md": 0,
+        "historico.md": 2,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 4,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.15941442549228668,
+        "divergencias-quantitativos.md": -0.06712622195482254,
+        "entrevista.md": 0.2836633026599884,
+        "financeiro.md": -0.499077707529068,
+        "historico.md": -0.19157636165618896,
+        "medicao.md": 0.39614108204841614,
+        "parcelas.md": 0.11439444124698639,
+        "quantidades.md": 0.4880112409591675,
+        "referencias.md": 0.7766762375831604,
+        "secoes.md": -0.5557476282119751
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "entrevista.md",
+      "question": "O solicitante informou algo incompatível com o que já recebeu validação. Como resolvo antes de redigir?",
+      "ranks": {
+        "lexical": 2,
+        "neural": 2,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "referencias.md",
+          "auditoria.md",
+          "financeiro.md",
+          "historico.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "medicao.md",
+          "entrevista.md",
+          "historico.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "referencias.md",
+          "secoes.md",
+          "financeiro.md",
+          "quantidades.md"
+        ],
+        "combined": [
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "auditoria.md",
+          "historico.md",
+          "referencias.md",
+          "financeiro.md",
+          "parcelas.md",
+          "secoes.md",
+          "quantidades.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 2,
+        "entrevista.md": 2,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 2,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.2726672291755676,
+        "divergencias-quantitativos.md": 0.20182368159294128,
+        "entrevista.md": 0.4590815603733063,
+        "financeiro.md": -0.027864832431077957,
+        "historico.md": 0.4257013201713562,
+        "medicao.md": 0.5311523675918579,
+        "parcelas.md": 0.18425992131233215,
+        "quantidades.md": -0.13576918840408325,
+        "referencias.md": 0.13933458924293518,
+        "secoes.md": 0.04106422886252403
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "secoes.md",
+      "question": "Em quais partes da especificação devo voltar a descrever o objeto?",
+      "ranks": {
+        "lexical": 2,
+        "neural": 10,
+        "combined": 5
+      },
+      "rankings": {
+        "lexical": [
+          "entrevista.md",
+          "secoes.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "historico.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "quantidades.md",
+          "medicao.md",
+          "auditoria.md",
+          "parcelas.md",
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "entrevista.md",
+          "auditoria.md",
+          "referencias.md",
+          "quantidades.md",
+          "secoes.md",
+          "medicao.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "financeiro.md",
+          "historico.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 2,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 2
+      },
+      "neural_scores": {
+        "auditoria.md": 0.2019238919019699,
+        "divergencias-quantitativos.md": 0.034445494413375854,
+        "entrevista.md": 0.14103887975215912,
+        "financeiro.md": -0.26343977451324463,
+        "historico.md": -0.22570502758026123,
+        "medicao.md": 0.23546645045280457,
+        "parcelas.md": 0.15879598259925842,
+        "quantidades.md": 0.6298443675041199,
+        "referencias.md": 0.7366077899932861,
+        "secoes.md": -0.31563490629196167
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "referencias.md",
+      "question": "Achei a sigla de um padrão, mas desconheço se a versão ainda se aplica. Devo incluí-la?",
+      "ranks": {
+        "lexical": 9,
+        "neural": 1,
+        "combined": 2
+      },
+      "rankings": {
+        "lexical": [
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "auditoria.md",
+          "financeiro.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "medicao.md",
+          "entrevista.md",
+          "quantidades.md",
+          "auditoria.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "secoes.md",
+          "financeiro.md"
+        ],
+        "combined": [
+          "entrevista.md",
+          "referencias.md",
+          "medicao.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "historico.md",
+          "quantidades.md",
+          "parcelas.md",
+          "financeiro.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 2,
+        "entrevista.md": 4,
+        "financeiro.md": 0,
+        "historico.md": 2,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.3152393400669098,
+        "divergencias-quantitativos.md": 0.22413471341133118,
+        "entrevista.md": 0.3704449236392975,
+        "financeiro.md": -0.08817319571971893,
+        "historico.md": 0.15834516286849976,
+        "medicao.md": 0.45627880096435547,
+        "parcelas.md": 0.2694304585456848,
+        "quantidades.md": 0.32029521465301514,
+        "referencias.md": 0.5665976405143738,
+        "secoes.md": -0.08376996219158173
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "parcelas.md",
+      "question": "A emissão do certificado precisa de uma linha própria ou fica dentro da capacitação?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 2,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "parcelas.md",
+          "medicao.md",
+          "divergencias-quantitativos.md",
+          "referencias.md",
+          "auditoria.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "auditoria.md",
+          "financeiro.md",
+          "secoes.md",
+          "referencias.md",
+          "quantidades.md",
+          "historico.md",
+          "entrevista.md",
+          "medicao.md"
+        ],
+        "combined": [
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "medicao.md",
+          "referencias.md",
+          "financeiro.md",
+          "secoes.md",
+          "entrevista.md",
+          "quantidades.md",
+          "historico.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 2,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 4,
+        "parcelas.md": 6,
+        "quantidades.md": 0,
+        "referencias.md": 2,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.4715857207775116,
+        "divergencias-quantitativos.md": 0.5106313824653625,
+        "entrevista.md": 0.2666849195957184,
+        "financeiro.md": 0.45327216386795044,
+        "historico.md": 0.29224228858947754,
+        "medicao.md": 0.20466800034046173,
+        "parcelas.md": 0.48605287075042725,
+        "quantidades.md": 0.37465548515319824,
+        "referencias.md": 0.384292334318161,
+        "secoes.md": 0.4284939467906952
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "financeiro.md",
+      "question": "No arquivo para a equipe técnica posso inserir as cifras e os vencimentos?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 5,
+        "combined": 3
+      },
+      "rankings": {
+        "lexical": [
+          "financeiro.md",
+          "auditoria.md",
+          "historico.md",
+          "parcelas.md",
+          "secoes.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "medicao.md",
+          "quantidades.md",
+          "referencias.md"
+        ],
+        "neural": [
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "quantidades.md",
+          "financeiro.md",
+          "referencias.md",
+          "entrevista.md",
+          "historico.md",
+          "secoes.md",
+          "medicao.md"
+        ],
+        "combined": [
+          "parcelas.md",
+          "auditoria.md",
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "historico.md",
+          "quantidades.md",
+          "secoes.md",
+          "entrevista.md",
+          "referencias.md",
+          "medicao.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 0,
+        "financeiro.md": 3,
+        "historico.md": 2,
+        "medicao.md": 0,
+        "parcelas.md": 2,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 2
+      },
+      "neural_scores": {
+        "auditoria.md": 0.5283483862876892,
+        "divergencias-quantitativos.md": 0.5842908620834351,
+        "entrevista.md": 0.324851393699646,
+        "financeiro.md": 0.4864501655101776,
+        "historico.md": 0.32227271795272827,
+        "medicao.md": 0.2000095248222351,
+        "parcelas.md": 0.612722635269165,
+        "quantidades.md": 0.5078234672546387,
+        "referencias.md": 0.42001762986183167,
+        "secoes.md": 0.3099417984485626
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "medicao.md",
+      "question": "A fiscalização recusou uma entrega. Onde encontro orientação para documentar essa situação?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 3,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "auditoria.md",
+          "medicao.md",
+          "entrevista.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "quantidades.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "medicao.md",
+          "auditoria.md",
+          "parcelas.md",
+          "referencias.md",
+          "quantidades.md",
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "historico.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 4,
+        "parcelas.md": 3,
+        "quantidades.md": 2,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.523803174495697,
+        "divergencias-quantitativos.md": 0.4116792678833008,
+        "entrevista.md": 0.5078647136688232,
+        "financeiro.md": 0.0903196707367897,
+        "historico.md": 0.2754058837890625,
+        "medicao.md": 0.5179361701011658,
+        "parcelas.md": 0.5035486817359924,
+        "quantidades.md": 0.38662898540496826,
+        "referencias.md": 0.6744261980056763,
+        "secoes.md": 0.06228494644165039
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "divergencias-quantitativos.md",
+      "question": "A planilha e a especificação dizem coisas diferentes sobre quantos lotes contratar. Qual conferência faço?",
+      "ranks": {
+        "lexical": 2,
+        "neural": 2,
+        "combined": 1
+      },
+      "rankings": {
+        "lexical": [
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "financeiro.md",
+          "historico.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "quantidades.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "financeiro.md",
+          "secoes.md",
+          "referencias.md",
+          "auditoria.md",
+          "historico.md",
+          "medicao.md",
+          "entrevista.md"
+        ],
+        "combined": [
+          "divergencias-quantitativos.md",
+          "auditoria.md",
+          "quantidades.md",
+          "financeiro.md",
+          "parcelas.md",
+          "entrevista.md",
+          "historico.md",
+          "secoes.md",
+          "medicao.md",
+          "referencias.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 0,
+        "financeiro.md": 0,
+        "historico.md": 0,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.2888690233230591,
+        "divergencias-quantitativos.md": 0.34768471121788025,
+        "entrevista.md": 0.10038403421640396,
+        "financeiro.md": 0.3262174129486084,
+        "historico.md": 0.13945770263671875,
+        "medicao.md": 0.10328389704227448,
+        "parcelas.md": 0.3300970196723938,
+        "quantidades.md": 0.3718363642692566,
+        "referencias.md": 0.3067744970321655,
+        "secoes.md": 0.31832975149154663
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "historico.md",
+      "question": "Posso copiar o endereço de um serviço do ano anterior sem pedir validação ao solicitante atual?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 8,
+        "combined": 3
+      },
+      "rankings": {
+        "lexical": [
+          "historico.md",
+          "auditoria.md",
+          "entrevista.md",
+          "referencias.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "medicao.md",
+          "parcelas.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "referencias.md",
+          "quantidades.md",
+          "parcelas.md",
+          "auditoria.md",
+          "divergencias-quantitativos.md",
+          "entrevista.md",
+          "medicao.md",
+          "historico.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "referencias.md",
+          "auditoria.md",
+          "historico.md",
+          "entrevista.md",
+          "quantidades.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "financeiro.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 2,
+        "divergencias-quantitativos.md": 0,
+        "entrevista.md": 2,
+        "financeiro.md": 0,
+        "historico.md": 4,
+        "medicao.md": 0,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 2,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.39272987842559814,
+        "divergencias-quantitativos.md": 0.3366197347640991,
+        "entrevista.md": 0.3014557361602783,
+        "financeiro.md": 0.059990037232637405,
+        "historico.md": 0.06858541071414948,
+        "medicao.md": 0.2732875347137451,
+        "parcelas.md": 0.43107354640960693,
+        "quantidades.md": 0.6659529209136963,
+        "referencias.md": 0.6837409138679504,
+        "secoes.md": -0.11869102716445923
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "auditoria.md",
+      "question": "Antes de corrigir um problema grave, como mantenho evidência do documento que recebi?",
+      "ranks": {
+        "lexical": 6,
+        "neural": 5,
+        "combined": 6
+      },
+      "rankings": {
+        "lexical": [
+          "divergencias-quantitativos.md",
+          "medicao.md",
+          "entrevista.md",
+          "historico.md",
+          "referencias.md",
+          "auditoria.md",
+          "financeiro.md",
+          "parcelas.md",
+          "quantidades.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "medicao.md",
+          "referencias.md",
+          "entrevista.md",
+          "quantidades.md",
+          "auditoria.md",
+          "historico.md",
+          "parcelas.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "secoes.md"
+        ],
+        "combined": [
+          "medicao.md",
+          "entrevista.md",
+          "divergencias-quantitativos.md",
+          "referencias.md",
+          "historico.md",
+          "auditoria.md",
+          "quantidades.md",
+          "parcelas.md",
+          "financeiro.md",
+          "secoes.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 4,
+        "entrevista.md": 2,
+        "financeiro.md": 0,
+        "historico.md": 2,
+        "medicao.md": 4,
+        "parcelas.md": 0,
+        "quantidades.md": 0,
+        "referencias.md": 2,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.07642877846956253,
+        "divergencias-quantitativos.md": -0.12494439631700516,
+        "entrevista.md": 0.3333587348461151,
+        "financeiro.md": -0.4959629774093628,
+        "historico.md": 0.025401968508958817,
+        "medicao.md": 0.5250129699707031,
+        "parcelas.md": -0.007767240516841412,
+        "quantidades.md": 0.12684619426727295,
+        "referencias.md": 0.42989665269851685,
+        "secoes.md": -0.5136576890945435
+      }
+    },
+    {
+      "split": "reserved",
+      "expected": "quantidades.md",
+      "question": "Tenho a duração das aulas em horas. Como mantenho as turmas como unidade do orçamento?",
+      "ranks": {
+        "lexical": 1,
+        "neural": 10,
+        "combined": 3
+      },
+      "rankings": {
+        "lexical": [
+          "quantidades.md",
+          "divergencias-quantitativos.md",
+          "financeiro.md",
+          "medicao.md",
+          "parcelas.md",
+          "auditoria.md",
+          "entrevista.md",
+          "historico.md",
+          "referencias.md",
+          "secoes.md"
+        ],
+        "neural": [
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "parcelas.md",
+          "secoes.md",
+          "auditoria.md",
+          "historico.md",
+          "entrevista.md",
+          "referencias.md",
+          "medicao.md",
+          "quantidades.md"
+        ],
+        "combined": [
+          "financeiro.md",
+          "divergencias-quantitativos.md",
+          "quantidades.md",
+          "parcelas.md",
+          "auditoria.md",
+          "medicao.md",
+          "secoes.md",
+          "historico.md",
+          "entrevista.md",
+          "referencias.md"
+        ]
+      },
+      "lexical_scores": {
+        "auditoria.md": 0,
+        "divergencias-quantitativos.md": 2,
+        "entrevista.md": 0,
+        "financeiro.md": 2,
+        "historico.md": 0,
+        "medicao.md": 2,
+        "parcelas.md": 2,
+        "quantidades.md": 5,
+        "referencias.md": 0,
+        "secoes.md": 0
+      },
+      "neural_scores": {
+        "auditoria.md": 0.4119057059288025,
+        "divergencias-quantitativos.md": 0.48322594165802,
+        "entrevista.md": 0.2498919516801834,
+        "financeiro.md": 0.48521631956100464,
+        "historico.md": 0.36472100019454956,
+        "medicao.md": 0.18626180291175842,
+        "parcelas.md": 0.47681549191474915,
+        "quantidades.md": 0.164317786693573,
+        "referencias.md": 0.2235548198223114,
+        "secoes.md": 0.4718926250934601
+      }
+    }
+  ]
+}

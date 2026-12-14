@@ -1,0 +1,2551 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "9b37d37cdd6066c5b8b308c646d863506e2acf8723096c979d0f46fd8750cb82",
+  "cases": [
+    {
+      "layout": "linha",
+      "family": "montagem de placas de leitura",
+      "expected_values": {
+        "I": "2.04",
+        "E": "3 lotes",
+        "P": "5 lotes"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-00.json",
+            "document_sha256": "4f06d4e52c13acf7e90f5053d644d84bf996eac64c18d28f13bd11ed51df5ae4"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-00.json",
+            "document_sha256": "13acedb55db2a0ac456ab3984ccfad6435b0413e3d416fde2624605396eb77f5"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "montagem de placas de leitura",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "3",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "5",
+                "quote": "5",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "lote",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-00.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-00.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 5 lotes para 3 lotes, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "reordenada",
+      "family": "limpeza de suportes de barro",
+      "expected_values": {
+        "I": "2.04",
+        "E": "21 unidades",
+        "P": "12 unidades"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-01",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-01.json",
+            "document_sha256": "09084285befcb203b54db17379a4d77905a5d5b9624f4f2b702d4178cf8c3188"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-01",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-01.json",
+            "document_sha256": "32ad773a73bbf3f09e543d4768891f7353e715db31ec89c0263134a613f6b559"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "limpeza de suportes de barro",
+                "quote": "| 21 | 2.04 | limpeza de suportes de barro | unidade |",
+                "source": "et-quantitativo-01.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "21",
+                "quote": "| 21 | 2.04 | limpeza de suportes de barro | unidade |",
+                "source": "et-quantitativo-01.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "unidade",
+                "quote": "| 21 | 2.04 | limpeza de suportes de barro | unidade |",
+                "source": "et-quantitativo-01.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "12",
+                "quote": "12",
+                "source": "ppu-quantitativo-01.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "unidade",
+                "source": "ppu-quantitativo-01.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "unidade",
+                "quote": "| ficha fictícia de conferência | unidade | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-01.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| ficha fictícia de conferência | unidade | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-01.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| ficha fictícia de conferência | unidade | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-01.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| ficha fictícia de conferência | unidade | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-01.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-01.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-01.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 12 unidades para 21 unidades, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "negrito",
+      "family": "organização de cadernos de reserva",
+      "expected_values": {
+        "I": "2.04",
+        "E": "1 caixa",
+        "P": "2 caixas"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-02",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-02.json",
+            "document_sha256": "69d37b857f296761e0c014cfc375c974cb73794c9d8d2393e5e76dee27594bdf"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-02",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-02.json",
+            "document_sha256": "e964924a3da6895e80f9bb498358394e371a2af251396ceb36d8e8e72de22777"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "organização de cadernos de reserva",
+                "quote": "| 2.04 | organização de cadernos de reserva | caixa | 1 |",
+                "source": "et-quantitativo-02.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "1",
+                "quote": "| 2.04 | organização de cadernos de reserva | caixa | 1 |",
+                "source": "et-quantitativo-02.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "caixa",
+                "quote": "| 2.04 | organização de cadernos de reserva | caixa | 1 |",
+                "source": "et-quantitativo-02.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "2",
+                "quote": "2",
+                "source": "ppu-quantitativo-02.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "caixas",
+                "quote": "caixa",
+                "source": "ppu-quantitativo-02.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "caixa",
+                "quote": "| 2.04 | caixa | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-02.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | caixa | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-02.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| 2.04 | caixa | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-02.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | caixa | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-02.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-02.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-02.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 2 caixas para 1 caixa, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "subsecao",
+      "family": "restauro de painéis de tecido",
+      "expected_values": {
+        "I": "2.04",
+        "E": "2,5 m²",
+        "P": "3 m²"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-03",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-03.json",
+            "document_sha256": "6040f7c322117d8e2a694f1fddefd994713d6a581385e1c214a2630742081d5a"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-03",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-03.json",
+            "document_sha256": "65752079407a953dff25d15ee1fac716f7085cfa2afae79789b199085fbedf94"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "restauro de painéis de tecido",
+                "quote": "| 2.04 | restauro de painéis de tecido | m² | 2,5 |",
+                "source": "et-quantitativo-03.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "2,5",
+                "quote": "| 2.04 | restauro de painéis de tecido | m² | 2,5 |",
+                "source": "et-quantitativo-03.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "| 2.04 | restauro de painéis de tecido | m² | 2,5 |",
+                "source": "et-quantitativo-03.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "3",
+                "quote": "3",
+                "source": "ppu-quantitativo-03.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "m²",
+                "source": "ppu-quantitativo-03.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "m²",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-03.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-03.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-03.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-03.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-03.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-03.json",
+                "ref": "6.3"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 3 m² para 2,5 m², conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "linha",
+      "family": "inventário de lupas portáteis",
+      "expected_values": {
+        "I": "2.04",
+        "E": "1234 peças",
+        "P": "1243 peças"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-04",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-04.json",
+            "document_sha256": "46bbc803af30200b8694dd0359a836d7d482f438be907512b0bb503766edb754"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-04",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-04.json",
+            "document_sha256": "e3ef24135f43277c9c83476ec488fd527368ef6ec4f9f892196b32550716768a"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "inventário de lupas portáteis",
+                "quote": "Item 2.04: Serviço: inventário de lupas portáteis; Unidade: peça; Quantidade: 1234",
+                "source": "et-quantitativo-04.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "1234",
+                "quote": "Item 2.04: Serviço: inventário de lupas portáteis; Unidade: peça; Quantidade: 1234",
+                "source": "et-quantitativo-04.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "peça",
+                "quote": "Item 2.04: Serviço: inventário de lupas portáteis; Unidade: peça; Quantidade: 1234",
+                "source": "et-quantitativo-04.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "1243",
+                "quote": "1243",
+                "source": "ppu-quantitativo-04.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "peças",
+                "quote": "peça",
+                "source": "ppu-quantitativo-04.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "peça",
+                "quote": "Medição do item 2.04: Unidade: peça; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-04.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: peça; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-04.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: peça; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-04.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: peça; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-04.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-04.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-04.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 1243 peças para 1234 peças, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "reordenada",
+      "family": "tratamento de molduras em madeira",
+      "expected_values": {
+        "I": "2.04",
+        "E": "0,5 horas",
+        "P": "0,75 horas"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-05",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-05.json",
+            "document_sha256": "82e27bf022ae38d4d4b84d0e0f83841f47fa8ecae79651ea896b04daceb4a975"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-05",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-05.json",
+            "document_sha256": "dff6eb61e61a6e71a033f7e5438b96072f9b37e9462324cddad48c694d4396ad"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "tratamento de molduras em madeira",
+                "quote": "| 0,5 | 2.04 | tratamento de molduras em madeira | hora |",
+                "source": "et-quantitativo-05.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "0,5",
+                "quote": "| 0,5 | 2.04 | tratamento de molduras em madeira | hora |",
+                "source": "et-quantitativo-05.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "hora",
+                "quote": "| 0,5 | 2.04 | tratamento de molduras em madeira | hora |",
+                "source": "et-quantitativo-05.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "0,75",
+                "quote": "0.75",
+                "source": "ppu-quantitativo-05.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "horas",
+                "quote": "hora",
+                "source": "ppu-quantitativo-05.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "hora",
+                "quote": "| ficha fictícia de conferência | hora | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-05.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| ficha fictícia de conferência | hora | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-05.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| ficha fictícia de conferência | hora | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-05.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| ficha fictícia de conferência | hora | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-05.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-05.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-05.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 0,75 horas para 0,5 horas, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "negrito",
+      "family": "acondicionamento de cartões de cor",
+      "expected_values": {
+        "I": "2.04",
+        "E": "0 kits",
+        "P": "1 kit"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-06",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-06.json",
+            "document_sha256": "472ba90752cf3c7f21f3c9e7478d2767802b3c5bb228aa3af82cf364c665413d"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-06",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-06.json",
+            "document_sha256": "812660700469114ea464fa292a61cb0519a235ff0e11beb9479e61b84a2e6d30"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "acondicionamento de cartões de cor",
+                "quote": "| 2.04 | acondicionamento de cartões de cor | kit | 0 |",
+                "source": "et-quantitativo-06.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "0",
+                "quote": "| 2.04 | acondicionamento de cartões de cor | kit | 0 |",
+                "source": "et-quantitativo-06.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kit",
+                "quote": "| 2.04 | acondicionamento de cartões de cor | kit | 0 |",
+                "source": "et-quantitativo-06.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "1",
+                "quote": "1",
+                "source": "ppu-quantitativo-06.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "kit",
+                "quote": "kit",
+                "source": "ppu-quantitativo-06.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "kit",
+                "quote": "| 2.04 | kit | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-06.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | kit | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-06.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| 2.04 | kit | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-06.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | kit | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-06.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-06.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-06.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 1 kit para 0 kits, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "subsecao",
+      "family": "catalogação de películas de demonstração",
+      "expected_values": {
+        "I": "2.04",
+        "E": "34 rolo",
+        "P": "43 rolo"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-07",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-07.json",
+            "document_sha256": "46344dff30f63e2a1b3b28fd5f07ccb5a0b35acdf96f139ff68be41161ec1ab7"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-07",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-07.json",
+            "document_sha256": "5402014f5d528528b2b82be77fb4f7602793806916eab1b8e69c03523757960c"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "catalogação de películas de demonstração",
+                "quote": "| 2.04 | catalogação de películas de demonstração | rolo | 34 |",
+                "source": "et-quantitativo-07.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "34",
+                "quote": "| 2.04 | catalogação de películas de demonstração | rolo | 34 |",
+                "source": "et-quantitativo-07.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "rolo",
+                "quote": "| 2.04 | catalogação de películas de demonstração | rolo | 34 |",
+                "source": "et-quantitativo-07.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "43",
+                "quote": "43",
+                "source": "ppu-quantitativo-07.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "rolo",
+                "quote": "rolo",
+                "source": "ppu-quantitativo-07.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "rolo",
+                "quote": "| 2.04 | rolo | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-07.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | rolo | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-07.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| 2.04 | rolo | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-07.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | rolo | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-07.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-07.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-07.json",
+                "ref": "6.3"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 43 rolo para 34 rolo, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "linha",
+      "family": "conferência de selos de catálogo",
+      "expected_values": {
+        "I": "2.04",
+        "E": "9 conjuntos",
+        "P": "19 conjuntos"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-08",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-08.json",
+            "document_sha256": "d7eb6451279ae860c0c81df0078370b24c3392b8f65ed5ad5cd377ec9be3f670"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-08",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-08.json",
+            "document_sha256": "9b15692b72538a943abc6adc09e2c995cd74d8f12e28a464ee68539a868a74b1"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "conferência de selos de catálogo",
+                "quote": "Item 2.04: Serviço: conferência de selos de catálogo; Unidade: conjunto; Quantidade: 9",
+                "source": "et-quantitativo-08.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "9",
+                "quote": "Item 2.04: Serviço: conferência de selos de catálogo; Unidade: conjunto; Quantidade: 9",
+                "source": "et-quantitativo-08.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "conjunto",
+                "quote": "Item 2.04: Serviço: conferência de selos de catálogo; Unidade: conjunto; Quantidade: 9",
+                "source": "et-quantitativo-08.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "19",
+                "quote": "19",
+                "source": "ppu-quantitativo-08.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "conjuntos",
+                "quote": "conjunto",
+                "source": "ppu-quantitativo-08.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "conjunto",
+                "quote": "Medição do item 2.04: Unidade: conjunto; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-08.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: conjunto; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-08.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: conjunto; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-08.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: conjunto; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-08.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-08.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-08.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 19 conjuntos para 9 conjuntos, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "reordenada",
+      "family": "triagem de pranchas didáticas",
+      "expected_values": {
+        "I": "2.04",
+        "E": "2 lotes",
+        "P": "1 lote"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-09",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-09.json",
+            "document_sha256": "e3ce4616af58de52568b6037050229cc64bbabfa25a5e958cd4d657d9979733e"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-09",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-09.json",
+            "document_sha256": "ecb95086d5cf4378b107120d649afa48d77b870b8e2d8ca8a3cd742ccb4203aa"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "triagem de pranchas didáticas",
+                "quote": "| 2 | 2.04 | triagem de pranchas didáticas | lote |",
+                "source": "et-quantitativo-09.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "2",
+                "quote": "| 2 | 2.04 | triagem de pranchas didáticas | lote |",
+                "source": "et-quantitativo-09.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "| 2 | 2.04 | triagem de pranchas didáticas | lote |",
+                "source": "et-quantitativo-09.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "1",
+                "quote": "1",
+                "source": "ppu-quantitativo-09.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "lote",
+                "source": "ppu-quantitativo-09.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "lote",
+                "quote": "| ficha fictícia de conferência | lote | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-09.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| ficha fictícia de conferência | lote | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-09.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| ficha fictícia de conferência | lote | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-09.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| ficha fictícia de conferência | lote | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+                "source": "et-quantitativo-09.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-09.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-09.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 1 lote para 2 lotes, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "negrito",
+      "family": "revisão de luminárias do acervo",
+      "expected_values": {
+        "I": "2.04",
+        "E": "101 unidades",
+        "P": "110 unidades"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-10",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-10.json",
+            "document_sha256": "cc032abaf5ea94bd7f9be27fb24243f8941b45dfd56a5d2b5c20419abe5d6169"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-10",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-10.json",
+            "document_sha256": "daebce1f201132eba76261e35b2d254036fc1be82dee2cfc3433f1022d9eddc5"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "revisão de luminárias do acervo",
+                "quote": "| 2.04 | revisão de luminárias do acervo | unidade | 101 |",
+                "source": "et-quantitativo-10.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "101",
+                "quote": "| 2.04 | revisão de luminárias do acervo | unidade | 101 |",
+                "source": "et-quantitativo-10.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "unidade",
+                "quote": "| 2.04 | revisão de luminárias do acervo | unidade | 101 |",
+                "source": "et-quantitativo-10.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "110",
+                "quote": "110",
+                "source": "ppu-quantitativo-10.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "unidade",
+                "source": "ppu-quantitativo-10.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "unidade",
+                "quote": "| 2.04 | unidade | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-10.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | unidade | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-10.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| 2.04 | unidade | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-10.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | unidade | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-10.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-10.json",
+            "ref": "6",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-10.json",
+                "ref": "6"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 110 unidades para 101 unidades, conforme a ET."
+        }
+      }
+    },
+    {
+      "layout": "subsecao",
+      "family": "limpeza de bases de exposição",
+      "expected_values": {
+        "I": "2.04",
+        "E": "12,50 m²",
+        "P": "12,05 m²"
+      },
+      "extraction": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-11",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-11.json",
+            "document_sha256": "e5a8b0ecbc577140dabe40db19b0fe26c5292abb201387420edc8170fdd7d336"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-11",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-11.json",
+            "document_sha256": "7439649bc5b171bba4fcc49f1155448384f12ff5a659cf6696583330377bb3ec"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "limpeza de bases de exposição",
+                "quote": "| 2.04 | limpeza de bases de exposição | m² | 12,50 |",
+                "source": "et-quantitativo-11.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "12,50",
+                "quote": "| 2.04 | limpeza de bases de exposição | m² | 12,50 |",
+                "source": "et-quantitativo-11.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "| 2.04 | limpeza de bases de exposição | m² | 12,50 |",
+                "source": "et-quantitativo-11.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "12,05",
+                "quote": "12.05",
+                "source": "ppu-quantitativo-11.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "m²",
+                "source": "ppu-quantitativo-11.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "m²",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-11.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-11.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-11.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | m² | vistoria da entrega | ficha fictícia de conferência | registro validado pela fiscalização |",
+                "source": "et-quantitativo-11.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-11.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-11.json",
+                "ref": "6.3"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 12,05 m² para 12,50 m², conforme a ET."
+        }
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "unlinked_section",
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-00.json",
+            "document_sha256": "4f06d4e52c13acf7e90f5053d644d84bf996eac64c18d28f13bd11ed51df5ae4"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-00.json",
+            "document_sha256": "f46352714fc0ee28a8f114bb7d4c2589bdcd114f889d49b72be16d1862ae8c0e"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "montagem de placas de leitura",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "3",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "5",
+                "quote": "5",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "lote",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-00.json",
+            "ref": "6",
+            "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+          },
+          {
+            "code": "unconfirmed_ppu_source",
+            "item": "2.04",
+            "source": "ppu-quantitativo-00.json",
+            "ref": "Item 2.04 / trecho da ET",
+            "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confirme o trecho da seção 6 que identifica esta mesma parcela.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-00.json",
+                "ref": "6"
+              },
+              {
+                "code": "unconfirmed_ppu_source",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / trecho da ET"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {}
+      }
+    },
+    {
+      "kind": "missing_link",
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-00.json",
+            "document_sha256": "4f06d4e52c13acf7e90f5053d644d84bf996eac64c18d28f13bd11ed51df5ae4"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-00.json",
+            "document_sha256": "ed838dbf52c7424343bef382818c525e1c45f2927203fb8cdc937040edfd5162"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "montagem de placas de leitura",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "3",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "5",
+                "quote": "5",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "lote",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-00.json",
+            "ref": "6",
+            "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+          },
+          {
+            "code": "missing_ppu_source",
+            "item": "2.04",
+            "source": "ppu-quantitativo-00.json",
+            "ref": "Item 2.04 / trecho da ET",
+            "action": "Vincule o trecho da seção 6 que sustenta esta parcela."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Vincule o trecho da seção 6 que sustenta esta parcela.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-00.json",
+                "ref": "6"
+              },
+              {
+                "code": "missing_ppu_source",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / trecho da ET"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {}
+      }
+    },
+    {
+      "kind": "unit_conflict",
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-00.json",
+            "document_sha256": "4f06d4e52c13acf7e90f5053d644d84bf996eac64c18d28f13bd11ed51df5ae4"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-00.json",
+            "document_sha256": "bfafc42917bc08f0c7a36a11e05a3f71ddb12f8492824298292adcf8c8cc92ce"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "unit_conflict",
+            "et": {
+              "service": {
+                "text": "montagem de placas de leitura",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "3",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "5",
+                "quote": "5",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "horas",
+                "quote": "hora",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "lote",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "unit_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-00.json",
+            "ref": "6",
+            "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+          },
+          {
+            "code": "measurement_unit_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-00.json",
+            "ref": "11",
+            "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "units": {
+              "measurement": {
+                "text": "lote",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "ppu": {
+                "text": "horas",
+                "quote": "hora",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            }
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "references": [
+              {
+                "code": "unit_conflict",
+                "source": "et-quantitativo-00.json",
+                "ref": "6"
+              },
+              {
+                "code": "measurement_unit_conflict",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "units": {
+                  "measurement": {
+                    "text": "lote",
+                    "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                    "source": "et-quantitativo-00.json",
+                    "ref": "11",
+                    "page": null
+                  },
+                  "ppu": {
+                    "text": "horas",
+                    "quote": "hora",
+                    "source": "ppu-quantitativo-00.json",
+                    "ref": "Item 2.04 / unidade",
+                    "page": null
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {}
+      }
+    },
+    {
+      "kind": "other_description",
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-00.json",
+            "document_sha256": "4f06d4e52c13acf7e90f5053d644d84bf996eac64c18d28f13bd11ed51df5ae4"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-00.json",
+            "document_sha256": "ea53e87c40a1298d6edf378bcfea163c3ef8f21aa5f335fdb25c2a4e30936b25"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "montagem de placas de leitura",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "3",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "5",
+                "quote": "5",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "lote",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-quantitativo-00.json",
+            "ref": "6",
+            "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+          },
+          {
+            "code": "ppu_description_mismatch",
+            "item": "2.04",
+            "source": "ppu-quantitativo-00.json",
+            "ref": "Item 2.04 / descrição",
+            "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "et_service": {
+              "text": "montagem de placas de leitura",
+              "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+              "source": "et-quantitativo-00.json",
+              "ref": "6",
+              "page": null
+            }
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-quantitativo-00.json",
+                "ref": "6"
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / descrição",
+                "et_service": {
+                  "text": "montagem de placas de leitura",
+                  "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                  "source": "et-quantitativo-00.json",
+                  "ref": "6",
+                  "page": null
+                }
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {}
+      }
+    },
+    {
+      "kind": "same_quantity",
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-quantitativo-00.json",
+            "document_sha256": "4f06d4e52c13acf7e90f5053d644d84bf996eac64c18d28f13bd11ed51df5ae4"
+          },
+          "ppu": {
+            "id": "ppu-quantitativo-00",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-quantitativo-00.json",
+            "document_sha256": "198899b7d5be9c264e928ea282bdcefba9d0ceac5868307aba8082cbbd58621b"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "matched_quantity",
+            "et": {
+              "service": {
+                "text": "montagem de placas de leitura",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "quantity": {
+                "text": "3",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "lote",
+                "quote": "Item 2.04: Serviço: montagem de placas de leitura; Unidade: lote; Quantidade: 3",
+                "source": "et-quantitativo-00.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "3",
+                "quote": "3",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "lotes",
+                "quote": "lote",
+                "source": "ppu-quantitativo-00.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "lote",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "evidence": {
+                "text": "ficha fictícia de conferência",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: ficha fictícia de conferência; Aceite: registro validado pela fiscalização",
+                "source": "et-quantitativo-00.json",
+                "ref": "11",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "checks_passed",
+        "findings": [],
+        "review_notes": [],
+        "learned_quantity_notes": {}
+      }
+    },
+    {
+      "kind": "stale",
+      "exact": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      }
+    }
+  ],
+  "extracted": 12,
+  "exact": 12,
+  "controls_exact": 6
+}

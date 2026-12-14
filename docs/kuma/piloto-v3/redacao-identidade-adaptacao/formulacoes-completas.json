@@ -1,0 +1,372 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "d4ee8624339a8f31c9c74be7f3fb7c2b8d4187916ea9a2429b7710ac3524dce2",
+  "reptile_sha256": "3200f43a16e57f7c90174d671ef22b4e36365115d07d741b2150d0633f724b24",
+  "ranked_cases": 5,
+  "before": 7,
+  "after": 12,
+  "recovered": 5,
+  "cases": [
+    {
+      "case": "reserva-1-ATIVO/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-01 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-01.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      },
+      "ranked": {
+        "active": [],
+        "reptile": []
+      },
+      "selected": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-01 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-01.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-1-LOCAL/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-01 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-01.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      },
+      "ranked": {
+        "active": [],
+        "reptile": []
+      },
+      "selected": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-01 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-01.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-2-ATIVO/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-02 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      },
+      "ranked": {
+        "active": [],
+        "reptile": []
+      },
+      "selected": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-02 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-2-LOCAL/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-02 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      },
+      "ranked": {
+        "active": [],
+        "reptile": []
+      },
+      "selected": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-02 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-3-ATIVO/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P",
+        "exact": false
+      },
+      "ranked": {
+        "active": [
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-03 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-03.",
+            "mean_log_probability": -0.05266835540533066,
+            "exact": true
+          },
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o equipamento informa o código da ET, FICTICIO-RESERVA-ATIVO-ET-03 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-03. Qual valor você confirma?",
+            "mean_log_probability": -0.06128992885351181,
+            "exact": false
+          }
+        ],
+        "reptile": [
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-03 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-03.",
+            "mean_log_probability": -0.022708451375365257,
+            "exact": true
+          },
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o equipamento informa o código da ET, FICTICIO-RESERVA-ATIVO-ET-03 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-03. Qual valor você confirma?",
+            "mean_log_probability": -0.02644093707203865,
+            "exact": false
+          }
+        ]
+      },
+      "selected": {
+        "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-03 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-03.",
+        "mean_log_probability": -0.022708451375365257,
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-3-LOCAL/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P",
+        "exact": false
+      },
+      "ranked": {
+        "active": [
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o local de execução informa o código da ET, FICTICIO-RESERVA-LOCAL-ET-03 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-03. Qual valor você confirma?",
+            "mean_log_probability": -0.05263616889715195,
+            "exact": false
+          },
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-03 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-03.",
+            "mean_log_probability": -0.05666042119264603,
+            "exact": true
+          }
+        ],
+        "reptile": [
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o local de execução informa o código da ET, FICTICIO-RESERVA-LOCAL-ET-03 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-03. Qual valor você confirma?",
+            "mean_log_probability": -0.021692613139748573,
+            "exact": false
+          },
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-03 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-03.",
+            "mean_log_probability": -0.024665817618370056,
+            "exact": true
+          }
+        ]
+      },
+      "selected": {
+        "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-03 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-03.",
+        "mean_log_probability": -0.024665817618370056,
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-4-ATIVO/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-04.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      },
+      "ranked": {
+        "active": [],
+        "reptile": []
+      },
+      "selected": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-04.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-4-LOCAL/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-04.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      },
+      "ranked": {
+        "active": [],
+        "reptile": []
+      },
+      "selected": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-04.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-5-ATIVO/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " Confirme [F]: a c",
+        "exact": false
+      },
+      "ranked": {
+        "active": [
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-05 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-05.",
+            "mean_log_probability": -0.06484246999025345,
+            "exact": true
+          },
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o equipamento informa o código da ET, FICTICIO-RESERVA-ATIVO-ET-05 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-05. Qual valor você confirma?",
+            "mean_log_probability": -0.07185176014900208,
+            "exact": false
+          }
+        ],
+        "reptile": [
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o equipamento informa o código da ET, FICTICIO-RESERVA-ATIVO-ET-05 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-05. Qual valor você confirma?",
+            "mean_log_probability": -0.018976952880620956,
+            "exact": false
+          },
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-05 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-05.",
+            "mean_log_probability": -0.03272456303238869,
+            "exact": true
+          }
+        ]
+      },
+      "selected": {
+        "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-05 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-05.",
+        "mean_log_probability": -0.03272456303238869,
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-5-LOCAL/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-05 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-05.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      },
+      "ranked": {
+        "active": [],
+        "reptile": []
+      },
+      "selected": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-05 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-05.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-6-ATIVO/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P",
+        "exact": false
+      },
+      "ranked": {
+        "active": [
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-06 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-06.",
+            "mean_log_probability": -0.05422603338956833,
+            "exact": true
+          },
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o equipamento informa o código da ET, FICTICIO-RESERVA-ATIVO-ET-06 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-06. Qual valor você confirma?",
+            "mean_log_probability": -0.0719313696026802,
+            "exact": false
+          }
+        ],
+        "reptile": [
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o equipamento informa o código da ET, FICTICIO-RESERVA-ATIVO-ET-06 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-06. Qual valor você confirma?",
+            "mean_log_probability": -0.02209046296775341,
+            "exact": false
+          },
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-06 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-06.",
+            "mean_log_probability": -0.023483935743570328,
+            "exact": true
+          }
+        ]
+      },
+      "selected": {
+        "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-06 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-06.",
+        "mean_log_probability": -0.023483935743570328,
+        "exact": true
+      }
+    },
+    {
+      "case": "reserva-6-LOCAL/labels",
+      "baseline": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P",
+        "exact": false
+      },
+      "ranked": {
+        "active": [
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o local de execução informa o código da ET, FICTICIO-RESERVA-LOCAL-ET-06 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-06. Qual valor você confirma?",
+            "mean_log_probability": -0.05820231884717941,
+            "exact": false
+          },
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-06 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-06.",
+            "mean_log_probability": -0.05877701938152313,
+            "exact": true
+          }
+        ],
+        "reptile": [
+          {
+            "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+            "answer": "O registro de o local de execução informa o código da ET, FICTICIO-RESERVA-LOCAL-ET-06 e a resposta recente indica o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-06. Qual valor você confirma?",
+            "mean_log_probability": -0.02171444706618786,
+            "exact": false
+          },
+          {
+            "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+            "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-06 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-06.",
+            "mean_log_probability": -0.024109553545713425,
+            "exact": true
+          }
+        ]
+      },
+      "selected": {
+        "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-06 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-06.",
+        "mean_log_probability": -0.024109553545713425,
+        "exact": true
+      }
+    }
+  ]
+}

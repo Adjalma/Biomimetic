@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "archive_sha256": "07f7dcbb755f691dba58fb823a03032a1476a506475baf782a49f294c996822a",
+  "experiment_sha256": "138654c2922cb81b62ec333ed24366de68d00dbd7295ebec44d8c9a3c6e2b4c2",
+  "verification_sha256": "f3799e5a84c88690c8c489191690df26ba9858a20a77353c4960f4363644c95e",
+  "quantity_stages": {
+    "reference": {
+      "path": "/workspace/kuma-research/autonomous-2026-12-12/escada-divergencia-ppu/sequential-1.pt",
+      "sha256": "c91c58ee5f8fc780bfcf86a1cc30edf51d8b247a4130b3bcbdf02a0b88aac9e8",
+      "tensors_exact": 6,
+      "inserted_width": 32,
+      "projection_parameters": 73728
+    },
+    "reptile-4": {
+      "path": "/workspace/kuma-research/overnight-2026-12-13/quantidades-1797102433/reptile-4.pt",
+      "sha256": "39f9e4e89c6f0bd2ef6fc4257c485cef609d8df606393a05e403d991a0e94f36",
+      "tensors_exact": 6,
+      "inserted_width": 32,
+      "projection_parameters": 73728
+    },
+    "reptile-13": {
+      "path": "/workspace/kuma-research/overnight-2026-12-13/quantidades-1797102433/reptile-13.pt",
+      "sha256": "df159576e0a6874c81b1c4ed70601f0762d01e72ede1a01aba404407c9d39eab",
+      "tensors_exact": 6,
+      "inserted_width": 32,
+      "projection_parameters": 73728
+    }
+  },
+  "handoff_exact_by_stage": {
+    "reference": [],
+    "reptile-4": [],
+    "reptile-13": [
+      "12.04",
+      "12.4"
+    ]
+  },
+  "interview_projection_role": "continued"
+}

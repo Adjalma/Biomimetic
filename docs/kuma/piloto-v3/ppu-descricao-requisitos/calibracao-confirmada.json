@@ -1,0 +1,3547 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "a5f55028245f65a7bb931b7771105d4400bc91bf50a09487c99f7b26b76f9940",
+  "complete": true,
+  "promoted": false,
+  "calibration_families": 6,
+  "held_families": 6,
+  "retention_cases": 97,
+  "arms": {
+    "binary_sequential": {
+      "fraction": 0.25,
+      "global": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.729051411151886,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.5581919550895691,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.46524855494499207,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.5006461143493652,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.7445464134216309,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.5191610455513,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.457964152097702,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.42691120505332947,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5706153512001038,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.4991910457611084,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.3215077221393585,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.3874073326587677,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.7207328081130981,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.7370526194572449,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.41905397176742554,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.43249350786209106,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.7697142958641052,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.7437878251075745,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.4175667464733124,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.43668144941329956,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.563641369342804,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.5899125933647156,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.24442028999328613,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.44235286116600037,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.4485491216182709,
+            "negative": 0.7767918705940247,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.5049291253089905,
+            "negative": 0.8082752823829651,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5815950632095337,
+            "negative": 0.40125423669815063,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.7913424372673035,
+            "negative": 0.7151712775230408,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.7069190740585327,
+            "negative": 0.5884645581245422,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.632480263710022,
+            "negative": 0.705338716506958,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 12,
+        "accepted_equivalents": 7,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.729051411151886,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.5581919550895691,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.46524855494499207,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.5006461143493652,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.7445464134216309,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.5191610455513,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.457964152097702,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.42691120505332947,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5706153512001038,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.4991910457611084,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.3215077221393585,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.3874073326587677,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.7207328081130981,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.7370526194572449,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.41905397176742554,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.43249350786209106,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.7697142958641052,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.7437878251075745,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.4175667464733124,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.43668144941329956,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.563641369342804,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.5899125933647156,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.24442028999328613,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.44235286116600037,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.4485491216182709,
+            "negative": 0.7767918705940247,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.5049291253089905,
+            "negative": 0.8082752823829651,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5815950632095337,
+            "negative": 0.40125423669815063,
+            "threshold": 0.4463394433259964,
+            "used_local": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.7913424372673035,
+            "negative": 0.7151712775230408,
+            "threshold": 0.7342140674591064,
+            "used_local": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.7069190740585327,
+            "negative": 0.5884645581245422,
+            "threshold": 0.6180781871080399,
+            "used_local": true
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.632480263710022,
+            "negative": 0.705338716506958,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_global": {
+        "equivalents": 12,
+        "accepted_equivalents": 5,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.514957845211029,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.4721042513847351,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.3878665268421173,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.305660218000412,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.44433003664016724,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.628779411315918,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.32141754031181335,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.39211753010749817,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.6977463364601135,
+            "accepted": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.6731826663017273,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.45356714725494385,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.4235590696334839,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.8261067867279053,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.7848712205886841,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.4667451083660126,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.565109372138977,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.8417720794677734,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.6301169395446777,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4252709746360779,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.44863736629486084,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.7698843479156494,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.5730624198913574,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.3446897268295288,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.43496760725975037,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.35376420617103577,
+            "negative": 0.6670424342155457,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.6984039545059204,
+            "negative": 0.3193899393081665,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.7623310685157776,
+            "negative": 0.6568843126296997,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5495383143424988,
+            "negative": 0.8285123705863953,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5756353139877319,
+            "negative": 0.4233272969722748,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.6584628820419312,
+            "negative": 0.43914374709129333,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_local": {
+        "equivalents": 12,
+        "accepted_equivalents": 9,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.514957845211029,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.4721042513847351,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.3878665268421173,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.305660218000412,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.44433003664016724,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.628779411315918,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.32141754031181335,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.39211753010749817,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.6977463364601135,
+            "accepted": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.6731826663017273,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.45356714725494385,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.4235590696334839,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.8261067867279053,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.7848712205886841,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.4667451083660126,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.565109372138977,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.8417720794677734,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.6301169395446777,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4252709746360779,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.44863736629486084,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.7698843479156494,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.5730624198913574,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.3446897268295288,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.43496760725975037,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.35376420617103577,
+            "negative": 0.6670424342155457,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.6984039545059204,
+            "negative": 0.3193899393081665,
+            "threshold": 0.414143443107605,
+            "used_local": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.7623310685157776,
+            "negative": 0.6568843126296997,
+            "threshold": 0.6832460016012192,
+            "used_local": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5495383143424988,
+            "negative": 0.8285123705863953,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5756353139877319,
+            "negative": 0.4233272969722748,
+            "threshold": 0.46140430122613907,
+            "used_local": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.6584628820419312,
+            "negative": 0.43914374709129333,
+            "threshold": 0.4939735308289528,
+            "used_local": true
+          }
+        ]
+      },
+      "changed_retention_decisions": 0
+    },
+    "binary_reptile": {
+      "fraction": 0.25,
+      "global": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.5680915713310242,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.5137310028076172,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.481899619102478,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.49902889132499695,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.5756683349609375,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.49869176745414734,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.47820842266082764,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.4701937437057495,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5196663737297058,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.5181034803390503,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.46521592140197754,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.46254077553749084,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.5639891624450684,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.5725365877151489,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.4680430293083191,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.4775005280971527,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.5806801915168762,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.5761902332305908,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.47089883685112,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.4788207411766052,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.5144702792167664,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.5204032063484192,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.4111770987510681,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.48093530535697937,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.48230209946632385,
+            "negative": 0.5836248397827148,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.4975844919681549,
+            "negative": 0.6012284159660339,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5231304168701172,
+            "negative": 0.4686192572116852,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.5953941345214844,
+            "negative": 0.5650124549865723,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.5585430264472961,
+            "negative": 0.5254409313201904,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.5394020676612854,
+            "negative": 0.5543248653411865,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.5680915713310242,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.5137310028076172,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.481899619102478,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.49902889132499695,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.5756683349609375,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.49869176745414734,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.47820842266082764,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.4701937437057495,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5196663737297058,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.5181034803390503,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.46521592140197754,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.46254077553749084,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.5639891624450684,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.5725365877151489,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.4680430293083191,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.4775005280971527,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.5806801915168762,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.5761902332305908,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.47089883685112,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.4788207411766052,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.5144702792167664,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.5204032063484192,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.4111770987510681,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.48093530535697937,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.48230209946632385,
+            "negative": 0.5836248397827148,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.4975844919681549,
+            "negative": 0.6012284159660339,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5231304168701172,
+            "negative": 0.4686192572116852,
+            "threshold": 0.4822470471262932,
+            "used_local": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.5953941345214844,
+            "negative": 0.5650124549865723,
+            "threshold": 0.5726078748703003,
+            "used_local": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.5585430264472961,
+            "negative": 0.5254409313201904,
+            "threshold": 0.5337164551019669,
+            "used_local": true
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.5394020676612854,
+            "negative": 0.5543248653411865,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_global": {
+        "equivalents": 12,
+        "accepted_equivalents": 4,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.49937108159065247,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.48432299494743347,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.4637865722179413,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.43259137868881226,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.5027932524681091,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.5386190414428711,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.4651945233345032,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.46448931097984314,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.5561476945877075,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.5510801672935486,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.47836408019065857,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.47502392530441284,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.6090019345283508,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.5885072946548462,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.48273080587387085,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.5162379741668701,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.6170796751976013,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.5350040793418884,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4737469553947449,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.48271122574806213,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.5823142528533936,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.5136081576347351,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.4442090094089508,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.47881296277046204,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.4505886137485504,
+            "negative": 0.5455761551856995,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.5626963973045349,
+            "negative": 0.46408605575561523,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.5856252312660217,
+            "negative": 0.5426849722862244,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5100188851356506,
+            "negative": 0.611272931098938,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5170764923095703,
+            "negative": 0.4718867540359497,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.5443043112754822,
+            "negative": 0.4799436628818512,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_local": {
+        "equivalents": 12,
+        "accepted_equivalents": 9,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.49937108159065247,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.48432299494743347,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.4637865722179413,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.43259137868881226,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.5027932524681091,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.5386190414428711,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.4651945233345032,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.46448931097984314,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.5561476945877075,
+            "accepted": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.5510801672935486,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.47836408019065857,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.47502392530441284,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.6090019345283508,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.5885072946548462,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.48273080587387085,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.5162379741668701,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.6170796751976013,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.5350040793418884,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4737469553947449,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.48271122574806213,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.5823142528533936,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.5136081576347351,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.4442090094089508,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.47881296277046204,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.4505886137485504,
+            "negative": 0.5455761551856995,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.5626963973045349,
+            "negative": 0.46408605575561523,
+            "threshold": 0.48873864114284515,
+            "used_local": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.5856252312660217,
+            "negative": 0.5426849722862244,
+            "threshold": 0.5534200370311737,
+            "used_local": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5100188851356506,
+            "negative": 0.611272931098938,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5170764923095703,
+            "negative": 0.4718867540359497,
+            "threshold": 0.48318418860435486,
+            "used_local": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.5443043112754822,
+            "negative": 0.4799436628818512,
+            "threshold": 0.49603382498025894,
+            "used_local": true
+          }
+        ]
+      },
+      "changed_retention_decisions": 0
+    },
+    "pairwise_sequential": {
+      "fraction": 0.25,
+      "global": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.7704192996025085,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.5746451020240784,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.5005291104316711,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.49997103214263916,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.7855654954910278,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.5557039380073547,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.4631882607936859,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.4399450421333313,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5857208967208862,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.4863622486591339,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.2789435386657715,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.374960333108902,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.7806527018547058,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.7798490524291992,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.42490413784980774,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.42182379961013794,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.8145904541015625,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.7820800542831421,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.41327694058418274,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.42884474992752075,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.5851828455924988,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.6377687454223633,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.2342279553413391,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.43552908301353455,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.4385796785354614,
+            "negative": 0.8356677293777466,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.5282798409461975,
+            "negative": 0.8603663444519043,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5951218008995056,
+            "negative": 0.3846912086009979,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.8455256819725037,
+            "negative": 0.756551206111908,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.7529704570770264,
+            "negative": 0.604041576385498,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.6437689661979675,
+            "negative": 0.7688020467758179,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 12,
+        "accepted_equivalents": 8,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.7704192996025085,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.5746451020240784,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.5005291104316711,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.49997103214263916,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.7855654954910278,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.5557039380073547,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.4631882607936859,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.4399450421333313,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5857208967208862,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.4863622486591339,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.2789435386657715,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.374960333108902,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.7806527018547058,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.7798490524291992,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.42490413784980774,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.42182379961013794,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.8145904541015625,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.7820800542831421,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.41327694058418274,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.42884474992752075,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.5851828455924988,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.6377687454223633,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.2342279553413391,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.43552908301353455,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.4385796785354614,
+            "negative": 0.8356677293777466,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.5282798409461975,
+            "negative": 0.8603663444519043,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5951218008995056,
+            "negative": 0.3846912086009979,
+            "threshold": 0.43729885667562485,
+            "used_local": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.8455256819725037,
+            "negative": 0.756551206111908,
+            "threshold": 0.7787948250770569,
+            "used_local": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.7529704570770264,
+            "negative": 0.604041576385498,
+            "threshold": 0.6412737965583801,
+            "used_local": true
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.6437689661979675,
+            "negative": 0.7688020467758179,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_global": {
+        "equivalents": 12,
+        "accepted_equivalents": 5,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.5502395629882812,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.5073161125183105,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.37507110834121704,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.305102676153183,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.4161492586135864,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.6456376910209656,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.2787746787071228,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.3785749077796936,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.7550421357154846,
+            "accepted": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.7082064747810364,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.486276775598526,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.4163832366466522,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.862935483455658,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.8260623812675476,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.4856007993221283,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.582442581653595,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.880277693271637,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.6590921878814697,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4221928119659424,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.44057372212409973,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.8299363851547241,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.6033406257629395,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.3587258458137512,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.42702391743659973,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.3595583438873291,
+            "negative": 0.725330650806427,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.7179866433143616,
+            "negative": 0.27726665139198303,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.786172091960907,
+            "negative": 0.713262677192688,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5830450057983398,
+            "negative": 0.8657868504524231,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5944811105728149,
+            "negative": 0.4194703698158264,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.6922805905342102,
+            "negative": 0.429403692483902,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_local": {
+        "equivalents": 12,
+        "accepted_equivalents": 9,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.5502395629882812,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.5073161125183105,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.37507110834121704,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.305102676153183,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.4161492586135864,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.6456376910209656,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.2787746787071228,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.3785749077796936,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.7550421357154846,
+            "accepted": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.7082064747810364,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.486276775598526,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.4163832366466522,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.862935483455658,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.8260623812675476,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.4856007993221283,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.582442581653595,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.880277693271637,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.6590921878814697,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4221928119659424,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.44057372212409973,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.8299363851547241,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.6033406257629395,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.3587258458137512,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.42702391743659973,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.3595583438873291,
+            "negative": 0.725330650806427,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.7179866433143616,
+            "negative": 0.27726665139198303,
+            "threshold": 0.38744664937257767,
+            "used_local": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.786172091960907,
+            "negative": 0.713262677192688,
+            "threshold": 0.7314900308847427,
+            "used_local": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5830450057983398,
+            "negative": 0.8657868504524231,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5944811105728149,
+            "negative": 0.4194703698158264,
+            "threshold": 0.46322305500507355,
+            "used_local": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.6922805905342102,
+            "negative": 0.429403692483902,
+            "threshold": 0.49512291699647903,
+            "used_local": true
+          }
+        ]
+      },
+      "changed_retention_decisions": 0
+    },
+    "pairwise_reptile": {
+      "fraction": 0.25,
+      "global": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.613544225692749,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.534191370010376,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.4961824417114258,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.5095770359039307,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.6322052478790283,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.5276084542274475,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.4984592795372009,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.48813194036483765,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5396605134010315,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.5309736728668213,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.4510418474674225,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.4624730944633484,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.6138111352920532,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.6274268627166748,
+            "accepted": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.4811970591545105,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.48116883635520935,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.6336933374404907,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.6187278032302856,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.4765181243419647,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.48306015133857727,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.5377889275550842,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.54770827293396,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.39456161856651306,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.4858919084072113,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.48945140838623047,
+            "negative": 0.6387983560562134,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.5121232271194458,
+            "negative": 0.6591966152191162,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5443127155303955,
+            "negative": 0.46810075640678406,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.659071683883667,
+            "negative": 0.6226570010185242,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.6069434285163879,
+            "negative": 0.5477710962295532,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.5710232853889465,
+            "negative": 0.6047632098197937,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Verificar as balanças usando massas com rastreabilidade",
+            "equivalent": true,
+            "score": 0.613544225692749,
+            "accepted": true
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferir as balanças com massas de referência rastreáveis",
+            "equivalent": true,
+            "score": 0.534191370010376,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Aferição de balanças com massas sem rastreabilidade",
+            "equivalent": false,
+            "score": 0.4961824417114258,
+            "accepted": false
+          },
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "ppu": "Limpeza de balanças com massas rastreáveis",
+            "equivalent": false,
+            "score": 0.5095770359039307,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotular os frascos com o ano e o mês em que foram preparados",
+            "equivalent": true,
+            "score": 0.6322052478790283,
+            "accepted": true
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Identificar nos rótulos o mês e o ano de preparo dos frascos",
+            "equivalent": true,
+            "score": 0.5276084542274475,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos apenas com o ano de preparo",
+            "equivalent": false,
+            "score": 0.4984592795372009,
+            "accepted": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "ppu": "Rotulagem de frascos com mês e ano de descarte",
+            "equivalent": false,
+            "score": 0.48813194036483765,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Medir a umidade do depósito em intervalos de 55 minutos",
+            "equivalent": true,
+            "score": 0.5396605134010315,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Fazer leituras de umidade no depósito de 55 em 55 minutos",
+            "equivalent": true,
+            "score": 0.5309736728668213,
+            "accepted": true
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade no depósito a cada 65 minutos",
+            "equivalent": false,
+            "score": 0.4510418474674225,
+            "accepted": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "ppu": "Leitura de umidade nas docas a cada 55 minutos",
+            "equivalent": false,
+            "score": 0.4624730944633484,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportar as fotos em PNG preservando a transparência do fundo",
+            "equivalent": true,
+            "score": 0.6138111352920532,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Gerar arquivos PNG das fotografias com transparência no fundo",
+            "equivalent": true,
+            "score": 0.6274268627166748,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em PNG com fundo branco",
+            "equivalent": false,
+            "score": 0.4811970591545105,
+            "accepted": false
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "ppu": "Exportação de fotografias em WebP com fundo transparente",
+            "equivalent": false,
+            "score": 0.48116883635520935,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspecionar visualmente as válvulas antes de reinstalá-las",
+            "equivalent": true,
+            "score": 0.6336933374404907,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Examinar as válvulas à vista previamente à reinstalação",
+            "equivalent": true,
+            "score": 0.6187278032302856,
+            "accepted": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção visual de válvulas após a reinstalação",
+            "equivalent": false,
+            "score": 0.4765181243419647,
+            "accepted": false
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "ppu": "Inspeção por ultrassom de válvulas antes da reinstalação",
+            "equivalent": false,
+            "score": 0.48306015133857727,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpar os painéis de vidro sem usar materiais abrasivos",
+            "equivalent": true,
+            "score": 0.5377889275550842,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Higienizar os painéis de vidro com produtos não abrasivos",
+            "equivalent": true,
+            "score": 0.54770827293396,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Limpeza de painéis de vidro com abrasivos",
+            "equivalent": false,
+            "score": 0.39456161856651306,
+            "accepted": false
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "ppu": "Polimento de painéis de vidro sem abrasivos",
+            "equivalent": false,
+            "score": 0.4858919084072113,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Aferição de balanças com massas rastreáveis",
+            "positive": 0.48945140838623047,
+            "negative": 0.6387983560562134,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Rotulagem de frascos com mês e ano de preparo",
+            "positive": 0.5121232271194458,
+            "negative": 0.6591966152191162,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Leitura de umidade no depósito a cada 55 minutos",
+            "positive": 0.5443127155303955,
+            "negative": 0.46810075640678406,
+            "threshold": 0.4871537461876869,
+            "used_local": true
+          },
+          {
+            "et": "Exportação de fotografias em PNG com fundo transparente",
+            "positive": 0.659071683883667,
+            "negative": 0.6226570010185242,
+            "threshold": 0.6317606717348099,
+            "used_local": true
+          },
+          {
+            "et": "Inspeção visual de válvulas antes da reinstalação",
+            "positive": 0.6069434285163879,
+            "negative": 0.5477710962295532,
+            "threshold": 0.5625641793012619,
+            "used_local": true
+          },
+          {
+            "et": "Limpeza de painéis de vidro sem abrasivos",
+            "positive": 0.5710232853889465,
+            "negative": 0.6047632098197937,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_global": {
+        "equivalents": 12,
+        "accepted_equivalents": 4,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.5197785496711731,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.5023120641708374,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.4621846079826355,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.42521941661834717,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.5063703656196594,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.5668958425521851,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.4511708915233612,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.46398523449897766,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.5974605679512024,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.5889723300933838,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.49070650339126587,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.4780581593513489,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.6783744096755981,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.6503487825393677,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.5032547116279602,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.5391306281089783,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.6790345311164856,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.5673467516899109,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4798908829689026,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.4890935719013214,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.6350700259208679,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.5468401908874512,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.4462713897228241,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.4829957187175751,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.4477415382862091,
+            "negative": 0.581916868686676,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.6004050374031067,
+            "negative": 0.4503902196884155,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.6318550705909729,
+            "negative": 0.5764403939247131,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5291828513145447,
+            "negative": 0.6720755100250244,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5434306263923645,
+            "negative": 0.4784056544303894,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.5795536041259766,
+            "negative": 0.48415449261665344,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          }
+        ]
+      },
+      "calibration_local": {
+        "equivalents": 12,
+        "accepted_equivalents": 9,
+        "scope_changes": 12,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros em solução neutra e dispensar o enxágue",
+            "equivalent": true,
+            "score": 0.5197785496711731,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavar os filtros sem enxaguar com solução neutra",
+            "equivalent": true,
+            "score": 0.5023120641708374,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução ácida sem enxágue",
+            "equivalent": false,
+            "score": 0.4621846079826355,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "ppu": "Lavagem de filtros com solução neutra seguida de enxágue",
+            "equivalent": false,
+            "score": 0.42521941661834717,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medir a pressão dos cilindros de 25 em 25 minutos",
+            "equivalent": true,
+            "score": 0.5063703656196594,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Aferir a pressão nos cilindros em intervalos de 25 minutos",
+            "equivalent": true,
+            "score": 0.5668958425521851,
+            "accepted": true
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de pressão em cilindros a cada 35 minutos",
+            "equivalent": false,
+            "score": 0.4511708915233612,
+            "accepted": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "ppu": "Medição de temperatura em cilindros a cada 25 minutos",
+            "equivalent": false,
+            "score": 0.46398523449897766,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entregar mapas não compactados no formato TIFF",
+            "equivalent": true,
+            "score": 0.5974605679512024,
+            "accepted": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Fornecer os mapas em TIFF sem comprimir os arquivos",
+            "equivalent": true,
+            "score": 0.5889723300933838,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em TIFF compactado",
+            "equivalent": false,
+            "score": 0.49070650339126587,
+            "accepted": false
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "ppu": "Entrega de mapas em JPEG sem compactação",
+            "equivalent": false,
+            "score": 0.4780581593513489,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separar as etiquetas conforme a unidade de onde vieram",
+            "equivalent": true,
+            "score": 0.6783744096755981,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Agrupar etiquetas pela unidade remetente",
+            "equivalent": true,
+            "score": 0.6503487825393677,
+            "accepted": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas por unidade de destino",
+            "equivalent": false,
+            "score": 0.5032547116279602,
+            "accepted": false
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "ppu": "Separação de etiquetas pela data de origem",
+            "equivalent": false,
+            "score": 0.5391306281089783,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Colher uma amostra da tinta ainda não misturada",
+            "equivalent": true,
+            "score": 0.6790345311164856,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coletar amostras de tinta previamente à mistura",
+            "equivalent": true,
+            "score": 0.5673467516899109,
+            "accepted": true
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Coleta de amostras de tinta depois da mistura",
+            "equivalent": false,
+            "score": 0.4798908829689026,
+            "accepted": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "ppu": "Descarte de amostras de tinta antes da mistura",
+            "equivalent": false,
+            "score": 0.4890935719013214,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Cortar as chapas poliméricas a frio",
+            "equivalent": true,
+            "score": 0.6350700259208679,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Fazer o corte de chapas de polímero sem aplicar calor",
+            "equivalent": true,
+            "score": 0.5468401908874512,
+            "accepted": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas de polímero após aquecimento",
+            "equivalent": false,
+            "score": 0.4462713897228241,
+            "accepted": false
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "ppu": "Corte de chapas metálicas sem aquecimento",
+            "equivalent": false,
+            "score": 0.4829957187175751,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de filtros com solução neutra sem enxágue",
+            "positive": 0.4477415382862091,
+            "negative": 0.581916868686676,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Medição de pressão em cilindros a cada 25 minutos",
+            "positive": 0.6004050374031067,
+            "negative": 0.4503902196884155,
+            "threshold": 0.4878939241170883,
+            "used_local": true
+          },
+          {
+            "et": "Entrega de mapas em TIFF sem compactação",
+            "positive": 0.6318550705909729,
+            "negative": 0.5764403939247131,
+            "threshold": 0.5902940630912781,
+            "used_local": true
+          },
+          {
+            "et": "Separação de etiquetas por unidade de origem",
+            "positive": 0.5291828513145447,
+            "negative": 0.6720755100250244,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Coleta de amostras de tinta antes da mistura",
+            "positive": 0.5434306263923645,
+            "negative": 0.4784056544303894,
+            "threshold": 0.4946618974208832,
+            "used_local": true
+          },
+          {
+            "et": "Corte de chapas de polímero sem aquecimento",
+            "positive": 0.5795536041259766,
+            "negative": 0.48415449261665344,
+            "threshold": 0.5080042704939842,
+            "used_local": true
+          }
+        ]
+      },
+      "changed_retention_decisions": 0
+    }
+  }
+}

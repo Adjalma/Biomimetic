@@ -1,0 +1,795 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "model_inference": false,
+  "passed": {
+    "research": 15,
+    "installer": 15
+  },
+  "responses_identical": true,
+  "benchmark_sha256": "43209b1a38c37f96d90587106db98d95480321fa7c5f4094c31de3be42714df2",
+  "pilot_sha256": {
+    "research": "ca6bbc7a5c60063dfd1b31cc778ce9b93cdba20dd36f34e383265b61aa2529af",
+    "installer": "b3407a155560933ca1825f830cb12c11a424bf713940e3e8e1949cd71c81d70c"
+  },
+  "cases": {
+    "grouped-br": {
+      "planned": "1.234,50",
+      "et_unit": "kg",
+      "proposed": "1234,5",
+      "ppu_unit": "kg",
+      "expected": "matched_quantity",
+      "expected_phrases": [
+        "1234,50 kg",
+        "1234,5 kg"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "040ed7e5ab8143fd5f0a150a88340927db1c0f70fa6230bc8d6cdb1ee661f528"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "0d09265266a11b63e7d1473e33fb77a2b90b52b624b2655657dda1e6c2f19558"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 19.08, a ET prevê 1234,50 kg na seção 6 e a PPU propõe 1234,5 kg. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "1.234,50",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "1234,5",
+              "quote": "1234,5",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "kg",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "different-precision": {
+      "planned": "42,700",
+      "et_unit": "kg",
+      "proposed": "42,7",
+      "ppu_unit": "kg",
+      "expected": "matched_quantity",
+      "expected_phrases": [
+        "42,700 kg",
+        "42,7 kg"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "c8b805e98cb4f10be288182f11e1deecf1250e869ccd3894e02a53187eae4d2e"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "4f21f098f01fc3dcc4585e04505ba0dd53ea998c0098423ff07d4694afabcfcb"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 19.08, a ET prevê 42,700 kg na seção 6 e a PPU propõe 42,7 kg. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "42,700",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 42,700",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 42,700",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "42,7",
+              "quote": "42,7",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "kg",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "different-by-0001": {
+      "planned": "1,234",
+      "et_unit": "m²",
+      "proposed": "1,235",
+      "ppu_unit": "m²",
+      "expected": "quantity_conflict",
+      "expected_phrases": [
+        "1,234 m²",
+        "1,235 m²"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "8142964050dbcf8e8e6e14343c0aaa7c8ddf5b47894cf41b3bcda535f293fc96"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "01b72933eebb76bd098d243f047bec4d02760f91f1b8f897b38ad8da3f335e6c"
+          }
+        },
+        "comparison": "quantity_conflict",
+        "status": "review",
+        "reason": "quantity_conflict",
+        "answer": "Para o item 19.08, a ET prevê 1,234 m² na seção 6 e a PPU propõe 1,235 m². Os quantitativos divergem. Revise a PPU com base na ET.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "1,234",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,234",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "m²",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,234",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "1,235",
+              "quote": "1,235",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "m²",
+              "quote": "m²",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "ascii-squared": {
+      "planned": "2,75",
+      "et_unit": "m²",
+      "proposed": "2,75",
+      "ppu_unit": "m2",
+      "expected": "matched_quantity",
+      "expected_phrases": [
+        "a ET prevê 2,75 m²",
+        "a PPU propõe 2,75 m²"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "cf91e229af70b48b10d94c1bfeb266015566f0949609b649b218ef1afac7434f"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "c1544b0eaf93177fb98f420bbecfc344d0c07762a2e0fabb3679f1dce8ce101c"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 19.08, a ET prevê 2,75 m² na seção 6 e a PPU propõe 2,75 m². Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "2,75",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 2,75",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "m²",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 2,75",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "2,75",
+              "quote": "2,75",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "m²",
+              "quote": "m2",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "square-and-cube": {
+      "planned": "2,75",
+      "et_unit": "m²",
+      "proposed": "2,75",
+      "ppu_unit": "m³",
+      "expected": "unit_conflict",
+      "expected_phrases": [],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "cf91e229af70b48b10d94c1bfeb266015566f0949609b649b218ef1afac7434f"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "fd6740ad0f9554de24c27e255e62c7f9c341f4fa8e6853f027b43318393a3268"
+          }
+        },
+        "comparison": "unit_conflict",
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 19.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+        "findings": [
+          {
+            "code": "unit_conflict",
+            "item": "19.08",
+            "source": "et-juntas-ficticia.json",
+            "ref": "6",
+            "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+          },
+          {
+            "code": "measurement_unit_conflict",
+            "item": "19.08",
+            "source": "et-juntas-ficticia.json",
+            "ref": "11",
+            "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "units": {
+              "measurement": {
+                "text": "m²",
+                "quote": "Medição do item 19.08: Unidade: m²; Evento: inspeção concluída; Evidência: lista de juntas vistoriadas; Aceite: validação pela fiscalização",
+                "source": "et-juntas-ficticia.json",
+                "ref": "11",
+                "page": null
+              },
+              "ppu": {
+                "text": "m³",
+                "quote": "m³",
+                "source": "ppu-juntas-ficticia.json",
+                "ref": "Item 19.08 / unidade",
+                "page": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    "no-inferred-conversion": {
+      "planned": "1",
+      "et_unit": "kg",
+      "proposed": "1000",
+      "ppu_unit": "g",
+      "expected": "unit_conflict",
+      "expected_phrases": [],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "c4d929f177d6f7b489c50d6282da107b4aefd1b1db87fb7e14d34e0d5f9cc570"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "446973a8eb99aed6361e4e1204b809b37d2677481cf0beb6315d9e188c45ce77"
+          }
+        },
+        "comparison": "unit_conflict",
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 19.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+        "findings": [
+          {
+            "code": "unit_conflict",
+            "item": "19.08",
+            "source": "et-juntas-ficticia.json",
+            "ref": "6",
+            "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+          },
+          {
+            "code": "measurement_unit_conflict",
+            "item": "19.08",
+            "source": "et-juntas-ficticia.json",
+            "ref": "11",
+            "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+            "units": {
+              "measurement": {
+                "text": "kg",
+                "quote": "Medição do item 19.08: Unidade: kg; Evento: inspeção concluída; Evidência: lista de juntas vistoriadas; Aceite: validação pela fiscalização",
+                "source": "et-juntas-ficticia.json",
+                "ref": "11",
+                "page": null
+              },
+              "ppu": {
+                "text": "g",
+                "quote": "g",
+                "source": "ppu-juntas-ficticia.json",
+                "ref": "Item 19.08 / unidade",
+                "page": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ambiguous-et": {
+      "planned": "1.234",
+      "et_unit": "kg",
+      "proposed": "1234",
+      "ppu_unit": "kg",
+      "expected": "quantity_unconfirmed",
+      "expected_phrases": [
+        "separador decimal ou de milhar",
+        "1.234"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "d2d4c45780f140272243dd9e394ced00360107c582e7b17490a88ad1c3f48a3b"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "b795e291e60e6b3d1dfc64f22d4142ee3aff13174906252b174d6caca62238ff"
+          }
+        },
+        "comparison": "quantity_unconfirmed",
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 19.08. Confirme o separador decimal ou de milhar de “1.234” na ET antes de comparar o quantitativo.",
+        "findings": [
+          {
+            "code": "quantity_unconfirmed",
+            "item": "19.08",
+            "source": "et-juntas-ficticia.json",
+            "ref": "6",
+            "action": "Confirme o separador decimal ou de milhar de “1.234” na ET antes de comparar o quantitativo.",
+            "quantity_review": {
+              "et": {
+                "raw": "1.234",
+                "status": "ambiguous_format",
+                "ref": "6",
+                "source": "et-juntas-ficticia.json",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ambiguous-ppu": {
+      "planned": "1234",
+      "et_unit": "kg",
+      "proposed": "1.234",
+      "ppu_unit": "kg",
+      "expected": "quantity_unconfirmed",
+      "expected_phrases": [
+        "separador decimal ou de milhar",
+        "1.234"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "565ce21dc3af5c7c3ef219a84a4ebbc453dbc2a1f522b8dab1535e05a5d9f5f0"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "b1c4a3451dba3a15da6092f1ab86a9cb146b0efdc0d27e1055015cf5a8b7ef17"
+          }
+        },
+        "comparison": "quantity_unconfirmed",
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 19.08. Confirme o separador decimal ou de milhar de “1.234” na PPU antes de comparar o quantitativo.",
+        "findings": [
+          {
+            "code": "quantity_unconfirmed",
+            "item": "19.08",
+            "source": "et-juntas-ficticia.json",
+            "ref": "6",
+            "action": "Confirme o separador decimal ou de milhar de “1.234” na PPU antes de comparar o quantitativo.",
+            "quantity_review": {
+              "ppu": {
+                "raw": "1.234",
+                "status": "ambiguous_format",
+                "ref": "Item 19.08 / quantidade",
+                "source": "ppu-juntas-ficticia.json",
+                "quote": "1.234"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "grouped-both": {
+      "planned": "1.234,50",
+      "et_unit": "kg",
+      "proposed": "1.234,50",
+      "ppu_unit": "kg",
+      "expected": "matched_quantity",
+      "expected_phrases": [
+        "1234,50 kg"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "040ed7e5ab8143fd5f0a150a88340927db1c0f70fa6230bc8d6cdb1ee661f528"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "1fc23188a4467a0853662f1f3cc91f93d87d0faea1952b9082f385098c526cde"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 19.08, a ET prevê 1234,50 kg na seção 6 e a PPU propõe 1234,5 kg. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "1.234,50",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "1234,5",
+              "quote": "1.234,50",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "kg",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "json-number": {
+      "planned": "1,234",
+      "et_unit": "kg",
+      "proposed": "1.234",
+      "ppu_unit": "kg",
+      "expected": "matched_quantity",
+      "expected_phrases": [
+        "1,234 kg"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "d640e775a733e849af410e6c30568f501cf0a8281bb38df3ba0d0f8604fd9d00"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "5d3655b006cee0d49e301c965589bb52d660591b0df337aec0b2b9a9fd716a14"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 19.08, a ET prevê 1,234 kg na seção 6 e a PPU propõe 1,234 kg. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "1,234",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,234",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,234",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "1,234",
+              "quote": "1.234",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "kg",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "empty": {
+      "planned": "42,7",
+      "et_unit": "kg",
+      "proposed": null,
+      "ppu_unit": "kg",
+      "expected": "quantity_unconfirmed",
+      "expected_phrases": [],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "2143e161f38819508a5560a65b79536bf60b709332f8461d2185a6a8c4b1c302"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "2d9cbd8da24915068391e1d08e0d1bb7fcb4cb8b37a021bbae2bd8b4ab7f1cb3"
+          }
+        },
+        "comparison": "quantity_unconfirmed",
+        "status": "review",
+        "reason": "gps_item_guidance_requires_review",
+        "answer": "Item 19.08. Confirme a quantidade e a unidade nas fontes antes de continuar.",
+        "findings": [
+          {
+            "code": "quantity_unconfirmed",
+            "item": "19.08",
+            "source": "et-juntas-ficticia.json",
+            "ref": "6",
+            "action": "Confirme a quantidade e a unidade nas fontes antes de continuar."
+          }
+        ]
+      }
+    },
+    "zero": {
+      "planned": "0",
+      "et_unit": "kg",
+      "proposed": "0,00",
+      "ppu_unit": "kg",
+      "expected": "matched_quantity",
+      "expected_phrases": [
+        "a ET prevê 0 kg",
+        "a PPU propõe 0 kg"
+      ],
+      "exact": true,
+      "result": {
+        "item": "19.08",
+        "documents": {
+          "et": {
+            "id": "et-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "et-juntas-ficticia.json",
+            "document_sha256": "758523855f08527cebec562b56cbfb5fee89d684f39260c366536920e697c1a1"
+          },
+          "ppu": {
+            "id": "ppu-juntas-ficticia",
+            "updated_at": "2026-12-14T00:00:00Z",
+            "status": "approved",
+            "source": "ppu-juntas-ficticia.json",
+            "document_sha256": "2ac4f4d91b0c01d7bbdedbb75c53c3266656568a252adcc3a3c5a22422d62e12"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 19.08, a ET prevê 0 kg na seção 6 e a PPU propõe 0 kg. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "0",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 0",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 0",
+              "source": "et-juntas-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "0",
+              "quote": "0,00",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "kg",
+              "quote": "kg",
+              "source": "ppu-juntas-ficticia.json",
+              "ref": "Item 19.08 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "stale-same-timestamp": {
+      "expected": "gps_snapshot_mismatch",
+      "exact": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      }
+    },
+    "actual-measurement": {
+      "expected": "execution_evidence_required",
+      "exact": true,
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      }
+    },
+    "commercial-value": {
+      "expected": "gps_commercial_evidence_required",
+      "exact": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      }
+    }
+  }
+}

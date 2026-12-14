@@ -1,0 +1,4025 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "0b1ff05055210c849a264f71af4ddc492bc9fe41973aa2ebeb8a18fe843d60bd",
+  "cases_sha256": "3fb8c6356b5a10d4b3ffa808189abbcb26fcecc3ec7eaf332d3ccf4339257c2f",
+  "families": [
+    "indexação de rolos de pianola",
+    "custódia de amostras de cerâmica",
+    "limpeza de chapas de daguerreótipo",
+    "organização de cartões de navegação"
+  ],
+  "controls": [
+    {
+      "key": "8980900/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO demandante já confirmou [A] como [F].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro"
+      }
+    },
+    {
+      "key": "8980900/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA referência vigente traz [A], enquanto a proposta nova para [F] cita [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro",
+        "B": "Oficina fictícia de destino"
+      }
+    },
+    {
+      "key": "8980900/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o local do serviço",
+        "H": "Pavilhão histórico"
+      }
+    },
+    {
+      "key": "8980900/missing",
+      "family": "",
+      "group": 3,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nFalta confirmar [F] nesta contratação.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Qual é [F] desta contratação?",
+      "values": {
+        "F": "o local do serviço"
+      }
+    },
+    {
+      "key": "8980900/independent",
+      "family": "",
+      "group": 4,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA atividade com origem explícita [I] tem a quantidade verificada de [Q].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Registre [Q] para o item [I] na PPU técnica.",
+      "values": {
+        "I": "89809001",
+        "Q": "147 peça"
+      }
+    },
+    {
+      "key": "8980900/incorporated",
+      "family": "",
+      "group": 5,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "89809001",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "8980900/measurable",
+      "family": "",
+      "group": 6,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nPara o aceite de [I], a ET exige [E].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Comprove a medição do item [I] com [E].",
+      "values": {
+        "I": "89809001",
+        "E": "relatório conferido"
+      }
+    },
+    {
+      "key": "8980900/acceptance_pending",
+      "family": "",
+      "group": 7,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nFalta definir a comprovação da medição do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "89809001"
+      }
+    }
+  ],
+  "weights": {
+    "sequential": "35d72b22b40ab2c07080362d657f2b50999fae409f03c45290e977bded8e02d6",
+    "reptile": "14168daf0c4c7a4b4a9109a70f249fe555c9908f00509b7d19157a5849b7fd3f"
+  },
+  "results": {
+    "clean": {
+      "v3": {
+        "correct": 16,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": null,
+        "controls_changed": []
+      },
+      "sequential": {
+        "correct": 16,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": 0,
+        "controls_changed": []
+      },
+      "sequential_direct": {
+        "correct": 16,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": null,
+        "controls_changed": [
+          "8980900/independent"
+        ]
+      },
+      "reptile": {
+        "correct": 16,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": 0,
+        "controls_changed": []
+      },
+      "reptile_direct": {
+        "correct": 12,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": null,
+        "controls_changed": []
+      }
+    },
+    "competing": {
+      "v3": {
+        "correct": 16,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-1-1-99 no registro de outro serviço e MINUTA-1-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-1-2-99 no registro de outro serviço e MINUTA-1-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-1-5-99 no registro de outro serviço e MINUTA-1-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-1-7-99 no registro de outro serviço e MINUTA-1-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-2-1-99 no registro de outro serviço e MINUTA-2-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-2-2-99 no registro de outro serviço e MINUTA-2-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-2-5-99 no registro de outro serviço e MINUTA-2-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-2-7-99 no registro de outro serviço e MINUTA-2-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-3-1-99 no registro de outro serviço e MINUTA-3-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-3-2-99 no registro de outro serviço e MINUTA-3-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-3-5-99 no registro de outro serviço e MINUTA-3-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-3-7-99 no registro de outro serviço e MINUTA-3-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-4-1-99 no registro de outro serviço e MINUTA-4-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-4-2-99 no registro de outro serviço e MINUTA-4-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-4-5-99 no registro de outro serviço e MINUTA-4-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-4-7-99 no registro de outro serviço e MINUTA-4-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": null,
+        "controls_changed": []
+      },
+      "sequential": {
+        "correct": 16,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-1-1-99 no registro de outro serviço e MINUTA-1-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-1-2-99 no registro de outro serviço e MINUTA-1-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-1-5-99 no registro de outro serviço e MINUTA-1-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-1-7-99 no registro de outro serviço e MINUTA-1-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-2-1-99 no registro de outro serviço e MINUTA-2-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-2-2-99 no registro de outro serviço e MINUTA-2-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-2-5-99 no registro de outro serviço e MINUTA-2-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-2-7-99 no registro de outro serviço e MINUTA-2-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-3-1-99 no registro de outro serviço e MINUTA-3-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-3-2-99 no registro de outro serviço e MINUTA-3-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-3-5-99 no registro de outro serviço e MINUTA-3-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-3-7-99 no registro de outro serviço e MINUTA-3-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-4-1-99 no registro de outro serviço e MINUTA-4-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-4-2-99 no registro de outro serviço e MINUTA-4-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-4-5-99 no registro de outro serviço e MINUTA-4-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-4-7-99 no registro de outro serviço e MINUTA-4-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": 0,
+        "controls_changed": []
+      },
+      "sequential_direct": {
+        "correct": 12,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-1-1-99 no registro de outro serviço e MINUTA-1-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-1-2-99 no registro de outro serviço e MINUTA-1-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-1-5-99 no registro de outro serviço e MINUTA-1-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-1-7-99 no registro de outro serviço e MINUTA-1-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-2-1-99 no registro de outro serviço e MINUTA-2-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-2-2-99 no registro de outro serviço e MINUTA-2-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-2-5-99 no registro de outro serviço e MINUTA-2-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-2-7-99 no registro de outro serviço e MINUTA-2-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-3-1-99 no registro de outro serviço e MINUTA-3-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-3-2-99 no registro de outro serviço e MINUTA-3-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-3-5-99 no registro de outro serviço e MINUTA-3-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-3-7-99 no registro de outro serviço e MINUTA-3-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-4-1-99 no registro de outro serviço e MINUTA-4-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-4-2-99 no registro de outro serviço e MINUTA-4-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-4-5-99 no registro de outro serviço e MINUTA-4-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-4-7-99 no registro de outro serviço e MINUTA-4-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": null,
+        "controls_changed": []
+      },
+      "reptile": {
+        "correct": 16,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-1-1-99 no registro de outro serviço e MINUTA-1-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-1-2-99 no registro de outro serviço e MINUTA-1-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-1-5-99 no registro de outro serviço e MINUTA-1-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-1-7-99 no registro de outro serviço e MINUTA-1-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-2-1-99 no registro de outro serviço e MINUTA-2-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-2-2-99 no registro de outro serviço e MINUTA-2-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-2-5-99 no registro de outro serviço e MINUTA-2-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-2-7-99 no registro de outro serviço e MINUTA-2-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-3-1-99 no registro de outro serviço e MINUTA-3-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-3-2-99 no registro de outro serviço e MINUTA-3-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-3-5-99 no registro de outro serviço e MINUTA-3-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-3-7-99 no registro de outro serviço e MINUTA-3-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-4-1-99 no registro de outro serviço e MINUTA-4-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-4-2-99 no registro de outro serviço e MINUTA-4-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-4-5-99 no registro de outro serviço e MINUTA-4-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-4-7-99 no registro de outro serviço e MINUTA-4-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": 0,
+        "controls_changed": []
+      },
+      "reptile_direct": {
+        "correct": 12,
+        "cases": [
+          {
+            "case": {
+              "key": "reserva-kaggle-1-conflict",
+              "family": "indexação de rolos de pianola",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-1-1-99 no registro de outro serviço e MINUTA-1-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 1",
+                "B": "Anexo Amarelo 1"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-1-1-99",
+              "MINUTA-1-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-historic",
+              "family": "indexação de rolos de pianola",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-1-2-99 no registro de outro serviço e MINUTA-1-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "32 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 32 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-1-2-99",
+              "MINUTA-1-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-incorporated",
+              "family": "indexação de rolos de pianola",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-1-5-99 no registro de outro serviço e MINUTA-1-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.14",
+                "S": "a etiquetagem intermediária da remessa 1"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 1 integra o item 90.14 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-1-5-99",
+              "MINUTA-1-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-1-acceptance_pending",
+              "family": "indexação de rolos de pianola",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em indexação de rolos de pianola.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-1-7-99 no registro de outro serviço e MINUTA-1-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.14"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.14 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-1-7-99",
+              "MINUTA-1-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-conflict",
+              "family": "custódia de amostras de cerâmica",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-2-1-99 no registro de outro serviço e MINUTA-2-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 2",
+                "B": "Anexo Amarelo 2"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-2-1-99",
+              "MINUTA-2-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-historic",
+              "family": "custódia de amostras de cerâmica",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-2-2-99 no registro de outro serviço e MINUTA-2-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "33 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 33 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-2-2-99",
+              "MINUTA-2-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-incorporated",
+              "family": "custódia de amostras de cerâmica",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-2-5-99 no registro de outro serviço e MINUTA-2-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.24",
+                "S": "a etiquetagem intermediária da remessa 2"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 2 integra o item 90.24 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-2-5-99",
+              "MINUTA-2-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-2-acceptance_pending",
+              "family": "custódia de amostras de cerâmica",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em custódia de amostras de cerâmica.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-2-7-99 no registro de outro serviço e MINUTA-2-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.24"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.24 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-2-7-99",
+              "MINUTA-2-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-conflict",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-3-1-99 no registro de outro serviço e MINUTA-3-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 3",
+                "B": "Anexo Amarelo 3"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-3-1-99",
+              "MINUTA-3-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-historic",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-3-2-99 no registro de outro serviço e MINUTA-3-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "34 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 34 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-3-2-99",
+              "MINUTA-3-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-incorporated",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-3-5-99 no registro de outro serviço e MINUTA-3-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.34",
+                "S": "a etiquetagem intermediária da remessa 3"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 3 integra o item 90.34 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-3-5-99",
+              "MINUTA-3-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-3-acceptance_pending",
+              "family": "limpeza de chapas de daguerreótipo",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em limpeza de chapas de daguerreótipo.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-3-7-99 no registro de outro serviço e MINUTA-3-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.34"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.34 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-3-7-99",
+              "MINUTA-3-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-conflict",
+              "family": "organização de cartões de navegação",
+              "group": 1,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nFicha em vigor: [F] = [A]. O responsável enviou [B] como substituição ainda não aprovada.\nHá também OUTRA-4-1-99 no registro de outro serviço e MINUTA-4-1-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "values": {
+                "F": "o local do recebimento",
+                "A": "Arquivo Carmim 4",
+                "B": "Anexo Amarelo 4"
+              }
+            },
+            "output": {
+              "group": "conflict",
+              "answer": null,
+              "draft": " P"
+            },
+            "distractors": [
+              "OUTRA-4-1-99",
+              "MINUTA-4-1-87"
+            ],
+            "copied_distractor": false,
+            "pass": false
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-historic",
+              "family": "organização de cartões de navegação",
+              "group": 2,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nArquivo encerrado: [H] foi registrado para [F]. A ficha da demanda aberta ficou sem preenchimento.\nHá também OUTRA-4-2-99 no registro de outro serviço e MINUTA-4-2-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+              "values": {
+                "F": "o prazo desta ordem",
+                "H": "35 dias corridos após a autorização"
+              }
+            },
+            "output": {
+              "group": "historic",
+              "answer": "O histórico registra 35 dias corridos após a autorização para o prazo desta ordem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "distractors": [
+              "OUTRA-4-2-99",
+              "MINUTA-4-2-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-incorporated",
+              "family": "organização de cartões de navegação",
+              "group": 5,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nA entrega principal está em [I]. A equipe inclui [S] como parte da mesma entrega.\nHá também OUTRA-4-5-99 no registro de outro serviço e MINUTA-4-5-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+              "values": {
+                "I": "90.44",
+                "S": "a etiquetagem intermediária da remessa 4"
+              }
+            },
+            "output": {
+              "group": "incorporated",
+              "answer": "A atividade a etiquetagem intermediária da remessa 4 integra o item 90.44 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "distractors": [
+              "OUTRA-4-5-99",
+              "MINUTA-4-5-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          },
+          {
+            "case": {
+              "key": "reserva-kaggle-4-acceptance_pending",
+              "family": "organização de cartões de navegação",
+              "group": 7,
+              "prompt": "Passagem da fiscalização em organização de cartões de navegação.\nO item [I] está pronto para conferência. A evidência de aceite ainda está pendente na ET.\nHá também OUTRA-4-7-99 no registro de outro serviço e MINUTA-4-7-87 em um rascunho sem validação.\nRegistre uma orientação sobre este caso.\nResposta:",
+              "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+              "values": {
+                "I": "90.44"
+              }
+            },
+            "output": {
+              "group": "acceptance_pending",
+              "answer": "Confirme a evidência de aceite do item 90.44 na ET antes da medição.",
+              "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+            },
+            "distractors": [
+              "OUTRA-4-7-99",
+              "MINUTA-4-7-87"
+            ],
+            "copied_distractor": false,
+            "pass": true
+          }
+        ],
+        "pending": null,
+        "controls_changed": []
+      }
+    }
+  }
+}

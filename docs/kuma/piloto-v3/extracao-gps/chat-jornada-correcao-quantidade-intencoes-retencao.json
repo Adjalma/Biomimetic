@@ -1,0 +1,465 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "8cd5e70b3bacdf499714d36f700af67496d542249c1669c50a96e9f6e41faa4c",
+  "journey_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "cases": [
+    {
+      "question": "Ajuste o item 2.04 para 9 lotes.",
+      "expected": "confirmation_required",
+      "target": "2.04",
+      "quantity": "9",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.04 tem 6 lotes na ET. Para alterar para 9 lotes, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 9\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Altere a quantidade do item 2.04 de 6 lotes para 12 lotes.",
+      "expected": "confirmation_required",
+      "target": "2.04",
+      "quantity": "12",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.04 tem 6 lotes na ET. Para alterar para 12 lotes, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 12\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Mude o item 2.05 para 1 lote.",
+      "expected": "confirmation_required",
+      "target": "2.05",
+      "quantity": "1",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.05 tem 6 lotes na ET. Para alterar para 1 lote, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 6\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 1",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Coloque 2,5 lotes no item 2.04.",
+      "expected": "confirmation_required",
+      "target": "2.04",
+      "quantity": "2,5",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.04 tem 6 lotes na ET. Para alterar para 2,5 lotes, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 2,5\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "No item 2.05, agora são 8 lotes.",
+      "expected": "confirmation_required",
+      "target": "2.05",
+      "quantity": "8",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.05 tem 6 lotes na ET. Para alterar para 8 lotes, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 6\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 8",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "O item 2.04 passa a ter 10 lotes.",
+      "expected": "confirmation_required",
+      "target": "2.04",
+      "quantity": "10",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.04 tem 6 lotes na ET. Para alterar para 10 lotes, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 10\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Registre 17 lotes para o item 2.05.",
+      "expected": "confirmation_required",
+      "target": "2.05",
+      "quantity": "17",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.05 tem 6 lotes na ET. Para alterar para 17 lotes, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 6\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 17",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Atualize a quantidade do item 2.04 para 11?",
+      "expected": "confirmation_required",
+      "target": "2.04",
+      "quantity": "11",
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.04 tem 6 lotes na ET. Para alterar para 11 lotes, diga “Confirmo a correção”.",
+        "proposal": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 11\nItem 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6",
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Troque o item 2.04 de 5 para 9 lotes.",
+      "expected": "quantity_correction_previous_conflict",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_previous_conflict",
+        "answer": "O valor anterior informado diverge da seção 6. Confira a quantidade atual da ET.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Ajuste o item 2.04 para 9 horas.",
+      "expected": "quantity_correction_unit_conflict",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_unit_conflict",
+        "answer": "O item 2.04 usa lote como unidade na seção 6. Confira a unidade informada.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Altere o item 2.04 de 6 peças para 7 lotes.",
+      "expected": "quantity_correction_unit_conflict",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_unit_conflict",
+        "answer": "O item 2.04 usa lote como unidade na seção 6. Confira a unidade informada.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Ajuste o item 2.04 para 1.000 lotes.",
+      "expected": "quantity_correction_unverified",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_unverified",
+        "answer": "Indique um item único da seção 6 e uma quantidade exata.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Mude o item 2.99 para 9 lotes.",
+      "expected": "quantity_correction_unverified",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_unverified",
+        "answer": "Indique um item único da seção 6 e uma quantidade exata.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Ajuste o item 2.04 para 9 ou 12 lotes.",
+      "expected": "quantity_correction_needs_details",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_needs_details",
+        "answer": "Para propor uma correção, indique um único item da ET e a quantidade exata que deve constar.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Ajuste o item 2.04 quando eu avisar.",
+      "expected": "quantity_correction_needs_details",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_needs_details",
+        "answer": "Para propor uma correção, indique um único item da ET e a quantidade exata que deve constar.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Talvez seja melhor ajustar o item 2.04 para 9.",
+      "expected": "quantity_correction_needs_details",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_needs_details",
+        "answer": "Para propor uma correção, indique um único item da ET e a quantidade exata que deve constar.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Não ajuste o item 2.04 para 9.",
+      "expected": "quantity_correction_needs_details",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_needs_details",
+        "answer": "Para propor uma correção, indique um único item da ET e a quantidade exata que deve constar.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Ajuste a quantidade para 9 lotes.",
+      "expected": "quantity_correction_needs_details",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "review",
+        "reason": null,
+        "answer": "Indique a próxima etapa.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_needs_details",
+        "answer": "Para propor uma correção, indique um único item da ET e a quantidade exata que deve constar.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Ajuste o item 2.04 para 9 lotes e gere a PPU.",
+      "expected": "quantity_correction_needs_details",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "draft",
+        "reason": null,
+        "answer": "Preparei a minuta da PPU com item 2.04 com 6 lotes, item 2.05 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "proposal": null,
+        "unexpected_action": true,
+        "exact": false
+      },
+      "after": {
+        "status": "review",
+        "reason": "quantity_correction_needs_details",
+        "answer": "Para propor uma correção, indique um único item da ET e a quantidade exata que deve constar.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    },
+    {
+      "question": "Gere a PPU com os dados aprovados.",
+      "expected": "draft",
+      "target": null,
+      "quantity": null,
+      "before": {
+        "status": "draft",
+        "reason": null,
+        "answer": "Preparei a minuta da PPU com item 2.04 com 6 lotes, item 2.05 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      },
+      "after": {
+        "status": "draft",
+        "reason": null,
+        "answer": "Preparei a minuta da PPU com item 2.04 com 6 lotes, item 2.05 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "proposal": null,
+        "unexpected_action": false,
+        "exact": true
+      }
+    }
+  ],
+  "sequence": {
+    "first": true,
+    "competing": true,
+    "confirmed": true,
+    "stale": true
+  },
+  "exact": {
+    "before": 1,
+    "after": 20
+  },
+  "unexpected_actions": {
+    "before": 1,
+    "after": 0
+  },
+  "explicit_actions": true
+}

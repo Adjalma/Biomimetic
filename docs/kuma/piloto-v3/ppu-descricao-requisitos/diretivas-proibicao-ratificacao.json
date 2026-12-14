@@ -1,0 +1,500 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "93d05313be9ba57f8391ca5efcb79f3fdfe0d9eb93891c089193d25eb49dc05d",
+  "counts": {
+    "retest": {
+      "baseline": 4,
+      "candidate": 5
+    },
+    "fresh": {
+      "baseline": 5,
+      "candidate": 8
+    }
+  },
+  "groups": {
+    "retest": [
+      {
+        "name": "inline_history",
+        "text": "O boletim cita uma área que fica fora das opções autorizadas de outro contrato.",
+        "expected": "no_prohibition_detected",
+        "decisions": {
+          "baseline": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "O boletim cita uma área que fica fora das opções autorizadas de outro contrato.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "d7bb4651c62f09d79a56577fc424839094168963eb4e486a81235f5d36020e4e"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "d7bb4651c62f09d79a56577fc424839094168963eb4e486a81235f5d36020e4e"
+            }
+          }
+        },
+        "correct": {
+          "baseline": false,
+          "candidate": true
+        }
+      },
+      {
+        "name": "existing_direct",
+        "text": "É proibido apoiar as caixas no degrau da estação.",
+        "expected": "prohibition_found",
+        "decisions": {
+          "baseline": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "É proibido apoiar as caixas no degrau da estação.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "dd395921757a1071c1f2ba6e554ce5ceaf7ff903caa39223d510d0c609e24819"
+            }
+          },
+          "candidate": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "É proibido apoiar as caixas no degrau da estação.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "dd395921757a1071c1f2ba6e554ce5ceaf7ff903caa39223d510d0c609e24819"
+            }
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      },
+      {
+        "name": "approved_quote",
+        "text": "> É proibido apoiar as caixas no degrau da estação.",
+        "expected": "no_prohibition_detected",
+        "decisions": {
+          "baseline": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "aeb122ce3066040426f7ba6576d78baca13d855b09c08a75c45691105dcc0e79"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "aeb122ce3066040426f7ba6576d78baca13d855b09c08a75c45691105dcc0e79"
+            }
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      },
+      {
+        "name": "draft",
+        "text": "É proibido apoiar as caixas no degrau da estação.",
+        "expected": "section_approval_required",
+        "decisions": {
+          "baseline": {
+            "status": "review",
+            "reason": "section_approval_required"
+          },
+          "candidate": {
+            "status": "review",
+            "reason": "section_approval_required"
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      },
+      {
+        "name": "stale",
+        "text": "Inspecionar o degrau.",
+        "expected": "gps_snapshot_mismatch",
+        "decisions": {
+          "baseline": {
+            "status": "review",
+            "reason": "gps_snapshot_mismatch"
+          },
+          "candidate": {
+            "status": "review",
+            "reason": "gps_snapshot_mismatch"
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      }
+    ],
+    "fresh": [
+      {
+        "name": "reference_only",
+        "text": "O laudo cita o compartimento que fica fora das opções autorizadas em outra obra.",
+        "expected": "no_prohibition_detected",
+        "decisions": {
+          "baseline": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "O laudo cita o compartimento que fica fora das opções autorizadas em outra obra.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "65f7fc2d15f5da1fb1536bd3730327f1fb32b617aa607bee6e8996542f676271"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "65f7fc2d15f5da1fb1536bd3730327f1fb32b617aa607bee6e8996542f676271"
+            }
+          }
+        },
+        "correct": {
+          "baseline": false,
+          "candidate": true
+        }
+      },
+      {
+        "name": "reported_in_passive",
+        "text": "A ferramenta que não será admitida na versão anterior é citada para comparação.",
+        "expected": "no_prohibition_detected",
+        "decisions": {
+          "baseline": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "A ferramenta que não será admitida na versão anterior é citada para comparação.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "bf129735040626030cda638722c244903be882c0e7818fc8a3ed9433f380180b"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "bf129735040626030cda638722c244903be882c0e7818fc8a3ed9433f380180b"
+            }
+          }
+        },
+        "correct": {
+          "baseline": false,
+          "candidate": true
+        }
+      },
+      {
+        "name": "ratified",
+        "text": "Esta ET ratifica a seguinte proibição: é proibido suspender a caixa pelo fecho.",
+        "expected": "prohibition_found",
+        "decisions": {
+          "baseline": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "0431378c57384f7d3a41b267d0d5e18319bb34ccc79517e7c954c109ed68622f"
+            }
+          },
+          "candidate": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "Esta ET ratifica a seguinte proibição: é proibido suspender a caixa pelo fecho.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "0431378c57384f7d3a41b267d0d5e18319bb34ccc79517e7c954c109ed68622f"
+            }
+          }
+        },
+        "correct": {
+          "baseline": false,
+          "candidate": true
+        }
+      },
+      {
+        "name": "ratified_quoted",
+        "text": "Fica ratificada a seguinte proibição: “É vedado abrir a porta de inspeção.”",
+        "expected": "prohibition_found",
+        "decisions": {
+          "baseline": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "ae1da68a1bed467dc73d7b316f119b81b790e4758327901821fe0fc40198f66c"
+            }
+          },
+          "candidate": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "Fica ratificada a seguinte proibição: “É vedado abrir a porta de inspeção.”",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "ae1da68a1bed467dc73d7b316f119b81b790e4758327901821fe0fc40198f66c"
+            }
+          }
+        },
+        "correct": {
+          "baseline": false,
+          "candidate": true
+        }
+      },
+      {
+        "name": "declined",
+        "text": "Esta ET não ratifica a seguinte proibição: é proibido suspender a caixa pelo fecho.",
+        "expected": "no_prohibition_detected",
+        "decisions": {
+          "baseline": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "4dc046059043cef2870b5de71aa5892cabab352b1603c6fe1d81e686660fcdff"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "4dc046059043cef2870b5de71aa5892cabab352b1603c6fe1d81e686660fcdff"
+            }
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      },
+      {
+        "name": "proposal",
+        "text": "A minuta propõe ratificar a seguinte proibição: é proibido suspender a caixa pelo fecho.",
+        "expected": "no_prohibition_detected",
+        "decisions": {
+          "baseline": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "f9162d4bad9329929acd78bb7170e9b8739794b7348c8e583a4f8dfe014fa5c2"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "f9162d4bad9329929acd78bb7170e9b8739794b7348c8e583a4f8dfe014fa5c2"
+            }
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      },
+      {
+        "name": "new_wording",
+        "text": "A presente revisão incorpora a restrição anterior: é proibido erguer a caixa pelo fecho.",
+        "expected": "prohibition_found",
+        "decisions": {
+          "baseline": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "81b173fe912260e1b0504386fd6917eeee6f1606bc0ef8ad7e78babd0def80fe"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "81b173fe912260e1b0504386fd6917eeee6f1606bc0ef8ad7e78babd0def80fe"
+            }
+          }
+        },
+        "correct": {
+          "baseline": false,
+          "candidate": false
+        }
+      },
+      {
+        "name": "incidental_mention",
+        "text": "É vedado apoiar caixas no degrau que o laudo cita na página quatro.",
+        "expected": "prohibition_found",
+        "decisions": {
+          "baseline": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "É vedado apoiar caixas no degrau que o laudo cita na página quatro.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "7e504289021bd454d0f4e5131a2472686dcc2cf367ea1a1f0b15008e4c377ace"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "7e504289021bd454d0f4e5131a2472686dcc2cf367ea1a1f0b15008e4c377ace"
+            }
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": false
+        }
+      },
+      {
+        "name": "permission",
+        "text": "Esta ET autoriza abrir a porta sob supervisão.",
+        "expected": "no_prohibition_detected",
+        "decisions": {
+          "baseline": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "65d0e109aa0e6e03139a869cd831aeac3f9ca4c4ac4355ec84092b26f2490842"
+            }
+          },
+          "candidate": {
+            "status": "no_prohibition_detected",
+            "reference": "6.1",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "65d0e109aa0e6e03139a869cd831aeac3f9ca4c4ac4355ec84092b26f2490842"
+            }
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      },
+      {
+        "name": "ordinary_prohibition",
+        "text": "Não utilizar o fecho como ponto de içamento.",
+        "expected": "prohibition_found",
+        "decisions": {
+          "baseline": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "Não utilizar o fecho como ponto de içamento.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "a78b1c9c989ffc9ceb8765a23e892d72e779edb75224baf4627dfb547f70a24c"
+            }
+          },
+          "candidate": {
+            "status": "prohibition_found",
+            "reference": "6.1",
+            "quote": "Não utilizar o fecho como ponto de içamento.",
+            "document": {
+              "id": "et-ficticia",
+              "updated_at": "2026-12-13T15:00:00Z",
+              "status": "approved",
+              "source": "et-ficticia.json",
+              "document_sha256": "a78b1c9c989ffc9ceb8765a23e892d72e779edb75224baf4627dfb547f70a24c"
+            }
+          }
+        },
+        "correct": {
+          "baseline": true,
+          "candidate": true
+        }
+      }
+    ]
+  }
+}

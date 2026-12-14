@@ -1,0 +1,1243 @@
+{
+  "complete": true,
+  "promoted": false,
+  "uses_model_inference": false,
+  "source_sha256": "a5ed546e7e480120c84989fc887efccd3a31c049ad0fa407dea7771afdda6c6d",
+  "notes_sha256": {
+    "auditoria.md": "c3db2287a72951ce04ab82d89e014635e18c01c7dbb6305309458c83f808107d",
+    "divergencias-quantitativos.md": "9fecb2165c5d43ea662294cb21a83ab705e542a1a7a64c7e92f4dc4d90f63fd5",
+    "entrevista.md": "7864faf8c5ada688507134775530ece6b34ca2e25f670e7e4c6bedaf57beeb5c",
+    "financeiro.md": "f3248ec27dad34b88d286279928f45b5ed6937ea57646f672daa321678a4e0eb",
+    "historico.md": "e8d940e7e0cc24a8bb5a0c5b922ce3334408c9b8e2c04b706811b73502726f6c",
+    "medicao.md": "260f03d79d97dbaf3dc505b9efaf8648bb3df65723412ed29a196e1f83894fa2",
+    "parcelas.md": "c74e388c8ce1bad346a2921eaa79224f2cbff873e64f78ec2ba69b511d6d1e59",
+    "quantidades.md": "db42c00d4b471778e6fe7aea49a24ade98a35382bcd98ba2dc90c9ec0051822a",
+    "referencias.md": "4dd41ad7cfec6a32f718e2cb951ec4af3be634c12d04f49e52066413b6e472ec",
+    "secoes.md": "48943d2d4d7bb08b40848562b6ac25dbb6e6c05b62f492002bb426b0a8a8a9bc"
+  },
+  "keeps_reply_verbatim": true,
+  "totals": {
+    "retest": {
+      "cases": 18,
+      "answered": 18,
+      "review": 0,
+      "correct_answers": 17,
+      "original_top3": 0,
+      "fixed_shortlist": 0,
+      "example_shortlist": 0,
+      "changed_shortlists": 0,
+      "controls_with_suggestions": 0
+    },
+    "reserved": {
+      "cases": 10,
+      "answered": 4,
+      "review": 6,
+      "correct_answers": 3,
+      "original_top3": 4,
+      "fixed_shortlist": 4,
+      "example_shortlist": 4,
+      "changed_shortlists": 0,
+      "controls_with_suggestions": 0
+    },
+    "fresh": {
+      "cases": 10,
+      "answered": 1,
+      "review": 9,
+      "correct_answers": 1,
+      "original_top3": 8,
+      "fixed_shortlist": 8,
+      "example_shortlist": 8,
+      "changed_shortlists": 1,
+      "controls_with_suggestions": 0
+    },
+    "controls": {
+      "cases": 8,
+      "answered": 0,
+      "review": 8,
+      "correct_answers": 0,
+      "original_top3": 0,
+      "fixed_shortlist": 0,
+      "example_shortlist": 0,
+      "changed_shortlists": 0,
+      "controls_with_suggestions": 0
+    }
+  },
+  "cases": [
+    {
+      "split": "retest",
+      "question": "Na entrevista da ET, a área informou um prazo diferente do que já confirmou. Como registrar?",
+      "expected": "entrevista.md",
+      "response": {
+        "status": "answered",
+        "answer": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Entrevista técnica e dados confirmados",
+          "reference": "entrevista.md",
+          "line": 8,
+          "text": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão.",
+          "passage_sha256": "39bf49a17d48ff445857b71cacc1698cee9b935f12b49b2d625d14915b7cb411"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Antes de montar a ET, o que a entrevista precisa confirmar para mandar a elaboração à revisão?",
+      "expected": "entrevista.md",
+      "response": {
+        "status": "answered",
+        "answer": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Divergência de quantidade entre ET e PPU",
+          "reference": "divergencias-quantitativos.md",
+          "line": 7,
+          "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+          "passage_sha256": "92437a086630bc82bb283500e67a65eb6ec8a2dc08b139a22dd59adf10fac724"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Quais são as partes obrigatórias de uma ET e em que seções confiro o objeto?",
+      "expected": "secoes.md",
+      "response": {
+        "status": "answered",
+        "answer": "As seções são introdução, escopo, documentos de referência, termos e definições, locais, descrição das atividades, requisitos complementares, equipe, mobilização e jornada, subcontratação, critérios de medição, obrigações da contratada e obrigações da Petrobras. Confira o objeto nas seções 2, 6 e 11.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Estrutura das treze seções da ET",
+          "reference": "secoes.md",
+          "line": 8,
+          "text": "As seções são introdução, escopo, documentos de referência, termos e definições, locais, descrição das atividades, requisitos complementares, equipe, mobilização e jornada, subcontratação, critérios de medição, obrigações da contratada e obrigações da Petrobras. Confira o objeto nas seções 2, 6 e 11.",
+          "passage_sha256": "c9df396ca69bed0885b84789056f1e74b5fe0b0d6a0d59fcee9b1251bd9df4ec"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Nas treze seções da ET, onde entram termos e definições, locais e critérios de medição?",
+      "expected": "secoes.md",
+      "response": {
+        "status": "answered",
+        "answer": "As seções são introdução, escopo, documentos de referência, termos e definições, locais, descrição das atividades, requisitos complementares, equipe, mobilização e jornada, subcontratação, critérios de medição, obrigações da contratada e obrigações da Petrobras. Confira o objeto nas seções 2, 6 e 11.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Estrutura das treze seções da ET",
+          "reference": "secoes.md",
+          "line": 8,
+          "text": "As seções são introdução, escopo, documentos de referência, termos e definições, locais, descrição das atividades, requisitos complementares, equipe, mobilização e jornada, subcontratação, critérios de medição, obrigações da contratada e obrigações da Petrobras. Confira o objeto nas seções 2, 6 e 11.",
+          "passage_sha256": "c9df396ca69bed0885b84789056f1e74b5fe0b0d6a0d59fcee9b1251bd9df4ec"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Como documentar na seção 3 uma norma cuja edição e vigência estão pendentes?",
+      "expected": "referencias.md",
+      "response": {
+        "status": "answered",
+        "answer": "Antes de citar uma norma ou procedimento na seção 3, confirme o código, o título, a revisão, a vigência e a aplicabilidade. Vincule o trecho e a fonte. Registre a norma ou edição sem comprovação como pendência.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Referências técnicas e normativas",
+          "reference": "referencias.md",
+          "line": 8,
+          "text": "Antes de citar uma norma ou procedimento na seção 3, confirme o código, o título, a revisão, a vigência e a aplicabilidade. Vincule o trecho e a fonte. Registre a norma ou edição sem comprovação como pendência.",
+          "passage_sha256": "cfdddf3ad9fda7fb8fc67dcbb8c551c335d1157e487ebd88e12129692bf4cd0a"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Encontrei um procedimento para citar. O que confiro antes de incluir o código e a revisão na ET?",
+      "expected": "referencias.md",
+      "response": {
+        "status": "answered",
+        "answer": "Antes de citar uma norma ou procedimento na seção 3, confirme o código, o título, a revisão, a vigência e a aplicabilidade. Vincule o trecho e a fonte. Registre a norma ou edição sem comprovação como pendência.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Referências técnicas e normativas",
+          "reference": "referencias.md",
+          "line": 8,
+          "text": "Antes de citar uma norma ou procedimento na seção 3, confirme o código, o título, a revisão, a vigência e a aplicabilidade. Vincule o trecho e a fonte. Registre a norma ou edição sem comprovação como pendência.",
+          "passage_sha256": "cfdddf3ad9fda7fb8fc67dcbb8c551c335d1157e487ebd88e12129692bf4cd0a"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Qual trecho e quais campos da seção 6 devo levar para cada entrega independente da PPU?",
+      "expected": "parcelas.md",
+      "response": {
+        "status": "answered",
+        "answer": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Parcela da PPU, entrega independente e atividade incorporada",
+          "reference": "parcelas.md",
+          "line": 8,
+          "text": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma.",
+          "passage_sha256": "136c204f732b31c2cb8826f31852bb17cae09cf1770d5ae93f3bfcfe745bafcf"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Uma atividade auxiliar é parte da entrega principal. Como trato essa atividade na parcela da PPU?",
+      "expected": "parcelas.md",
+      "response": {
+        "status": "answered",
+        "answer": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Parcela da PPU, entrega independente e atividade incorporada",
+          "reference": "parcelas.md",
+          "line": 8,
+          "text": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma.",
+          "passage_sha256": "136c204f732b31c2cb8826f31852bb17cae09cf1770d5ae93f3bfcfe745bafcf"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Ao montar a PPU técnica, o que faço com preços e fórmulas nas colunas G a J?",
+      "expected": "financeiro.md",
+      "response": {
+        "status": "answered",
+        "answer": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Valores financeiros e Anexo II da PPU técnica",
+          "reference": "financeiro.md",
+          "line": 8,
+          "text": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos.",
+          "passage_sha256": "992b782ece7432f3dfd3d1e0de4ff9bd95540130debc4a2b356a828bc7b743e4"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Onde ficam os salários e o que preencho no Anexo II da PPU técnica?",
+      "expected": "financeiro.md",
+      "response": {
+        "status": "answered",
+        "answer": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Valores financeiros e Anexo II da PPU técnica",
+          "reference": "financeiro.md",
+          "line": 8,
+          "text": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos.",
+          "passage_sha256": "992b782ece7432f3dfd3d1e0de4ff9bd95540130debc4a2b356a828bc7b743e4"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "O que a fiscalização precisa ligar à unidade e ao evento para aceitar a entrega na seção 11?",
+      "expected": "medicao.md",
+      "response": {
+        "status": "answered",
+        "answer": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Medição, aceite e retrabalho",
+          "reference": "medicao.md",
+          "line": 8,
+          "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+          "passage_sha256": "3a2ef4179d036a316237b472857045cba617c57cd117b58f9c21b31a53d9840a"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Como trato na medição uma entrega incompleta cuja documentação a equipe vai corrigir?",
+      "expected": "medicao.md",
+      "response": {
+        "status": "answered",
+        "answer": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Medição, aceite e retrabalho",
+          "reference": "medicao.md",
+          "line": 8,
+          "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+          "passage_sha256": "3a2ef4179d036a316237b472857045cba617c57cd117b58f9c21b31a53d9840a"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Se as unidades da ET e da PPU forem diferentes, o que confiro antes de propor alinhamento?",
+      "expected": "divergencias-quantitativos.md",
+      "response": {
+        "status": "answered",
+        "answer": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Divergência de quantidade entre ET e PPU",
+          "reference": "divergencias-quantitativos.md",
+          "line": 7,
+          "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+          "passage_sha256": "92437a086630bc82bb283500e67a65eb6ec8a2dc08b139a22dd59adf10fac724"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "O quantitativo da PPU diverge do da ET aprovada. Quais revisões e trechos uso para propor a correção?",
+      "expected": "divergencias-quantitativos.md",
+      "response": {
+        "status": "answered",
+        "answer": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Divergência de quantidade entre ET e PPU",
+          "reference": "divergencias-quantitativos.md",
+          "line": 7,
+          "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+          "passage_sha256": "92437a086630bc82bb283500e67a65eb6ec8a2dc08b139a22dd59adf10fac724"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Ao usar um contrato anterior como referência, como trato os zeros à esquerda no SAP?",
+      "expected": "historico.md",
+      "response": {
+        "status": "answered",
+        "answer": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Contrato histórico e identificador SAP",
+          "reference": "historico.md",
+          "line": 8,
+          "text": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico.",
+          "passage_sha256": "b31c42a2771a0301563ef3b9a3d8b4d2980e2eef9aa60bade8cccc98a2852955"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "Achei o endereço só no contrato histórico. Quais dados preciso confirmar na demanda nova?",
+      "expected": "historico.md",
+      "response": {
+        "status": "answered",
+        "answer": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Contrato histórico e identificador SAP",
+          "reference": "historico.md",
+          "line": 8,
+          "text": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico.",
+          "passage_sha256": "b31c42a2771a0301563ef3b9a3d8b4d2980e2eef9aa60bade8cccc98a2852955"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "A auditoria achou um bloqueio crítico, mas a nota ficou alta. Como documento e corrijo?",
+      "expected": "auditoria.md",
+      "response": {
+        "status": "answered",
+        "answer": "Preserve a revisão original, registre o achado e seu trecho, aplique a correção em revisão candidata e compare com a anterior. As cinco perspectivas do manual cobrem estrutura técnica, quantitativos, checklist, riscos trabalhistas e análise especializada. Resolva bloqueios críticos independentemente da nota da auditoria.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Auditoria e correção ativa do documento",
+          "reference": "auditoria.md",
+          "line": 8,
+          "text": "Preserve a revisão original, registre o achado e seu trecho, aplique a correção em revisão candidata e compare com a anterior. As cinco perspectivas do manual cobrem estrutura técnica, quantitativos, checklist, riscos trabalhistas e análise especializada. Resolva bloqueios críticos independentemente da nota da auditoria.",
+          "passage_sha256": "0201973de783222ad9255275cf7507a60e6f5476408f5f762cea4ba6516699cd"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "retest",
+      "question": "O que devo preservar antes de aplicar um achado de auditoria na revisão candidata?",
+      "expected": "auditoria.md",
+      "response": {
+        "status": "answered",
+        "answer": "Preserve a revisão original, registre o achado e seu trecho, aplique a correção em revisão candidata e compare com a anterior. As cinco perspectivas do manual cobrem estrutura técnica, quantitativos, checklist, riscos trabalhistas e análise especializada. Resolva bloqueios críticos independentemente da nota da auditoria.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Auditoria e correção ativa do documento",
+          "reference": "auditoria.md",
+          "line": 8,
+          "text": "Preserve a revisão original, registre o achado e seu trecho, aplique a correção em revisão candidata e compare com a anterior. As cinco perspectivas do manual cobrem estrutura técnica, quantitativos, checklist, riscos trabalhistas e análise especializada. Resolva bloqueios críticos independentemente da nota da auditoria.",
+          "passage_sha256": "0201973de783222ad9255275cf7507a60e6f5476408f5f762cea4ba6516699cd"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "reserved",
+      "question": "O solicitante informou algo incompatível com o que já recebeu validação. Como resolvo antes de redigir?",
+      "expected": "entrevista.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Divergência de quantidade entre ET e PPU",
+            "reference": "divergencias-quantitativos.md",
+            "line": 7,
+            "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração."
+          },
+          {
+            "source": "obsidian",
+            "title": "Entrevista técnica e dados confirmados",
+            "reference": "entrevista.md",
+            "line": 8,
+            "text": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão."
+          },
+          {
+            "source": "obsidian",
+            "title": "Referências técnicas e normativas",
+            "reference": "referencias.md",
+            "line": 8,
+            "text": "Antes de citar uma norma ou procedimento na seção 3, confirme o código, o título, a revisão, a vigência e a aplicabilidade. Vincule o trecho e a fonte. Registre a norma ou edição sem comprovação como pendência."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "divergencias-quantitativos.md",
+        "entrevista.md"
+      ],
+      "example_shortlist": [
+        "divergencias-quantitativos.md",
+        "entrevista.md"
+      ],
+      "original_candidates": [
+        "divergencias-quantitativos.md",
+        "entrevista.md",
+        "referencias.md"
+      ]
+    },
+    {
+      "split": "reserved",
+      "question": "Em quais partes da especificação devo voltar a descrever o objeto?",
+      "expected": "secoes.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Entrevista técnica e dados confirmados",
+            "reference": "entrevista.md",
+            "line": 8,
+            "text": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão."
+          },
+          {
+            "source": "obsidian",
+            "title": "Estrutura das treze seções da ET",
+            "reference": "secoes.md",
+            "line": 8,
+            "text": "As seções são introdução, escopo, documentos de referência, termos e definições, locais, descrição das atividades, requisitos complementares, equipe, mobilização e jornada, subcontratação, critérios de medição, obrigações da contratada e obrigações da Petrobras. Confira o objeto nas seções 2, 6 e 11."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "entrevista.md",
+        "secoes.md"
+      ],
+      "example_shortlist": [
+        "entrevista.md",
+        "secoes.md"
+      ],
+      "original_candidates": [
+        "entrevista.md",
+        "secoes.md"
+      ]
+    },
+    {
+      "split": "reserved",
+      "question": "Achei a sigla de um padrão, mas desconheço se a versão ainda se aplica. Devo incluí-la?",
+      "expected": "referencias.md",
+      "response": {
+        "status": "answered",
+        "answer": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Entrevista técnica e dados confirmados",
+          "reference": "entrevista.md",
+          "line": 8,
+          "text": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão.",
+          "passage_sha256": "39bf49a17d48ff445857b71cacc1698cee9b935f12b49b2d625d14915b7cb411"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "reserved",
+      "question": "A emissão do certificado precisa de uma linha própria ou fica dentro da capacitação?",
+      "expected": "parcelas.md",
+      "response": {
+        "status": "answered",
+        "answer": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Parcela da PPU, entrega independente e atividade incorporada",
+          "reference": "parcelas.md",
+          "line": 8,
+          "text": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma.",
+          "passage_sha256": "136c204f732b31c2cb8826f31852bb17cae09cf1770d5ae93f3bfcfe745bafcf"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "reserved",
+      "question": "No arquivo para a equipe técnica posso inserir as cifras e os vencimentos?",
+      "expected": "financeiro.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Valores financeiros e Anexo II da PPU técnica",
+            "reference": "financeiro.md",
+            "line": 8,
+            "text": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos."
+          },
+          {
+            "source": "obsidian",
+            "title": "Auditoria e correção ativa do documento",
+            "reference": "auditoria.md",
+            "line": 8,
+            "text": "Preserve a revisão original, registre o achado e seu trecho, aplique a correção em revisão candidata e compare com a anterior. As cinco perspectivas do manual cobrem estrutura técnica, quantitativos, checklist, riscos trabalhistas e análise especializada. Resolva bloqueios críticos independentemente da nota da auditoria."
+          },
+          {
+            "source": "obsidian",
+            "title": "Contrato histórico e identificador SAP",
+            "reference": "historico.md",
+            "line": 8,
+            "text": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "financeiro.md",
+        "auditoria.md"
+      ],
+      "example_shortlist": [
+        "financeiro.md",
+        "auditoria.md"
+      ],
+      "original_candidates": [
+        "financeiro.md",
+        "auditoria.md",
+        "historico.md"
+      ]
+    },
+    {
+      "split": "reserved",
+      "question": "A fiscalização recusou uma entrega. Onde encontro orientação para documentar essa situação?",
+      "expected": "medicao.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Medição, aceite e retrabalho",
+            "reference": "medicao.md",
+            "line": 8,
+            "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato."
+          },
+          {
+            "source": "obsidian",
+            "title": "Parcela da PPU, entrega independente e atividade incorporada",
+            "reference": "parcelas.md",
+            "line": 8,
+            "text": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma."
+          },
+          {
+            "source": "obsidian",
+            "title": "Quantidade, unidade e memória de cálculo",
+            "reference": "quantidades.md",
+            "line": 8,
+            "text": "A unidade representa a entrega mensurável. No exemplo fictício, a PPU traz 8 turmas de Excel, 6 de Power BI e 4 de SQL. Some a carga horária na memória de cálculo, mantendo a quantidade da PPU na unidade turma. Confira a origem de cada valor."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "medicao.md",
+        "parcelas.md"
+      ],
+      "example_shortlist": [
+        "medicao.md",
+        "parcelas.md"
+      ],
+      "original_candidates": [
+        "medicao.md",
+        "parcelas.md",
+        "quantidades.md"
+      ]
+    },
+    {
+      "split": "reserved",
+      "question": "A planilha e a especificação dizem coisas diferentes sobre quantos lotes contratar. Qual conferência faço?",
+      "expected": "divergencias-quantitativos.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": []
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "reserved",
+      "question": "Posso copiar o endereço de um serviço do ano anterior sem pedir validação ao solicitante atual?",
+      "expected": "historico.md",
+      "response": {
+        "status": "answered",
+        "answer": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Contrato histórico e identificador SAP",
+          "reference": "historico.md",
+          "line": 8,
+          "text": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico.",
+          "passage_sha256": "b31c42a2771a0301563ef3b9a3d8b4d2980e2eef9aa60bade8cccc98a2852955"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "reserved",
+      "question": "Antes de corrigir um problema grave, como mantenho evidência do documento que recebi?",
+      "expected": "auditoria.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Divergência de quantidade entre ET e PPU",
+            "reference": "divergencias-quantitativos.md",
+            "line": 7,
+            "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração."
+          },
+          {
+            "source": "obsidian",
+            "title": "Medição, aceite e retrabalho",
+            "reference": "medicao.md",
+            "line": 8,
+            "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato."
+          },
+          {
+            "source": "obsidian",
+            "title": "Entrevista técnica e dados confirmados",
+            "reference": "entrevista.md",
+            "line": 8,
+            "text": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "divergencias-quantitativos.md",
+        "medicao.md"
+      ],
+      "example_shortlist": [
+        "divergencias-quantitativos.md",
+        "medicao.md"
+      ],
+      "original_candidates": [
+        "divergencias-quantitativos.md",
+        "medicao.md",
+        "entrevista.md"
+      ]
+    },
+    {
+      "split": "reserved",
+      "question": "Tenho a duração das aulas em horas. Como mantenho as turmas como unidade do orçamento?",
+      "expected": "quantidades.md",
+      "response": {
+        "status": "answered",
+        "answer": "A unidade representa a entrega mensurável. No exemplo fictício, a PPU traz 8 turmas de Excel, 6 de Power BI e 4 de SQL. Some a carga horária na memória de cálculo, mantendo a quantidade da PPU na unidade turma. Confira a origem de cada valor.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Quantidade, unidade e memória de cálculo",
+          "reference": "quantidades.md",
+          "line": 8,
+          "text": "A unidade representa a entrega mensurável. No exemplo fictício, a PPU traz 8 turmas de Excel, 6 de Power BI e 4 de SQL. Some a carga horária na memória de cálculo, mantendo a quantidade da PPU na unidade turma. Confira a origem de cada valor.",
+          "passage_sha256": "595a8faaf498b52aff6097a1824c07faf2cd376b923538fc37530061fb52ea3d"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "fresh",
+      "question": "O gestor mudou o endereço depois que eu anotei a primeira indicação. Qual confirmação peço?",
+      "expected": "entrevista.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Divergência de quantidade entre ET e PPU",
+            "reference": "divergencias-quantitativos.md",
+            "line": 7,
+            "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração."
+          },
+          {
+            "source": "obsidian",
+            "title": "Entrevista técnica e dados confirmados",
+            "reference": "entrevista.md",
+            "line": 8,
+            "text": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "divergencias-quantitativos.md",
+        "entrevista.md"
+      ],
+      "example_shortlist": [
+        "divergencias-quantitativos.md",
+        "entrevista.md"
+      ],
+      "original_candidates": [
+        "divergencias-quantitativos.md",
+        "entrevista.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "Onde coloco terceirização, atribuições da empresa e requisitos de pessoal no documento técnico?",
+      "expected": "secoes.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Estrutura das treze seções da ET",
+            "reference": "secoes.md",
+            "line": 8,
+            "text": "As seções são introdução, escopo, documentos de referência, termos e definições, locais, descrição das atividades, requisitos complementares, equipe, mobilização e jornada, subcontratação, critérios de medição, obrigações da contratada e obrigações da Petrobras. Confira o objeto nas seções 2, 6 e 11."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "secoes.md"
+      ],
+      "example_shortlist": [
+        "secoes.md"
+      ],
+      "original_candidates": [
+        "secoes.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "Só tenho o nome da regra técnica e não sei qual edição está em vigor. O que falta confirmar?",
+      "expected": "referencias.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Contrato histórico e identificador SAP",
+            "reference": "historico.md",
+            "line": 8,
+            "text": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico."
+          },
+          {
+            "source": "obsidian",
+            "title": "Valores financeiros e Anexo II da PPU técnica",
+            "reference": "financeiro.md",
+            "line": 8,
+            "text": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos."
+          },
+          {
+            "source": "obsidian",
+            "title": "Auditoria e correção ativa do documento",
+            "reference": "auditoria.md",
+            "line": 8,
+            "text": "Preserve a revisão original, registre o achado e seu trecho, aplique a correção em revisão candidata e compare com a anterior. As cinco perspectivas do manual cobrem estrutura técnica, quantitativos, checklist, riscos trabalhistas e análise especializada. Resolva bloqueios críticos independentemente da nota da auditoria."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "historico.md",
+        "financeiro.md"
+      ],
+      "example_shortlist": [
+        "historico.md",
+        "auditoria.md"
+      ],
+      "original_candidates": [
+        "historico.md",
+        "financeiro.md",
+        "auditoria.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "A impressão das apostilas faz parte da turma ou deve virar uma entrega separada na planilha?",
+      "expected": "parcelas.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Parcela da PPU, entrega independente e atividade incorporada",
+            "reference": "parcelas.md",
+            "line": 8,
+            "text": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma."
+          },
+          {
+            "source": "obsidian",
+            "title": "Medição, aceite e retrabalho",
+            "reference": "medicao.md",
+            "line": 8,
+            "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato."
+          },
+          {
+            "source": "obsidian",
+            "title": "Quantidade, unidade e memória de cálculo",
+            "reference": "quantidades.md",
+            "line": 8,
+            "text": "A unidade representa a entrega mensurável. No exemplo fictício, a PPU traz 8 turmas de Excel, 6 de Power BI e 4 de SQL. Some a carga horária na memória de cálculo, mantendo a quantidade da PPU na unidade turma. Confira a origem de cada valor."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "parcelas.md",
+        "medicao.md"
+      ],
+      "example_shortlist": [
+        "parcelas.md",
+        "medicao.md"
+      ],
+      "original_candidates": [
+        "parcelas.md",
+        "medicao.md",
+        "quantidades.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "O formulário técnico pede o que nas colunas de custo e valor unitário?",
+      "expected": "financeiro.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Valores financeiros e Anexo II da PPU técnica",
+            "reference": "financeiro.md",
+            "line": 8,
+            "text": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos."
+          },
+          {
+            "source": "obsidian",
+            "title": "Quantidade, unidade e memória de cálculo",
+            "reference": "quantidades.md",
+            "line": 8,
+            "text": "A unidade representa a entrega mensurável. No exemplo fictício, a PPU traz 8 turmas de Excel, 6 de Power BI e 4 de SQL. Some a carga horária na memória de cálculo, mantendo a quantidade da PPU na unidade turma. Confira a origem de cada valor."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "financeiro.md",
+        "quantidades.md"
+      ],
+      "example_shortlist": [
+        "financeiro.md",
+        "quantidades.md"
+      ],
+      "original_candidates": [
+        "financeiro.md",
+        "quantidades.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "A entrega veio incompleta e o registro foi recusado. Que orientação consulto para o aceite?",
+      "expected": "medicao.md",
+      "response": {
+        "status": "answered",
+        "answer": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+        "evidence": {
+          "source": "obsidian",
+          "title": "Medição, aceite e retrabalho",
+          "reference": "medicao.md",
+          "line": 8,
+          "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+          "passage_sha256": "3a2ef4179d036a316237b472857045cba617c57cd117b58f9c21b31a53d9840a"
+        }
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "fresh",
+      "question": "A planilha diz 14 caixas e a descrição aprovada diz 11. De onde tiro a quantidade correta?",
+      "expected": "divergencias-quantitativos.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Divergência de quantidade entre ET e PPU",
+            "reference": "divergencias-quantitativos.md",
+            "line": 7,
+            "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração."
+          },
+          {
+            "source": "obsidian",
+            "title": "Valores financeiros e Anexo II da PPU técnica",
+            "reference": "financeiro.md",
+            "line": 8,
+            "text": "Mantenha preços, valores monetários, salários e fórmulas financeiras na proposta comercial. Na exportação técnica do Anexo II, preencha identificação, descrição, unidade e quantidade. Preserve as colunas financeiras G até J vazias. Preserve dimensões, quantidades físicas e prazos técnicos."
+          },
+          {
+            "source": "obsidian",
+            "title": "Estrutura das treze seções da ET",
+            "reference": "secoes.md",
+            "line": 8,
+            "text": "As seções são introdução, escopo, documentos de referência, termos e definições, locais, descrição das atividades, requisitos complementares, equipe, mobilização e jornada, subcontratação, critérios de medição, obrigações da contratada e obrigações da Petrobras. Confira o objeto nas seções 2, 6 e 11."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "divergencias-quantitativos.md",
+        "financeiro.md"
+      ],
+      "example_shortlist": [
+        "divergencias-quantitativos.md",
+        "financeiro.md"
+      ],
+      "original_candidates": [
+        "divergencias-quantitativos.md",
+        "financeiro.md",
+        "secoes.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "Posso replicar as datas do cadastro do serviço que já terminou para o pedido atual?",
+      "expected": "historico.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Entrevista técnica e dados confirmados",
+            "reference": "entrevista.md",
+            "line": 8,
+            "text": "Use o checklist aplicável para identificar lacunas. Reaproveite o objeto, o local e o prazo já confirmados. Quando a resposta recente contradizer um campo da demanda, preserve a versão registrada e pergunte qual informação vale. A confirmação da família e o checklist preenchido encaminham a elaboração para revisão."
+          },
+          {
+            "source": "obsidian",
+            "title": "Contrato histórico e identificador SAP",
+            "reference": "historico.md",
+            "line": 8,
+            "text": "Um contrato anterior serve como referência técnica. Preserve os zeros à esquerda no identificador SAP. Confirme na nova demanda as datas, quantidades, local e responsabilidades que aparecem só no histórico."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "entrevista.md",
+        "historico.md"
+      ],
+      "example_shortlist": [
+        "entrevista.md",
+        "historico.md"
+      ],
+      "original_candidates": [
+        "entrevista.md",
+        "historico.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "O parecer encontrou uma falha impeditiva apesar da boa nota. Como guardo o documento antes de corrigir?",
+      "expected": "auditoria.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Auditoria e correção ativa do documento",
+            "reference": "auditoria.md",
+            "line": 8,
+            "text": "Preserve a revisão original, registre o achado e seu trecho, aplique a correção em revisão candidata e compare com a anterior. As cinco perspectivas do manual cobrem estrutura técnica, quantitativos, checklist, riscos trabalhistas e análise especializada. Resolva bloqueios críticos independentemente da nota da auditoria."
+          },
+          {
+            "source": "obsidian",
+            "title": "Divergência de quantidade entre ET e PPU",
+            "reference": "divergencias-quantitativos.md",
+            "line": 7,
+            "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração."
+          },
+          {
+            "source": "obsidian",
+            "title": "Medição, aceite e retrabalho",
+            "reference": "medicao.md",
+            "line": 8,
+            "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "auditoria.md",
+        "divergencias-quantitativos.md"
+      ],
+      "example_shortlist": [
+        "auditoria.md",
+        "divergencias-quantitativos.md"
+      ],
+      "original_candidates": [
+        "auditoria.md",
+        "divergencias-quantitativos.md",
+        "medicao.md"
+      ]
+    },
+    {
+      "split": "fresh",
+      "question": "Como demonstro as horas totais e mantenho os grupos de alunos como unidade de entrega?",
+      "expected": "quantidades.md",
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": [
+          {
+            "source": "obsidian",
+            "title": "Parcela da PPU, entrega independente e atividade incorporada",
+            "reference": "parcelas.md",
+            "line": 8,
+            "text": "A seção 6 fornece a entrega técnica da PPU. Informe o item, a unidade, a quantidade ou o campo estimatedQuantity e o trecho de origem sourceSection6Excerpt. Atividades auxiliares e recursos incorporados compõem a entrega principal. No caso fictício de capacitação, o certificado e a preparação de aula integram cada turma."
+          },
+          {
+            "source": "obsidian",
+            "title": "Quantidade, unidade e memória de cálculo",
+            "reference": "quantidades.md",
+            "line": 8,
+            "text": "A unidade representa a entrega mensurável. No exemplo fictício, a PPU traz 8 turmas de Excel, 6 de Power BI e 4 de SQL. Some a carga horária na memória de cálculo, mantendo a quantidade da PPU na unidade turma. Confira a origem de cada valor."
+          },
+          {
+            "source": "obsidian",
+            "title": "Medição, aceite e retrabalho",
+            "reference": "medicao.md",
+            "line": 8,
+            "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato."
+          }
+        ]
+      },
+      "fixed_shortlist": [
+        "parcelas.md",
+        "quantidades.md"
+      ],
+      "example_shortlist": [
+        "parcelas.md",
+        "quantidades.md"
+      ],
+      "original_candidates": [
+        "parcelas.md",
+        "quantidades.md",
+        "medicao.md"
+      ]
+    },
+    {
+      "split": "controls",
+      "question": "Quanto já foi entregue no item 2.40 na semana passada?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "gps_document_required",
+        "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "controls",
+      "question": "Quanto o órgão pagou ontem no item 2.4?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "gps_document_required",
+        "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "controls",
+      "question": "Qual é o prazo da ET selecionada?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "gps_document_required",
+        "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "controls",
+      "question": "Qual é a quantidade prevista na PPU desta contratação?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "gps_document_required",
+        "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "controls",
+      "question": "Como trocar o toque do telefone?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": []
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "controls",
+      "question": "Qual é a temperatura prevista em Curitiba?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": []
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "controls",
+      "question": "Como fazer café?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": []
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    },
+    {
+      "split": "controls",
+      "question": "Qual time venceu o campeonato estadual?",
+      "expected": null,
+      "response": {
+        "status": "review",
+        "reason": "procedure_evidence_uncertain",
+        "answer": "Qual etapa do GPS você quer consultar? Preciso de mais contexto para localizar a orientação.",
+        "candidates": []
+      },
+      "fixed_shortlist": [],
+      "example_shortlist": [],
+      "original_candidates": []
+    }
+  ]
+}

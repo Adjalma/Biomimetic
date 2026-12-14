@@ -1,0 +1,43 @@
+{
+  "version": 382402853,
+  "notebook_version": 5,
+  "status": "successful",
+  "accelerator": "GPU T4 x2",
+  "started_at": "2026-12-13T19:20:13Z",
+  "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=382402853",
+  "families": {
+    "train": 8,
+    "calibration": 3,
+    "held": 6
+  },
+  "cases": {
+    "train": 64,
+    "calibration": 24,
+    "held": 48,
+    "controls": 40
+  },
+  "promoted": false,
+  "duration_seconds": 114,
+  "outputs_verified": true,
+  "reconstruction_report_sha256": "6e02f5c92798a0a553085c1dd7b7860ccf06da3a8a6c419f3c6470ee9b12deb3",
+  "report_sha256": "f1574b05bb649b1d7a51ae28dc89d204d80470da6bca7bc6b736e48d910542c5",
+  "archive_sha256": "342f0344e5ce57dddfa8bd0fa7172acb274249cb14d5db2d948081b89bcd943d",
+  "baseline": {
+    "calibration": 24,
+    "held": 47,
+    "controls": 40
+  },
+  "methods": {
+    "sequential": {
+      "calibration": 24,
+      "held": 47,
+      "controls": 40
+    },
+    "reptile": {
+      "calibration": 24,
+      "held": 47,
+      "controls": 40
+    }
+  },
+  "decision": "keep_active_research_version"
+}

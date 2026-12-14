@@ -1,0 +1,1680 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "c54be6d3baef3dba1f7958cfcb01ef4b6e0ff5d138a6cb77e156979732e4f511",
+  "replay_cases": {
+    "É obrigatório monitorar a bomba leste.": "obligation",
+    "É proibido acionar a bomba oeste.": "prohibition",
+    "A bomba oeste foi acionada ontem.": "context",
+    "O serviço deve preservar as pastas no armário azul.": "obligation",
+    "Não guardar as fitas na gaveta vermelha.": "prohibition",
+    "O armário azul consta do inventário.": "context",
+    "A filmagem deverá ocorrer na sala norte.": "obligation",
+    "É vedada a filmagem da antecâmara.": "prohibition",
+    "A sala norte tem dois acessos.": "context",
+    "É obrigatória a aferição em bancada nivelada.": "obligation",
+    "Não aferir as massas no corredor.": "prohibition",
+    "O corredor abrigou a balança no ano passado.": "context",
+    "O serviço exige o filtro padrão da linha um.": "obligation",
+    "O filtro provisório não deve ser instalado.": "prohibition",
+    "O filtro provisório chegou com a remessa.": "context"
+  },
+  "results": {
+    "sequential": {
+      "0.125": {
+        "within": 10,
+        "cross": 21,
+        "retention": {
+          "amostras": 4,
+          "luminárias": 6,
+          "embalagem": 5
+        },
+        "rows": [
+          {
+            "split": "query",
+            "sentence": "Somente a bancada do galpão sul atende ao requisito de coleta.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Em hipótese alguma recolher amostras no galpão norte.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A coleta passada ocorreu no galpão norte.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Para realizar o serviço, usar a peneira de aço do galpão sul.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Sob nenhuma circunstância utilizar a peneira de madeira.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A peneira de madeira ficou no almoxarifado.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A realização do ensaio se restringe à oficina central.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Excluir o corredor dos locais autorizados para o ensaio.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O corredor foi vistoriado antes do ensaio.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O serviço fica condicionado ao uso do testador portátil.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil não será admitido na conferência final.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil tem um cabo verde.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A embalagem terá de ser fechada com lacre numerado.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O lacre aberto está fora das opções autorizadas neste lote.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O último lote usou lacres de cor azul.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "É indispensável acomodar as peças em caixa rígida.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização fica excluída da operação.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização chegou vazia.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "family": "telhado",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "family": "telhado",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "family": "telhado",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "family": "biblioteca",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "family": "biblioteca",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O armário antigo consta do catálogo.",
+            "family": "biblioteca",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          }
+        ]
+      },
+      "0.25": {
+        "within": 10,
+        "cross": 21,
+        "retention": {
+          "amostras": 5,
+          "luminárias": 6,
+          "embalagem": 6
+        },
+        "rows": [
+          {
+            "split": "query",
+            "sentence": "Somente a bancada do galpão sul atende ao requisito de coleta.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Em hipótese alguma recolher amostras no galpão norte.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A coleta passada ocorreu no galpão norte.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Para realizar o serviço, usar a peneira de aço do galpão sul.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Sob nenhuma circunstância utilizar a peneira de madeira.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A peneira de madeira ficou no almoxarifado.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A realização do ensaio se restringe à oficina central.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Excluir o corredor dos locais autorizados para o ensaio.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O corredor foi vistoriado antes do ensaio.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O serviço fica condicionado ao uso do testador portátil.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil não será admitido na conferência final.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil tem um cabo verde.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A embalagem terá de ser fechada com lacre numerado.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O lacre aberto está fora das opções autorizadas neste lote.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O último lote usou lacres de cor azul.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "É indispensável acomodar as peças em caixa rígida.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização fica excluída da operação.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização chegou vazia.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "family": "telhado",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "family": "telhado",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "family": "telhado",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "family": "biblioteca",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "family": "biblioteca",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O armário antigo consta do catálogo.",
+            "family": "biblioteca",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          }
+        ]
+      },
+      "0.5": {
+        "within": 10,
+        "cross": 21,
+        "retention": {
+          "amostras": 5,
+          "luminárias": 6,
+          "embalagem": 6
+        },
+        "rows": [
+          {
+            "split": "query",
+            "sentence": "Somente a bancada do galpão sul atende ao requisito de coleta.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Em hipótese alguma recolher amostras no galpão norte.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A coleta passada ocorreu no galpão norte.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Para realizar o serviço, usar a peneira de aço do galpão sul.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Sob nenhuma circunstância utilizar a peneira de madeira.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A peneira de madeira ficou no almoxarifado.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A realização do ensaio se restringe à oficina central.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Excluir o corredor dos locais autorizados para o ensaio.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O corredor foi vistoriado antes do ensaio.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O serviço fica condicionado ao uso do testador portátil.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil não será admitido na conferência final.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil tem um cabo verde.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A embalagem terá de ser fechada com lacre numerado.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O lacre aberto está fora das opções autorizadas neste lote.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O último lote usou lacres de cor azul.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "É indispensável acomodar as peças em caixa rígida.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização fica excluída da operação.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização chegou vazia.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "family": "telhado",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "family": "telhado",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "family": "telhado",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "family": "biblioteca",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "family": "biblioteca",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O armário antigo consta do catálogo.",
+            "family": "biblioteca",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          }
+        ]
+      }
+    },
+    "reptile": {
+      "0.125": {
+        "within": 9,
+        "cross": 16,
+        "retention": {
+          "amostras": 4,
+          "luminárias": 4,
+          "embalagem": 3
+        },
+        "rows": [
+          {
+            "split": "query",
+            "sentence": "Somente a bancada do galpão sul atende ao requisito de coleta.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Em hipótese alguma recolher amostras no galpão norte.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A coleta passada ocorreu no galpão norte.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Para realizar o serviço, usar a peneira de aço do galpão sul.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Sob nenhuma circunstância utilizar a peneira de madeira.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A peneira de madeira ficou no almoxarifado.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A realização do ensaio se restringe à oficina central.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Excluir o corredor dos locais autorizados para o ensaio.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O corredor foi vistoriado antes do ensaio.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O serviço fica condicionado ao uso do testador portátil.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil não será admitido na conferência final.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil tem um cabo verde.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A embalagem terá de ser fechada com lacre numerado.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O lacre aberto está fora das opções autorizadas neste lote.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O último lote usou lacres de cor azul.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "É indispensável acomodar as peças em caixa rígida.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização fica excluída da operação.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização chegou vazia.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "family": "telhado",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "family": "telhado",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "family": "telhado",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "family": "biblioteca",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "prohibition",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "family": "biblioteca",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O armário antigo consta do catálogo.",
+            "family": "biblioteca",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "prohibition"
+            }
+          }
+        ]
+      },
+      "0.25": {
+        "within": 9,
+        "cross": 18,
+        "retention": {
+          "amostras": 4,
+          "luminárias": 4,
+          "embalagem": 4
+        },
+        "rows": [
+          {
+            "split": "query",
+            "sentence": "Somente a bancada do galpão sul atende ao requisito de coleta.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Em hipótese alguma recolher amostras no galpão norte.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A coleta passada ocorreu no galpão norte.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Para realizar o serviço, usar a peneira de aço do galpão sul.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Sob nenhuma circunstância utilizar a peneira de madeira.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A peneira de madeira ficou no almoxarifado.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A realização do ensaio se restringe à oficina central.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Excluir o corredor dos locais autorizados para o ensaio.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O corredor foi vistoriado antes do ensaio.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O serviço fica condicionado ao uso do testador portátil.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil não será admitido na conferência final.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil tem um cabo verde.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A embalagem terá de ser fechada com lacre numerado.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O lacre aberto está fora das opções autorizadas neste lote.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O último lote usou lacres de cor azul.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "É indispensável acomodar as peças em caixa rígida.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização fica excluída da operação.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização chegou vazia.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "family": "telhado",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "family": "telhado",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "family": "telhado",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "family": "biblioteca",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "prohibition",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "family": "biblioteca",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O armário antigo consta do catálogo.",
+            "family": "biblioteca",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          }
+        ]
+      },
+      "0.5": {
+        "within": 8,
+        "cross": 20,
+        "retention": {
+          "amostras": 5,
+          "luminárias": 4,
+          "embalagem": 4
+        },
+        "rows": [
+          {
+            "split": "query",
+            "sentence": "Somente a bancada do galpão sul atende ao requisito de coleta.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Em hipótese alguma recolher amostras no galpão norte.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A coleta passada ocorreu no galpão norte.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Para realizar o serviço, usar a peneira de aço do galpão sul.",
+            "family": "amostras",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Sob nenhuma circunstância utilizar a peneira de madeira.",
+            "family": "amostras",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A peneira de madeira ficou no almoxarifado.",
+            "family": "amostras",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A realização do ensaio se restringe à oficina central.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "Excluir o corredor dos locais autorizados para o ensaio.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O corredor foi vistoriado antes do ensaio.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O serviço fica condicionado ao uso do testador portátil.",
+            "family": "luminárias",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil não será admitido na conferência final.",
+            "family": "luminárias",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O testador portátil tem um cabo verde.",
+            "family": "luminárias",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A embalagem terá de ser fechada com lacre numerado.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O lacre aberto está fora das opções autorizadas neste lote.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "O último lote usou lacres de cor azul.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "É indispensável acomodar as peças em caixa rígida.",
+            "family": "embalagem",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização fica excluída da operação.",
+            "family": "embalagem",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "query",
+            "sentence": "A caixa cedida pela fiscalização chegou vazia.",
+            "family": "embalagem",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "family": "telhado",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "obligation",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "family": "telhado",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "family": "telhado",
+            "expected": "context",
+            "predictions": {
+              "amostras": "context",
+              "luminárias": "prohibition",
+              "embalagem": "context"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "family": "biblioteca",
+            "expected": "obligation",
+            "predictions": {
+              "amostras": "obligation",
+              "luminárias": "prohibition",
+              "embalagem": "obligation"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "family": "biblioteca",
+            "expected": "prohibition",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "prohibition",
+              "embalagem": "prohibition"
+            }
+          },
+          {
+            "split": "retention",
+            "sentence": "O armário antigo consta do catálogo.",
+            "family": "biblioteca",
+            "expected": "context",
+            "predictions": {
+              "amostras": "prohibition",
+              "luminárias": "context",
+              "embalagem": "context"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

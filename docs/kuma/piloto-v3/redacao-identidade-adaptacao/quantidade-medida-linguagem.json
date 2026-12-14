@@ -1,0 +1,974 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "source_sha256": "8109df14fac664be8fc16004adf81595f813939f6f9c7f485731d57d5465c423",
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "cases": [
+    {
+      "question": "Quanto foi medido no item 2.04?",
+      "group": "measured",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Quanto mediram do item 2.04?",
+      "group": "measured",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Quanto já foi medido para o item 2.04?",
+      "group": "measured",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Quantos lotes foram medidos no item 2.04?",
+      "group": "measured",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Quantos lotes passaram na medição do item 2.04?",
+      "group": "measured",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Qual a quantidade já medida do item 2.04?",
+      "group": "measured",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "No item 2.04, quanto mediram?",
+      "group": "measured",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Para o item 2.04, quanto consta no boletim de medição?",
+      "group": "measured",
+      "before": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "after": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-42 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-42",
+            "updated_at": "2026-12-13T20:25:00Z",
+            "document_sha256": "e62f9ec0de68a7a2ab85867bf3b82fb56051353595abbb68ffddc0dc88f1dee5",
+            "reference": "BM-FICTICIO-42",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Quanto a ET prevê para o item 2.04?",
+      "group": "planned",
+      "before": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "after": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Qual é a quantidade prevista do item 2.04?",
+      "group": "planned",
+      "before": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "after": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Quantos lotes devem ser medidos no item 2.04?",
+      "group": "planned",
+      "before": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "after": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Quanto a PPU propõe para o item 2.04?",
+      "group": "planned",
+      "before": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "after": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Quantos lotes já foram entregues no item 2.04?",
+      "group": "other_event",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "O item 2.04 foi executado?",
+      "group": "other_event",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "O fiscal já aprovou o aceite do item 2.04?",
+      "group": "other_event",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Em que data o item 2.04 foi medido?",
+      "group": "other_event",
+      "before": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "after": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Qual o valor da fatura do item 2.04?",
+      "group": "commercial",
+      "before": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      },
+      "after": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Qual é o preço unitário do item 2.04?",
+      "group": "commercial",
+      "before": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      },
+      "after": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Quanto custou a medição do item 2.04?",
+      "group": "commercial",
+      "before": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "c3c00180d5cb49d8f5c7c4cfa1a448e9915c7d13e42f94c1e3bfe09f6fdf4f73"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "4db95d88cde86ec71c117aeb02fa0b16285f79687f1b3b5fd253ababd2fc6116"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "after": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      },
+      "before_exact": false,
+      "after_exact": true
+    }
+  ],
+  "checks": {
+    "missing": true,
+    "missing_item": true,
+    "stale": true
+  },
+  "before": 10,
+  "after": 19
+}

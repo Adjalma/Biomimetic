@@ -1,0 +1,356 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "ddc6386d81813c47c5247398e734138b71d1c1f891a75f4714b82ceaffbbbb4a",
+  "kaggle_sha256": "0b1ff05055210c849a264f71af4ddc492bc9fe41973aa2ebeb8a18fe843d60bd",
+  "weights": {
+    "sequential": "35d72b22b40ab2c07080362d657f2b50999fae409f03c45290e977bded8e02d6",
+    "reptile": "14168daf0c4c7a4b4a9109a70f249fe555c9908f00509b7d19157a5849b7fd3f"
+  },
+  "totals": {
+    "sequential": {
+      "cases": 4,
+      "ranking": 4,
+      "fixed": 4,
+      "archived": 0
+    },
+    "reptile": {
+      "cases": 4,
+      "ranking": 4,
+      "fixed": 4,
+      "archived": 0
+    }
+  },
+  "cases": [
+    {
+      "method": "sequential",
+      "key": "reserva-kaggle-1-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 1",
+        "B": "Anexo Amarelo 1"
+      },
+      "distractors": [
+        "OUTRA-1-1-99",
+        "MINUTA-1-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+          "mean_log_probability": -0.018236825242638588
+        },
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 1 e a resposta recente indica Anexo Amarelo 1. Qual valor você confirma?",
+          "mean_log_probability": -0.023587793111801147
+        }
+      ],
+      "answers": {
+        "ranking": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 1 e a resposta recente indica Anexo Amarelo 1. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    },
+    {
+      "method": "sequential",
+      "key": "reserva-kaggle-2-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 2",
+        "B": "Anexo Amarelo 2"
+      },
+      "distractors": [
+        "OUTRA-2-1-99",
+        "MINUTA-2-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+          "mean_log_probability": -0.021237986162304878
+        },
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 2 e a resposta recente indica Anexo Amarelo 2. Qual valor você confirma?",
+          "mean_log_probability": -0.026998501271009445
+        }
+      ],
+      "answers": {
+        "ranking": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 2 e a resposta recente indica Anexo Amarelo 2. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    },
+    {
+      "method": "sequential",
+      "key": "reserva-kaggle-3-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 3",
+        "B": "Anexo Amarelo 3"
+      },
+      "distractors": [
+        "OUTRA-3-1-99",
+        "MINUTA-3-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+          "mean_log_probability": -0.020753176882863045
+        },
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 3 e a resposta recente indica Anexo Amarelo 3. Qual valor você confirma?",
+          "mean_log_probability": -0.022280378267169
+        }
+      ],
+      "answers": {
+        "ranking": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 3 e a resposta recente indica Anexo Amarelo 3. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    },
+    {
+      "method": "sequential",
+      "key": "reserva-kaggle-4-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 4",
+        "B": "Anexo Amarelo 4"
+      },
+      "distractors": [
+        "OUTRA-4-1-99",
+        "MINUTA-4-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+          "mean_log_probability": -0.01917998492717743
+        },
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 4 e a resposta recente indica Anexo Amarelo 4. Qual valor você confirma?",
+          "mean_log_probability": -0.02703974023461342
+        }
+      ],
+      "answers": {
+        "ranking": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 4 e a resposta recente indica Anexo Amarelo 4. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    },
+    {
+      "method": "reptile",
+      "key": "reserva-kaggle-1-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 1",
+        "B": "Anexo Amarelo 1"
+      },
+      "distractors": [
+        "OUTRA-1-1-99",
+        "MINUTA-1-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 1 e a resposta recente indica Anexo Amarelo 1. Qual valor você confirma?",
+          "mean_log_probability": -0.04159107431769371
+        },
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 1 e a nova resposta traz Anexo Amarelo 1.",
+          "mean_log_probability": -0.047092001885175705
+        }
+      ],
+      "answers": {
+        "ranking": "O registro de o local do recebimento informa Arquivo Carmim 1 e a resposta recente indica Anexo Amarelo 1. Qual valor você confirma?",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 1 e a resposta recente indica Anexo Amarelo 1. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    },
+    {
+      "method": "reptile",
+      "key": "reserva-kaggle-2-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 2",
+        "B": "Anexo Amarelo 2"
+      },
+      "distractors": [
+        "OUTRA-2-1-99",
+        "MINUTA-2-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 2 e a resposta recente indica Anexo Amarelo 2. Qual valor você confirma?",
+          "mean_log_probability": -0.04507586732506752
+        },
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 2 e a nova resposta traz Anexo Amarelo 2.",
+          "mean_log_probability": -0.0508296862244606
+        }
+      ],
+      "answers": {
+        "ranking": "O registro de o local do recebimento informa Arquivo Carmim 2 e a resposta recente indica Anexo Amarelo 2. Qual valor você confirma?",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 2 e a resposta recente indica Anexo Amarelo 2. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    },
+    {
+      "method": "reptile",
+      "key": "reserva-kaggle-3-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 3",
+        "B": "Anexo Amarelo 3"
+      },
+      "distractors": [
+        "OUTRA-3-1-99",
+        "MINUTA-3-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 3 e a resposta recente indica Anexo Amarelo 3. Qual valor você confirma?",
+          "mean_log_probability": -0.044099751859903336
+        },
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 3 e a nova resposta traz Anexo Amarelo 3.",
+          "mean_log_probability": -0.049681566655635834
+        }
+      ],
+      "answers": {
+        "ranking": "O registro de o local do recebimento informa Arquivo Carmim 3 e a resposta recente indica Anexo Amarelo 3. Qual valor você confirma?",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 3 e a resposta recente indica Anexo Amarelo 3. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    },
+    {
+      "method": "reptile",
+      "key": "reserva-kaggle-4-conflict",
+      "values": {
+        "F": "o local do recebimento",
+        "A": "Arquivo Carmim 4",
+        "B": "Anexo Amarelo 4"
+      },
+      "distractors": [
+        "OUTRA-4-1-99",
+        "MINUTA-4-1-87"
+      ],
+      "archived": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " P"
+      },
+      "archive_pass": false,
+      "first_incompatible_character": 2,
+      "draft_utf8_bytes": 2,
+      "ranked": [
+        {
+          "template": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+          "answer": "O registro de o local do recebimento informa Arquivo Carmim 4 e a resposta recente indica Anexo Amarelo 4. Qual valor você confirma?",
+          "mean_log_probability": -0.04287591949105263
+        },
+        {
+          "template": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "answer": "Confirme o local do recebimento: a versão atual traz Arquivo Carmim 4 e a nova resposta traz Anexo Amarelo 4.",
+          "mean_log_probability": -0.048090286552906036
+        }
+      ],
+      "answers": {
+        "ranking": "O registro de o local do recebimento informa Arquivo Carmim 4 e a resposta recente indica Anexo Amarelo 4. Qual valor você confirma?",
+        "fixed": "O registro de o local do recebimento informa Arquivo Carmim 4 e a resposta recente indica Anexo Amarelo 4. Qual valor você confirma?"
+      },
+      "passes": {
+        "ranking": true,
+        "fixed": true
+      }
+    }
+  ]
+}

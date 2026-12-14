@@ -1,0 +1,78 @@
+{
+  "completed": {
+    "version": 382231869,
+    "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=382231869",
+    "status": "successful",
+    "accelerator": "GPU T4 x2",
+    "train_cases": 1500,
+    "updates_per_arm": 3072,
+    "arms": 4,
+    "reference_validation_correct": 160,
+    "validation_correct_by_arm": 160,
+    "quantity_preserved": 32,
+    "protected_preserved": 40,
+    "conversation_preserved": 5,
+    "incorporated_corrected": 24,
+    "conflicts_corrected": 40,
+    "interview_corrected": 24,
+    "promoted_new_architecture": false,
+    "duration_seconds": 607,
+    "retention_gate": true,
+    "output_url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/output?scriptVersionId=382231869"
+  },
+  "superseded": {
+    "version": 382229082,
+    "status": "cancelled"
+  },
+  "deadline_utc": "2026-12-14T10:00:00Z",
+  "second_round": {
+    "version": 382236607,
+    "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=382236607",
+    "status": "successful",
+    "accelerator": "GPU T4 x2",
+    "train_cases": 1500,
+    "duration_seconds": 420,
+    "calibration_before": 40,
+    "calibration_after": 48,
+    "held_before": 55,
+    "held_after": 72,
+    "updates_per_arm": 3084,
+    "result": "reptile_selected_by_predefined_tiebreak",
+    "new_trained_projection_weights": 1179648,
+    "local_report": "/workspace/kuma-research/kuma-unificada/kaggle-382236607/kuma-unificada/casos-dificeis/report.json",
+    "output_url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/output?scriptVersionId=382236607"
+  },
+  "third_round": {
+    "version": 382271103,
+    "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=382271103",
+    "status": "successful",
+    "accelerator": "GPU T4 x2",
+    "privacy": "private",
+    "observed_started_at": "2026-12-13T10:46:26-03:00",
+    "quota_display_before_start": "01:53 / 30 hrs",
+    "experiment": "transferencia-familias",
+    "duration_seconds": 127,
+    "output_url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/output?scriptVersionId=382271103",
+    "local_report": "/workspace/kuma-research/kuma-unificada/kaggle-382271103/report.json",
+    "local_reconstruction": "/workspace/kuma-research/kuma-unificada/kaggle-382271103/reconstruction.json",
+    "baseline": {
+      "calibration": 31,
+      "held": 59,
+      "controls": 40
+    },
+    "arms": {
+      "sequential": {
+        "calibration": 31,
+        "held": 64,
+        "controls": 40
+      },
+      "reptile": {
+        "calibration": 31,
+        "held": 61,
+        "controls": 40
+      }
+    },
+    "decision": "keep_active_research_version",
+    "outputs_verified": true
+  }
+}

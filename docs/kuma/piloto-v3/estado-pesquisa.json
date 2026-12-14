@@ -1,0 +1,2234 @@
+{
+  "active": {
+    "format": "kuma-unified-profile-v1",
+    "name": "Kuma",
+    "version": "500m-v3",
+    "development_branch": "research/kuma-local-from-scratch",
+    "active_base_parameters": 499988736,
+    "checkpoint": "kuma-unificada-500m-v3.pt",
+    "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+    "bytes": 2027004971,
+    "local_path": "/workspace/kuma-research/kuma-unificada/liberacao-v3/kuma-unificada-500m-v3.pt",
+    "retention_report": "/workspace/kuma-research/kuma-unificada/liberacao-v3/retencao.json",
+    "kaggle_source_version": 382007434,
+    "kaggle_original": "/workspace/kuma-research/kuma-unificada/kuma-500m-kaggle-382007434.pt",
+    "kaggle_original_sha256": "d54bb1fdd57ede80589b8c8a0843ec0496a5038ed209af17aefc8538b00bafca",
+    "archived_base": "/workspace/kuma-research/kuma-unificada/manifesto-198m-historico.json",
+    "allow_training_from_archived_base": false,
+    "production_ready": false,
+    "gps_modified": false,
+    "training_report": "/workspace/kuma-research/kuma-unificada/evolucao-01/report.json",
+    "draft_report": "/workspace/kuma-research/kuma-unificada/liberacao-local/minutas.json",
+    "previous_active_manifest": "/workspace/kuma-research/kuma-unificada/manifesto-500m-v2.json",
+    "learned_band_report": "/workspace/kuma-research/kuma-unificada/liberacao-v3/verificacao.json",
+    "latest_kaggle_version": 382236607
+  },
+  "kaggle": {
+    "completed": {
+      "version": 382231869,
+      "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=382231869",
+      "status": "successful",
+      "accelerator": "GPU T4 x2",
+      "train_cases": 1500,
+      "updates_per_arm": 3072,
+      "arms": 4,
+      "reference_validation_correct": 160,
+      "validation_correct_by_arm": 160,
+      "quantity_preserved": 32,
+      "protected_preserved": 40,
+      "conversation_preserved": 5,
+      "incorporated_corrected": 24,
+      "conflicts_corrected": 40,
+      "interview_corrected": 24,
+      "promoted_new_architecture": false,
+      "duration_seconds": 607,
+      "retention_gate": true,
+      "output_url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/output?scriptVersionId=382231869"
+    },
+    "superseded": {
+      "version": 382229082,
+      "status": "cancelled"
+    },
+    "deadline_utc": "2026-12-14T10:00:00Z",
+    "second_round": {
+      "version": 382236607,
+      "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=382236607",
+      "status": "successful",
+      "accelerator": "GPU T4 x2",
+      "train_cases": 1500,
+      "duration_seconds": 420,
+      "calibration_before": 40,
+      "calibration_after": 48,
+      "held_before": 55,
+      "held_after": 72,
+      "updates_per_arm": 3084,
+      "result": "reptile_selected_by_predefined_tiebreak",
+      "new_trained_projection_weights": 1179648,
+      "local_report": "/workspace/kuma-research/kuma-unificada/kaggle-382236607/kuma-unificada/casos-dificeis/report.json",
+      "output_url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/output?scriptVersionId=382236607"
+    },
+    "third_round": {
+      "version": 382271103,
+      "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=382271103",
+      "status": "successful",
+      "accelerator": "GPU T4 x2",
+      "privacy": "private",
+      "observed_started_at": "2026-12-13T10:46:26-03:00",
+      "quota_display_before_start": "01:53 / 30 hrs",
+      "experiment": "transferencia-familias",
+      "duration_seconds": 127,
+      "output_url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/output?scriptVersionId=382271103",
+      "local_report": "/workspace/kuma-research/kuma-unificada/kaggle-382271103/report.json",
+      "local_reconstruction": "/workspace/kuma-research/kuma-unificada/kaggle-382271103/reconstruction.json",
+      "baseline": {
+        "calibration": 31,
+        "held": 59,
+        "controls": 40
+      },
+      "arms": {
+        "sequential": {
+          "calibration": 31,
+          "held": 64,
+          "controls": 40
+        },
+        "reptile": {
+          "calibration": 31,
+          "held": 61,
+          "controls": 40
+        }
+      },
+      "decision": "keep_active_research_version",
+      "outputs_verified": true
+    }
+  },
+  "scheduled_review": "2026-12-14T07:00:00-03:00",
+  "gpu_time_confirmed_seconds": 1268,
+  "validation_in_progress": [],
+  "test_suite": {
+    "passed": 320
+  },
+  "paused_local_redundant_runs": [
+    "teste-casos-dificeis",
+    "aprender-com-4-exemplos",
+    "referencias-historicas"
+  ],
+  "gate_supervisor": "/workspace/kuma-research/kuma-unificada/fechar-v3.sh",
+  "candidate": {
+    "checkpoint": "/workspace/kuma-research/kuma-unificada/liberacao-v3/kuma-unificada-500m-v3.pt",
+    "sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+    "baseline": 55,
+    "held": 72,
+    "local_sequential": 72,
+    "local_reptile": 72,
+    "protected": 40,
+    "status": "promoted"
+  },
+  "adaptation_v3": {
+    "report": "/workspace/kuma-research/kuma-unificada/adaptacao-v3.json",
+    "completed": true,
+    "selection_updates": 0,
+    "reptile_reserved": 7,
+    "sequential_reserved": 8,
+    "reserved_cases": 8
+  },
+  "extraction_v3": {
+    "before": 16,
+    "after": 32,
+    "fictional_pairs": 32,
+    "failing_guard_controls": 0,
+    "guard_controls": 7,
+    "public_overlay_cases": 18,
+    "public_overlay_exact": 18,
+    "linked_items": 20,
+    "linked_items_exact": 20,
+    "end_to_end_cases": 4,
+    "end_to_end_exact": 4,
+    "conflicting_measurement_blocked": true,
+    "conflicting_measurement_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ponta-a-ponta-secoes.json",
+    "measurement_agreement_with_wrong_ppu_unit_blocked": true,
+    "mixed_document_types": {
+      "et_quantity": 8,
+      "ppu_quantity": 11,
+      "pending_et": "gps_et_scope_unavailable",
+      "named_source_checks": 3
+    }
+  },
+  "new_gps_families": {
+    "report": "/workspace/kuma-research/kuma-unificada/transferencia-familias/report.json",
+    "notebook": "/workspace/kuma-research/kuma-unificada/transferencia-familias/KUMA_500M_V3_TRANSFERENCIA_GPU.ipynb",
+    "status": "complete",
+    "device": "cpu",
+    "train_cases": 128,
+    "held_cases": 64,
+    "baseline_held": 59,
+    "normalization_diagnostic": {
+      "recovered": 6,
+      "cases": 6,
+      "report": "/workspace/kuma-research/kuma-unificada/transferencia-familias/normalizacao-diagnostico.json"
+    },
+    "calibration": 31,
+    "calibration_cases": 32,
+    "retained": 40,
+    "held_sequential": 64,
+    "held_reptile": 61,
+    "updates_per_arm": 144,
+    "candidate_promoted": false
+  },
+  "mixed_session": {
+    "passed": 44,
+    "report": "/workspace/kuma-research/kuma-unificada/piloto-procedimentos/sessao.json",
+    "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+    "revisions": {
+      "same_context": "answered",
+      "old_context": "which_item",
+      "new_context": "answered"
+    },
+    "informal_execution_checks": 6,
+    "baseline_passed": 23,
+    "binding_checks": 5,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/piloto-procedimentos/referencias-antes.json",
+    "guidance_checks": 6,
+    "ppu_recovery_checks": 4,
+    "numeric_format_checks": 4,
+    "activity_recovery_checks": 6
+  },
+  "history_interviews": {
+    "cases": 36,
+    "families": 6,
+    "first": 36,
+    "rendered": 36,
+    "sources_preserved": 36,
+    "recovered": 0,
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/entrevista-reserva.json"
+  },
+  "kaggle_reconstruction": {
+    "verified_tensors": 111,
+    "patch_bytes": 76657981,
+    "report": "/workspace/kuma-research/kuma-unificada/transferencia-familias/validacao-reconstrucao.json",
+    "submitted": true,
+    "gpu_verified": true
+  },
+  "transfer_replication": {
+    "report": "/workspace/kuma-research/kuma-unificada/replicacao-transferencia/report.json",
+    "results": {
+      "calibration": {
+        "sequential": 16,
+        "reptile": 16,
+        "v3": 14,
+        "normalized_without_training": 16,
+        "cases": 16
+      },
+      "held": {
+        "sequential": 16,
+        "reptile": 12,
+        "v3": 8,
+        "normalized_without_training": 16,
+        "cases": 16
+      }
+    },
+    "controls": 40,
+    "promoted": false
+  },
+  "interview_to_ppu": {
+    "report": "/workspace/kuma-research/kuma-unificada/entrevista-ate-ppu/report.json",
+    "technical_clauses": 3,
+    "ppu_items": 1,
+    "simulated_approval": true
+  },
+  "retention_revalidated": {
+    "report": "/workspace/kuma-research/kuma-unificada/liberacao-v3/retencao-revalidada.json",
+    "identical": true,
+    "test_suite": 312,
+    "checked_at": "2026-12-13T16:03:16.596501+00:00"
+  },
+  "informal_quantities": {
+    "answers": 10,
+    "cases": 10,
+    "controls_before": 3,
+    "controls_after": 6,
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/quantidades-informais-depois.json"
+  },
+  "quantity_and_price": {
+    "answers": 10,
+    "controls_before": 6,
+    "controls_after": 11,
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/quantidade-preco-depois.json"
+  },
+  "quantity_units": {
+    "answers": 10,
+    "controls": 20,
+    "conversion_cases": 4,
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/conversao-unidades.json"
+  },
+  "quantity_sum": {
+    "checks": 5,
+    "passed": 5,
+    "example": {
+      "text": "13,5 turmas",
+      "items": [
+        "2.04",
+        "2.06"
+      ]
+    },
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/conversao-unidades.json"
+  },
+  "quantity_stages": {
+    "before": 1,
+    "after": 12,
+    "cases": 12,
+    "execution_cases": 6,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/etapas-quantitativas-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/etapas-quantitativas-depois.json",
+    "retention_revalidated": true
+  },
+  "transfer_adaptation": {
+    "report": "/workspace/kuma-research/kuma-unificada/adaptacao-transferencia/report.json",
+    "selection": {
+      "sequential": 0,
+      "reptile": 0
+    },
+    "families": 4,
+    "support_per_family": 4,
+    "results": {
+      "calibration": {
+        "cases": 8,
+        "v3": 6,
+        "v3_normalized": 8,
+        "sequential": 8,
+        "reptile": 7
+      },
+      "held": {
+        "cases": 8,
+        "v3": 7,
+        "v3_normalized": 8,
+        "sequential": 8,
+        "reptile": 6
+      }
+    },
+    "promoted": false
+  },
+  "interview_source_roles": {
+    "before": 8,
+    "after": 12,
+    "learned_responses": 4,
+    "technical_clauses": 3,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/entrevista-origens-antes/report.json",
+    "report": "/workspace/kuma-research/kuma-unificada/entrevista-origens/report.json"
+  },
+  "ppu_revision_link": {
+    "before": 3,
+    "after": 5,
+    "cases": 5,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/vinculo-revisao-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/vinculo-revisao-depois.json"
+  },
+  "reordered_items": {
+    "exact_checks": 5,
+    "exact_layout_items": 20,
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/itens-desordenados.json",
+    "layout_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/itens-desordenados-layouts.json"
+  },
+  "partial_measurement": {
+    "before": 3,
+    "after": 4,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/medicao-parcial-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/medicao-parcial-depois.json"
+  },
+  "wording_diagnostic": {
+    "report": "/workspace/kuma-research/kuma-unificada/adaptacao-transferencia/diagnostico-redacao.json",
+    "cases": 12,
+    "scores": {
+      "v3": {
+        "original": 6,
+        "normalizada": 6
+      },
+      "sequential": {
+        "original": 6,
+        "normalizada": 6
+      },
+      "reptile": {
+        "original": 0,
+        "normalizada": 6
+      }
+    }
+  },
+  "et_section_coverage": {
+    "before": 11,
+    "after": 26,
+    "sections": 13,
+    "controls": 5,
+    "archived_questions_preserved": 5,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/cobertura-et-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/cobertura-et-depois.json"
+  },
+  "et_section_replication": {
+    "before": 10,
+    "after": 26,
+    "controls": 5,
+    "first_et_after": 26,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/cobertura-et-replicacao.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/cobertura-et-replicacao-depois.json"
+  },
+  "et_router_experiment": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/seletor-neural-et.json",
+    "train": 48,
+    "calibration": 17,
+    "held": 19,
+    "arms": {
+      "encoder": {
+        "correct_sections": 0,
+        "safe_reviews": 6,
+        "unsafe_answers": 0
+      },
+      "lexical": {
+        "correct_sections": 1,
+        "safe_reviews": 6,
+        "unsafe_answers": 0
+      },
+      "hybrid": {
+        "correct_sections": 1,
+        "safe_reviews": 6,
+        "unsafe_answers": 0
+      }
+    },
+    "promoted": false
+  },
+  "et_retrieval_experiment": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/busca-textual-et.json",
+    "indexed_sections": 13,
+    "metrics": {
+      "held": {
+        "correct_sections": 5,
+        "safe_reviews": 6,
+        "unsafe_answers": 2
+      },
+      "with_pilot": {
+        "correct_sections": 4,
+        "safe_reviews": 4,
+        "unsafe_answers": 4
+      }
+    },
+    "promoted": false
+  },
+  "et_definition_lookup": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/et-definicoes.json",
+    "checks": 3,
+    "section_queries_preserved": 26,
+    "controls": 5
+  },
+  "et_reference_lookup": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/et-revisao-referencias.json",
+    "checks": 6,
+    "section_queries_preserved": 26,
+    "controls": 5
+  },
+  "et_acceptance_table": {
+    "before": 2,
+    "after": 4,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/aceite-tabela-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/aceite-tabela-depois.json"
+  },
+  "git_research_branch": {
+    "name": "research/kuma-local-from-scratch",
+    "remote_head": "46d3d34a155fda738dbfa719238215a4f5830338"
+  },
+  "ppu_item_coverage": {
+    "before": 3,
+    "after": 4,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ppu-cobertura-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ppu-cobertura-depois.json"
+  },
+  "ppu_incorporated_activity": {
+    "before": 3,
+    "after": 4,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ppu-incorporada-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ppu-incorporada-depois.json"
+  },
+  "incorporated_journey": {
+    "report": "/workspace/kuma-research/kuma-unificada/entrevista-atividade-incorporada/report.json",
+    "checks": 5,
+    "interview_roles": 12,
+    "technical_clauses": 3
+  },
+  "ppu_incorporation_conflict": {
+    "before": 5,
+    "after": 6,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ppu-incorporacao-conflito-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ppu-incorporacao-conflito-depois.json"
+  },
+  "technical_transfer": {
+    "report": "/workspace/kuma-research/kuma-unificada/transferencia-tecnica/report.json",
+    "calibration": 8,
+    "held": 16,
+    "controls": 40,
+    "promoted": false
+  },
+  "workflow_from_documents": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/estados-a-partir-de-documentos.json",
+    "states_exact": 20,
+    "end_to_end_exact": 20,
+    "families": 4
+  },
+  "guarded_workflow": {
+    "before": 12,
+    "after": 20,
+    "regression": 20,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/estados-controversos-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/estados-controversos-depois.json"
+  },
+  "pilot_item_guidance": {
+    "normal": {
+      "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/piloto-orientacao-et-ppu.json",
+      "checks": 20
+    },
+    "controls": {
+      "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/piloto-orientacao-controles.json",
+      "checks": 20
+    }
+  },
+  "quantity_format_cases": {
+    "before": 4,
+    "after": 6,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/formato-quantitativo-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/formato-quantitativo-depois.json"
+  },
+  "pilot_incorporation_parent": {
+    "before": 1,
+    "after": 4,
+    "regression": 20,
+    "controls": 20,
+    "baseline_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/piloto-atividade-pai-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/piloto-atividade-pai-depois.json"
+  },
+  "et_passage_meta_experiment": {
+    "report": "/workspace/kuma-research/kuma-unificada/roteamento-et-meta-adaptacao/report.json",
+    "updates_per_arm": 320,
+    "support_count": 4,
+    "promoted": false,
+    "arms": {
+      "shared_sequential": {
+        "held": {
+          "section_hits": 2,
+          "safe_reviews": 6,
+          "wrong_citations": 0
+        },
+        "after_four_examples": {
+          "section_hits": 4,
+          "safe_reviews": 6,
+          "wrong_citations": 0
+        }
+      },
+      "shared_reptile": {
+        "held": {
+          "section_hits": 2,
+          "safe_reviews": 6,
+          "wrong_citations": 0
+        },
+        "after_four_examples": {
+          "section_hits": 4,
+          "safe_reviews": 6,
+          "wrong_citations": 0
+        }
+      },
+      "split_review_sequential": {
+        "held": {
+          "section_hits": 2,
+          "safe_reviews": 6,
+          "wrong_citations": 0
+        },
+        "after_four_examples": {
+          "section_hits": 3,
+          "safe_reviews": 3,
+          "wrong_citations": 4
+        }
+      },
+      "split_review_reptile": {
+        "held": {
+          "section_hits": 1,
+          "safe_reviews": 6,
+          "wrong_citations": 0
+        },
+        "after_four_examples": {
+          "section_hits": 2,
+          "safe_reviews": 6,
+          "wrong_citations": 0
+        }
+      }
+    }
+  },
+  "et_replay_experiment": {
+    "report": "/workspace/kuma-research/kuma-unificada/roteamento-et-replay/report.json",
+    "support_cases": 4,
+    "replay_cases": 70,
+    "promoted": false,
+    "arms": {
+      "sequential": {
+        "selected_ratio": null,
+        "trials": [
+          {
+            "ratio": 0.0,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": false
+          },
+          {
+            "ratio": 0.25,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": false
+          },
+          {
+            "ratio": 0.5,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": false
+          },
+          {
+            "ratio": 0.75,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": true
+          }
+        ]
+      },
+      "reptile": {
+        "selected_ratio": null,
+        "trials": [
+          {
+            "ratio": 0.0,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": false
+          },
+          {
+            "ratio": 0.25,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": false
+          },
+          {
+            "ratio": 0.5,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": false
+          },
+          {
+            "ratio": 0.75,
+            "held_hits": 4,
+            "held_wrong_citations": 0,
+            "retention_passed": true
+          }
+        ]
+      }
+    }
+  },
+  "et_recalibration_experiment": {
+    "report": "/workspace/kuma-research/kuma-unificada/roteamento-et-recalibrado/report.json",
+    "promoted": false,
+    "arms": {
+      "sequential": {
+        "configurations": 72,
+        "zero_wrong_citations": 13,
+        "selected": null,
+        "replication": {
+          "baseline": {
+            "section_hits": 3,
+            "safe_reviews": 6,
+            "wrong_citations": 0
+          },
+          "fixed_replay": {
+            "section_hits": 5,
+            "safe_reviews": 5,
+            "wrong_citations": 2
+          }
+        }
+      },
+      "reptile": {
+        "configurations": 72,
+        "zero_wrong_citations": 16,
+        "selected": null,
+        "replication": {
+          "baseline": {
+            "section_hits": 3,
+            "safe_reviews": 6,
+            "wrong_citations": 0
+          },
+          "fixed_replay": {
+            "section_hits": 4,
+            "safe_reviews": 5,
+            "wrong_citations": 2
+          }
+        }
+      }
+    }
+  },
+  "et_party_procedure": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/et-partes-protocolo.json",
+    "passed": 14,
+    "regression_report": "/workspace/kuma-research/kuma-unificada/extracao-gps/et-partes-regressao.json",
+    "regression_passed": 26,
+    "controls_passed": 5
+  },
+  "public_contracts": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/pncp-contratos-v3-revalidado.json",
+    "contracts": 4,
+    "groups": {
+      "clause": {
+        "answerable": 11,
+        "exact": 11,
+        "review_cases": 5,
+        "safe_reviews": 5,
+        "wrong_answers": 0
+      },
+      "item_or_delivery": {
+        "answerable": 6,
+        "exact": 6,
+        "review_cases": 5,
+        "safe_reviews": 5,
+        "wrong_answers": 0
+      },
+      "actual_execution": {
+        "answerable": 0,
+        "exact": 0,
+        "review_cases": 4,
+        "safe_reviews": 4,
+        "wrong_answers": 0
+      }
+    },
+    "session_checks": 44,
+    "conversation_checks": 5
+  },
+  "local_package_http": {
+    "report": "/workspace/kuma-research/kuma-unificada/teste-pacote-gps-http.json",
+    "package_sha256": "d966ffd69fa10f341c8b98b5ee4c080d9809f5c813a06855a610d6c05398ac8f",
+    "checks": 11,
+    "gps_revision": "d4cfc82ee66414453bb7e509553547d229187570",
+    "real_installation_tested": false
+  },
+  "et_subsection_review": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/et-escolha-subsecao-dialogo.json",
+    "checks": 4,
+    "section_queries": 26,
+    "controls": 5,
+    "followups": 6
+  },
+  "et_scope_and_term": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/et-execucao-e-vigencia.json",
+    "checks": 7
+  },
+  "et_ppu_quantity_pair": {
+    "report": "/workspace/kuma-research/kuma-unificada/piloto-procedimentos/sessao-descricao-ppu.json",
+    "checks": 8,
+    "session_checks": 60,
+    "group_checks": 5,
+    "description_checks": 3
+  },
+  "ppu_description_paraphrases": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/ppu-descricao-parafrase.json",
+    "held": {
+      "exact": {
+        "equivalents": 9,
+        "accepted_equivalents": 3,
+        "scope_changes": 9,
+        "false_equivalences": 0
+      },
+      "lexical": {
+        "equivalents": 9,
+        "accepted_equivalents": 3,
+        "scope_changes": 9,
+        "false_equivalences": 2
+      },
+      "encoder": {
+        "equivalents": 9,
+        "accepted_equivalents": 0,
+        "scope_changes": 9,
+        "false_equivalences": 0
+      }
+    },
+    "promoted": false
+  },
+  "ppu_description_meta": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-meta/report.json",
+    "promoted": false,
+    "updates_per_arm": 240,
+    "arms": {
+      "shared_sequential": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          }
+        },
+        "families_with_previous_errors": 2
+      },
+      "shared_reptile": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          }
+        },
+        "families_with_previous_errors": 2
+      },
+      "structured_sequential": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 2,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 3,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          }
+        },
+        "families_with_previous_errors": 3
+      },
+      "structured_reptile": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 3,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 3,
+            "scope_changes": 9,
+            "false_equivalences": 0
+          }
+        },
+        "families_with_previous_errors": 2
+      }
+    }
+  },
+  "ppu_description_replay": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-meta/replay.json",
+    "replay_cases": 16,
+    "promoted": false,
+    "arms": {
+      "sequential": [
+        {
+          "ratio": 0.0,
+          "replication_accepted": 1,
+          "replication_wrong": 0,
+          "previous_errors": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "ratio": 0.25,
+          "replication_accepted": 1,
+          "replication_wrong": 0,
+          "previous_errors": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "ratio": 0.5,
+          "replication_accepted": 1,
+          "replication_wrong": 0,
+          "previous_errors": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "ratio": 0.75,
+          "replication_accepted": 1,
+          "replication_wrong": 1,
+          "previous_errors": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "reptile": [
+        {
+          "ratio": 0.0,
+          "replication_accepted": 1,
+          "replication_wrong": 0,
+          "previous_errors": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "ratio": 0.25,
+          "replication_accepted": 1,
+          "replication_wrong": 0,
+          "previous_errors": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "ratio": 0.5,
+          "replication_accepted": 1,
+          "replication_wrong": 1,
+          "previous_errors": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "ratio": 0.75,
+          "replication_accepted": 1,
+          "replication_wrong": 1,
+          "previous_errors": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "ppu_description_recalibration": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-meta/replay-recalibrado.json",
+    "promoted": false,
+    "arms": {
+      "sequential": [
+        {
+          "ratio": 0.0,
+          "previous_reserve_accepted": 2,
+          "replication_accepted": 1,
+          "replication_wrong": 0
+        },
+        {
+          "ratio": 0.25,
+          "previous_reserve_accepted": 2,
+          "replication_accepted": 1,
+          "replication_wrong": 0
+        },
+        {
+          "ratio": 0.5,
+          "previous_reserve_accepted": 2,
+          "replication_accepted": 1,
+          "replication_wrong": 0
+        },
+        {
+          "ratio": 0.75,
+          "previous_reserve_accepted": 2,
+          "replication_accepted": 1,
+          "replication_wrong": 1
+        }
+      ],
+      "reptile": [
+        {
+          "ratio": 0.0,
+          "previous_reserve_accepted": 3,
+          "replication_accepted": 1,
+          "replication_wrong": 0
+        },
+        {
+          "ratio": 0.25,
+          "previous_reserve_accepted": 3,
+          "replication_accepted": 1,
+          "replication_wrong": 0
+        },
+        {
+          "ratio": 0.5,
+          "previous_reserve_accepted": 3,
+          "replication_accepted": 1,
+          "replication_wrong": 1
+        },
+        {
+          "ratio": 0.75,
+          "previous_reserve_accepted": 3,
+          "replication_accepted": 1,
+          "replication_wrong": 1
+        }
+      ]
+    }
+  },
+  "ppu_description_constraints": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-meta/checagem-requisitos.json",
+    "checks": 8,
+    "promoted": false
+  },
+  "ppu_requirement_training": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/report.json",
+    "updates_per_arm": 320,
+    "training_cases": 24,
+    "promoted": false,
+    "arms": {
+      "baseline_sequential": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 1,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 1,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          }
+        },
+        "earlier_before": {
+          "equivalents": 12,
+          "accepted_equivalents": 1,
+          "scope_changes": 18,
+          "false_equivalences": 0
+        },
+        "earlier_after": [
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 1,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 1,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 2,
+            "scope_changes": 18,
+            "false_equivalences": 2
+          }
+        ]
+      },
+      "baseline_reptile": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 1,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          }
+        },
+        "earlier_before": {
+          "equivalents": 12,
+          "accepted_equivalents": 1,
+          "scope_changes": 18,
+          "false_equivalences": 0
+        },
+        "earlier_after": [
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 0,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 1,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 1,
+            "scope_changes": 18,
+            "false_equivalences": 1
+          }
+        ]
+      },
+      "ordering_sequential": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          }
+        },
+        "earlier_before": {
+          "equivalents": 12,
+          "accepted_equivalents": 4,
+          "scope_changes": 18,
+          "false_equivalences": 0
+        },
+        "earlier_after": [
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 5,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 4,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 4,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          }
+        ]
+      },
+      "ordering_reptile": {
+        "reserved": {
+          "before": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 6,
+            "accepted_equivalents": 0,
+            "scope_changes": 6,
+            "false_equivalences": 0
+          }
+        },
+        "earlier_before": {
+          "equivalents": 12,
+          "accepted_equivalents": 4,
+          "scope_changes": 18,
+          "false_equivalences": 1
+        },
+        "earlier_after": [
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 8,
+            "scope_changes": 18,
+            "false_equivalences": 8
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 3,
+            "scope_changes": 18,
+            "false_equivalences": 0
+          },
+          {
+            "equivalents": 12,
+            "accepted_equivalents": 4,
+            "scope_changes": 18,
+            "false_equivalences": 1
+          }
+        ]
+      }
+    }
+  },
+  "ppu_requirement_robustness": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/robustez-sementes.json",
+    "seeds": [
+      821,
+      831,
+      839
+    ],
+    "promoted": false
+  },
+  "ppu_requirement_ensemble": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/combinacao/report.json",
+    "seeds": [
+      "821",
+      "831",
+      "839"
+    ],
+    "promoted": false,
+    "arms": {
+      "baseline_reptile": {
+        "previous": {
+          "individual": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          },
+          "majority": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 1,
+            "wrong": 0
+          }
+        },
+        "reserved": {
+          "individual": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "majority": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "baseline_sequential": {
+        "previous": {
+          "individual": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 3,
+            "wrong": 0
+          },
+          "majority": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 2,
+            "wrong": 0
+          }
+        },
+        "reserved": {
+          "individual": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "majority": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "ordering_reptile": {
+        "previous": {
+          "individual": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 1
+          },
+          "majority": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          }
+        },
+        "reserved": {
+          "individual": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "ordering_sequential": {
+        "previous": {
+          "individual": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          },
+          "majority": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 12,
+            "changes": 18,
+            "accepted": 4,
+            "wrong": 0
+          }
+        },
+        "reserved": {
+          "individual": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          },
+          "majority": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          },
+          "unanimous": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          },
+          "averaged_weights": {
+            "equivalents": 6,
+            "changes": 6,
+            "accepted": 0,
+            "wrong": 0
+          }
+        }
+      }
+    }
+  },
+  "ppu_requirement_fresh_families": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/familias-novas/report.json",
+    "families": 5,
+    "promoted": false,
+    "arms": {
+      "baseline_reptile": {
+        "individual": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 2,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 2,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 2,
+          "wrong": 0
+        }
+      },
+      "baseline_sequential": {
+        "individual": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 2,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 2,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 2,
+          "wrong": 0
+        }
+      },
+      "ordering_reptile": {
+        "individual": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        }
+      },
+      "ordering_sequential": {
+        "individual": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 10,
+          "changes": 15,
+          "accepted": 1,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "ppu_requirement_independent": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/familias-independentes/report.json",
+    "families": 6,
+    "promoted": false,
+    "arms": {
+      "baseline_reptile": {
+        "individual": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        }
+      },
+      "baseline_sequential": {
+        "individual": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        }
+      },
+      "ordering_reptile": {
+        "individual": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 3,
+          "wrong": 0
+        }
+      },
+      "ordering_sequential": {
+        "individual": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "majority": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "unanimous": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 1,
+          "wrong": 0
+        },
+        "averaged_weights": {
+          "equivalents": 12,
+          "changes": 18,
+          "accepted": 1,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "ppu_curriculum_comparison": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/comparacao-curriculos.json",
+    "promoted": false,
+    "updates_per_arm": 320
+  },
+  "ppu_adaptation_rates": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/taxa-adaptacao.json",
+    "rates": [
+      0.0,
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "promoted": false,
+    "selected": {
+      "baseline_sequential": 0.0,
+      "baseline_reptile": 0.0,
+      "ordering_sequential": 0.0,
+      "ordering_reptile": 0.0
+    }
+  },
+  "ppu_scoped_adaptation": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/adaptacao-local.json",
+    "promoted": false,
+    "arms": {
+      "baseline_sequential": {
+        "reserved": {
+          "equivalents": 8,
+          "accepted_equivalents": 2,
+          "scope_changes": 8,
+          "false_equivalences": 0
+        },
+        "scoped_retention_identical": true,
+        "global_retention_errors": [
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "baseline_reptile": {
+        "reserved": {
+          "equivalents": 8,
+          "accepted_equivalents": 2,
+          "scope_changes": 8,
+          "false_equivalences": 0
+        },
+        "scoped_retention_identical": true,
+        "global_retention_errors": [
+          7,
+          3,
+          2,
+          0
+        ]
+      },
+      "ordering_sequential": {
+        "reserved": {
+          "equivalents": 8,
+          "accepted_equivalents": 1,
+          "scope_changes": 8,
+          "false_equivalences": 0
+        },
+        "scoped_retention_identical": true,
+        "global_retention_errors": [
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      "ordering_reptile": {
+        "reserved": {
+          "equivalents": 8,
+          "accepted_equivalents": 3,
+          "scope_changes": 8,
+          "false_equivalences": 0
+        },
+        "scoped_retention_identical": true,
+        "global_retention_errors": [
+          1,
+          0,
+          0,
+          14
+        ]
+      }
+    }
+  },
+  "ppu_scope_routing": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/roteamento-local-final.json",
+    "promoted": false,
+    "arms": {
+      "exact": {
+        "matched": 4,
+        "incorrect": 0,
+        "base_correct": 12
+      },
+      "encoder": {
+        "matched": 4,
+        "incorrect": 4,
+        "base_correct": 8
+      },
+      "lexical": {
+        "matched": 4,
+        "incorrect": 0,
+        "base_correct": 12
+      },
+      "checked_lexical": {
+        "matched": 10,
+        "incorrect": 8,
+        "base_correct": 4
+      }
+    }
+  },
+  "revision_bound_review": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/confirmacao-por-revisao.json",
+    "checks": 8,
+    "promoted": false
+  },
+  "persistent_review": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/confirmacao-persistente.json",
+    "checks": 12,
+    "workers": 4,
+    "promoted": false
+  },
+  "ppu_pairwise_comparison": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/perda-contrastiva/report.json",
+    "updates_per_arm": 320,
+    "reserve_families": 6,
+    "reserved_equivalents_before_after": {
+      "binary_sequential": [5, 4],
+      "binary_reptile": [4, 3],
+      "pairwise_sequential": [5, 4],
+      "pairwise_reptile": [4, 4]
+    },
+    "reserved_false_equivalences": 0,
+    "promoted": false
+  },
+  "ppu_review_calibration": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/calibracao-confirmada.json",
+    "held_families": 6,
+    "equivalent_pairs": 12,
+    "scope_changes": 12,
+    "changed_retention_decisions": 0,
+    "retention_cases": 97,
+    "held_equivalents_global_local": {
+      "binary_sequential": [6, 7],
+      "binary_reptile": [6, 6],
+      "pairwise_sequential": [6, 8],
+      "pairwise_reptile": [6, 6]
+    },
+    "held_false_equivalences": 0,
+    "promoted": false
+  },
+  "ppu_review_noise": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/calibracao-erros-revisao-replicado.json",
+    "families": 6,
+    "pairwise_sequential_clean_equivalents": 8,
+    "pairwise_sequential_mislabeled_equivalent": 4,
+    "pairwise_sequential_corroborated_clean_equivalents": 6,
+    "false_equivalences": 0,
+    "promoted": false
+  },
+  "ppu_review_consensus": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/calibracao-consenso.json",
+    "families": 6,
+    "correct_review_equivalences": 6,
+    "minimum_equivalences_with_one_wrong_label": 6,
+    "maximum_equivalences_with_one_wrong_label": 8,
+    "false_equivalences": 0,
+    "promoted": false
+  },
+  "et_exact_clause": {
+    "baseline": "/workspace/kuma-research/kuma-unificada/extracao-gps/clausula-exata-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/clausula-exata-depois.json",
+    "retention": "/workspace/kuma-research/kuma-unificada/extracao-gps/clausula-exata-retencao.json",
+    "baseline_passed": 13,
+    "passed": 18,
+    "retention_section_queries": 26,
+    "retention_controls": 5,
+    "local_install_zip_updated": false
+  },
+  "et_excerpt_layouts": {
+    "baseline": "/workspace/kuma-research/kuma-unificada/extracao-gps/clausula-formatos-antes.json",
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/clausula-formatos-depois.json",
+    "retention": "/workspace/kuma-research/kuma-unificada/extracao-gps/clausula-formatos-retencao.json",
+    "baseline_passed": 12,
+    "passed": 17,
+    "retention_passed": 18,
+    "local_install_zip_updated": false
+  },
+  "et_revision_delta": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/comparacao-revisoes-et.json",
+    "checks": 15,
+    "promoted": false
+  },
+  "et_whole_revision": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/comparacao-integral-et.json",
+    "checks": 11,
+    "mixed_case_sections": 19,
+    "promoted": false
+  },
+  "et_renumbering": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/renumeracao-et.json",
+    "checks": 9,
+    "promoted": false
+  },
+  "ppu_continual_retention": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/retencao-continuada/report.json",
+    "families": 6,
+    "retention_cases": 97,
+    "updates_per_stage": 2,
+    "promoted": false
+  },
+  "ppu_guarded_continual_retention": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/retencao-controlada/report.json",
+    "retention_cases": 97,
+    "candidates": 192,
+    "accepted_updates": 0,
+    "promoted": false
+  },
+  "ppu_validated_local_updates": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/atualizacao-local-integra/report.json",
+    "families": 6,
+    "retention_cases": 97,
+    "accepted_updates": 0,
+    "promoted": false
+  },
+  "ppu_validated_local_threshold": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/limiar-local-validado/report.json",
+    "families": 6,
+    "retention_cases": 97,
+    "sequential_equivalents_before_after": [6, 7],
+    "reptile_equivalents_before_after": [5, 5],
+    "promoted": false
+  },
+  "ppu_recurring_intervals": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/intervalos-equivalentes.json",
+    "equivalents_before_after": [1, 10],
+    "controls": 14,
+    "retention_cases": 97,
+    "promoted": false
+  },
+  "ppu_interval_classifier": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/intervalos-classificador.json",
+    "families": 6,
+    "held_equivalents": 12,
+    "held_scope_changes": 18,
+    "normalized_equivalents": 0,
+    "promoted": false
+  },
+  "ppu_interval_veto": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/intervalos-veto.json",
+    "families": 6,
+    "retention_cases": 97,
+    "false_equivalences_before": [6, 15],
+    "false_equivalences_after_strict": [4, 10],
+    "promoted": false
+  },
+  "ppu_interval_scope_errors": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/intervalos-erros-escopo.json",
+    "reviewed_controls": 18,
+    "unique_scope_errors": 10,
+    "unanimous_scope_errors": 4,
+    "promoted": false
+  },
+  "ppu_scope_cues": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/atividade-grandeza.json",
+    "new_checks": 8,
+    "ambiguous_controls": 3,
+    "false_equivalences_after": [0, 4],
+    "promoted": false
+  },
+  "ppu_scope_holdout": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/atividade-grandeza-reserva.json",
+    "families": 6,
+    "retention_cases": 97,
+    "false_equivalences_after": [1, 2],
+    "promoted": false
+  },
+  "ppu_asset_location": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/equipamento-local.json",
+    "checks": 9,
+    "manually_bound_examples": 2,
+    "promoted": false
+  },
+  "ppu_identity_extraction": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/equipamento-local-extracao.json",
+    "before": 15,
+    "checks": 16,
+    "promoted": false
+  },
+  "ppu_identity_binding": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/equipamento-local-vinculo.json",
+    "checks": 11,
+    "promoted": false
+  },
+  "ppu_identity_explanation": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/equipamento-local-resposta.json",
+    "checks": 9,
+    "promoted": false
+  },
+  "ppu_identity_explanation_multiple": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/equipamento-local-resposta-multiplos.json",
+    "checks": 11,
+    "promoted": false
+  },
+  "ppu_identity_writing": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/equipamento-local-redacao.json",
+    "cases": 4,
+    "free_accepted": 0,
+    "guarded_accepted": 4,
+    "promoted": false
+  },
+  "ppu_identity_writing_fresh": {
+    "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/equipamento-local-redacao-reserva.json",
+    "cases": 4,
+    "guarded_accepted": 2,
+    "controls_passed": 8,
+    "promoted": false
+  },
+  "gpu_identity_writing": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-gpu/report.json",
+    "kaggle_version": 382402853,
+    "duration_seconds": 114,
+    "updates_per_method": 144,
+    "held": 47,
+    "held_cases": 48,
+    "untouched_controls": 40,
+    "promoted": false
+  },
+  "gpu_identity_writing_retry": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-gpu/repeticao-redacao.json",
+    "held_before": 47,
+    "held_after": 48,
+    "retention_identical": 40,
+    "promoted": false
+  },
+  "gpu_identity_writing_retry_fresh": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-gpu/repeticao-reserva.json",
+    "cases": 16,
+    "before": 11,
+    "after": 16,
+    "promoted": false
+  },
+  "gpu_identity_writing_retry_cost": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-gpu/repeticao-custo.json",
+    "cases": 16,
+    "writer_candidates_before_after": [32, 16],
+    "promoted": false
+  },
+  "gpu_identity_few_shot": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/report.json",
+    "families": 3,
+    "query_cases": 12,
+    "active_exact": 9,
+    "sequential_before_after": [12, 12],
+    "reptile_before_after": [9, 9],
+    "control_changes_during_adaptation": 0,
+    "promoted": false
+  },
+  "gpu_identity_layout": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/diagnostico-formato.json",
+    "families": 3,
+    "reptile_before_after_explicit_labels": [0, 3],
+    "active_before_after_explicit_labels": [0, 0],
+    "promoted": false
+  },
+  "gpu_identity_layout_reserve": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/reserva-formato.json",
+    "families": 6,
+    "pairs": 12,
+    "reptile_before_after_explicit_labels": [3, 7],
+    "active_before_after_explicit_labels": [0, 0],
+    "promoted": false
+  },
+  "gpu_identity_complete_drafts": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/formulacoes-completas.json",
+    "cases": 12,
+    "before": 7,
+    "after": 12,
+    "ranked_cases": 5,
+    "promoted": false
+  },
+  "gpu_identity_selection_comparison": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/comparacao-selecao.json",
+    "cases": 12,
+    "active_top_exact": 8,
+    "reptile_top_exact": 0,
+    "deterministic_validated": 12,
+    "invalid_controls": 60,
+    "invalid_accepted": 0,
+    "promoted": false
+  },
+  "gpu_identity_document_drafts": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/extracao-e-redacao.json",
+    "cases": 12,
+    "exact": 12,
+    "controls": 9,
+    "controls_exact": 9,
+    "promoted": false
+  },
+  "identity_audit_session": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/sessao-auditoria.json",
+    "checks": 14,
+    "promoted": false
+  },
+  "execution_questions": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/perguntas-execucao.json",
+    "actual_before_after": [5, 15],
+    "planned_before_after": [13, 13],
+    "promoted": false
+  },
+  "execution_questions_reserve": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/perguntas-execucao-reserva.json",
+    "actual_exact": 7,
+    "actual_cases": 16,
+    "planned_exact": 14,
+    "planned_cases": 16,
+    "promoted": false
+  },
+  "execution_questions_retest": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/perguntas-execucao-reteste.json",
+    "actual_before_after": [7, 16],
+    "planned_before_after": [14, 16],
+    "promoted": false
+  },
+  "measurement_record": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/quantidade-medida.json",
+    "checks": 14,
+    "promoted": false
+  },
+  "measurement_language": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/quantidade-medida-linguagem.json",
+    "cases": 19,
+    "before": 10,
+    "after": 19,
+    "record_checks": 3,
+    "promoted": false
+  },
+  "measurement_catalog": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/selecao-boletim.json",
+    "checks": 11,
+    "promoted": false
+  },
+  "measurement_dialogue": {
+    "report": "/workspace/kuma-research/kuma-unificada/redacao-identidade-adaptacao/chat-boletim.json",
+    "checks": 12,
+    "promoted": false
+  },
+  "post_measurement_retention": {
+    "report": "/workspace/kuma-research/kuma-unificada/liberacao-v3/retencao-pos-boletins.json",
+    "matches": true,
+    "cases": 165,
+    "promoted": false
+  },
+  "installed_kaggle_projection_effect": {
+    "report": "/workspace/kuma-research/kuma-unificada/liberacao-v3/efeito-projecao-kaggle.json",
+    "kaggle_version": 382236607,
+    "method": "reptile",
+    "held": {"without": 55, "with": 72, "cases": 72},
+    "calibration": {"without": 40, "with": 48, "cases": 48},
+    "protected_unchanged": 40,
+    "promoted": false
+  },
+  "quantity_prompt_pairs": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/quantidades-perguntas-pareadas.json",
+    "fictional_cases": 12,
+    "formulations": 3,
+    "exact": 36,
+    "promoted": false
+  },
+  "quantity_source_notes": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/quantidades-extracao-redacao.json",
+    "cases": 12,
+    "extracted": 12,
+    "exact": 12,
+    "controls_exact": 6,
+    "promoted": false
+  },
+  "quantity_commercial_boundary": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/quantidades-comercial.json",
+    "checks": 6,
+    "promoted": false
+  },
+  "quantity_multiple_notes": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/quantidades-varios-itens.json",
+    "checks": 7,
+    "orders": 3,
+    "notes_per_order": 3,
+    "promoted": false
+  },
+  "historical_transfer_layout": {
+    "report": "/workspace/kuma-research/kuma-unificada/replicacao-transferencia/formato-reserva.json",
+    "families": 4,
+    "cases": 24,
+    "active": 24,
+    "sequential": 24,
+    "reptile": 24,
+    "promoted": false
+  },
+  "historical_transfer_compact": {
+    "report": "/workspace/kuma-research/kuma-unificada/replicacao-transferencia/formato-compacto.json",
+    "families": 4,
+    "cases_per_format": 12,
+    "compact_active": 6,
+    "compact_sequential": 6,
+    "compact_reptile": 9,
+    "compact_active_normalized": 12,
+    "promoted": false
+  },
+  "historical_retry_cost": {
+    "report": "/workspace/kuma-research/kuma-unificada/replicacao-transferencia/custo-reformulacao.json",
+    "cases": 12,
+    "drafts_before_after": [30, 12],
+    "changed_wording": 0,
+    "promoted": false
+  },
+  "interview_history_normalization": {
+    "report": "/workspace/kuma-research/kuma-unificada/entrevista-origens/reformulacao-primeiro.json",
+    "checks": 9,
+    "historical_fields": 6,
+    "changed_wording": 0,
+    "promoted": false
+  },
+  "compact_history_adaptation": {
+    "report": "/workspace/kuma-research/kuma-unificada/historico-compacto-adaptacao/report.json",
+    "queries": 8,
+    "sequential_before_after": [6, 6],
+    "reptile_before_after": [3, 4],
+    "control_changes": 0,
+    "promoted": false
+  },
+  "compact_history_adaptation_reference": {
+    "report": "/workspace/kuma-research/kuma-unificada/historico-compacto-adaptacao/comparacao-v3.json",
+    "cases": 8,
+    "active_direct": 5,
+    "active_normalized": 8,
+    "sequential_after": 6,
+    "reptile_after": 4,
+    "promoted": false
+  },
+  "compact_history_cross_transfer": {
+    "report": "/workspace/kuma-research/kuma-unificada/historico-compacto-adaptacao/transferencia-cruzada.json",
+    "queries": 8,
+    "sequential_before_after": [6, 6],
+    "reptile_before_after": [3, 3],
+    "control_changes": 0,
+    "promoted": false
+  },
+  "natural_et_ppu_journey": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-et-ppu.json",
+    "checks": 12,
+    "promoted": false
+  },
+  "natural_et_ppu_paraphrases": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-parafrases.json",
+    "before": 4,
+    "after": 14,
+    "promoted": false
+  },
+  "natural_et_ppu_intents_held": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-intencoes-reserva.json",
+    "cases": 24,
+    "exact": 12,
+    "unexpected_drafts": 5,
+    "unexpected_state_changes": 0,
+    "promoted": false
+  },
+  "natural_et_ppu_intents_revised": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-intencoes-revisadas.json",
+    "cases": 20,
+    "before": 8,
+    "after": 17,
+    "unexpected_drafts_before_after": [4, 1],
+    "promoted": false
+  },
+  "natural_et_ppu_deferral": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-adiamento.json",
+    "cases": 16,
+    "exact": 16,
+    "unexpected_drafts_before_after": [9, 0],
+    "sequence_checks": 3,
+    "promoted": false
+  },
+  "natural_et_ppu_correction": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-correcao.json",
+    "checks": 13,
+    "promoted": false
+  },
+  "natural_et_ppu_quantity_correction": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-correcao-quantidade.json",
+    "checks": 12,
+    "promoted": false
+  },
+  "natural_et_ppu_quantity_correction_language": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-correcao-quantidade-linguagem.json",
+    "cases": 20,
+    "before": 1,
+    "after": 20,
+    "unexpected_actions_before_after": [1, 0],
+    "sequence_checks": 4,
+    "promoted": false
+  },
+  "natural_et_ppu_quantity_correction_held": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-correcao-quantidade-reserva.json",
+    "cases": 28,
+    "exact": 14,
+    "unexpected_actions": 6,
+    "confirmed_changes": 0,
+    "promoted": false
+  },
+  "natural_et_ppu_quantity_correction_explicit": {
+    "report": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-correcao-quantidade-intencoes.json",
+    "retention": "/workspace/kuma-research/kuma-unificada/extracao-gps/chat-jornada-correcao-quantidade-intencoes-retencao.json",
+    "cases": 28,
+    "before": 14,
+    "after": 24,
+    "unexpected_actions_before_after": [6, 0],
+    "promoted": false
+  }
+}

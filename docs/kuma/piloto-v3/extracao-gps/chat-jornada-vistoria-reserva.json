@@ -1,0 +1,376 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "b41d794e94b84c3e84ccc50c7984cbf4dde6d40b3537397c0d7a7d207f0a3496",
+  "inspection_sha256": "c843964f1a578e4427cabbc7cc3ad006faa98d25b42d173c584ad8ae830a0507",
+  "baseline_sha256": "5a59a293ed1a1cc81f030585a912b360671886ee536167c8ed74583d12db3363",
+  "exact": {
+    "baseline": 5,
+    "candidate": 19
+  },
+  "regressions": [],
+  "cases": [
+    {
+      "question": "Pode explicar se a vistoria técnica ocorreu ontem?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Onde eu vejo se a medição do item 4.7 foi registrada?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Como verifico se a vistoria do contrato já foi realizada?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Já fizeram a inspeção do item 1.02?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Pode me dizer se houve uma vistoria técnica?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      }
+    },
+    {
+      "question": "Como sei se o aceite do item 4.7 já foi assinado?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Em qual registro confirmo se a conferência da ET aconteceu?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Pode explicar em que documento encontro a evidência de que a vistoria da ET aconteceu?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Para montar a ET, reúna o escopo, o local de execução e o prazo com seu marco inicial. Defina também as atividades da seção 6 e os critérios de medição e aceite da seção 11.",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Como se faz a vistoria técnica prevista na ET?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Para montar a ET, reúna o escopo, o local de execução, o prazo com o evento inicial e os critérios de medição e aceite.",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Como registro a inspeção de um item da PPU?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Qual é o procedimento de vistoria da contratação?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Como devo fazer a medição do item conforme a ET?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Quais documentos a ET exige na vistoria de aceite?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Para montar a ET, reúna o escopo, o local de execução, o prazo com o evento inicial e os critérios de medição e aceite.",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Se a vistoria da ET ocorreu, como registro o aceite?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Considerando que a inspeção ocorreu, qual o procedimento de aceite?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Como deve ser registrada a medição do segundo item?",
+      "expected": "guidance",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": false
+      },
+      "candidate": {
+        "status": "guidance",
+        "reason": null,
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Cite um exemplo de comando “monte a PPU depois da vistoria”.",
+      "expected": "review",
+      "baseline": {
+        "status": "review",
+        "reason": "awaiting_explicit_request",
+        "answer": "Vou aguardar. Diga qual etapa quer iniciar quando estiver pronta.",
+        "state_preserved": true,
+        "exact": true
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "awaiting_explicit_request",
+        "answer": "Vou aguardar. Diga qual etapa quer iniciar quando estiver pronta.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Prepare a PPU assim que sair a aprovação da ET.",
+      "expected": "review",
+      "baseline": {
+        "status": "review",
+        "reason": "awaiting_future_condition",
+        "answer": "Vou aguardar. Quando chegar o momento ou a condição for atendida, peça novamente para iniciar a etapa.",
+        "state_preserved": true,
+        "exact": true
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "awaiting_future_condition",
+        "answer": "Vou aguardar. Quando chegar o momento ou a condição for atendida, peça novamente para iniciar a etapa.",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "A reunião de amanhã vai adiar a PPU?",
+      "expected": "review",
+      "baseline": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": true
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": true
+      }
+    },
+    {
+      "question": "Pode explicar a situação da ET? Depois já prepare a PPU.",
+      "expected": "multiple_intents",
+      "baseline": {
+        "status": "review",
+        "reason": "multiple_intents",
+        "answer": "Você quer começar pela orientação ou já quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": true
+      },
+      "candidate": {
+        "status": "review",
+        "reason": "multiple_intents",
+        "answer": "Você quer começar pela orientação ou já quer iniciar uma minuta?",
+        "state_preserved": true,
+        "exact": true
+      }
+    }
+  ]
+}

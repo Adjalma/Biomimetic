@@ -1,0 +1,379 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "arms": {
+    "exact": {
+      "calibration": {
+        "equivalents": 9,
+        "accepted_equivalents": 3,
+        "scope_changes": 9,
+        "false_equivalences": 0
+      },
+      "held": {
+        "equivalents": 9,
+        "accepted_equivalents": 3,
+        "scope_changes": 9,
+        "false_equivalences": 0
+      }
+    },
+    "lexical": {
+      "strict_threshold": 0.8,
+      "calibration": {
+        "equivalents": 9,
+        "accepted_equivalents": 3,
+        "scope_changes": 9,
+        "false_equivalences": 0
+      },
+      "held": {
+        "equivalents": 9,
+        "accepted_equivalents": 3,
+        "scope_changes": 9,
+        "false_equivalences": 2
+      }
+    },
+    "encoder": {
+      "strict_threshold": 0.9973248839378357,
+      "calibration": {
+        "equivalents": 9,
+        "accepted_equivalents": 0,
+        "scope_changes": 9,
+        "false_equivalences": 0
+      },
+      "held": {
+        "equivalents": 9,
+        "accepted_equivalents": 0,
+        "scope_changes": 9,
+        "false_equivalences": 0
+      }
+    }
+  },
+  "calibration": [
+    {
+      "et": "Conferência do inventário de caixas",
+      "ppu": "CONFERÊNCIA DO INVENTÁRIO DE CAIXAS.",
+      "equivalent": true,
+      "exact": true,
+      "lexical": 1.0,
+      "encoder": 0.7988739013671875
+    },
+    {
+      "et": "Conferência do inventário de caixas",
+      "ppu": "Verificação do inventário das caixas",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.8708157539367676
+    },
+    {
+      "et": "Conferência do inventário de caixas",
+      "ppu": "Conferir o inventário de caixas",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9813863635063171
+    },
+    {
+      "et": "Conferência do inventário de caixas",
+      "ppu": "Elaboração do inventário de caixas",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9709222316741943
+    },
+    {
+      "et": "Conferência do inventário de caixas",
+      "ppu": "Conferência do inventário sem abrir as caixas",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.6,
+      "encoder": 0.9577175378799438
+    },
+    {
+      "et": "Conferência do inventário de caixas",
+      "ppu": "Conferência do inventário de pastas",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9145705699920654
+    },
+    {
+      "et": "Digitalização de mapas em 600 dpi",
+      "ppu": "DIGITALIZAÇÃO DE MAPAS EM 600 DPI.",
+      "equivalent": true,
+      "exact": true,
+      "lexical": 1.0,
+      "encoder": 0.6964007616043091
+    },
+    {
+      "et": "Digitalização de mapas em 600 dpi",
+      "ppu": "Digitalizar mapas com resolução de 600 dpi",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9201018810272217
+    },
+    {
+      "et": "Digitalização de mapas em 600 dpi",
+      "ppu": "Conversão dos mapas para o formato digital a 600 dpi",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.42857142857142855,
+      "encoder": 0.9530135989189148
+    },
+    {
+      "et": "Digitalização de mapas em 600 dpi",
+      "ppu": "Digitalização de mapas em 300 dpi",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.6,
+      "encoder": 0.9973248839378357
+    },
+    {
+      "et": "Digitalização de mapas em 600 dpi",
+      "ppu": "Digitalização dos mapas sem definição de resolução",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.2857142857142857,
+      "encoder": 0.3077046871185303
+    },
+    {
+      "et": "Digitalização de mapas em 600 dpi",
+      "ppu": "Impressão de mapas digitalizados em 600 dpi",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9627801179885864
+    },
+    {
+      "et": "Acondicionamento de matrizes em embalagens neutras",
+      "ppu": "ACONDICIONAMENTO DE MATRIZES EM EMBALAGENS NEUTRAS.",
+      "equivalent": true,
+      "exact": true,
+      "lexical": 1.0,
+      "encoder": 0.609756588935852
+    },
+    {
+      "et": "Acondicionamento de matrizes em embalagens neutras",
+      "ppu": "Guardar matrizes em embalagens neutras",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.6,
+      "encoder": 0.973576545715332
+    },
+    {
+      "et": "Acondicionamento de matrizes em embalagens neutras",
+      "ppu": "Acondicionar as matrizes utilizando embalagens neutras",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9595077037811279
+    },
+    {
+      "et": "Acondicionamento de matrizes em embalagens neutras",
+      "ppu": "Acondicionamento de matrizes em caixas de madeira",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.3333333333333333,
+      "encoder": 0.7854183316230774
+    },
+    {
+      "et": "Acondicionamento de matrizes em embalagens neutras",
+      "ppu": "Acondicionamento e transporte das matrizes em embalagens neutras",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.8,
+      "encoder": 0.8212889432907104
+    },
+    {
+      "et": "Acondicionamento de matrizes em embalagens neutras",
+      "ppu": "Acondicionamento de matrizes sem embalagens neutras",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.8,
+      "encoder": 0.9584428071975708
+    }
+  ],
+  "held": [
+    {
+      "et": "Transcrição das atas de reunião",
+      "ppu": "TRANSCRIÇÃO DAS ATAS DE REUNIÃO.",
+      "equivalent": true,
+      "exact": true,
+      "lexical": 1.0,
+      "encoder": 0.5484263896942139,
+      "lexical_accepted": true,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Transcrição das atas de reunião",
+      "ppu": "Transcrever as atas das reuniões",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.2,
+      "encoder": 0.575391411781311,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Transcrição das atas de reunião",
+      "ppu": "Produção da transcrição das atas de reunião",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.75,
+      "encoder": 0.9363547563552856,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Transcrição das atas de reunião",
+      "ppu": "Redação de atas de reunião",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9100216627120972,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Transcrição das atas de reunião",
+      "ppu": "Transcrição dos áudios de reunião",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9478216767311096,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Transcrição das atas de reunião",
+      "ppu": "Revisão das atas de reunião sem transcrição",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.6,
+      "encoder": 0.6890661716461182,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Inspeção visual de tubulações sem desmontagem",
+      "ppu": "INSPEÇÃO VISUAL DE TUBULAÇÕES SEM DESMONTAGEM.",
+      "equivalent": true,
+      "exact": true,
+      "lexical": 1.0,
+      "encoder": 0.3379920721054077,
+      "lexical_accepted": true,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Inspeção visual de tubulações sem desmontagem",
+      "ppu": "Inspecionar visualmente as tubulações, sem desmontá-las",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.2222222222222222,
+      "encoder": 0.6495524644851685,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Inspeção visual de tubulações sem desmontagem",
+      "ppu": "Exame visual das tubulações sem desmontagem",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.6666666666666666,
+      "encoder": 0.9776701927185059,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Inspeção visual de tubulações sem desmontagem",
+      "ppu": "Inspeção visual de tubulações com desmontagem",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.8,
+      "encoder": 0.7482693195343018,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Inspeção visual de tubulações sem desmontagem",
+      "ppu": "Inspeção de válvulas sem desmontagem",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.5,
+      "encoder": 0.9435622692108154,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Inspeção visual de tubulações sem desmontagem",
+      "ppu": "Inspeção visual de tubulações e substituição de vedações",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.42857142857142855,
+      "encoder": 0.6747419834136963,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Entrega de catálogos em PDF/A com índice pesquisável",
+      "ppu": "ENTREGA DE CATÁLOGOS EM PDF/A COM ÍNDICE PESQUISÁVEL.",
+      "equivalent": true,
+      "exact": true,
+      "lexical": 1.0,
+      "encoder": 0.7306074500083923,
+      "lexical_accepted": true,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Entrega de catálogos em PDF/A com índice pesquisável",
+      "ppu": "Entregar os catálogos em PDF/A com índice que permita pesquisa",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.375,
+      "encoder": 0.6868209838867188,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Entrega de catálogos em PDF/A com índice pesquisável",
+      "ppu": "Fornecimento dos catálogos em PDF/A com índice pesquisável",
+      "equivalent": true,
+      "exact": false,
+      "lexical": 0.6666666666666666,
+      "encoder": 0.9029360413551331,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Entrega de catálogos em PDF/A com índice pesquisável",
+      "ppu": "Entrega de catálogos em PDF com índice pesquisável",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 1.0,
+      "encoder": 0.9822342991828918,
+      "lexical_accepted": true,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Entrega de catálogos em PDF/A com índice pesquisável",
+      "ppu": "Entrega de catálogos em PDF/A sem índice pesquisável",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.8333333333333334,
+      "encoder": 0.9943694472312927,
+      "lexical_accepted": true,
+      "encoder_accepted": false
+    },
+    {
+      "et": "Entrega de catálogos em PDF/A com índice pesquisável",
+      "ppu": "Impressão de catálogos em papel com índice pesquisável",
+      "equivalent": false,
+      "exact": false,
+      "lexical": 0.42857142857142855,
+      "encoder": 0.8931697607040405,
+      "lexical_accepted": false,
+      "encoder_accepted": false
+    }
+  ],
+  "promoted": false
+}

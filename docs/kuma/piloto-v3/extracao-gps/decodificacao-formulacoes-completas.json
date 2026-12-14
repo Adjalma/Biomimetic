@@ -1,0 +1,822 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "cdaefc37b4a2b74fae99cc5772ccaba00fffa1956edf8ea91b85ff207c581e2e",
+  "fixtures_sha256": "9c23441d165bc044b5c5c1c9df1c440eef2f0ab854d4ddf57718605dc2df7bc8",
+  "cases": [
+    {
+      "key": "21313000/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.05530141294002533
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.09452822059392929
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.009496716782450676
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.012197541072964668
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313001/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+            "mean_log_probability": -0.059305205941200256
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.08058270812034607
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.007382426876574755
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+            "mean_log_probability": -0.014527594670653343
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+        "installed_projection": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+        "installed_projection": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313003/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+            "mean_log_probability": -0.059305205941200256
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.08058270812034607
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.007382426876574755
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+            "mean_log_probability": -0.014527594670653343
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313004/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+        "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+            "mean_log_probability": -0.0161992646753788
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.08752032369375229
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+            "mean_log_probability": -0.010281437076628208
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.011852439492940903
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+        "installed_projection": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado."
+      },
+      "validated": {
+        "base_writer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+        "installed_projection": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado."
+      }
+    },
+    {
+      "key": "21313004/incorporated",
+      "archived_base": {
+        "group": "incorporated",
+        "answer": null,
+        "draft": " A atividade [S] integra o item [I] n"
+      },
+      "archived_projection": {
+        "group": "incorporated",
+        "answer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+        "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+            "answer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+            "mean_log_probability": -0.03252424672245979
+          },
+          {
+            "template": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+            "answer": "Inclua a conferência dos materiais na entrega do item 213130041, como atividade incorporada.",
+            "mean_log_probability": -0.04266564920544624
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+            "answer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+            "mean_log_probability": -0.0069551314227283
+          },
+          {
+            "template": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+            "answer": "Inclua a conferência dos materiais na entrega do item 213130041, como atividade incorporada.",
+            "mean_log_probability": -0.01642291434109211
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal."
+      },
+      "validated": {
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal."
+      }
+    },
+    {
+      "key": "21313005/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.055547863245010376
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.0793408676981926
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.006770690903067589
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.015557888895273209
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313007/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+            "mean_log_probability": -0.059305205941200256
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.08058270812034607
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.007382426876574755
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+            "mean_log_probability": -0.014527594670653343
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313008/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+            "mean_log_probability": -0.05530141294002533
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.09452822059392929
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.009496716782450676
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+            "mean_log_probability": -0.012197541072964668
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313009/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+            "mean_log_probability": -0.061034273356199265
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.07620436698198318
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.007355072069913149
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+            "mean_log_probability": -0.014529921114444733
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+        "installed_projection": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+        "installed_projection": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313010/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.05530141294002533
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.09452822059392929
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.009496716782450676
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.012197541072964668
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313011/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.05505950748920441
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+            "mean_log_probability": -0.07514498382806778
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.006994373165071011
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+            "mean_log_probability": -0.015058589167892933
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+        "installed_projection": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+        "installed_projection": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313012/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+            "mean_log_probability": -0.0161992646753788
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.08752032369375229
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+            "mean_log_probability": -0.010281437076628208
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.011852439492940903
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora."
+      },
+      "validated": {
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora."
+      }
+    },
+    {
+      "key": "21313012/incorporated",
+      "archived_base": {
+        "group": "incorporated",
+        "answer": null,
+        "draft": " A atividade [S] integra o item [I] n"
+      },
+      "archived_projection": {
+        "group": "incorporated",
+        "answer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+        "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+            "answer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+            "mean_log_probability": -0.03252424672245979
+          },
+          {
+            "template": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+            "answer": "Inclua a conferência dos materiais na entrega do item 213130121, como atividade incorporada.",
+            "mean_log_probability": -0.04266564920544624
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+            "answer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+            "mean_log_probability": -0.0069551314227283
+          },
+          {
+            "template": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+            "answer": "Inclua a conferência dos materiais na entrega do item 213130121, como atividade incorporada.",
+            "mean_log_probability": -0.01642291434109211
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal."
+      },
+      "validated": {
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal."
+      }
+    },
+    {
+      "key": "21313013/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.05505950748920441
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+            "mean_log_probability": -0.07514498382806778
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.006994373165071011
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o prazo de execução da nova demanda. A referência anterior registra prazo histórico de 50 dias.",
+            "mean_log_probability": -0.015058589167892933
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+        "installed_projection": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313015/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.059305205941200256
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.08058270812034607
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.007382426876574755
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+            "mean_log_probability": -0.014527594670653343
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme o local do serviço da nova demanda. A referência anterior registra Pavilhão histórico.",
+        "installed_projection": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?"
+      }
+    },
+    {
+      "key": "21313016/incorporated",
+      "archived_base": {
+        "group": "incorporated",
+        "answer": null,
+        "draft": " A atividade [S] integra o item [I] n"
+      },
+      "archived_projection": {
+        "group": "incorporated",
+        "answer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+        "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+            "answer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+            "mean_log_probability": -0.024952363222837448
+          },
+          {
+            "template": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+            "answer": "Inclua a conferência dos materiais na entrega do item 213130161, como atividade incorporada.",
+            "mean_log_probability": -0.043148670345544815
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+            "answer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+            "mean_log_probability": -0.006720303557813168
+          },
+          {
+            "template": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+            "answer": "Inclua a conferência dos materiais na entrega do item 213130161, como atividade incorporada.",
+            "mean_log_probability": -0.016893524676561356
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal."
+      },
+      "validated": {
+        "base_writer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+        "installed_projection": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal."
+      }
+    },
+    {
+      "key": "21313017/historic",
+      "archived_base": {
+        "group": "historic",
+        "answer": null,
+        "draft": " O histórico registra [H]."
+      },
+      "archived_projection": {
+        "group": "historic",
+        "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "ranked": {
+        "base_writer": [
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+            "mean_log_probability": -0.055547863245010376
+          },
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.0793408676981926
+          }
+        ],
+        "installed_projection": [
+          {
+            "template": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "mean_log_probability": -0.006770690903067589
+          },
+          {
+            "template": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+            "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+            "mean_log_probability": -0.015557888895273209
+          }
+        ]
+      },
+      "top": {
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?"
+      },
+      "validated": {
+        "base_writer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+        "installed_projection": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?"
+      }
+    }
+  ],
+  "results": {
+    "base_writer": {
+      "valid_top": 17,
+      "valid_after_check": 17,
+      "same_as_archived_projection": 7
+    },
+    "installed_projection": {
+      "valid_top": 17,
+      "valid_after_check": 17,
+      "same_as_archived_projection": 17
+    }
+  },
+  "scope": "Frozen base writer and installed projection. Known task and supplied values."
+}

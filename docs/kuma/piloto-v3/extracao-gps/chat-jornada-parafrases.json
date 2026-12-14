@@ -1,0 +1,276 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "cases": [
+    {
+      "question": "Me ajuda com a especificação para esse serviço?",
+      "expected_status": "interview",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "interview",
+        "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+        "focus": "serviceLocation"
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Preciso elaborar uma especificação técnica.",
+      "expected_status": "interview",
+      "before": {
+        "status": "interview",
+        "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+        "focus": "serviceLocation"
+      },
+      "after": {
+        "status": "interview",
+        "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+        "focus": "serviceLocation"
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Quero começar a especificação e depois fazer a PPU.",
+      "expected_status": "interview",
+      "before": {
+        "status": "review",
+        "reason": "gps_document_unapproved",
+        "answer": "Primeiro precisamos aprovar a ET. Depois monto a minuta da PPU com os itens da seção 6."
+      },
+      "after": {
+        "status": "interview",
+        "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+        "focus": "serviceLocation"
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Monte a planilha de preços unitários a partir da ET aprovada.",
+      "expected_status": "draft",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 2.04 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-CHAT-ET",
+              "ppu_items": [
+                {
+                  "itemNumber": "2.04",
+                  "description": "conferência de caixas",
+                  "unit": "lotes",
+                  "quantity": "6",
+                  "sourceSection6Excerpt": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 6"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "f89690a9f4e82596a4a8e8b5e0d1a4f4cc75c83b977a8b2360b7c9a8fcbe85a4"
+          },
+          "pending": []
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Prepare a planilha técnica com a ET aprovada.",
+      "expected_status": "draft",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 2.04 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-CHAT-ET",
+              "ppu_items": [
+                {
+                  "itemNumber": "2.04",
+                  "description": "conferência de caixas",
+                  "unit": "lotes",
+                  "quantity": "6",
+                  "sourceSection6Excerpt": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 6"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "f89690a9f4e82596a4a8e8b5e0d1a4f4cc75c83b977a8b2360b7c9a8fcbe85a4"
+          },
+          "pending": []
+        }
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Pode fazer a PPU agora?",
+      "expected_status": "review",
+      "before": {
+        "status": "review",
+        "reason": "gps_document_unapproved",
+        "answer": "Primeiro precisamos aprovar a ET. Depois monto a minuta da PPU com os itens da seção 6."
+      },
+      "after": {
+        "status": "review",
+        "reason": "gps_document_unapproved",
+        "answer": "Primeiro precisamos aprovar a ET. Depois monto a minuta da PPU com os itens da seção 6."
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Quais campos vão na PPU?",
+      "expected_status": "guidance",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "guidance",
+        "answer": "A ET reúne o escopo, o prazo, os locais e os critérios técnicos. A minuta da PPU usa os itens, unidades e quantidades da seção 6 da ET aprovada."
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "O que deve constar na especificação técnica?",
+      "expected_status": "guidance",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "guidance",
+        "answer": "A ET reúne o escopo, o prazo, os locais e os critérios técnicos. A minuta da PPU usa os itens, unidades e quantidades da seção 6 da ET aprovada."
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Só quero entender a PPU sem gerar uma planilha.",
+      "expected_status": "guidance",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "guidance",
+        "answer": "A ET reúne o escopo, o prazo, os locais e os critérios técnicos. A minuta da PPU usa os itens, unidades e quantidades da seção 6 da ET aprovada."
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Não gere a PPU. Me explica o processo.",
+      "expected_status": "guidance",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "guidance",
+        "answer": "A ET reúne o escopo, o prazo, os locais e os critérios técnicos. A minuta da PPU usa os itens, unidades e quantidades da seção 6 da ET aprovada."
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "Estou pensando em montar uma ET.",
+      "expected_status": "review",
+      "before": {
+        "status": "interview",
+        "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+        "focus": "serviceLocation"
+      },
+      "after": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?"
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "ET ou PPU?",
+      "expected_status": "review",
+      "before": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "after": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?"
+      },
+      "before_exact": true,
+      "after_exact": true
+    },
+    {
+      "question": "Vamos executar na Oficina Norte ou na Oficina Sul.",
+      "expected_status": "review",
+      "before": {
+        "status": "ready_for_review",
+        "answer": "A ET está pronta para revisão. Confirme a aprovação antes de montar a PPU.",
+        "focus": null
+      },
+      "after": {
+        "status": "review",
+        "answer": "Em que instalação ou local o serviço será executado?"
+      },
+      "before_exact": false,
+      "after_exact": true
+    },
+    {
+      "question": "O serviço será na Oficina Norte.",
+      "expected_status": "ready_for_review",
+      "before": {
+        "status": "ready_for_review",
+        "answer": "A ET está pronta para revisão. Confirme a aprovação antes de montar a PPU.",
+        "focus": null
+      },
+      "after": {
+        "status": "ready_for_review",
+        "answer": "A ET está pronta para revisão. Confirme a aprovação antes de montar a PPU.",
+        "focus": null
+      },
+      "before_exact": true,
+      "after_exact": true
+    }
+  ],
+  "before": 4,
+  "after": 14
+}

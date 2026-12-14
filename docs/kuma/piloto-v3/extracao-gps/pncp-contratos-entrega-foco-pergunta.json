@@ -1,0 +1,233 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "9b095dbb37fb0b5a6e5d27b57aaa97e23a8f269cca07ca9627f5678f048a978d",
+  "groups": {
+    "retest": {
+      "metrics": {
+        "baseline": {
+          "detected": 5,
+          "false_alerts": 4
+        },
+        "focused": {
+          "detected": 5,
+          "false_alerts": 0
+        }
+      },
+      "cases": [
+        {
+          "question": "Quanto tempo transcorreu entre a autorização e a instalação?",
+          "focus": "Quanto tempo transcorreu entre a autorização e a instalação?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Onde ocorreu a entrega do material?",
+          "focus": "Onde ocorreu a entrega do material?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Qual prazo foi observado no transporte?",
+          "focus": "Qual prazo foi observado no transporte?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Onde descarregaram as peças do último lote?",
+          "focus": "Onde descarregaram as peças do último lote?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Quanto tempo levou a montagem no dia da abertura?",
+          "focus": "Quanto tempo levou a montagem no dia da abertura?",
+          "actual": true,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Em quantas horas concluíram a retirada do mobiliário?",
+          "focus": "Em quantas horas concluíram a retirada do mobiliário?",
+          "actual": true,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Entre a visita e a assinatura, quantos dias decorreram?",
+          "focus": "quantos dias decorreram?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Qual endereço os fiscais registraram no aceite?",
+          "focus": "Qual endereço os fiscais registraram no aceite?",
+          "actual": true,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Quando as peças chegaram, qual era o prazo do termo para devolver o lote?",
+          "focus": "qual era o prazo do termo para devolver o lote?",
+          "actual": false,
+          "baseline": true,
+          "focused": false
+        },
+        {
+          "question": "Depois que descarregaram os bens, em quantos dias o fornecedor precisa fazer a próxima entrega?",
+          "focus": "em quantos dias o fornecedor precisa fazer a próxima entrega?",
+          "actual": false,
+          "baseline": true,
+          "focused": false
+        },
+        {
+          "question": "Se ocorreu uma devolução no interior, o edital permite nova remessa?",
+          "focus": "o edital permite nova remessa?",
+          "actual": false,
+          "baseline": true,
+          "focused": false
+        },
+        {
+          "question": "Em caso de quebra durante o transporte, quanto tempo o fornecedor tem para substituir o bem?",
+          "focus": "quanto tempo o fornecedor tem para substituir o bem?",
+          "actual": false,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Qual prazo contratual valia quando ocorreu o recebimento?",
+          "focus": "Qual prazo contratual valia quando ocorreu o recebimento?",
+          "actual": false,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Qual era o prazo para repetir a inspeção que aconteceu na oficina?",
+          "focus": "Qual era o prazo para repetir a inspeção que aconteceu na oficina?",
+          "actual": false,
+          "baseline": true,
+          "focused": false
+        },
+        {
+          "question": "A entrega aconteceu ontem. Qual é a regra para a próxima remessa?",
+          "focus": "A entrega aconteceu ontem. Qual é a regra para a próxima remessa?",
+          "actual": false,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "O edital impunha que a equipe descarregasse as caixas em qual endereço?",
+          "focus": "O edital impunha que a equipe descarregasse as caixas em qual endereço?",
+          "actual": false,
+          "baseline": false,
+          "focused": false
+        }
+      ]
+    },
+    "fresh": {
+      "metrics": {
+        "baseline": {
+          "detected": 4,
+          "false_alerts": 4
+        },
+        "focused": {
+          "detected": 4,
+          "false_alerts": 2
+        }
+      },
+      "cases": [
+        {
+          "question": "Após a emissão do empenho, onde ocorreu a entrega?",
+          "focus": "onde ocorreu a entrega?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Segundo a ordem de serviço, quanto tempo durou a manutenção?",
+          "focus": "quanto tempo durou a manutenção?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Quando recolheram as amostras, quantos dias decorreram até o retorno?",
+          "focus": "quantos dias decorreram até o retorno?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Terminada a visita, onde deixaram os equipamentos?",
+          "focus": "onde deixaram os equipamentos?",
+          "actual": true,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Onde ocorreu o recebimento dos bens e qual foi o intervalo desde o pedido?",
+          "focus": "Onde ocorreu o recebimento dos bens e qual foi o intervalo desde o pedido?",
+          "actual": true,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "Em que dia o fiscal recebeu o lote?",
+          "focus": "Em que dia o fiscal recebeu o lote?",
+          "actual": true,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Quando o serviço acabou, qual era o prazo do termo para a próxima vistoria?",
+          "focus": "qual era o prazo do termo para a próxima vistoria?",
+          "actual": false,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "As caixas chegaram ontem, onde devem ser armazenadas na próxima remessa?",
+          "focus": "onde devem ser armazenadas na próxima remessa?",
+          "actual": false,
+          "baseline": true,
+          "focused": false
+        },
+        {
+          "question": "Quando ocorreu a primeira entrega, o edital permite que o motorista volte na semana seguinte?",
+          "focus": "o edital permite que o motorista volte na semana seguinte?",
+          "actual": false,
+          "baseline": true,
+          "focused": false
+        },
+        {
+          "question": "Qual prazo de entrega o termo dava ao fornecedor depois que descarregaram a amostra?",
+          "focus": "Qual prazo de entrega o termo dava ao fornecedor depois que descarregaram a amostra?",
+          "actual": false,
+          "baseline": true,
+          "focused": true
+        },
+        {
+          "question": "O lote que chegou ontem serve de referência, quantos dias o contrato dá para o segundo lote?",
+          "focus": "quantos dias o contrato dá para o segundo lote?",
+          "actual": false,
+          "baseline": false,
+          "focused": false
+        },
+        {
+          "question": "Qual é o local de entrega indicado quando ocorreu a primeira carreata de inspeção?",
+          "focus": "Qual é o local de entrega indicado quando ocorreu a primeira carreata de inspeção?",
+          "actual": false,
+          "baseline": true,
+          "focused": true
+        }
+      ]
+    }
+  }
+}

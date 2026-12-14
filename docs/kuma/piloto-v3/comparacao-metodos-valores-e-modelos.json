@@ -1,0 +1,496 @@
+{
+  "complete": true,
+  "promoted": false,
+  "rounds": [
+    {
+      "version": 382236607,
+      "fixture": "kaggle-382236607/kuma-unificada/casos-dificeis/cases.json",
+      "fixture_sha256": "9c23441d165bc044b5c5c1c9df1c440eef2f0ab854d4ddf57718605dc2df7bc8",
+      "cases": 72,
+      "shared_bindings": [
+        "21313000/conflict",
+        "21313000/historic",
+        "21313001/conflict",
+        "21313001/historic",
+        "21313002/conflict",
+        "21313002/historic",
+        "21313003/conflict",
+        "21313003/historic",
+        "21313004/conflict",
+        "21313004/historic",
+        "21313005/conflict",
+        "21313005/historic",
+        "21313006/conflict",
+        "21313006/historic",
+        "21313007/conflict",
+        "21313007/historic",
+        "21313008/conflict",
+        "21313008/historic",
+        "21313009/conflict",
+        "21313009/historic",
+        "21313010/conflict",
+        "21313010/historic",
+        "21313011/conflict",
+        "21313011/historic",
+        "21313012/conflict",
+        "21313012/historic",
+        "21313013/conflict",
+        "21313013/historic",
+        "21313014/conflict",
+        "21313014/historic",
+        "21313015/conflict",
+        "21313015/historic",
+        "21313016/conflict",
+        "21313016/historic",
+        "21313017/conflict",
+        "21313017/historic"
+      ],
+      "shared_target_templates": [
+        "21313000/conflict",
+        "21313000/historic",
+        "21313000/incorporated",
+        "21313000/acceptance_pending",
+        "21313001/conflict",
+        "21313001/historic",
+        "21313001/incorporated",
+        "21313001/acceptance_pending",
+        "21313002/conflict",
+        "21313002/historic",
+        "21313002/incorporated",
+        "21313002/acceptance_pending",
+        "21313003/conflict",
+        "21313003/historic",
+        "21313003/incorporated",
+        "21313003/acceptance_pending",
+        "21313004/conflict",
+        "21313004/historic",
+        "21313004/incorporated",
+        "21313004/acceptance_pending",
+        "21313005/conflict",
+        "21313005/historic",
+        "21313005/incorporated",
+        "21313005/acceptance_pending",
+        "21313006/conflict",
+        "21313006/historic",
+        "21313006/incorporated",
+        "21313006/acceptance_pending",
+        "21313007/conflict",
+        "21313007/historic",
+        "21313007/incorporated",
+        "21313007/acceptance_pending",
+        "21313008/conflict",
+        "21313008/historic",
+        "21313008/incorporated",
+        "21313008/acceptance_pending",
+        "21313009/conflict",
+        "21313009/historic",
+        "21313009/incorporated",
+        "21313009/acceptance_pending",
+        "21313010/conflict",
+        "21313010/historic",
+        "21313010/incorporated",
+        "21313010/acceptance_pending",
+        "21313011/conflict",
+        "21313011/historic",
+        "21313011/incorporated",
+        "21313011/acceptance_pending",
+        "21313012/conflict",
+        "21313012/historic",
+        "21313012/incorporated",
+        "21313012/acceptance_pending",
+        "21313013/conflict",
+        "21313013/historic",
+        "21313013/incorporated",
+        "21313013/acceptance_pending",
+        "21313014/conflict",
+        "21313014/historic",
+        "21313014/incorporated",
+        "21313014/acceptance_pending",
+        "21313015/conflict",
+        "21313015/historic",
+        "21313015/incorporated",
+        "21313015/acceptance_pending",
+        "21313016/conflict",
+        "21313016/historic",
+        "21313016/incorporated",
+        "21313016/acceptance_pending",
+        "21313017/conflict",
+        "21313017/historic",
+        "21313017/incorporated",
+        "21313017/acceptance_pending"
+      ],
+      "strata": {
+        "seen": {
+          "cases": 36,
+          "correct": {
+            "baseline": 22,
+            "sequential": 36,
+            "reptile": 36
+          }
+        },
+        "new": {
+          "cases": 36,
+          "correct": {
+            "baseline": 33,
+            "sequential": 36,
+            "reptile": 36
+          }
+        }
+      },
+      "new_recoveries": [
+        {
+          "key": "21313004/incorporated",
+          "values": {
+            "I": "213130041",
+            "S": "a conferência dos materiais"
+          },
+          "reference": {
+            "group": "incorporated",
+            "answer": null,
+            "draft": " A atividade [S] integra o item [I] n"
+          },
+          "improvements": {
+            "sequential": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "reptile": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            }
+          }
+        },
+        {
+          "key": "21313012/incorporated",
+          "values": {
+            "I": "213130121",
+            "S": "a conferência dos materiais"
+          },
+          "reference": {
+            "group": "incorporated",
+            "answer": null,
+            "draft": " A atividade [S] integra o item [I] n"
+          },
+          "improvements": {
+            "sequential": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "reptile": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            }
+          }
+        },
+        {
+          "key": "21313016/incorporated",
+          "values": {
+            "I": "213130161",
+            "S": "a conferência dos materiais"
+          },
+          "reference": {
+            "group": "incorporated",
+            "answer": null,
+            "draft": " A atividade [S] integra o item [I] n"
+          },
+          "improvements": {
+            "sequential": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "reptile": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            }
+          }
+        }
+      ],
+      "rejected_drafts": {
+        "baseline": [
+          {
+            "task": "historic",
+            "draft": "O histórico registra [H].",
+            "ending": "with_terminal_punctuation",
+            "cases": 14
+          },
+          {
+            "task": "incorporated",
+            "draft": "A atividade [S] integra o item [I] n",
+            "ending": "without_terminal_punctuation",
+            "cases": 3
+          }
+        ],
+        "sequential": [],
+        "reptile": []
+      }
+    },
+    {
+      "version": 382271103,
+      "fixture": "kaggle-382271103/cases.json",
+      "fixture_sha256": "3fb8c6356b5a10d4b3ffa808189abbcb26fcecc3ec7eaf332d3ccf4339257c2f",
+      "cases": 64,
+      "shared_bindings": [
+        "held-conflict-01.01",
+        "held-conflict-01.02",
+        "held-conflict-01.03",
+        "held-conflict-01.04",
+        "held-historic-01.01",
+        "held-historic-01.02",
+        "held-historic-01.03",
+        "held-historic-01.04",
+        "held-acceptance_pending-01.01",
+        "held-acceptance_pending-01.02",
+        "held-acceptance_pending-01.03",
+        "held-acceptance_pending-01.04",
+        "held-conflict-02.01",
+        "held-conflict-02.02",
+        "held-conflict-02.03",
+        "held-conflict-02.04",
+        "held-historic-02.01",
+        "held-historic-02.02",
+        "held-historic-02.03",
+        "held-historic-02.04",
+        "held-acceptance_pending-02.01",
+        "held-acceptance_pending-02.02",
+        "held-acceptance_pending-02.03",
+        "held-acceptance_pending-02.04",
+        "held-conflict-03.01",
+        "held-conflict-03.02",
+        "held-conflict-03.03",
+        "held-conflict-03.04",
+        "held-historic-03.01",
+        "held-historic-03.02",
+        "held-historic-03.03",
+        "held-historic-03.04",
+        "held-acceptance_pending-03.01",
+        "held-acceptance_pending-03.02",
+        "held-acceptance_pending-03.03",
+        "held-acceptance_pending-03.04",
+        "held-conflict-04.01",
+        "held-conflict-04.02",
+        "held-conflict-04.03",
+        "held-conflict-04.04",
+        "held-historic-04.01",
+        "held-historic-04.02",
+        "held-historic-04.03",
+        "held-historic-04.04",
+        "held-acceptance_pending-04.01",
+        "held-acceptance_pending-04.02",
+        "held-acceptance_pending-04.03",
+        "held-acceptance_pending-04.04"
+      ],
+      "shared_target_templates": [
+        "held-conflict-01.01",
+        "held-conflict-01.02",
+        "held-conflict-01.03",
+        "held-conflict-01.04",
+        "held-historic-01.01",
+        "held-historic-01.02",
+        "held-historic-01.03",
+        "held-historic-01.04",
+        "held-incorporated-01.01",
+        "held-incorporated-01.02",
+        "held-incorporated-01.03",
+        "held-incorporated-01.04",
+        "held-acceptance_pending-01.01",
+        "held-acceptance_pending-01.02",
+        "held-acceptance_pending-01.03",
+        "held-acceptance_pending-01.04",
+        "held-conflict-02.01",
+        "held-conflict-02.02",
+        "held-conflict-02.03",
+        "held-conflict-02.04",
+        "held-historic-02.01",
+        "held-historic-02.02",
+        "held-historic-02.03",
+        "held-historic-02.04",
+        "held-incorporated-02.01",
+        "held-incorporated-02.02",
+        "held-incorporated-02.03",
+        "held-incorporated-02.04",
+        "held-acceptance_pending-02.01",
+        "held-acceptance_pending-02.02",
+        "held-acceptance_pending-02.03",
+        "held-acceptance_pending-02.04",
+        "held-conflict-03.01",
+        "held-conflict-03.02",
+        "held-conflict-03.03",
+        "held-conflict-03.04",
+        "held-historic-03.01",
+        "held-historic-03.02",
+        "held-historic-03.03",
+        "held-historic-03.04",
+        "held-incorporated-03.01",
+        "held-incorporated-03.02",
+        "held-incorporated-03.03",
+        "held-incorporated-03.04",
+        "held-acceptance_pending-03.01",
+        "held-acceptance_pending-03.02",
+        "held-acceptance_pending-03.03",
+        "held-acceptance_pending-03.04",
+        "held-conflict-04.01",
+        "held-conflict-04.02",
+        "held-conflict-04.03",
+        "held-conflict-04.04",
+        "held-historic-04.01",
+        "held-historic-04.02",
+        "held-historic-04.03",
+        "held-historic-04.04",
+        "held-incorporated-04.01",
+        "held-incorporated-04.02",
+        "held-incorporated-04.03",
+        "held-incorporated-04.04",
+        "held-acceptance_pending-04.01",
+        "held-acceptance_pending-04.02",
+        "held-acceptance_pending-04.03",
+        "held-acceptance_pending-04.04"
+      ],
+      "strata": {
+        "seen": {
+          "cases": 48,
+          "correct": {
+            "baseline": 43,
+            "sequential": 48,
+            "reptile": 45
+          }
+        },
+        "new": {
+          "cases": 16,
+          "correct": {
+            "baseline": 16,
+            "sequential": 16,
+            "reptile": 16
+          }
+        }
+      },
+      "new_recoveries": [],
+      "rejected_drafts": {
+        "baseline": [
+          {
+            "task": "historic",
+            "draft": "O histórico registra [H] d",
+            "ending": "without_terminal_punctuation",
+            "cases": 5
+          }
+        ],
+        "sequential": [],
+        "reptile": [
+          {
+            "task": "historic",
+            "draft": "O histórico registra [H] d",
+            "ending": "without_terminal_punctuation",
+            "cases": 3
+          }
+        ]
+      }
+    },
+    {
+      "version": 382402853,
+      "fixture": "redacao-identidade-gpu/cases.json",
+      "fixture_sha256": "759e8874d13aebc4294fac81f08e4c379073610ead499d71a9c05d9a6cfeced8",
+      "cases": 48,
+      "shared_bindings": [],
+      "shared_target_templates": [
+        "identity-held-1.01",
+        "identity-held-1.02",
+        "identity-held-1.03",
+        "identity-held-1.04",
+        "identity-held-1.05",
+        "identity-held-1.06",
+        "identity-held-1.07",
+        "identity-held-1.08",
+        "identity-held-2.01",
+        "identity-held-2.02",
+        "identity-held-2.03",
+        "identity-held-2.04",
+        "identity-held-2.05",
+        "identity-held-2.06",
+        "identity-held-2.07",
+        "identity-held-2.08",
+        "identity-held-3.01",
+        "identity-held-3.02",
+        "identity-held-3.03",
+        "identity-held-3.04",
+        "identity-held-3.05",
+        "identity-held-3.06",
+        "identity-held-3.07",
+        "identity-held-3.08",
+        "identity-held-4.01",
+        "identity-held-4.02",
+        "identity-held-4.03",
+        "identity-held-4.04",
+        "identity-held-4.05",
+        "identity-held-4.06",
+        "identity-held-4.07",
+        "identity-held-4.08",
+        "identity-held-5.01",
+        "identity-held-5.02",
+        "identity-held-5.03",
+        "identity-held-5.04",
+        "identity-held-5.05",
+        "identity-held-5.06",
+        "identity-held-5.07",
+        "identity-held-5.08",
+        "identity-held-6.01",
+        "identity-held-6.02",
+        "identity-held-6.03",
+        "identity-held-6.04",
+        "identity-held-6.05",
+        "identity-held-6.06",
+        "identity-held-6.07",
+        "identity-held-6.08"
+      ],
+      "strata": {
+        "seen": {
+          "cases": 0,
+          "correct": {
+            "baseline": 0,
+            "sequential": 0,
+            "reptile": 0
+          }
+        },
+        "new": {
+          "cases": 48,
+          "correct": {
+            "baseline": 47,
+            "sequential": 47,
+            "reptile": 47
+          }
+        }
+      },
+      "new_recoveries": [],
+      "rejected_drafts": {
+        "baseline": [
+          {
+            "task": "conflict",
+            "draft": "Confirme [F]: a versão atual traz [A] e a nova rese",
+            "ending": "without_terminal_punctuation",
+            "cases": 1
+          }
+        ],
+        "sequential": [
+          {
+            "task": "conflict",
+            "draft": "Confirme [F]: a versão atual traz [A] e a nova rese",
+            "ending": "without_terminal_punctuation",
+            "cases": 1
+          }
+        ],
+        "reptile": [
+          {
+            "task": "conflict",
+            "draft": "Confirme [F]: a versão atual traz [A] e a nova rese",
+            "ending": "without_terminal_punctuation",
+            "cases": 1
+          }
+        ]
+      }
+    }
+  ]
+}

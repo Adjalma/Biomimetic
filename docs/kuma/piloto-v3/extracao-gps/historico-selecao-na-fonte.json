@@ -1,0 +1,457 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "019d6593c6d97160e27d16d5bc807fa8980a1ba7a7c231ef3475ad5980be7b26",
+  "tool_sha256": "e7deca1048379005b433312b6ed88c0967897fe4d5a20f38368c403db3093c00",
+  "scope": "Fictional raw exports with explicit demand and revision. Table and labeled lines only.",
+  "passed": 15,
+  "writing_checks": 7,
+  "cases": [
+    {
+      "case": "location",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-62 | histórico | R-03 | local de execução | Galpão Turquesa |\n| FICT-AC-26 | histórico | R-02 | local de execução | Oficina Violeta |\n| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |\n| FICT-AC-26 | minuta | R-03 | local de execução | Galpão Turquesa |",
+      "expected_action": "confirm_historical_reference",
+      "expected_history": "Sala Caiena",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Sala Caiena",
+            "source": "linha 3",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |",
+            "demand": "FICT-AC-26"
+          },
+          "question": "O histórico registra “Sala Caiena” para local de execução. Em que instalação ou local o serviço será executado?"
+        }
+      },
+      "exact": true,
+      "writing": {
+        "field": "serviceLocation",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "Sala Caiena",
+          "source": "linha 3",
+          "revision": "R-03",
+          "quote": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |",
+          "demand": "FICT-AC-26"
+        },
+        "question": "O histórico registra Sala Caiena para local de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      }
+    },
+    {
+      "case": "duration",
+      "field": "serviceDuration",
+      "document": "| FICT-AC-62 | histórico | R-03 | prazo de execução | 21 dias corridos |\n| FICT-AC-26 | histórico | R-02 | prazo de execução | 29 dias corridos |\nDemanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: prazo de execução; Valor: 13 dias úteis\n| FICT-AC-26 | minuta | R-03 | prazo de execução | 21 dias corridos |",
+      "expected_action": "confirm_historical_reference",
+      "expected_history": "13 dias úteis",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "13 dias úteis",
+            "source": "linha 3",
+            "revision": "R-03",
+            "quote": "Demanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: prazo de execução; Valor: 13 dias úteis",
+            "demand": "FICT-AC-26"
+          },
+          "question": "O histórico registra “13 dias úteis” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        }
+      },
+      "exact": true,
+      "writing": {
+        "field": "serviceDuration",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "13 dias úteis",
+          "source": "linha 3",
+          "revision": "R-03",
+          "quote": "Demanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: prazo de execução; Valor: 13 dias úteis",
+          "demand": "FICT-AC-26"
+        },
+        "question": "O histórico registra 13 dias úteis para prazo de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      }
+    },
+    {
+      "case": "contract",
+      "field": "sapContractNumber",
+      "document": "| FICT-AC-62 | histórico | R-03 | número do contrato anterior | 00004911 |\n| FICT-AC-26 | histórico | R-02 | número do contrato anterior | 00004190 |\n| FICT-AC-26 | histórico | R-03 | número do contrato anterior | 00004910 |\n| FICT-AC-26 | minuta | R-03 | número do contrato anterior | 00004911 |",
+      "expected_action": "confirm_historical_reference",
+      "expected_history": "00004910",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "00004910",
+            "source": "linha 3",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | histórico | R-03 | número do contrato anterior | 00004910 |",
+            "demand": "FICT-AC-26"
+          },
+          "question": "O histórico registra “00004910” para número do contrato anterior. Qual é o número do contrato anterior?"
+        }
+      },
+      "exact": true,
+      "writing": {
+        "field": "sapContractNumber",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "00004910",
+          "source": "linha 3",
+          "revision": "R-03",
+          "quote": "| FICT-AC-26 | histórico | R-03 | número do contrato anterior | 00004910 |",
+          "demand": "FICT-AC-26"
+        },
+        "question": "O histórico registra 00004910 para número do contrato anterior. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      }
+    },
+    {
+      "case": "criterion",
+      "field": "measurement",
+      "document": "| FICT-AC-62 | histórico | R-03 | critério de medição | folha M-01 |\n| FICT-AC-26 | histórico | R-02 | critério de medição | ata R-11 |\nDemanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: critério de medição; Valor: ficha M-11 com assinatura\n| FICT-AC-26 | minuta | R-03 | critério de medição | folha M-01 |",
+      "expected_action": "confirm_historical_reference",
+      "expected_history": "ficha M-11 com assinatura",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "ficha M-11 com assinatura",
+            "source": "linha 3",
+            "revision": "R-03",
+            "quote": "Demanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: critério de medição; Valor: ficha M-11 com assinatura",
+            "demand": "FICT-AC-26"
+          },
+          "question": "O histórico registra “ficha M-11 com assinatura” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        }
+      },
+      "exact": true,
+      "writing": {
+        "field": "measurement",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "ficha M-11 com assinatura",
+          "source": "linha 3",
+          "revision": "R-03",
+          "quote": "Demanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: critério de medição; Valor: ficha M-11 com assinatura",
+          "demand": "FICT-AC-26"
+        },
+        "question": "O histórico registra ficha M-11 com assinatura para critério de medição. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      }
+    },
+    {
+      "case": "reference",
+      "field": "references",
+      "document": "| FICT-AC-62 | histórico | R-03 | documentos de referência | DOC-CX-019 revisão 02 |\n| FICT-AC-26 | histórico | R-02 | documentos de referência | DOC-CX-091 revisão 03 |\n| FICT-AC-26 | histórico | R-03 | documentos de referência | DOC-CX-091 revisão 02 |\n| FICT-AC-26 | minuta | R-03 | documentos de referência | DOC-CX-019 revisão 02 |",
+      "expected_action": "confirm_historical_reference",
+      "expected_history": "DOC-CX-091 revisão 02",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "references",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "DOC-CX-091 revisão 02",
+            "source": "linha 3",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | histórico | R-03 | documentos de referência | DOC-CX-091 revisão 02 |",
+            "demand": "FICT-AC-26"
+          },
+          "question": "O histórico registra “DOC-CX-091 revisão 02” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+        }
+      },
+      "exact": true,
+      "writing": {
+        "field": "references",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "DOC-CX-091 revisão 02",
+          "source": "linha 3",
+          "revision": "R-03",
+          "quote": "| FICT-AC-26 | histórico | R-03 | documentos de referência | DOC-CX-091 revisão 02 |",
+          "demand": "FICT-AC-26"
+        },
+        "question": "O histórico registra DOC-CX-091 revisão 02 para documentos de referência. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      }
+    },
+    {
+      "case": "family",
+      "field": "familyCode",
+      "document": "| FICT-AC-62 | histórico | R-03 | família da contratação | 0081.20-A |\n| FICT-AC-26 | histórico | R-02 | família da contratação | 00081.02-A |\nDemanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: família da contratação; Valor: 0081.02-A\n| FICT-AC-26 | minuta | R-03 | família da contratação | 0081.20-A |",
+      "expected_action": "confirm_historical_reference",
+      "expected_history": "0081.02-A",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "0081.02-A",
+            "source": "linha 3",
+            "revision": "R-03",
+            "quote": "Demanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: família da contratação; Valor: 0081.02-A",
+            "demand": "FICT-AC-26"
+          },
+          "question": "O histórico registra “0081.02-A” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        }
+      },
+      "exact": true,
+      "writing": {
+        "field": "familyCode",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "0081.02-A",
+          "source": "linha 3",
+          "revision": "R-03",
+          "quote": "Demanda: FICT-AC-26; Origem: histórico; Revisão: R-03; Campo: família da contratação; Valor: 0081.02-A",
+          "demand": "FICT-AC-26"
+        },
+        "question": "O histórico registra 0081.02-A para família da contratação. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      }
+    },
+    {
+      "case": "duplicate_same_value",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |\n| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |",
+      "expected_action": "confirm_historical_reference",
+      "expected_history": "Sala Caiena",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Sala Caiena",
+            "source": "linha 1",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |",
+            "demand": "FICT-AC-26"
+          },
+          "question": "O histórico registra “Sala Caiena” para local de execução. Em que instalação ou local o serviço será executado?"
+        }
+      },
+      "exact": true,
+      "writing": {
+        "field": "serviceLocation",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "Sala Caiena",
+          "source": "linha 1",
+          "revision": "R-03",
+          "quote": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |",
+          "demand": "FICT-AC-26"
+        },
+        "question": "O histórico registra Sala Caiena para local de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      }
+    },
+    {
+      "case": "ambiguous_value",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |\n| FICT-AC-26 | histórico | R-03 | local de execução | Sala ambígua |",
+      "expected_action": null,
+      "expected_history": null,
+      "expected_reason": "ambiguous_source",
+      "result": {
+        "status": "review",
+        "reason": "ambiguous_source",
+        "answer": "Encontrei valores divergentes no mesmo papel e revisão. Qual registro vale para este campo?"
+      },
+      "exact": true
+    },
+    {
+      "case": "different_field",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-26 | histórico | R-03 | prazo de execução | 20 dias |",
+      "expected_action": "request_missing",
+      "expected_history": null,
+      "expected_reason": "no_matching_source",
+      "result": {
+        "status": "review",
+        "action": {
+          "field": "serviceLocation",
+          "action": "request_missing",
+          "question": "Em que instalação ou local o serviço será executado?"
+        },
+        "reason": "no_matching_source"
+      },
+      "exact": true
+    },
+    {
+      "case": "different_demand",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-62 | histórico | R-03 | local de execução | Oficina Vizinha |",
+      "expected_action": "request_missing",
+      "expected_history": null,
+      "expected_reason": "no_matching_source",
+      "result": {
+        "status": "review",
+        "action": {
+          "field": "serviceLocation",
+          "action": "request_missing",
+          "question": "Em que instalação ou local o serviço será executado?"
+        },
+        "reason": "no_matching_source"
+      },
+      "exact": true
+    },
+    {
+      "case": "different_revision",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-26 | histórico | R-01 | local de execução | Sala Cafuné |",
+      "expected_action": "request_missing",
+      "expected_history": null,
+      "expected_reason": "no_matching_source",
+      "result": {
+        "status": "review",
+        "action": {
+          "field": "serviceLocation",
+          "action": "request_missing",
+          "question": "Em que instalação ou local o serviço será executado?"
+        },
+        "reason": "no_matching_source"
+      },
+      "exact": true
+    },
+    {
+      "case": "current_confirmed",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |\n| FICT-AC-26 | confirmado | R-03 | local de execução | Sala da demanda |",
+      "expected_action": "preserve_confirmed",
+      "expected_history": null,
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "serviceLocation",
+          "action": "preserve_confirmed",
+          "confirmed": {
+            "value": "Sala da demanda",
+            "source": "linha 2",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | confirmado | R-03 | local de execução | Sala da demanda |",
+            "demand": "FICT-AC-26"
+          }
+        }
+      },
+      "exact": true
+    },
+    {
+      "case": "proposal_pending",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |\n| FICT-AC-26 | proposta | R-03 | local de execução | Oficina da proposta |",
+      "expected_action": "confirm_proposed_value",
+      "expected_history": "Sala Caiena",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_proposed_value",
+          "proposal": {
+            "value": "Oficina da proposta",
+            "source": "linha 2",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | proposta | R-03 | local de execução | Oficina da proposta |",
+            "demand": "FICT-AC-26"
+          },
+          "historical": {
+            "value": "Sala Caiena",
+            "source": "linha 1",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |",
+            "demand": "FICT-AC-26"
+          },
+          "question": "Confirma “Oficina da proposta” para local de execução nesta contratação?"
+        }
+      },
+      "exact": true
+    },
+    {
+      "case": "current_conflict",
+      "field": "serviceLocation",
+      "document": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |\n| FICT-AC-26 | confirmado | R-03 | local de execução | Sala da demanda |\n| FICT-AC-26 | proposta | R-03 | local de execução | Oficina da proposta |",
+      "expected_action": "resolve_conflict",
+      "expected_history": "Sala Caiena",
+      "expected_reason": null,
+      "result": {
+        "status": "selected",
+        "action": {
+          "field": "serviceLocation",
+          "action": "resolve_conflict",
+          "confirmed": {
+            "value": "Sala da demanda",
+            "source": "linha 2",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | confirmado | R-03 | local de execução | Sala da demanda |",
+            "demand": "FICT-AC-26"
+          },
+          "proposal": {
+            "value": "Oficina da proposta",
+            "source": "linha 3",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | proposta | R-03 | local de execução | Oficina da proposta |",
+            "demand": "FICT-AC-26"
+          },
+          "historical": {
+            "value": "Sala Caiena",
+            "source": "linha 1",
+            "revision": "R-03",
+            "quote": "| FICT-AC-26 | histórico | R-03 | local de execução | Sala Caiena |",
+            "demand": "FICT-AC-26"
+          },
+          "question": "A demanda confirma “Sala da demanda” para local de execução. A resposta recente informa “Oficina da proposta”. Qual valor vale para esta demanda?"
+        }
+      },
+      "exact": true
+    },
+    {
+      "case": "free_form_unsupported",
+      "field": "serviceLocation",
+      "document": "LR-230-A: sala grafite / notas da demanda antiga",
+      "expected_action": "request_missing",
+      "expected_history": null,
+      "expected_reason": "unsupported_export_format",
+      "result": {
+        "status": "review",
+        "action": {
+          "field": "serviceLocation",
+          "action": "request_missing",
+          "question": "Em que instalação ou local o serviço será executado?"
+        },
+        "reason": "unsupported_export_format"
+      },
+      "exact": true
+    }
+  ]
+}

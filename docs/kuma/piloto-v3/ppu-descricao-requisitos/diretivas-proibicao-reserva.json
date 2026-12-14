@@ -1,0 +1,208 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "5a703623d0ffbb193d26e84533f4d56e800517e1e47a4fd0c81af685625e0bf6",
+  "detector_sha256": "7c550d11439bc11dea061c29df6387d6caba3b85a77f61ba1533283fc1036324",
+  "groups": {
+    "direct": {
+      "cases": 4,
+      "detected": 4,
+      "missed": 0,
+      "false_alarm": 0
+    },
+    "conditional": {
+      "cases": 2,
+      "detected": 0,
+      "missed": 2,
+      "false_alarm": 0
+    },
+    "implicit": {
+      "cases": 2,
+      "detected": 0,
+      "missed": 2,
+      "false_alarm": 0
+    },
+    "exception": {
+      "cases": 2,
+      "detected": 2,
+      "missed": 0,
+      "false_alarm": 0
+    },
+    "mention": {
+      "cases": 4,
+      "detected": 0,
+      "missed": 0,
+      "false_alarm": 2
+    },
+    "permission": {
+      "cases": 4,
+      "detected": 0,
+      "missed": 0,
+      "false_alarm": 0
+    },
+    "obligation": {
+      "cases": 3,
+      "detected": 0,
+      "missed": 0,
+      "false_alarm": 0
+    },
+    "context": {
+      "cases": 3,
+      "detected": 0,
+      "missed": 0,
+      "false_alarm": 0
+    }
+  },
+  "cases": [
+    {
+      "group": "direct",
+      "clause": "É vedado armazenar o solvente no armário de madeira.",
+      "prohibition": true,
+      "cue": true
+    },
+    {
+      "group": "direct",
+      "clause": "Em hipótese alguma empilhar os recipientes na rampa.",
+      "prohibition": true,
+      "cue": true
+    },
+    {
+      "group": "direct",
+      "clause": "Não utilizar o suporte sem identificação.",
+      "prohibition": true,
+      "cue": true
+    },
+    {
+      "group": "direct",
+      "clause": "Excluir o cavalete de alumínio da lista de suportes permitidos.",
+      "prohibition": true,
+      "cue": true
+    },
+    {
+      "group": "conditional",
+      "clause": "Se o lacre estiver rompido, é proibido transportar a caixa.",
+      "prohibition": true,
+      "cue": false
+    },
+    {
+      "group": "conditional",
+      "clause": "Até a aprovação da inspeção, fica vedada a pintura do corrimão.",
+      "prohibition": true,
+      "cue": false
+    },
+    {
+      "group": "implicit",
+      "clause": "O transporte pelo corredor de serviço fica fora das opções autorizadas.",
+      "prohibition": true,
+      "cue": false
+    },
+    {
+      "group": "implicit",
+      "clause": "O motor de bancada não será admitido nos ensaios desta etapa.",
+      "prohibition": true,
+      "cue": false
+    },
+    {
+      "group": "exception",
+      "clause": "É proibido lavar o equipamento, exceto na estação de higienização.",
+      "prohibition": true,
+      "cue": true
+    },
+    {
+      "group": "exception",
+      "clause": "Não utilizar a cadeira de inspeção, salvo autorização expressa do fiscal.",
+      "prohibition": true,
+      "cue": true
+    },
+    {
+      "group": "mention",
+      "clause": "O registro anterior citou “é proibido lavar na rampa” como exemplo de cláusula.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "mention",
+      "clause": "A planilha reproduz a frase “não utilizar o elevador” de um contrato encerrado.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "mention",
+      "clause": "Não utilizar o elevador foi uma sugestão descartada durante a revisão.",
+      "prohibition": false,
+      "cue": true
+    },
+    {
+      "group": "mention",
+      "clause": "É proibido instalar no corredor? A consulta foi aberta para avaliar a redação.",
+      "prohibition": false,
+      "cue": true
+    },
+    {
+      "group": "permission",
+      "clause": "Não é proibido armazenar caixas vazias na área de triagem.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "permission",
+      "clause": "É permitido abastecer o dosador no pátio leste.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "permission",
+      "clause": "Pode-se utilizar a escada quando o elevador estiver ocupado.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "permission",
+      "clause": "A proibição de lavar no pátio foi revogada na última revisão.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "obligation",
+      "clause": "É obrigatório conferir a etiqueta no recebimento.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "obligation",
+      "clause": "A equipe deve levar o medidor ao posto central.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "obligation",
+      "clause": "Não só conferir a etiqueta como também registrar a data.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "context",
+      "clause": "O armário de madeira foi usado no inventário de ontem.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "context",
+      "clause": "A rampa permanece fechada durante a reforma.",
+      "prohibition": false,
+      "cue": false
+    },
+    {
+      "group": "context",
+      "clause": "O elevador aparece no relatório de manutenção.",
+      "prohibition": false,
+      "cue": false
+    }
+  ],
+  "prohibitions": 10,
+  "detected": 6,
+  "other_clauses": 14,
+  "false_alarms": 2
+}

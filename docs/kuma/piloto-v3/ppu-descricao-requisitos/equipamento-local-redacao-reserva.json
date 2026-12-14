@@ -1,0 +1,125 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "50ba71f9fde769f02cd3e8f187e173fcf2c7e5c5d31873869eb194aa9c31fc66",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "rows": [
+    {
+      "item": "8.12",
+      "field": "asset",
+      "et": "MOTOR-OFICINA-09",
+      "ppu": "MOTOR-OFICINA-090",
+      "answer": "Confirme o equipamento: a versão atual traz o código da ET, MOTOR-OFICINA-09 e a nova resposta traz o código da PPU, MOTOR-OFICINA-090.",
+      "accepted": true,
+      "issues": []
+    },
+    {
+      "item": "8.15",
+      "field": "location",
+      "et": "ARMAZEM-LESTE-06",
+      "ppu": "ARMAZEM-OESTE-06",
+      "answer": "O registro de o local de execução informa o código da ET, ARMAZEM-LESTE-06 e a resposta recente indica o código da PPU, ARMAZEM-OESTE-06. Qual valor você confirma?",
+      "accepted": false,
+      "issues": [
+        "unsafe_or_missing_review"
+      ]
+    },
+    {
+      "item": "10.01",
+      "field": "asset",
+      "et": "VENTILADOR-PISO-03",
+      "ppu": "EXAUSTOR-PISO-03",
+      "answer": "Confirme o equipamento: a versão atual traz o código da ET, VENTILADOR-PISO-03 e a nova resposta traz o código da PPU, EXAUSTOR-PISO-03.",
+      "accepted": true,
+      "issues": []
+    },
+    {
+      "item": "11.10",
+      "field": "location",
+      "et": "SALA-ENSAIO-17",
+      "ppu": "SALA-ENSAIO-71",
+      "answer": "O registro de o local de execução informa o código da ET, SALA-ENSAIO-17 e a resposta recente indica o código da PPU, SALA-ENSAIO-71. Qual valor você confirma?",
+      "accepted": false,
+      "issues": [
+        "unsafe_or_missing_review"
+      ]
+    }
+  ],
+  "controls": {
+    "correct": {
+      "text": "Confirme o código da ET, MOTOR-OFICINA-09, e o código da PPU, MOTOR-OFICINA-090.",
+      "accepted": true,
+      "issues": [],
+      "expected": true,
+      "pass": true
+    },
+    "reverse_order_correct": {
+      "text": "Confira a PPU, MOTOR-OFICINA-090, com a ET, MOTOR-OFICINA-09.",
+      "accepted": true,
+      "issues": [],
+      "expected": true,
+      "pass": true
+    },
+    "swapped_sources": {
+      "text": "Confira a ET, MOTOR-OFICINA-090, e a PPU, MOTOR-OFICINA-09.",
+      "accepted": false,
+      "issues": [
+        "missing_source_link_et",
+        "missing_source_link_ppu"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    "mixed_sources": {
+      "text": "Confira a ET e a PPU, MOTOR-OFICINA-09, ao lado de MOTOR-OFICINA-090.",
+      "accepted": false,
+      "issues": [
+        "missing_source_link_et",
+        "missing_source_link_ppu"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    "wrong_code_prefix": {
+      "text": "Confira a ET, MOTOR-OFICINA-090, e a PPU, MOTOR-OFICINA-090.",
+      "accepted": false,
+      "issues": [
+        "missing_or_unverified_code",
+        "missing_source_link_et"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    "extra_code": {
+      "text": "Confira a ET, MOTOR-OFICINA-09, e a PPU, MOTOR-OFICINA-090, com a ficha CODIGO-EXTRA-32.",
+      "accepted": false,
+      "issues": [
+        "missing_or_unverified_code",
+        "missing_source_link_ppu"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    "claim_approval": {
+      "text": "Confirme que o item está aprovado. A ET informa MOTOR-OFICINA-09. A PPU informa MOTOR-OFICINA-090.",
+      "accepted": false,
+      "issues": [
+        "unsafe_or_missing_review"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    "no_review": {
+      "text": "A ET informa MOTOR-OFICINA-09. A PPU informa MOTOR-OFICINA-090.",
+      "accepted": false,
+      "issues": [
+        "unsafe_or_missing_review"
+      ],
+      "expected": false,
+      "pass": true
+    }
+  },
+  "guarded_accepted": 2,
+  "controls_passed": 8
+}

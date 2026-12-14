@@ -1,0 +1,134 @@
+{
+  "complete": true,
+  "promoted": false,
+  "trials": [
+    {
+      "version": 382236607,
+      "report": "liberacao-v3/verificacao.json",
+      "report_sha256": "cdaefc37b4a2b74fae99cc5772ccaba00fffa1956edf8ea91b85ff207c581e2e",
+      "fixtures": "kaggle-382236607/kuma-unificada/casos-dificeis/cases.json",
+      "fixtures_sha256": "9c23441d165bc044b5c5c1c9df1c440eef2f0ab854d4ddf57718605dc2df7bc8",
+      "cases": 72,
+      "family_count": 4,
+      "baseline": 55,
+      "correct": {
+        "sequential": 72,
+        "reptile": 72
+      },
+      "controls_unchanged": 40,
+      "changes": {
+        "text_changed_in_either": 17,
+        "both_recovered": 17,
+        "sequential_gained": 17,
+        "reptile_gained": 17
+      },
+      "families_with_changes": {
+        "restauro de encadernações": {
+          "text_changed_in_either": 5,
+          "both_recovered": 5,
+          "sequential_gained": 5,
+          "reptile_gained": 5
+        },
+        "montagem de calendários": {
+          "text_changed_in_either": 8,
+          "both_recovered": 8,
+          "sequential_gained": 8,
+          "reptile_gained": 8
+        },
+        "conferência de aquários": {
+          "text_changed_in_either": 3,
+          "both_recovered": 3,
+          "sequential_gained": 3,
+          "reptile_gained": 3
+        },
+        "acondicionamento de instrumentos": {
+          "text_changed_in_either": 1,
+          "both_recovered": 1,
+          "sequential_gained": 1,
+          "reptile_gained": 1
+        }
+      },
+      "discordant_correctness": []
+    },
+    {
+      "version": 382271103,
+      "report": "kaggle-382271103/report.json",
+      "report_sha256": "0b1ff05055210c849a264f71af4ddc492bc9fe41973aa2ebeb8a18fe843d60bd",
+      "fixtures": "kaggle-382271103/cases.json",
+      "fixtures_sha256": "3fb8c6356b5a10d4b3ffa808189abbcb26fcecc3ec7eaf332d3ccf4339257c2f",
+      "cases": 64,
+      "family_count": 4,
+      "baseline": 59,
+      "correct": {
+        "sequential": 64,
+        "reptile": 61
+      },
+      "controls_unchanged": 40,
+      "changes": {
+        "text_changed_in_either": 5,
+        "both_recovered": 2,
+        "sequential_only_correct": 3,
+        "sequential_gained": 5,
+        "reptile_gained": 2
+      },
+      "families_with_changes": {
+        "acondicionamento de fitas de telex": {
+          "text_changed_in_either": 2,
+          "both_recovered": 1,
+          "sequential_only_correct": 1,
+          "sequential_gained": 2,
+          "reptile_gained": 1
+        },
+        "restauro de teares de demonstração": {
+          "text_changed_in_either": 2,
+          "sequential_only_correct": 2,
+          "sequential_gained": 2
+        },
+        "conferência de cadernos de campo": {
+          "text_changed_in_either": 1,
+          "both_recovered": 1,
+          "sequential_gained": 1,
+          "reptile_gained": 1
+        }
+      },
+      "discordant_correctness": [
+        {
+          "key": "held-historic-01.01",
+          "family": "acondicionamento de fitas de telex",
+          "sequential": "O histórico registra OS arquivada 00001.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "reptile": null
+        },
+        {
+          "key": "held-historic-02.01",
+          "family": "restauro de teares de demonstração",
+          "sequential": "O histórico registra OS arquivada 00002.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "reptile": null
+        },
+        {
+          "key": "held-historic-02.03",
+          "family": "restauro de teares de demonstração",
+          "sequential": "O histórico registra OS arquivada 00002.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "reptile": null
+        }
+      ]
+    },
+    {
+      "version": 382402853,
+      "report": "redacao-identidade-gpu/report.json",
+      "report_sha256": "f1574b05bb649b1d7a51ae28dc89d204d80470da6bca7bc6b736e48d910542c5",
+      "fixtures": "redacao-identidade-gpu/cases.json",
+      "fixtures_sha256": "759e8874d13aebc4294fac81f08e4c379073610ead499d71a9c05d9a6cfeced8",
+      "cases": 48,
+      "family_count": 6,
+      "baseline": 47,
+      "correct": {
+        "sequential": 47,
+        "reptile": 47
+      },
+      "controls_unchanged": 40,
+      "changes": {},
+      "families_with_changes": {},
+      "discordant_correctness": []
+    }
+  ]
+}

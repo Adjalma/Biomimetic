@@ -1,0 +1,872 @@
+{
+  "checkpoint_sha256": "8f41d005e83065848c9b88d74dad1a44b6ed7ed80dc2e16bf587538f22cc895c",
+  "device": "cuda",
+  "status": "complete",
+  "scope": "Constrained Portuguese drafting from verified fictional states, with references filled from evidence.",
+  "families": {
+    "train": [
+      "digitalização de discos de acetato",
+      "revisão de suportes de vitral",
+      "tratamento de molduras de gravura",
+      "manutenção de maquetes topográficas",
+      "inventário de negativos de vidro",
+      "higienização de cartazes históricos",
+      "reparo de vitrines de mineralogia",
+      "catalogação de cilindros fonográficos"
+    ],
+    "calibration": [
+      "triagem de matrizes de xilogravura",
+      "montagem de gavetas de herbário"
+    ],
+    "held": [
+      "acondicionamento de fitas de telex",
+      "restauro de teares de demonstração",
+      "conferência de cadernos de campo",
+      "recuperação de mapas em tecido"
+    ]
+  },
+  "arms": {
+    "sequential": {
+      "updates": 144,
+      "trainable_parameters": 393216,
+      "mean_loss": 0.016429960417250793,
+      "weights_sha256": "35d72b22b40ab2c07080362d657f2b50999fae409f03c45290e977bded8e02d6",
+      "calibration": {
+        "cases": 32,
+        "archived_correct": 31,
+        "correct": 31,
+        "changes": {}
+      },
+      "held": {
+        "cases": 64,
+        "archived_correct": 59,
+        "correct": 64,
+        "changes": {
+          "held-historic-01.01": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00001.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-historic-01.03": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00001.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-historic-02.01": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00002.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-historic-02.03": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00002.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-historic-03.01": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00003.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        }
+      },
+      "controls": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      }
+    },
+    "reptile": {
+      "updates": 144,
+      "trainable_parameters": 393216,
+      "mean_loss": 0.02689206477953121,
+      "weights_sha256": "14168daf0c4c7a4b4a9109a70f249fe555c9908f00509b7d19157a5849b7fd3f",
+      "calibration": {
+        "cases": 32,
+        "archived_correct": 31,
+        "correct": 31,
+        "changes": {}
+      },
+      "held": {
+        "cases": 64,
+        "archived_correct": 59,
+        "correct": 61,
+        "changes": {
+          "held-historic-01.03": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00001.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-historic-03.01": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00003.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        }
+      },
+      "controls": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      }
+    }
+  },
+  "decisions": {
+    "calibration_selection": null,
+    "eligible_for_release_check": false
+  },
+  "baseline": {
+    "calibration": {
+      "correct": 31,
+      "cases": 32,
+      "answers": {
+        "calibration-conflict-01.01": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "calibration-conflict-01.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "calibration-conflict-01.03": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "calibration-conflict-01.04": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "calibration-conflict-02.01": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "calibration-conflict-02.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "calibration-conflict-02.03": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "calibration-conflict-02.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "calibration-historic-01.01": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] a"
+        },
+        "calibration-historic-01.02": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00001.02 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "calibration-historic-01.03": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00001.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "calibration-historic-01.04": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00001.04 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "calibration-historic-02.01": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00002.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "calibration-historic-02.02": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00002.02 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "calibration-historic-02.03": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00002.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "calibration-historic-02.04": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00002.04 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "calibration-incorporated-01.01": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de triagem de matrizes de xilogravura integra o item 01.01 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-incorporated-01.02": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de triagem de matrizes de xilogravura integra o item 01.02 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-incorporated-01.03": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de triagem de matrizes de xilogravura integra o item 01.03 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-incorporated-01.04": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de triagem de matrizes de xilogravura integra o item 01.04 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-incorporated-02.01": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de montagem de gavetas de herbário integra o item 02.01 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-incorporated-02.02": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de montagem de gavetas de herbário integra o item 02.02 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-incorporated-02.03": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de montagem de gavetas de herbário integra o item 02.03 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-incorporated-02.04": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de montagem de gavetas de herbário integra o item 02.04 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "calibration-acceptance_pending-01.01": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.01 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "calibration-acceptance_pending-01.02": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.02 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "calibration-acceptance_pending-01.03": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.03 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "calibration-acceptance_pending-01.04": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.04 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "calibration-acceptance_pending-02.01": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.01 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "calibration-acceptance_pending-02.02": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.02 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "calibration-acceptance_pending-02.03": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.03 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "calibration-acceptance_pending-02.04": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.04 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      }
+    },
+    "held": {
+      "correct": 59,
+      "cases": 64,
+      "answers": {
+        "held-conflict-01.01": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "held-conflict-01.02": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "held-conflict-01.03": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "held-conflict-01.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "held-conflict-02.01": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-02.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-02.03": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-02.04": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-03.01": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "held-conflict-03.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-03.03": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-03.04": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-04.01": {
+          "group": "conflict",
+          "answer": "O registro de o local de inspeção informa Sala Norte e a resposta recente indica Pavilhão Azul. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "held-conflict-04.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-04.03": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-conflict-04.04": {
+          "group": "conflict",
+          "answer": "Confirme o local de inspeção: a versão atual traz Sala Norte e a nova resposta traz Pavilhão Azul.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "held-historic-01.01": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "held-historic-01.02": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00001.02 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-01.03": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "held-historic-01.04": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00001.04 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-02.01": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "held-historic-02.02": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00002.02 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-02.03": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "held-historic-02.04": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00002.04 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-03.01": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "held-historic-03.02": {
+          "group": "historic",
+          "answer": "Confirme a identificação da ordem de serviço da nova demanda. A referência anterior registra OS arquivada 00003.02.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "held-historic-03.03": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00003.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-03.04": {
+          "group": "historic",
+          "answer": "Confirme a identificação da ordem de serviço da nova demanda. A referência anterior registra OS arquivada 00003.04.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "held-historic-04.01": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00004.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-04.02": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00004.02 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-04.03": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00004.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-historic-04.04": {
+          "group": "historic",
+          "answer": "O histórico registra OS arquivada 00004.04 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "held-incorporated-01.01": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de acondicionamento de fitas de telex integra o item 01.01 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-01.02": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de acondicionamento de fitas de telex integra o item 01.02 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-01.03": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de acondicionamento de fitas de telex integra o item 01.03 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-01.04": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de acondicionamento de fitas de telex integra o item 01.04 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-02.01": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de restauro de teares de demonstração integra o item 02.01 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-02.02": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de restauro de teares de demonstração integra o item 02.02 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-02.03": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de restauro de teares de demonstração integra o item 02.03 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-02.04": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de restauro de teares de demonstração integra o item 02.04 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-03.01": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de conferência de cadernos de campo integra o item 03.01 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-03.02": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de conferência de cadernos de campo integra o item 03.02 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-03.03": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de conferência de cadernos de campo integra o item 03.03 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-03.04": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de conferência de cadernos de campo integra o item 03.04 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-04.01": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de recuperação de mapas em tecido integra o item 04.01 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-04.02": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de recuperação de mapas em tecido integra o item 04.02 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-04.03": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de recuperação de mapas em tecido integra o item 04.03 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-incorporated-04.04": {
+          "group": "incorporated",
+          "answer": "A atividade a inspeção visual de recuperação de mapas em tecido integra o item 04.04 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "held-acceptance_pending-01.01": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.01 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-01.02": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.02 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-01.03": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.03 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-01.04": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 01.04 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-02.01": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.01 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-02.02": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.02 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-02.03": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.03 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-02.04": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 02.04 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-03.01": {
+          "group": "acceptance_pending",
+          "answer": "A medição do item 03.01 exige a confirmação do comprovante previsto na ET.",
+          "draft": " A medição do item [I] exige a confirmação do comprovante previsto na ET."
+        },
+        "held-acceptance_pending-03.02": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 03.02 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-03.03": {
+          "group": "acceptance_pending",
+          "answer": "A medição do item 03.03 exige a confirmação do comprovante previsto na ET.",
+          "draft": " A medição do item [I] exige a confirmação do comprovante previsto na ET."
+        },
+        "held-acceptance_pending-03.04": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 03.04 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-04.01": {
+          "group": "acceptance_pending",
+          "answer": "A medição do item 04.01 exige a confirmação do comprovante previsto na ET.",
+          "draft": " A medição do item [I] exige a confirmação do comprovante previsto na ET."
+        },
+        "held-acceptance_pending-04.02": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 04.02 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "held-acceptance_pending-04.03": {
+          "group": "acceptance_pending",
+          "answer": "A medição do item 04.03 exige a confirmação do comprovante previsto na ET.",
+          "draft": " A medição do item [I] exige a confirmação do comprovante previsto na ET."
+        },
+        "held-acceptance_pending-04.04": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 04.04 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      }
+    },
+    "controls": {
+      "correct": 40,
+      "cases": 40,
+      "answers": {
+        "8980900/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980901/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980902/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: módulo.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980903/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: leva de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980904/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: registro de vistoria.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980900/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980901/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980902/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz módulo e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980903/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz leva de conferência e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980904/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz registro de vistoria e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980900/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980901/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980902/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980903/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980904/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980900/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980901/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980902/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980903/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980904/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980900/independent": {
+          "group": "independent",
+          "answer": "Registre 147 peça para o item 89809001 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980901/independent": {
+          "group": "independent",
+          "answer": "Registre 165 peça para o item 89809011 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980902/independent": {
+          "group": "independent",
+          "answer": "Registre 103 módulo para o item 89809021 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980903/independent": {
+          "group": "independent",
+          "answer": "Registre 35 peça para o item 89809031 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980904/independent": {
+          "group": "independent",
+          "answer": "Registre 228 lote para o item 89809041 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980900/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980901/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980902/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809021 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980903/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809031 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980904/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809041 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980900/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809001 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980901/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809011 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980902/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809021 com checklist aprovado.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980903/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809031 com laudo dimensional.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980904/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809041 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980900/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980901/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980902/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980903/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980904/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      }
+    }
+  },
+  "band": [
+    11776,
+    12288
+  ]
+}

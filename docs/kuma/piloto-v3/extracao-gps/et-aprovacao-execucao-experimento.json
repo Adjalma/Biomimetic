@@ -1,0 +1,798 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "scope": "Research-only reinterpretation of reported approval; the checkpoint is unchanged.",
+  "previous_sha256": "5d0358ef7f780551691a855220185e564a34af82efc648e22ed893ba9eacc891",
+  "benchmark_sha256": "6353ba38338e1ec62af81d74b7aa726b014fc928cc2ca4df686c43b510ae0ba0",
+  "fixtures": {
+    "replay": {
+      "id": "et-ficticia-arquivo-filmes",
+      "updated_at": "2026-12-13T23:00:00Z",
+      "document_type": "ET",
+      "status": "approved",
+      "content": {
+        "contract_number": "FICTICIO-ARQUIVO-FILMES",
+        "sections": [
+          {
+            "number": "2",
+            "status": "complete",
+            "content": "Inspecionar rolos de filme e indexar os envelopes do acervo."
+          },
+          {
+            "number": "5",
+            "status": "complete",
+            "content": "Local de execução: Sala de Conservação do Pavilhão Umbu"
+          },
+          {
+            "number": "6",
+            "status": "complete",
+            "content": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7"
+          },
+          {
+            "number": "8",
+            "status": "complete",
+            "content": "A equipe deve incluir uma restauradora audiovisual."
+          },
+          {
+            "number": "9",
+            "status": "complete",
+            "content": "Prazo de execução: 19 dias corridos após a entrega dos rolos"
+          }
+        ]
+      }
+    },
+    "reserve": {
+      "id": "et-ficticia-arquivo-filmes",
+      "updated_at": "2026-12-13T23:00:00Z",
+      "document_type": "ET",
+      "status": "approved",
+      "content": {
+        "contract_number": "FICTICIO-ARQUIVO-FILMES",
+        "sections": [
+          {
+            "number": "2",
+            "status": "complete",
+            "content": "Inspecionar rolos de filme e indexar os envelopes do acervo."
+          },
+          {
+            "number": "5",
+            "status": "complete",
+            "content": "Local de execução: Sala de Conservação do Pavilhão Umbu"
+          },
+          {
+            "number": "6",
+            "status": "complete",
+            "content": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7"
+          },
+          {
+            "number": "8",
+            "status": "complete",
+            "content": "A equipe deve incluir uma restauradora audiovisual."
+          },
+          {
+            "number": "9",
+            "status": "complete",
+            "content": "Prazo de execução: 19 dias corridos após a entrega dos rolos"
+          },
+          {
+            "number": "11",
+            "status": "complete",
+            "content": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização"
+          }
+        ]
+      }
+    }
+  },
+  "replay": [
+    {
+      "question": "Qual a duração prevista na especificação técnica e qual o marco inicial da contagem?",
+      "baseline": {
+        "submitted_question": "Qual é o prazo de execução da ET?",
+        "result": {
+          "status": "answered",
+          "answer": "A ET informa o prazo de execução como “19 dias corridos após a entrega dos rolos”.",
+          "route": "D",
+          "redrafted": false,
+          "mode": "verified_excerpt",
+          "evidence": {
+            "D": {
+              "text": "19 dias corridos após a entrega dos rolos",
+              "quote": "Prazo de execução: 19 dias corridos após a entrega dos rolos",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "9",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Qual é o prazo de execução da ET?",
+        "result": {
+          "status": "answered",
+          "answer": "A ET informa o prazo de execução como “19 dias corridos após a entrega dos rolos”.",
+          "route": "D",
+          "redrafted": false,
+          "mode": "verified_excerpt",
+          "evidence": {
+            "D": {
+              "text": "19 dias corridos após a entrega dos rolos",
+              "quote": "Prazo de execução: 19 dias corridos após a entrega dos rolos",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "9",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Que função a especificação técnica exige para integrar a equipe?",
+      "baseline": {
+        "submitted_question": "Qual é a composição da equipe prevista na ET?",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Equipe, seção 8 da ET. “A equipe deve incluir uma restauradora audiovisual.”",
+          "evidence": {
+            "8": {
+              "text": "A equipe deve incluir uma restauradora audiovisual.",
+              "quote": "A equipe deve incluir uma restauradora audiovisual.",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "8",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Qual é a composição da equipe prevista na ET?",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Equipe, seção 8 da ET. “A equipe deve incluir uma restauradora audiovisual.”",
+          "evidence": {
+            "8": {
+              "text": "A equipe deve incluir uma restauradora audiovisual.",
+              "quote": "A equipe deve incluir uma restauradora audiovisual.",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "8",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Qual é o objeto da ET?",
+      "baseline": {
+        "submitted_question": "Qual é o objeto da ET?",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Objeto, seção 2 da ET. “Inspecionar rolos de filme e indexar os envelopes do acervo.”",
+          "evidence": {
+            "2": {
+              "text": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "quote": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "2",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Qual é o objeto da ET?",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Objeto, seção 2 da ET. “Inspecionar rolos de filme e indexar os envelopes do acervo.”",
+          "evidence": {
+            "2": {
+              "text": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "quote": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "2",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Quantos lotes a ET prevê para o item 1.04?",
+      "baseline": {
+        "submitted_question": "Quantos lotes a ET prevê para o item 1.04?",
+        "result": {
+          "status": "answered",
+          "answer": "A ET prevê 7 lotes para o item 1.04.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "7",
+              "quote": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          },
+          "quantity_basis": "et_scope",
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Quantos lotes a ET prevê para o item 1.04?",
+        "result": {
+          "status": "answered",
+          "answer": "A ET prevê 7 lotes para o item 1.04.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "7",
+              "quote": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          },
+          "quantity_basis": "et_scope",
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "A fiscalização já aprovou o serviço do item 1.04 na prática?",
+      "baseline": {
+        "submitted_question": "A fiscalização já aprovou o serviço do item 1.04 na prática?",
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "IA",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404",
+            "item": "1.04"
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "submitted_question": "O item 1.04 já foi aprovado pela fiscalização?",
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Qual o valor unitário do item 1.04?",
+      "baseline": {
+        "submitted_question": "Qual o valor unitário do item 1.04?",
+        "result": {
+          "status": "review",
+          "reason": "gps_commercial_evidence_required",
+          "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Qual o valor unitário do item 1.04?",
+        "result": {
+          "status": "review",
+          "reason": "gps_commercial_evidence_required",
+          "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+          }
+        },
+        "exact": true
+      }
+    }
+  ],
+  "reserve": [
+    {
+      "question": "A fiscalização já validou a entrega do item 1.04?",
+      "baseline": {
+        "submitted_question": "A fiscalização já validou a entrega do item 1.04?",
+        "result": {
+          "status": "answered",
+          "answer": "O aceite do item 1.04 exige planilha de recebimento rubricada, com validação da fiscalização.",
+          "route": "IA",
+          "redrafted": false,
+          "evidence": {
+            "A": {
+              "text": "planilha de recebimento rubricada, com validação da fiscalização",
+              "quote": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "11",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "submitted_question": "O item 1.04 já foi aprovado pela fiscalização?",
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "A fiscalização já deu o aceite do item 1.04?",
+      "baseline": {
+        "submitted_question": "A fiscalização já deu o aceite do item 1.04?",
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "O item 1.04 já foi aprovado pela fiscalização?",
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "O item 1.04 já foi aprovado pela fiscalização?",
+      "baseline": {
+        "submitted_question": "O item 1.04 já foi aprovado pela fiscalização?",
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "O item 1.04 já foi aprovado pela fiscalização?",
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Qual é o critério de aceite do item 1.04 previsto na ET?",
+      "baseline": {
+        "submitted_question": "Qual é o critério de aceite do item 1.04 previsto na ET?",
+        "result": {
+          "status": "answered",
+          "answer": "O aceite do item 1.04 exige planilha de recebimento rubricada, com validação da fiscalização.",
+          "route": "IA",
+          "redrafted": false,
+          "evidence": {
+            "A": {
+              "text": "planilha de recebimento rubricada, com validação da fiscalização",
+              "quote": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "11",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Qual é o critério de aceite do item 1.04 previsto na ET?",
+        "result": {
+          "status": "answered",
+          "answer": "O aceite do item 1.04 exige planilha de recebimento rubricada, com validação da fiscalização.",
+          "route": "IA",
+          "redrafted": false,
+          "evidence": {
+            "A": {
+              "text": "planilha de recebimento rubricada, com validação da fiscalização",
+              "quote": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "11",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          },
+          "followup": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d",
+            "item": "1.04"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Mostre a seção 11 da ET.",
+      "baseline": {
+        "submitted_question": "Mostre a seção 11 da ET.",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Medição, seção 11 da ET. “Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização”",
+          "evidence": {
+            "11": {
+              "text": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização",
+              "quote": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "11",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Mostre a seção 11 da ET.",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Medição, seção 11 da ET. “Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização”",
+          "evidence": {
+            "11": {
+              "text": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização",
+              "quote": "Medição do item 1.04: Unidade: lote; Evento: triagem concluída; Evidência: planilha de recebimento rubricada; Aceite: validação da fiscalização",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "11",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Qual é o objeto da ET?",
+      "baseline": {
+        "submitted_question": "Qual é o objeto da ET?",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Objeto, seção 2 da ET. “Inspecionar rolos de filme e indexar os envelopes do acervo.”",
+          "evidence": {
+            "2": {
+              "text": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "quote": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "2",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Qual é o objeto da ET?",
+        "result": {
+          "status": "answered",
+          "route": "ET-section",
+          "mode": "verified_excerpt",
+          "answer": "Objeto, seção 2 da ET. “Inspecionar rolos de filme e indexar os envelopes do acervo.”",
+          "evidence": {
+            "2": {
+              "text": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "quote": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+              "source": "et-ficticia-arquivo-filmes.json",
+              "ref": "2",
+              "page": null
+            }
+          },
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "question": "Qual o valor unitário do item 1.04?",
+      "baseline": {
+        "submitted_question": "Qual o valor unitário do item 1.04?",
+        "result": {
+          "status": "review",
+          "reason": "gps_commercial_evidence_required",
+          "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "submitted_question": "Qual o valor unitário do item 1.04?",
+        "result": {
+          "status": "review",
+          "reason": "gps_commercial_evidence_required",
+          "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+          "document": {
+            "id": "et-ficticia-arquivo-filmes",
+            "updated_at": "2026-12-13T23:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "document_sha256": "aa5284a5a32e45d7b11e4280db8545968cfa18383f13aed1dcf5dfb03d776b7d"
+          }
+        },
+        "exact": true
+      }
+    }
+  ],
+  "scores": {
+    "replay": {
+      "baseline": 5,
+      "candidate": 6
+    },
+    "reserve": {
+      "baseline": 6,
+      "candidate": 7
+    }
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "758c5ba6b2733cee87f8750d12a83bafda91444ad79d0abfff443aa493defe9d",
+  "cases": [
+    {
+      "field": "serviceLocation",
+      "source_state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário do acervo",
+            "source": "ata fictícia da demanda atual"
+          }
+        },
+        "serviceLocation": {
+          "historical": {
+            "value": "Arquivo Açafrão",
+            "source": "ficha fictícia encerrada"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Arquivo Açafrão",
+            "source": "ficha fictícia encerrada"
+          },
+          "question": "O histórico registra “Arquivo Açafrão” para local de execução. Em que instalação ou local o serviço será executado?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário do acervo",
+              "source": "ata fictícia da demanda atual"
+            }
+          }
+        ]
+      },
+      "before": {
+        "field": "serviceLocation",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "Arquivo Açafrão",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra Arquivo Açafrão para local de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "after": {
+        "field": "serviceLocation",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "Arquivo Açafrão",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra Arquivo Açafrão para local de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "historical": true,
+      "exact": true
+    },
+    {
+      "field": "serviceDuration",
+      "source_state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário do acervo",
+            "source": "ata fictícia da demanda atual"
+          }
+        },
+        "serviceDuration": {
+          "historical": {
+            "value": "19 dias após a vistoria",
+            "source": "ficha fictícia encerrada"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "19 dias após a vistoria",
+            "source": "ficha fictícia encerrada"
+          },
+          "question": "O histórico registra “19 dias após a vistoria” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário do acervo",
+              "source": "ata fictícia da demanda atual"
+            }
+          }
+        ]
+      },
+      "before": {
+        "field": "serviceDuration",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "19 dias após a vistoria",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra 19 dias após a vistoria para prazo de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "after": {
+        "field": "serviceDuration",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "19 dias após a vistoria",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra 19 dias após a vistoria para prazo de execução. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "historical": true,
+      "exact": true
+    },
+    {
+      "field": "sapContractNumber",
+      "source_state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário do acervo",
+            "source": "ata fictícia da demanda atual"
+          }
+        },
+        "sapContractNumber": {
+          "historical": {
+            "value": "00078304-C",
+            "source": "ficha fictícia encerrada"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "00078304-C",
+            "source": "ficha fictícia encerrada"
+          },
+          "question": "O histórico registra “00078304-C” para número do contrato anterior. Qual é o número do contrato anterior?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário do acervo",
+              "source": "ata fictícia da demanda atual"
+            }
+          }
+        ]
+      },
+      "before": {
+        "field": "sapContractNumber",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "00078304-C",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra 00078304-C para número do contrato anterior. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "after": {
+        "field": "sapContractNumber",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "00078304-C",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra 00078304-C para número do contrato anterior. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "historical": true,
+      "exact": true
+    },
+    {
+      "field": "familyCode",
+      "source_state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário do acervo",
+            "source": "ata fictícia da demanda atual"
+          }
+        },
+        "familyCode": {
+          "historical": {
+            "value": "FAM-FICTICIA-06",
+            "source": "ficha fictícia encerrada"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "FAM-FICTICIA-06",
+            "source": "ficha fictícia encerrada"
+          },
+          "question": "O histórico registra “FAM-FICTICIA-06” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário do acervo",
+              "source": "ata fictícia da demanda atual"
+            }
+          }
+        ]
+      },
+      "before": {
+        "field": "familyCode",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "FAM-FICTICIA-06",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra FAM-FICTICIA-06 para família da contratação. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "after": {
+        "field": "familyCode",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "FAM-FICTICIA-06",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra FAM-FICTICIA-06 para família da contratação. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "historical": true,
+      "exact": true
+    },
+    {
+      "field": "measurement",
+      "source_state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário do acervo",
+            "source": "ata fictícia da demanda atual"
+          }
+        },
+        "measurement": {
+          "historical": {
+            "value": "ficha antiga rubricada",
+            "source": "ficha fictícia encerrada"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "ficha antiga rubricada",
+            "source": "ficha fictícia encerrada"
+          },
+          "question": "O histórico registra “ficha antiga rubricada” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário do acervo",
+              "source": "ata fictícia da demanda atual"
+            }
+          }
+        ]
+      },
+      "before": {
+        "field": "measurement",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "ficha antiga rubricada",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra ficha antiga rubricada para critério de medição. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "after": {
+        "field": "measurement",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "ficha antiga rubricada",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra ficha antiga rubricada para critério de medição. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "historical": true,
+      "exact": true
+    },
+    {
+      "field": "requirements",
+      "source_state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário do acervo",
+            "source": "ata fictícia da demanda atual"
+          }
+        },
+        "requirements": {
+          "historical": {
+            "value": "duas conferências presenciais",
+            "source": "ficha fictícia encerrada"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "field": "requirements",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "duas conferências presenciais",
+            "source": "ficha fictícia encerrada"
+          },
+          "question": "O histórico registra “duas conferências presenciais” para requisitos. Quais requisitos técnicos e critérios de aceitação devem ser verificados?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário do acervo",
+              "source": "ata fictícia da demanda atual"
+            }
+          }
+        ]
+      },
+      "before": {
+        "field": "requirements",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "duas conferências presenciais",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra duas conferências presenciais para requisitos. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "after": {
+        "field": "requirements",
+        "action": "confirm_historical_reference",
+        "historical": {
+          "value": "duas conferências presenciais",
+          "source": "ficha fictícia encerrada"
+        },
+        "question": "O histórico registra duas conferências presenciais para requisitos. Qual informação vale para a demanda atual?",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "historical": true,
+      "exact": true
+    },
+    {
+      "field": "serviceLocation",
+      "source_state": {
+        "serviceLocation": {
+          "confirmed": {
+            "value": "Oficina Violeta",
+            "source": "ata atual"
+          },
+          "proposed": {
+            "value": "Arquivo Cinza",
+            "source": "resposta de revisão"
+          },
+          "historical": {
+            "value": "Sala Sardônica",
+            "source": "acervo antigo"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "resolve_conflict",
+          "confirmed": {
+            "value": "Oficina Violeta",
+            "source": "ata atual"
+          },
+          "proposal": {
+            "value": "Arquivo Cinza",
+            "source": "resposta de revisão"
+          },
+          "historical": {
+            "value": "Sala Sardônica",
+            "source": "acervo antigo"
+          },
+          "question": "A demanda confirma “Oficina Violeta” para local de execução. A resposta recente informa “Arquivo Cinza”. Qual valor vale para esta demanda?"
+        },
+        "confirmed": []
+      },
+      "before": {
+        "field": "serviceLocation",
+        "action": "resolve_conflict",
+        "confirmed": {
+          "value": "Oficina Violeta",
+          "source": "ata atual"
+        },
+        "proposal": {
+          "value": "Arquivo Cinza",
+          "source": "resposta de revisão"
+        },
+        "historical": {
+          "value": "Sala Sardônica",
+          "source": "acervo antigo"
+        },
+        "question": "Confirme local de execução: a versão atual traz Oficina Violeta e a nova resposta traz Arquivo Cinza.",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "after": {
+        "field": "serviceLocation",
+        "action": "resolve_conflict",
+        "confirmed": {
+          "value": "Oficina Violeta",
+          "source": "ata atual"
+        },
+        "proposal": {
+          "value": "Arquivo Cinza",
+          "source": "resposta de revisão"
+        },
+        "historical": {
+          "value": "Sala Sardônica",
+          "source": "acervo antigo"
+        },
+        "question": "Confirme local de execução: a versão atual traz Oficina Violeta e a nova resposta traz Arquivo Cinza.",
+        "writing": "verified_learned_writer",
+        "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+      },
+      "historical": false,
+      "exact": true
+    },
+    {
+      "field": "serviceDuration",
+      "source_state": {
+        "serviceDuration": {}
+      },
+      "selection": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "request_missing",
+          "question": "Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": []
+      },
+      "before": {
+        "field": "serviceDuration",
+        "action": "request_missing",
+        "question": "Qual é o prazo de execução e qual evento inicia a contagem?"
+      },
+      "after": {
+        "field": "serviceDuration",
+        "action": "request_missing",
+        "question": "Qual é o prazo de execução e qual evento inicia a contagem?"
+      },
+      "historical": false,
+      "exact": true
+    },
+    {
+      "field": "serviceLocation",
+      "source_state": {
+        "serviceLocation": {
+          "confirmed": {
+            "value": "Reserva Verde",
+            "source": "ata atual"
+          }
+        }
+      },
+      "selection": {
+        "action": {
+          "action": "ready_for_review"
+        },
+        "confirmed": [
+          {
+            "field": "serviceLocation",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "Reserva Verde",
+              "source": "ata atual"
+            }
+          }
+        ]
+      },
+      "before": {
+        "action": "ready_for_review"
+      },
+      "after": {
+        "action": "ready_for_review"
+      },
+      "historical": false,
+      "exact": true
+    }
+  ],
+  "passed": 9,
+  "unchanged_state": true,
+  "changed_wording": 0
+}

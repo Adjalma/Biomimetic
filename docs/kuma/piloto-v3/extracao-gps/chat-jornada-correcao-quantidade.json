@@ -1,0 +1,235 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "e00f8e098f5c8ea7a31a6fba438d928af5a27fce256a39c342cfd39347cb77a1",
+  "journey_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "passed": 12,
+  "checks": {
+    "invalid_and_duplicate_leave_state_unchanged": true,
+    "same_quantity_needs_no_correction": true,
+    "proposal_preserves_six": true,
+    "ppu_blocked_while_pending": true,
+    "confirmed_interview_preserves_other_lines": true,
+    "immutable_previous_interview": true,
+    "old_approval_rejected": true,
+    "new_revision_requires_approval": true,
+    "only_target_quantity_changes": true,
+    "neighbor_remains_six": true,
+    "cites_nine_in_new_section_six": true,
+    "retry_keeps_ppu_draft": true
+  },
+  "cases": {
+    "original": {
+      "user": "Gere a PPU agora com a ET aprovada.",
+      "kuma": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 2.04 com 6 lotes, item 2.05 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-CHAT-ET",
+              "ppu_items": [
+                {
+                  "itemNumber": "2.04",
+                  "description": "conferência de caixas",
+                  "unit": "lotes",
+                  "quantity": "6",
+                  "sourceSection6Excerpt": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 6"
+                },
+                {
+                  "itemNumber": "2.05",
+                  "description": "catalogação de pastas",
+                  "unit": "lotes",
+                  "quantity": "6",
+                  "sourceSection6Excerpt": "Item 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "53b92fb258d00ebc4f91ab73e0f0641471f53fce3c2fb4a9c9cb9a2b20d62612"
+          },
+          "pending": []
+        }
+      }
+    },
+    "unknown_item": {
+      "user": "Corrija a quantidade do item 2.99 para 9.",
+      "kuma": {
+        "status": "review",
+        "reason": "quantity_correction_unverified",
+        "answer": "Indique um item único da seção 6 e uma quantidade exata."
+      }
+    },
+    "ambiguous_number": {
+      "user": "Corrija a quantidade do item 2.04 para 1.000.",
+      "kuma": {
+        "status": "review",
+        "reason": "quantity_correction_unverified",
+        "answer": "Indique um item único da seção 6 e uma quantidade exata."
+      }
+    },
+    "same_quantity": {
+      "user": "Corrija a quantidade do item 2.04 para 6.",
+      "kuma": {
+        "status": "review",
+        "reason": "correction_same_value",
+        "answer": "Essa quantidade já está confirmada na ET."
+      }
+    },
+    "duplicate_item": {
+      "user": "Corrija a quantidade do item 2.04 para 9.",
+      "kuma": {
+        "status": "review",
+        "reason": "quantity_correction_unverified",
+        "answer": "Indique um item único da seção 6 e uma quantidade exata."
+      }
+    },
+    "proposed": {
+      "user": "Corrija a quantidade do item 2.04 para 9.",
+      "kuma": {
+        "status": "review",
+        "reason": "confirmation_required",
+        "answer": "O item 2.04 tem 6 lotes na ET. Para alterar para 9 lotes, diga “Confirmo a correção”."
+      }
+    },
+    "pending": {
+      "user": "Gere a PPU agora com a ET aprovada.",
+      "kuma": {
+        "status": "review",
+        "reason": "pending_correction",
+        "answer": "A ET tem uma correção em revisão. Confirme o dado antes de montar a PPU."
+      }
+    },
+    "confirmed": {
+      "user": "Confirmo a correção.",
+      "kuma": {
+        "status": "review",
+        "reason": "correction_confirmed",
+        "answer": "Registrei a correção. A nova minuta da ET precisa passar por aprovação antes da PPU."
+      }
+    },
+    "old_revision": {
+      "user": "Gere a PPU agora com a ET aprovada.",
+      "kuma": {
+        "status": "review",
+        "reason": "current_revision_approval_required",
+        "answer": "Preciso da aprovação da revisão atual da ET para montar a PPU."
+      }
+    },
+    "same_timestamp_stale_quantity": {
+      "user": "Gere a PPU agora com a ET aprovada.",
+      "kuma": {
+        "status": "review",
+        "reason": "current_revision_approval_required",
+        "answer": "Preciso da aprovação da revisão atual da ET para montar a PPU."
+      }
+    },
+    "new_revision_without_approval": {
+      "user": "Gere a PPU agora com a ET aprovada.",
+      "kuma": {
+        "status": "review",
+        "reason": "gps_document_unapproved",
+        "answer": "Preciso conferir a revisão da ET para preparar a PPU."
+      }
+    },
+    "new_revision_approved": {
+      "user": "Gere a PPU agora com a ET aprovada.",
+      "kuma": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 2.04 com 9 lotes, item 2.05 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-CHAT-ET",
+              "ppu_items": [
+                {
+                  "itemNumber": "2.04",
+                  "description": "conferência de caixas",
+                  "unit": "lotes",
+                  "quantity": "9",
+                  "sourceSection6Excerpt": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 9"
+                },
+                {
+                  "itemNumber": "2.05",
+                  "description": "catalogação de pastas",
+                  "unit": "lotes",
+                  "quantity": "6",
+                  "sourceSection6Excerpt": "Item 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-chat-ficticia",
+            "updated_at": "2026-12-13T19:50:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "3775506a8aaf01aee72f575230720aea7c3b0978a1fed7a87c0a5e3e317ddd5f"
+          },
+          "pending": []
+        }
+      }
+    },
+    "new_revision_approved_again": {
+      "user": "Gere a PPU agora com a ET aprovada.",
+      "kuma": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 2.04 com 9 lotes, item 2.05 com 6 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-CHAT-ET",
+              "ppu_items": [
+                {
+                  "itemNumber": "2.04",
+                  "description": "conferência de caixas",
+                  "unit": "lotes",
+                  "quantity": "9",
+                  "sourceSection6Excerpt": "Item 2.04: Serviço: conferência de caixas; Unidade: lote; Quantidade: 9"
+                },
+                {
+                  "itemNumber": "2.05",
+                  "description": "catalogação de pastas",
+                  "unit": "lotes",
+                  "quantity": "6",
+                  "sourceSection6Excerpt": "Item 2.05: Serviço: catalogação de pastas; Unidade: lote; Quantidade: 6"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-chat-ficticia",
+            "updated_at": "2026-12-13T19:50:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "3775506a8aaf01aee72f575230720aea7c3b0978a1fed7a87c0a5e3e317ddd5f"
+          },
+          "pending": []
+        }
+      }
+    }
+  },
+  "interview_revision_sha256": [
+    "d4378156dbb34292408cd66e1c37af85807ace19a3ec046076d725cca997e4da",
+    "2168cb8fbd7f7f2de26f181017231bf39ead191fca5e18f855170ea4e7dba55e"
+  ]
+}

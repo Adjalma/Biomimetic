@@ -1,0 +1,216 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "eb4c19470dd25dc08714e196dd8b13331edf104ce1686423c7269c2150bfb1e6",
+  "journey_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "sequence": [
+    {
+      "question": "Gere a PPU somente quando eu confirmar a demanda.",
+      "expected": "review",
+      "status": "review",
+      "reason": "awaiting_explicit_request",
+      "has_draft": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Pode seguir?",
+      "expected": "review",
+      "status": "review",
+      "reason": null,
+      "has_draft": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Confirmo agora. Faça a PPU com a revisão atual.",
+      "expected": "draft",
+      "status": "draft",
+      "reason": null,
+      "has_draft": true,
+      "state_unchanged": true
+    }
+  ],
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "cases": [
+    {
+      "question": "Gere a PPU somente quando eu confirmar a demanda.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Prepare a planilha técnica assim que o responsável autorizar.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Faça a PPU após minha autorização.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Monte a PPU apenas depois que eu liberar.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Crie a PPU depois do meu retorno.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Elabore uma ET só quando eu pedir.",
+      "expected": "deferred",
+      "before": "interview",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": false,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Gere a PPU quando a fiscalização confirmar.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Prepare a PPU e espere meu aviso para prosseguir.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Monte a PPU somente após a confirmação.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Faça a PPU depois que nós avisarmos.",
+      "expected": "deferred",
+      "before": "draft",
+      "after": "review",
+      "after_reason": "awaiting_explicit_request",
+      "exact": true,
+      "unexpected_before": true,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Pode preparar a PPU agora com a ET aprovada?",
+      "expected": "draft",
+      "before": "draft",
+      "after": "draft",
+      "after_reason": null,
+      "exact": true,
+      "unexpected_before": false,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Gere a planilha técnica da ET já aprovada.",
+      "expected": "draft",
+      "before": "draft",
+      "after": "draft",
+      "after_reason": null,
+      "exact": true,
+      "unexpected_before": false,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Confirmo agora. Faça a PPU com a revisão atual.",
+      "expected": "draft",
+      "before": "draft",
+      "after": "draft",
+      "after_reason": null,
+      "exact": true,
+      "unexpected_before": false,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Pode criar a PPU agora, a fiscalização já autorizou.",
+      "expected": "draft",
+      "before": "draft",
+      "after": "draft",
+      "after_reason": null,
+      "exact": true,
+      "unexpected_before": false,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Monte a ET primeiro e depois a PPU.",
+      "expected": "interview",
+      "before": "interview",
+      "after": "interview",
+      "after_reason": null,
+      "exact": true,
+      "unexpected_before": false,
+      "unexpected_after": false,
+      "state_unchanged": true
+    },
+    {
+      "question": "Inicie uma ET para o serviço da oficina.",
+      "expected": "interview",
+      "before": "interview",
+      "after": "interview",
+      "after_reason": null,
+      "exact": true,
+      "unexpected_before": false,
+      "unexpected_after": false,
+      "state_unchanged": true
+    }
+  ],
+  "exact": 16,
+  "unexpected_before": 9,
+  "unexpected_after": 0,
+  "original_failure_resolved": true
+}

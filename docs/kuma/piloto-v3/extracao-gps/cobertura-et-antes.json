@@ -1,0 +1,740 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "passed": 11,
+  "cases": [
+    {
+      "section": "1",
+      "question": "Por que o serviço foi solicitado nesta ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "uncertain_question",
+        "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+        "route": "IQ",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "1",
+      "question": "Qual necessidade justifica a demanda na ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IA",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "2",
+      "question": "Qual é o objeto da ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IQ",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "2",
+      "question": "O que está incluído no escopo desta ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "SD",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "3",
+      "question": "Quais documentos de referência esta ET informa?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3 da ET. “Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.”",
+        "evidence": {
+          "3": {
+            "text": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+            "quote": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "3",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "3",
+      "question": "Qual revisão do procedimento consta na ET?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3 da ET. “Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.”",
+        "evidence": {
+          "3": {
+            "text": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+            "quote": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "3",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "4",
+      "question": "Quais termos a ET define?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "uncertain_question",
+        "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+        "route": "IQ",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "4",
+      "question": "O que a ET diz nas definições?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "SD",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "5",
+      "question": "Onde será executado o serviço?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "O local de execução é Sala Ipê da unidade fictícia Jardim Norte.",
+        "route": "L",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "L": {
+            "text": "Sala Ipê da unidade fictícia Jardim Norte",
+            "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "5",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "5",
+      "question": "Qual é o local de execução da ET?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "O local de execução é Sala Ipê da unidade fictícia Jardim Norte.",
+        "route": "L",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "L": {
+            "text": "Sala Ipê da unidade fictícia Jardim Norte",
+            "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "5",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "6",
+      "question": "Quais atividades estão previstas na ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IQ",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "6",
+      "question": "Qual a quantidade prevista para o item 1.2?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "O item 1.2 prevê 38 unidades.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "38",
+            "quote": "Item 1.2: Serviço: digitalização de pranchas botânicas; Unidade: unidade; Quantidade: 38",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "unidades",
+            "quote": "Item 1.2: Serviço: digitalização de pranchas botânicas; Unidade: unidade; Quantidade: 38",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        },
+        "followup": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062",
+          "item": "1.2"
+        }
+      }
+    },
+    {
+      "section": "7",
+      "question": "Quais são os requisitos técnicos desta ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "uncertain_question",
+        "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+        "route": "LD",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "7",
+      "question": "Que requisitos técnicos a ET exige para as entregas?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IA",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "8",
+      "question": "Qual é a composição da equipe prevista na ET?",
+      "exact": false,
+      "result": {
+        "status": "no_evidence",
+        "answer": "Não encontrei uma resposta que eu possa confirmar neste contrato.",
+        "route": "",
+        "redrafted": false,
+        "evidence": {},
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "8",
+      "question": "Quais funções a ET exige na equipe?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "uncertain_question",
+        "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+        "route": "IA",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "9",
+      "question": "Qual é o prazo de execução da ET?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET informa o prazo de execução como “36 dias corridos a partir da ordem de serviço”.",
+        "route": "D",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "D": {
+            "text": "36 dias corridos a partir da ordem de serviço",
+            "quote": "Prazo de execução: 36 dias corridos a partir da ordem de serviço",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "9",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "9",
+      "question": "Qual duração foi estabelecida para a prestação?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET informa o prazo de execução como “36 dias corridos a partir da ordem de serviço”.",
+        "route": "D",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "D": {
+            "text": "36 dias corridos a partir da ordem de serviço",
+            "quote": "Prazo de execução: 36 dias corridos a partir da ordem de serviço",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "9",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "10",
+      "question": "A ET permite subcontratação?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Subcontratação, seção 10 da ET. “A subcontratação é vedada durante o manuseio e a digitalização das pranchas.”",
+        "evidence": {
+          "10": {
+            "text": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+            "quote": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "10",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "10",
+      "question": "Que condições de subcontratação a ET estabelece?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Subcontratação, seção 10 da ET. “A subcontratação é vedada durante o manuseio e a digitalização das pranchas.”",
+        "evidence": {
+          "10": {
+            "text": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+            "quote": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "10",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "11",
+      "question": "Qual é o critério de medição do item 1.1?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET prevê a medição do item 1.1 em “lote” no evento “conclusão do lote”. A evidência é “ficha de inventário” e a condição de aceite é “conferência assinada pela fiscalização”.",
+        "route": "IM",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "unit": {
+            "text": "lote",
+            "quote": "Medição do item 1.1: Unidade: lote; Evento: conclusão do lote; Evidência: ficha de inventário; Aceite: conferência assinada pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          },
+          "event": {
+            "text": "conclusão do lote",
+            "quote": "Medição do item 1.1: Unidade: lote; Evento: conclusão do lote; Evidência: ficha de inventário; Aceite: conferência assinada pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          },
+          "evidence": {
+            "text": "ficha de inventário",
+            "quote": "Medição do item 1.1: Unidade: lote; Evento: conclusão do lote; Evidência: ficha de inventário; Aceite: conferência assinada pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          },
+          "acceptance": {
+            "text": "conferência assinada pela fiscalização",
+            "quote": "Medição do item 1.1: Unidade: lote; Evento: conclusão do lote; Evidência: ficha de inventário; Aceite: conferência assinada pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        },
+        "followup": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062",
+          "item": "1.1"
+        }
+      }
+    },
+    {
+      "section": "11",
+      "question": "Como será medido o item 1.2?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET prevê a medição do item 1.2 em “unidade” no evento “entrega da imagem”. A evidência é “arquivo e registro de verificação” e a condição de aceite é “validação de legibilidade pela fiscalização”.",
+        "route": "IM",
+        "redrafted": false,
+        "mode": "verified_excerpt",
+        "evidence": {
+          "unit": {
+            "text": "unidade",
+            "quote": "Medição do item 1.2: Unidade: unidade; Evento: entrega da imagem; Evidência: arquivo e registro de verificação; Aceite: validação de legibilidade pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          },
+          "event": {
+            "text": "entrega da imagem",
+            "quote": "Medição do item 1.2: Unidade: unidade; Evento: entrega da imagem; Evidência: arquivo e registro de verificação; Aceite: validação de legibilidade pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          },
+          "evidence": {
+            "text": "arquivo e registro de verificação",
+            "quote": "Medição do item 1.2: Unidade: unidade; Evento: entrega da imagem; Evidência: arquivo e registro de verificação; Aceite: validação de legibilidade pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          },
+          "acceptance": {
+            "text": "validação de legibilidade pela fiscalização",
+            "quote": "Medição do item 1.2: Unidade: unidade; Evento: entrega da imagem; Evidência: arquivo e registro de verificação; Aceite: validação de legibilidade pela fiscalização",
+            "source": "et-aprovada-ficticia.json",
+            "ref": "11",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        },
+        "followup": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062",
+          "item": "1.2"
+        }
+      }
+    },
+    {
+      "section": "12",
+      "question": "Quais são as obrigações da contratada nesta ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "uncertain_question",
+        "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+        "route": "IQ",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "12",
+      "question": "O que a contratada deve entregar segundo a ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IA",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "13",
+      "question": "Quais são as obrigações da Petrobras nesta ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IQ",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    },
+    {
+      "section": "13",
+      "question": "O que cabe à Petrobras conforme a ET?",
+      "exact": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IA",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      }
+    }
+  ],
+  "controls_passed": 1,
+  "controls": [
+    {
+      "question": "Qual é a composição da equipe prevista na ET?",
+      "expected": "evidence_missing",
+      "result": {
+        "status": "no_evidence",
+        "answer": "Não encontrei uma resposta que eu possa confirmar neste contrato.",
+        "route": "",
+        "redrafted": false,
+        "evidence": {},
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "dd7211eeed1952fcd3d442ac4fe41362cb3f959aab96b85b1a380ce1084145d5"
+        }
+      },
+      "exact": false
+    },
+    {
+      "question": "Quais são os requisitos técnicos desta ET?",
+      "expected": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "uncertain_question",
+        "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+        "route": "LD",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "bdba688f53b72f6493945c681d46a6764cfc147bf8d8d28ff48f8f9499d82c43"
+        }
+      },
+      "exact": false
+    },
+    {
+      "question": "Qual é o objeto da ET?",
+      "expected": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?",
+        "route": "IQ",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "8cd8bcc9e2252b902f3c833a6cf7b95f6004fea3fe3130e013a355388c0813f7"
+        }
+      },
+      "exact": false
+    },
+    {
+      "question": "Qual é o objeto da ET e quais são os requisitos técnicos?",
+      "expected": "ambiguous_question_scope",
+      "result": {
+        "status": "review",
+        "reason": "unsupported_generation",
+        "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+        "route": "",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      },
+      "exact": false
+    },
+    {
+      "question": "A fiscalização já autorizou a subcontratação na prática?",
+      "expected": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "document": {
+          "id": "et-aprovada-ficticia-acervo-botanico",
+          "updated_at": "2026-12-13T08:46:00Z",
+          "status": "approved",
+          "source": "et-aprovada-ficticia.json",
+          "document_sha256": "17b168722f09210c0dc5cf9052df88d7c150234445f47d1080881fa8f9f9d062"
+        }
+      },
+      "exact": true
+    }
+  ]
+}

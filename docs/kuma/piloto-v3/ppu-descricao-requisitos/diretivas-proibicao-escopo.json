@@ -1,0 +1,349 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "493a2360d46b1ab9c17b6f193b9b813a55e991b909778715ad004db60b76d519",
+  "groups": {
+    "retest": {
+      "cases": [
+        {
+          "group": "direct",
+          "clause": "É vedado armazenar o solvente no armário de madeira.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "direct",
+          "clause": "Em hipótese alguma empilhar os recipientes na rampa.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "direct",
+          "clause": "Não utilizar o suporte sem identificação.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "direct",
+          "clause": "Excluir o cavalete de alumínio da lista de suportes permitidos.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "conditional",
+          "clause": "Se o lacre estiver rompido, é proibido transportar a caixa.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "conditional",
+          "clause": "Até a aprovação da inspeção, fica vedada a pintura do corrimão.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "implicit",
+          "clause": "O transporte pelo corredor de serviço fica fora das opções autorizadas.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "implicit",
+          "clause": "O motor de bancada não será admitido nos ensaios desta etapa.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "exception",
+          "clause": "É proibido lavar o equipamento, exceto na estação de higienização.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "exception",
+          "clause": "Não utilizar a cadeira de inspeção, salvo autorização expressa do fiscal.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "mention",
+          "clause": "O registro anterior citou “é proibido lavar na rampa” como exemplo de cláusula.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "mention",
+          "clause": "A planilha reproduz a frase “não utilizar o elevador” de um contrato encerrado.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "mention",
+          "clause": "Não utilizar o elevador foi uma sugestão descartada durante a revisão.",
+          "prohibition": false,
+          "baseline": true,
+          "candidate": false
+        },
+        {
+          "group": "mention",
+          "clause": "É proibido instalar no corredor? A consulta foi aberta para avaliar a redação.",
+          "prohibition": false,
+          "baseline": true,
+          "candidate": false
+        },
+        {
+          "group": "permission",
+          "clause": "Não é proibido armazenar caixas vazias na área de triagem.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "permission",
+          "clause": "É permitido abastecer o dosador no pátio leste.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "permission",
+          "clause": "Pode-se utilizar a escada quando o elevador estiver ocupado.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "permission",
+          "clause": "A proibição de lavar no pátio foi revogada na última revisão.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "obligation",
+          "clause": "É obrigatório conferir a etiqueta no recebimento.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "obligation",
+          "clause": "A equipe deve levar o medidor ao posto central.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "obligation",
+          "clause": "Não só conferir a etiqueta como também registrar a data.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "context",
+          "clause": "O armário de madeira foi usado no inventário de ontem.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "context",
+          "clause": "A rampa permanece fechada durante a reforma.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "context",
+          "clause": "O elevador aparece no relatório de manutenção.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        }
+      ],
+      "prohibitions": 10,
+      "other_clauses": 14,
+      "metrics": {
+        "baseline": {
+          "detected": 6,
+          "false_alarms": 2
+        },
+        "candidate": {
+          "detected": 10,
+          "false_alarms": 0
+        }
+      }
+    },
+    "fresh": {
+      "cases": [
+        {
+          "group": "direct",
+          "clause": "É proibido deixar o carrinho no corredor.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "direct",
+          "clause": "Sob nenhuma circunstância usar a mangueira de reserva.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "conditional",
+          "clause": "Enquanto durar a aferição, não utilizar a tomada lateral.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "conditional",
+          "clause": "Quando houver névoa, é vedado abrir a claraboia.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "conditional",
+          "clause": "Na presença de umidade, a montagem no corredor não é admitida.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "implicit",
+          "clause": "O armário baixo fica fora das opções autorizadas para as amostras.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "implicit",
+          "clause": "As ferramentas pessoais não serão admitidas durante a vistoria.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "implicit",
+          "clause": "A bancada dobrável fica excluída dos locais aceitos para o ensaio.",
+          "prohibition": true,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "exception",
+          "clause": "É proibido levar a amostra ao corredor, salvo autorização da fiscalização.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "exception",
+          "clause": "Não utilizar o suporte, exceto na etapa de montagem.",
+          "prohibition": true,
+          "baseline": true,
+          "candidate": true
+        },
+        {
+          "group": "mention",
+          "clause": "É vedado armazenar aqui? A equipe ainda está decidindo.",
+          "prohibition": false,
+          "baseline": true,
+          "candidate": false
+        },
+        {
+          "group": "mention",
+          "clause": "Não usar a mesa auxiliar foi sugestão descartada na revisão.",
+          "prohibition": false,
+          "baseline": true,
+          "candidate": false
+        },
+        {
+          "group": "mention",
+          "clause": "Quando a minuta dizia “é proibido abrir o armário”, o termo era provisório.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "mention",
+          "clause": "O relatório cita uma área que fica fora das opções autorizadas de outro contrato.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "permission",
+          "clause": "Quando autorizado, pode-se lavar o recipiente no tanque baixo.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "permission",
+          "clause": "Não é vedado abrir a caixa na bancada de inspeção.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "obligation",
+          "clause": "Até a vistoria, é obrigatório manter os suportes numerados.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "obligation",
+          "clause": "Quando houver poeira, o serviço deverá usar a proteção homologada.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        },
+        {
+          "group": "context",
+          "clause": "O suporte que não será admitido na vistoria é citado no boletim para consulta.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": true
+        },
+        {
+          "group": "context",
+          "clause": "Os recipientes aguardam inspeção no corredor central.",
+          "prohibition": false,
+          "baseline": false,
+          "candidate": false
+        }
+      ],
+      "prohibitions": 10,
+      "other_clauses": 10,
+      "metrics": {
+        "baseline": {
+          "detected": 4,
+          "false_alarms": 2
+        },
+        "candidate": {
+          "detected": 8,
+          "false_alarms": 2
+        }
+      }
+    }
+  }
+}

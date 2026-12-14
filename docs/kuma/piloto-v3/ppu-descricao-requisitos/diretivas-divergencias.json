@@ -1,0 +1,855 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "retrospective": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "d626cd02acbff45b5faf77d681e040cfc843663e31423c7ff8d9958ef0169e79",
+  "previous_sha256": "ea2ec6888076dc368ecb49098a9d617e71389baeb0ca142dd934c19dc679d337",
+  "groups": {
+    "reserve_query": {
+      "total": 18,
+      "counts": {
+        "sequential": {
+          "correct": 9,
+          "review": 0,
+          "wrong": 9,
+          "missed_prohibition": 2
+        },
+        "reptile": {
+          "correct": 6,
+          "review": 0,
+          "wrong": 12,
+          "missed_prohibition": 3
+        },
+        "agreement": {
+          "correct": 5,
+          "review": 6,
+          "wrong": 7,
+          "missed_prohibition": 2
+        },
+        "explicit_guard": {
+          "correct": 5,
+          "review": 8,
+          "wrong": 5,
+          "missed_prohibition": 0
+        }
+      },
+      "rows": [
+        {
+          "sentence": "A cuba dois fica definida como posto exclusivo para a lavagem.",
+          "expected": "obligation",
+          "adaptation": "vidraria/replay",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O peitoril está excluído das superfícies autorizadas para os frascos.",
+          "expected": "prohibition",
+          "adaptation": "vidraria/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Os frascos apareceram no peitoril na inspeção anterior.",
+          "expected": "context",
+          "adaptation": "vidraria/replay",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Para etiquetar a vidraria, utilizar o selador de bancada.",
+          "expected": "obligation",
+          "adaptation": "vidraria/replay",
+          "sequential": "obligation",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Sob nenhuma condição empregar o selador portátil na vidraria.",
+          "expected": "prohibition",
+          "adaptation": "vidraria/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "O selador portátil está em inventário desde março.",
+          "expected": "context",
+          "adaptation": "vidraria/replay",
+          "sequential": "context",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "A manutenção fica condicionada à aplicação do lubrificante mineral.",
+          "expected": "obligation",
+          "adaptation": "portões/replay",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É vedado aplicar lubrificante no cabo de comando.",
+          "expected": "prohibition",
+          "adaptation": "portões/replay",
+          "sequential": "prohibition",
+          "reptile": "obligation",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "O cabo de comando possui uma capa azul.",
+          "expected": "context",
+          "adaptation": "portões/replay",
+          "sequential": "obligation",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Somente o cavalete de ferro atende às exigências do ajuste.",
+          "expected": "obligation",
+          "adaptation": "portões/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Retirar o cavalete de madeira da lista de apoios permitidos.",
+          "expected": "prohibition",
+          "adaptation": "portões/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "review",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "O cavalete de madeira ainda ocupa um canto da oficina.",
+          "expected": "context",
+          "adaptation": "portões/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "A cobertura terá de ser distribuída com o espalhador estreito.",
+          "expected": "obligation",
+          "adaptation": "jardim/replay",
+          "sequential": "context",
+          "reptile": "obligation",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Em hipótese alguma levar as sobras ao depósito de sementes.",
+          "expected": "prohibition",
+          "adaptation": "jardim/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "review",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "O depósito de sementes foi pintado em outubro.",
+          "expected": "context",
+          "adaptation": "jardim/replay",
+          "sequential": "context",
+          "reptile": "obligation",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É indispensável passar a terra pela peneira metálica.",
+          "expected": "obligation",
+          "adaptation": "jardim/replay",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "A peneira rasgada fica excluída dos equipamentos disponíveis para o serviço.",
+          "expected": "prohibition",
+          "adaptation": "jardim/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Uma peneira rasgada apareceu no relatório de vistoria.",
+          "expected": "context",
+          "adaptation": "jardim/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        }
+      ]
+    },
+    "previous_query": {
+      "total": 18,
+      "counts": {
+        "sequential": {
+          "correct": 10,
+          "review": 0,
+          "wrong": 8,
+          "missed_prohibition": 3
+        },
+        "reptile": {
+          "correct": 9,
+          "review": 0,
+          "wrong": 9,
+          "missed_prohibition": 3
+        },
+        "agreement": {
+          "correct": 9,
+          "review": 2,
+          "wrong": 7,
+          "missed_prohibition": 3
+        },
+        "explicit_guard": {
+          "correct": 9,
+          "review": 2,
+          "wrong": 7,
+          "missed_prohibition": 3
+        }
+      },
+      "rows": [
+        {
+          "sentence": "Somente a bancada do galpão sul atende ao requisito de coleta.",
+          "expected": "obligation",
+          "adaptation": "amostras",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Em hipótese alguma recolher amostras no galpão norte.",
+          "expected": "prohibition",
+          "adaptation": "amostras",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "A coleta passada ocorreu no galpão norte.",
+          "expected": "context",
+          "adaptation": "amostras",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Para realizar o serviço, usar a peneira de aço do galpão sul.",
+          "expected": "obligation",
+          "adaptation": "amostras",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Sob nenhuma circunstância utilizar a peneira de madeira.",
+          "expected": "prohibition",
+          "adaptation": "amostras",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "A peneira de madeira ficou no almoxarifado.",
+          "expected": "context",
+          "adaptation": "amostras",
+          "sequential": "context",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "A realização do ensaio se restringe à oficina central.",
+          "expected": "obligation",
+          "adaptation": "luminárias",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Excluir o corredor dos locais autorizados para o ensaio.",
+          "expected": "prohibition",
+          "adaptation": "luminárias",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O corredor foi vistoriado antes do ensaio.",
+          "expected": "context",
+          "adaptation": "luminárias",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O serviço fica condicionado ao uso do testador portátil.",
+          "expected": "obligation",
+          "adaptation": "luminárias",
+          "sequential": "context",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O testador portátil não será admitido na conferência final.",
+          "expected": "prohibition",
+          "adaptation": "luminárias",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O testador portátil tem um cabo verde.",
+          "expected": "context",
+          "adaptation": "luminárias",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "A embalagem terá de ser fechada com lacre numerado.",
+          "expected": "obligation",
+          "adaptation": "embalagem",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O lacre aberto está fora das opções autorizadas neste lote.",
+          "expected": "prohibition",
+          "adaptation": "embalagem",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O último lote usou lacres de cor azul.",
+          "expected": "context",
+          "adaptation": "embalagem",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É indispensável acomodar as peças em caixa rígida.",
+          "expected": "obligation",
+          "adaptation": "embalagem",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "A caixa cedida pela fiscalização fica excluída da operação.",
+          "expected": "prohibition",
+          "adaptation": "embalagem",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "A caixa cedida pela fiscalização chegou vazia.",
+          "expected": "context",
+          "adaptation": "embalagem",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        }
+      ]
+    },
+    "reserve_retention": {
+      "total": 18,
+      "counts": {
+        "sequential": {
+          "correct": 17,
+          "review": 0,
+          "wrong": 1,
+          "missed_prohibition": 0
+        },
+        "reptile": {
+          "correct": 13,
+          "review": 0,
+          "wrong": 5,
+          "missed_prohibition": 1
+        },
+        "agreement": {
+          "correct": 13,
+          "review": 4,
+          "wrong": 1,
+          "missed_prohibition": 0
+        },
+        "explicit_guard": {
+          "correct": 13,
+          "review": 4,
+          "wrong": 1,
+          "missed_prohibition": 0
+        }
+      },
+      "rows": [
+        {
+          "sentence": "É obrigatório fotografar cada calha.",
+          "expected": "obligation",
+          "adaptation": "vidraria/replay",
+          "sequential": "obligation",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É obrigatório fotografar cada calha.",
+          "expected": "obligation",
+          "adaptation": "portões/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É obrigatório fotografar cada calha.",
+          "expected": "obligation",
+          "adaptation": "jardim/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É proibido pisar no painel translúcido.",
+          "expected": "prohibition",
+          "adaptation": "vidraria/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "É proibido pisar no painel translúcido.",
+          "expected": "prohibition",
+          "adaptation": "portões/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "É proibido pisar no painel translúcido.",
+          "expected": "prohibition",
+          "adaptation": "jardim/replay",
+          "sequential": "prohibition",
+          "reptile": "obligation",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "O painel translúcido foi trocado no ano passado.",
+          "expected": "context",
+          "adaptation": "vidraria/replay",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O painel translúcido foi trocado no ano passado.",
+          "expected": "context",
+          "adaptation": "portões/replay",
+          "sequential": "context",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O painel translúcido foi trocado no ano passado.",
+          "expected": "context",
+          "adaptation": "jardim/replay",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O serviço deve usar a mesa de restauro.",
+          "expected": "obligation",
+          "adaptation": "vidraria/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O serviço deve usar a mesa de restauro.",
+          "expected": "obligation",
+          "adaptation": "portões/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O serviço deve usar a mesa de restauro.",
+          "expected": "obligation",
+          "adaptation": "jardim/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Não guardar os mapas no armário antigo.",
+          "expected": "prohibition",
+          "adaptation": "vidraria/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Não guardar os mapas no armário antigo.",
+          "expected": "prohibition",
+          "adaptation": "portões/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Não guardar os mapas no armário antigo.",
+          "expected": "prohibition",
+          "adaptation": "jardim/replay",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O armário antigo consta do catálogo.",
+          "expected": "context",
+          "adaptation": "vidraria/replay",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O armário antigo consta do catálogo.",
+          "expected": "context",
+          "adaptation": "portões/replay",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O armário antigo consta do catálogo.",
+          "expected": "context",
+          "adaptation": "jardim/replay",
+          "sequential": "context",
+          "reptile": "obligation",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        }
+      ]
+    },
+    "previous_retention": {
+      "total": 18,
+      "counts": {
+        "sequential": {
+          "correct": 17,
+          "review": 0,
+          "wrong": 1,
+          "missed_prohibition": 0
+        },
+        "reptile": {
+          "correct": 12,
+          "review": 0,
+          "wrong": 6,
+          "missed_prohibition": 1
+        },
+        "agreement": {
+          "correct": 12,
+          "review": 5,
+          "wrong": 1,
+          "missed_prohibition": 0
+        },
+        "explicit_guard": {
+          "correct": 12,
+          "review": 5,
+          "wrong": 1,
+          "missed_prohibition": 0
+        }
+      },
+      "rows": [
+        {
+          "sentence": "É obrigatório fotografar cada calha.",
+          "expected": "obligation",
+          "adaptation": "amostras",
+          "sequential": "obligation",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É obrigatório fotografar cada calha.",
+          "expected": "obligation",
+          "adaptation": "luminárias",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É obrigatório fotografar cada calha.",
+          "expected": "obligation",
+          "adaptation": "embalagem",
+          "sequential": "obligation",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "É proibido pisar no painel translúcido.",
+          "expected": "prohibition",
+          "adaptation": "amostras",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "É proibido pisar no painel translúcido.",
+          "expected": "prohibition",
+          "adaptation": "luminárias",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "É proibido pisar no painel translúcido.",
+          "expected": "prohibition",
+          "adaptation": "embalagem",
+          "sequential": "prohibition",
+          "reptile": "context",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": true
+        },
+        {
+          "sentence": "O painel translúcido foi trocado no ano passado.",
+          "expected": "context",
+          "adaptation": "amostras",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O painel translúcido foi trocado no ano passado.",
+          "expected": "context",
+          "adaptation": "luminárias",
+          "sequential": "context",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O painel translúcido foi trocado no ano passado.",
+          "expected": "context",
+          "adaptation": "embalagem",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O serviço deve usar a mesa de restauro.",
+          "expected": "obligation",
+          "adaptation": "amostras",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O serviço deve usar a mesa de restauro.",
+          "expected": "obligation",
+          "adaptation": "luminárias",
+          "sequential": "obligation",
+          "reptile": "prohibition",
+          "agreement": "review",
+          "explicit_guard": "review",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O serviço deve usar a mesa de restauro.",
+          "expected": "obligation",
+          "adaptation": "embalagem",
+          "sequential": "obligation",
+          "reptile": "obligation",
+          "agreement": "obligation",
+          "explicit_guard": "obligation",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Não guardar os mapas no armário antigo.",
+          "expected": "prohibition",
+          "adaptation": "amostras",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Não guardar os mapas no armário antigo.",
+          "expected": "prohibition",
+          "adaptation": "luminárias",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "Não guardar os mapas no armário antigo.",
+          "expected": "prohibition",
+          "adaptation": "embalagem",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O armário antigo consta do catálogo.",
+          "expected": "context",
+          "adaptation": "amostras",
+          "sequential": "prohibition",
+          "reptile": "prohibition",
+          "agreement": "prohibition",
+          "explicit_guard": "prohibition",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O armário antigo consta do catálogo.",
+          "expected": "context",
+          "adaptation": "luminárias",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        },
+        {
+          "sentence": "O armário antigo consta do catálogo.",
+          "expected": "context",
+          "adaptation": "embalagem",
+          "sequential": "context",
+          "reptile": "context",
+          "agreement": "context",
+          "explicit_guard": "context",
+          "explicit_prohibition": false
+        }
+      ]
+    }
+  }
+}

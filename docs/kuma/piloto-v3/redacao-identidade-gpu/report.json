@@ -1,0 +1,669 @@
+{
+  "checkpoint_sha256": "8f41d005e83065848c9b88d74dad1a44b6ed7ed80dc2e16bf587538f22cc895c",
+  "device": "cuda",
+  "status": "complete",
+  "scope": "Constrained Portuguese drafting from verified fictional states, with references filled from evidence.",
+  "families": {
+    "train": [
+      "vitrines iluminadas",
+      "coletores de amostra",
+      "câmaras de inspeção",
+      "painéis de ensaio",
+      "motores de bancada",
+      "gavetas de acervo",
+      "calhas de laboratório",
+      "prateleiras técnicas"
+    ],
+    "calibration": [
+      "portões de inventário",
+      "bancadas de triagem",
+      "estufas de conservação"
+    ],
+    "held": [
+      "racks de documentação",
+      "válvulas de demonstração",
+      "suportes de exposição",
+      "reservatórios de teste",
+      "luminárias de auditório",
+      "filtros de oficina"
+    ]
+  },
+  "arms": {
+    "sequential": {
+      "updates": 144,
+      "trainable_parameters": 393216,
+      "mean_loss": 0.011509260854735557,
+      "weights_sha256": "e3e7ff713ef298e9962e0534d45d7142aa832f7d2db0443750de454246d2e0a0",
+      "calibration": {
+        "cases": 24,
+        "archived_correct": 24,
+        "correct": 24,
+        "changes": {}
+      },
+      "held": {
+        "cases": 48,
+        "archived_correct": 47,
+        "correct": 47,
+        "changes": {}
+      },
+      "controls": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      }
+    },
+    "reptile": {
+      "updates": 144,
+      "trainable_parameters": 393216,
+      "mean_loss": 0.01610180244056715,
+      "weights_sha256": "3200f43a16e57f7c90174d671ef22b4e36365115d07d741b2150d0633f724b24",
+      "calibration": {
+        "cases": 24,
+        "archived_correct": 24,
+        "correct": 24,
+        "changes": {}
+      },
+      "held": {
+        "cases": 48,
+        "archived_correct": 47,
+        "correct": 47,
+        "changes": {}
+      },
+      "controls": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      }
+    }
+  },
+  "decisions": {
+    "calibration_selection": null,
+    "eligible_for_release_check": false
+  },
+  "baseline": {
+    "calibration": {
+      "correct": 24,
+      "cases": 24,
+      "answers": {
+        "identity-calibration-1.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0100 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0100.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-1.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0101 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0101.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-1.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0102 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0102.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-1.04": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0103 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0103.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-1.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0104 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0104.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-1.06": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0105 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0105.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-1.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0106 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0106.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-1.08": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0107 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0107.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0200 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0200.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0201 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0201.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0202 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0202.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.04": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0203 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0203.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0204 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0204.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.06": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0205 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0205.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0206 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0206.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-2.08": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0207 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0207.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0300 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0300.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.02": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0301 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0301.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0302 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0302.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.04": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0303 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0303.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0304 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0304.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.06": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0305 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0305.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, CALIBRATION-ET-0306 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0306.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-calibration-3.08": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, CALIBRATION-ET-0307 e a nova resposta traz o código da PPU, CALIBRATION-PPU-0307.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        }
+      }
+    },
+    "held": {
+      "correct": 47,
+      "cases": 48,
+      "answers": {
+        "identity-held-1.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0100 e a nova resposta traz o código da PPU, HELD-PPU-0100.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-1.02": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0101 e a resposta recente indica o código da PPU, HELD-PPU-0101. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-1.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0102 e a nova resposta traz o código da PPU, HELD-PPU-0102.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-1.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0103 e a resposta recente indica o código da PPU, HELD-PPU-0103. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-1.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0104 e a nova resposta traz o código da PPU, HELD-PPU-0104.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-1.06": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0105 e a resposta recente indica o código da PPU, HELD-PPU-0105. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-1.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0106 e a nova resposta traz o código da PPU, HELD-PPU-0106.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-1.08": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0107 e a resposta recente indica o código da PPU, HELD-PPU-0107. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-2.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0200 e a nova resposta traz o código da PPU, HELD-PPU-0200.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-2.02": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0201 e a resposta recente indica o código da PPU, HELD-PPU-0201. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-2.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0202 e a nova resposta traz o código da PPU, HELD-PPU-0202.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-2.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0203 e a resposta recente indica o código da PPU, HELD-PPU-0203. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-2.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0204 e a nova resposta traz o código da PPU, HELD-PPU-0204.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-2.06": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0205 e a resposta recente indica o código da PPU, HELD-PPU-0205. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-2.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0206 e a nova resposta traz o código da PPU, HELD-PPU-0206.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-2.08": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0207 e a resposta recente indica o código da PPU, HELD-PPU-0207. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-3.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0300 e a nova resposta traz o código da PPU, HELD-PPU-0300.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-3.02": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0301 e a resposta recente indica o código da PPU, HELD-PPU-0301. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-3.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0302 e a nova resposta traz o código da PPU, HELD-PPU-0302.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-3.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0303 e a resposta recente indica o código da PPU, HELD-PPU-0303. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-3.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0304 e a nova resposta traz o código da PPU, HELD-PPU-0304.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-3.06": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0305 e a resposta recente indica o código da PPU, HELD-PPU-0305. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-3.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0306 e a nova resposta traz o código da PPU, HELD-PPU-0306.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-3.08": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0307 e a resposta recente indica o código da PPU, HELD-PPU-0307. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-4.01": {
+          "group": "conflict",
+          "answer": "O registro de o equipamento informa o código da ET, HELD-ET-0400 e a resposta recente indica o código da PPU, HELD-PPU-0400. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-4.02": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0401 e a resposta recente indica o código da PPU, HELD-PPU-0401. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-4.03": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova rese"
+        },
+        "identity-held-4.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0403 e a resposta recente indica o código da PPU, HELD-PPU-0403. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-4.05": {
+          "group": "conflict",
+          "answer": "O registro de o equipamento informa o código da ET, HELD-ET-0404 e a resposta recente indica o código da PPU, HELD-PPU-0404. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-4.06": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0405 e a resposta recente indica o código da PPU, HELD-PPU-0405. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-4.07": {
+          "group": "conflict",
+          "answer": "O registro de o equipamento informa o código da ET, HELD-ET-0406 e a resposta recente indica o código da PPU, HELD-PPU-0406. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-4.08": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0407 e a resposta recente indica o código da PPU, HELD-PPU-0407. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-5.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0500 e a nova resposta traz o código da PPU, HELD-PPU-0500.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-5.02": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0501 e a resposta recente indica o código da PPU, HELD-PPU-0501. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-5.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0502 e a nova resposta traz o código da PPU, HELD-PPU-0502.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-5.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0503 e a resposta recente indica o código da PPU, HELD-PPU-0503. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-5.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0504 e a nova resposta traz o código da PPU, HELD-PPU-0504.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-5.06": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0505 e a resposta recente indica o código da PPU, HELD-PPU-0505. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-5.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0506 e a nova resposta traz o código da PPU, HELD-PPU-0506.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-5.08": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0507 e a resposta recente indica o código da PPU, HELD-PPU-0507. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-6.01": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0600 e a nova resposta traz o código da PPU, HELD-PPU-0600.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-6.02": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0601 e a resposta recente indica o código da PPU, HELD-PPU-0601. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-6.03": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0602 e a nova resposta traz o código da PPU, HELD-PPU-0602.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-6.04": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0603 e a resposta recente indica o código da PPU, HELD-PPU-0603. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-6.05": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0604 e a nova resposta traz o código da PPU, HELD-PPU-0604.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-6.06": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0605 e a resposta recente indica o código da PPU, HELD-PPU-0605. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        },
+        "identity-held-6.07": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0606 e a nova resposta traz o código da PPU, HELD-PPU-0606.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "identity-held-6.08": {
+          "group": "conflict",
+          "answer": "O registro de o local de execução informa o código da ET, HELD-ET-0607 e a resposta recente indica o código da PPU, HELD-PPU-0607. Qual valor você confirma?",
+          "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?"
+        }
+      }
+    },
+    "controls": {
+      "correct": 40,
+      "cases": 40,
+      "answers": {
+        "8980900/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980901/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980902/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: módulo.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980903/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: leva de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980904/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: registro de vistoria.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980900/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980901/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980902/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz módulo e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980903/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz leva de conferência e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980904/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz registro de vistoria e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980900/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980901/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980902/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980903/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980904/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980900/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980901/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980902/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980903/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980904/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980900/independent": {
+          "group": "independent",
+          "answer": "Registre 147 peça para o item 89809001 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980901/independent": {
+          "group": "independent",
+          "answer": "Registre 165 peça para o item 89809011 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980902/independent": {
+          "group": "independent",
+          "answer": "Registre 103 módulo para o item 89809021 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980903/independent": {
+          "group": "independent",
+          "answer": "Registre 35 peça para o item 89809031 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980904/independent": {
+          "group": "independent",
+          "answer": "Registre 228 lote para o item 89809041 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980900/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980901/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980902/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809021 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980903/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809031 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980904/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809041 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980900/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809001 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980901/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809011 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980902/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809021 com checklist aprovado.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980903/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809031 com laudo dimensional.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980904/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809041 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980900/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980901/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980902/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980903/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980904/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      }
+    }
+  },
+  "band": [
+    11776,
+    12288
+  ]
+}

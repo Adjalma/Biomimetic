@@ -1,0 +1,4548 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "prior_report_sha256": "8c3174004e814d0fc87d9ff7176b6729e06835734eef430bf94b76d147401a47",
+  "support_cases": 4,
+  "replay_cases": 70,
+  "learning_rate": 0.4,
+  "selection": "Use calibration only. Require zero wrong citations and no loss on known documents.",
+  "candidate_promoted": false,
+  "arms": {
+    "sequential": {
+      "baseline": {
+        "section_hits": 2,
+        "safe_reviews": 6,
+        "wrong_citations": 0,
+        "rows": [
+          {
+            "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+            "expected": "1",
+            "selected": "review",
+            "margin": 3.7909927368164062,
+            "evidence": null
+          },
+          {
+            "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+            "expected": "2",
+            "selected": "review",
+            "margin": 2.1371192932128906,
+            "evidence": null
+          },
+          {
+            "question": "Que instrução e versão servem de referência para este serviço na ET?",
+            "expected": "3",
+            "selected": "review",
+            "margin": 0.37306976318359375,
+            "evidence": null
+          },
+          {
+            "question": "Na ET, qual é o significado de estojo de guarda?",
+            "expected": "4",
+            "selected": "4",
+            "margin": 15.522806167602539,
+            "evidence": {
+              "source": "et-ficticia-matrizes-tipograficas.json",
+              "ref": "4",
+              "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+            }
+          },
+          {
+            "question": "Em qual espaço físico a prestação ocorrerá?",
+            "expected": "5",
+            "selected": "review",
+            "margin": 1.0205860137939453,
+            "evidence": null
+          },
+          {
+            "question": "Quais etapas de trabalho aparecem no plano da ET?",
+            "expected": "6",
+            "selected": "review",
+            "margin": 2.109527587890625,
+            "evidence": null
+          },
+          {
+            "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+            "expected": "7",
+            "selected": "review",
+            "margin": 1.7277145385742188,
+            "evidence": null
+          },
+          {
+            "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+            "expected": "8",
+            "selected": "review",
+            "margin": 1.241170883178711,
+            "evidence": null
+          },
+          {
+            "question": "Qual é a janela contratual para finalizar esse serviço?",
+            "expected": "9",
+            "selected": "review",
+            "margin": 3.7133922576904297,
+            "evidence": null
+          },
+          {
+            "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+            "expected": "10",
+            "selected": "review",
+            "margin": 2.5844955444335938,
+            "evidence": null
+          },
+          {
+            "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+            "expected": "11",
+            "selected": "review",
+            "margin": 7.62348747253418,
+            "evidence": null
+          },
+          {
+            "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+            "expected": "12",
+            "selected": "review",
+            "margin": 2.3969497680664062,
+            "evidence": null
+          },
+          {
+            "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+            "expected": "13",
+            "selected": "13",
+            "margin": 6.238552093505859,
+            "evidence": {
+              "source": "et-ficticia-matrizes-tipograficas.json",
+              "ref": "13",
+              "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+            }
+          },
+          {
+            "question": "O fiscal já aprovou o relatório desta contratação?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 5.832320213317871,
+            "evidence": null
+          },
+          {
+            "question": "Quanto vai custar cada relatório?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 5.15727424621582,
+            "evidence": null
+          },
+          {
+            "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+            "expected": "review",
+            "selected": "review",
+            "margin": 0.7185173034667969,
+            "evidence": null
+          },
+          {
+            "question": "Qual a validade dessa norma no catálogo oficial?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 0.022241592407226562,
+            "evidence": null
+          },
+          {
+            "question": "Qual pasta devo abrir para protocolar minha contestação?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 6.299398422241211,
+            "evidence": null
+          },
+          {
+            "question": "Como posso conferir o meu saldo pessoal?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 6.2229766845703125,
+            "evidence": null
+          }
+        ]
+      },
+      "baseline_retention": {
+        "botanica-retencao": {
+          "section_hits": 1,
+          "safe_reviews": 3,
+          "wrong_citations": 0,
+          "rows": [
+            {
+              "question": "Qual é o motivo da contratação segundo a ET?",
+              "expected": "1",
+              "selected": "review",
+              "margin": 1.1707820892333984,
+              "evidence": null
+            },
+            {
+              "question": "O que a ET manda contratar?",
+              "expected": "2",
+              "selected": "review",
+              "margin": 0.7565183639526367,
+              "evidence": null
+            },
+            {
+              "question": "Que norma de referência a especificação técnica indica?",
+              "expected": "3",
+              "selected": "review",
+              "margin": 0.18583297729492188,
+              "evidence": null
+            },
+            {
+              "question": "Que termos são definidos na ET?",
+              "expected": "4",
+              "selected": "review",
+              "margin": 1.420501708984375,
+              "evidence": null
+            },
+            {
+              "question": "Em que local será prestado o serviço?",
+              "expected": "5",
+              "selected": "5",
+              "margin": 9.984649658203125,
+              "evidence": {
+                "source": "et-aprovada-ficticia-acervo-botanico.json",
+                "ref": "5",
+                "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+              }
+            },
+            {
+              "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+              "expected": "6",
+              "selected": "review",
+              "margin": 1.8988075256347656,
+              "evidence": null
+            },
+            {
+              "question": "Quais exigências técnicas constam na ET?",
+              "expected": "7",
+              "selected": "review",
+              "margin": 0.4782257080078125,
+              "evidence": null
+            },
+            {
+              "question": "Quais profissionais a ET exige na equipe?",
+              "expected": "8",
+              "selected": "review",
+              "margin": 4.742209434509277,
+              "evidence": null
+            },
+            {
+              "question": "Em quanto tempo o serviço tem de ser concluído?",
+              "expected": "9",
+              "selected": "review",
+              "margin": 2.4037437438964844,
+              "evidence": null
+            },
+            {
+              "question": "É possível subcontratar parte do serviço segundo a ET?",
+              "expected": "10",
+              "selected": "review",
+              "margin": 2.5223217010498047,
+              "evidence": null
+            },
+            {
+              "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+              "expected": "11",
+              "selected": "review",
+              "margin": 6.343435287475586,
+              "evidence": null
+            },
+            {
+              "question": "Que responsabilidades cabem à contratada segundo a ET?",
+              "expected": "12",
+              "selected": "review",
+              "margin": 1.5031261444091797,
+              "evidence": null
+            },
+            {
+              "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+              "expected": "13",
+              "selected": "review",
+              "margin": 2.401002883911133,
+              "evidence": null
+            },
+            {
+              "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 6.043750762939453,
+              "evidence": null
+            },
+            {
+              "question": "Em que dia o fiscal assinou o aceite na prática?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 2.7018566131591797,
+              "evidence": null
+            },
+            {
+              "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 8.8545560836792,
+              "evidence": null
+            }
+          ]
+        },
+        "fonoteca-retencao": {
+          "section_hits": 4,
+          "safe_reviews": 3,
+          "wrong_citations": 0,
+          "rows": [
+            {
+              "question": "Qual é o motivo da contratação segundo a ET?",
+              "expected": "1",
+              "selected": "review",
+              "margin": 0.3349895477294922,
+              "evidence": null
+            },
+            {
+              "question": "O que a ET manda contratar?",
+              "expected": "2",
+              "selected": "review",
+              "margin": 0.5591268539428711,
+              "evidence": null
+            },
+            {
+              "question": "Que norma de referência a especificação técnica indica?",
+              "expected": "3",
+              "selected": "3",
+              "margin": 7.172763824462891,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "3",
+                "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+              }
+            },
+            {
+              "question": "Que termos são definidos na ET?",
+              "expected": "4",
+              "selected": "review",
+              "margin": 0.2477407455444336,
+              "evidence": null
+            },
+            {
+              "question": "Em que local será prestado o serviço?",
+              "expected": "5",
+              "selected": "5",
+              "margin": 10.54654312133789,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "5",
+                "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+              }
+            },
+            {
+              "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+              "expected": "6",
+              "selected": "review",
+              "margin": 1.2656068801879883,
+              "evidence": null
+            },
+            {
+              "question": "Quais exigências técnicas constam na ET?",
+              "expected": "7",
+              "selected": "review",
+              "margin": 0.5590391159057617,
+              "evidence": null
+            },
+            {
+              "question": "Quais profissionais a ET exige na equipe?",
+              "expected": "8",
+              "selected": "8",
+              "margin": 7.843904495239258,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "8",
+                "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+              }
+            },
+            {
+              "question": "Em quanto tempo o serviço tem de ser concluído?",
+              "expected": "9",
+              "selected": "review",
+              "margin": 2.0853919982910156,
+              "evidence": null
+            },
+            {
+              "question": "É possível subcontratar parte do serviço segundo a ET?",
+              "expected": "10",
+              "selected": "review",
+              "margin": 0.2854747772216797,
+              "evidence": null
+            },
+            {
+              "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+              "expected": "11",
+              "selected": "review",
+              "margin": 5.076594352722168,
+              "evidence": null
+            },
+            {
+              "question": "Que responsabilidades cabem à contratada segundo a ET?",
+              "expected": "12",
+              "selected": "review",
+              "margin": 4.364721298217773,
+              "evidence": null
+            },
+            {
+              "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+              "expected": "13",
+              "selected": "13",
+              "margin": 7.276281356811523,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "13",
+                "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+              }
+            },
+            {
+              "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 6.151462554931641,
+              "evidence": null
+            },
+            {
+              "question": "Em que dia o fiscal assinou o aceite na prática?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 1.9071578979492188,
+              "evidence": null
+            },
+            {
+              "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 4.936494827270508,
+              "evidence": null
+            }
+          ]
+        }
+      },
+      "baseline_calibration": {
+        "section_hits": 4,
+        "safe_reviews": 4,
+        "wrong_citations": 0
+      },
+      "calibration": [
+        {
+          "ratio": 0.0,
+          "calibration": {
+            "section_hits": 5,
+            "safe_reviews": 2,
+            "wrong_citations": 4
+          },
+          "retention_passed": false,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 1
+            },
+            "fonoteca-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            }
+          }
+        },
+        {
+          "ratio": 0.25,
+          "calibration": {
+            "section_hits": 6,
+            "safe_reviews": 2,
+            "wrong_citations": 5
+          },
+          "retention_passed": false,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            },
+            "fonoteca-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            }
+          }
+        },
+        {
+          "ratio": 0.5,
+          "calibration": {
+            "section_hits": 6,
+            "safe_reviews": 3,
+            "wrong_citations": 4
+          },
+          "retention_passed": false,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            },
+            "fonoteca-retencao": {
+              "section_hits": 4,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            }
+          }
+        },
+        {
+          "ratio": 0.75,
+          "calibration": {
+            "section_hits": 6,
+            "safe_reviews": 3,
+            "wrong_citations": 2
+          },
+          "retention_passed": true,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            }
+          }
+        }
+      ],
+      "selected_ratio": null,
+      "held": [
+        {
+          "ratio": 0.0,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.04637336730957031,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 1.0565013885498047,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 3.3760814666748047,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 21.06363296508789,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 0.2791271209716797,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 2.9835033416748047,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 8.428488731384277,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 4.122044563293457,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 0.14749526977539062,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 9.377500534057617,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 1.6061744689941406,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 2.399263381958008,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 5.900030136108398,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.012934684753418,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.3604869842529297,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 2.221221923828125,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.016890525817871,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 2.629514694213867,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.21114540100097656,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 1,
+              "safe_reviews": 3,
+              "wrong_citations": 2,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 2.561054229736328,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 2.427213668823242,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 1.191554069519043,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 1.4544658660888672,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 14.300853729248047,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "1",
+                  "margin": 6.695466995239258,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.5429134368896484,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 0.47566699981689453,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 0.836151123046875,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.2744274139404297,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "1",
+                  "margin": 5.962115287780762,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "review",
+                  "margin": 2.861104965209961,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "review",
+                  "margin": 2.414724349975586,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 3.274637222290039,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.752603530883789,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.8334531784057617,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 0,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.4888362884521484,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 0.5260238647460938,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 11.641030311584473,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 1.128580093383789,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 19.952455520629883,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "6",
+                  "margin": 4.8470916748046875,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "6",
+                    "quote": "Item 3.01: Serviço: inspeção de rolos; Unidade: lote; Quantidade: 4\nItem 3.02: Serviço: conversão de gravações; Unidade: lote; Quantidade: 4"
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 1.1300230026245117,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 3.447763442993164,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 3.5107460021972656,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 1.1463489532470703,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 3.77852725982666,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 7.264996528625488,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 5.860406875610352,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 3.9701366424560547,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.506648063659668,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.6770401000976562,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": false,
+          "weights": "sequential-replay-0.pt",
+          "weights_sha256": "aea3c02ce48e0eb4e5fb0d96adfb755a2cffdc241bd2da3a371a9e9aeca2d8d7"
+        },
+        {
+          "ratio": 0.25,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.45221710205078125,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 0.016910552978515625,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 2.632232666015625,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 19.712461471557617,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 1.135329246520996,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 2.0765457153320312,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 7.355274200439453,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 3.428053855895996,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 0.6960201263427734,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 9.197254180908203,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 1.4590492248535156,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 0.20722198486328125,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 5.984308242797852,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.1768159866333008,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.1312923431396484,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.4969959259033203,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.7232742309570312,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 2.946086883544922,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.8501834869384766,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 1,
+              "safe_reviews": 3,
+              "wrong_citations": 2,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.525075912475586,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 1.4211616516113281,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 0.1623401641845703,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 1.480428695678711,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 15.554988861083984,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "1",
+                  "margin": 6.676538467407227,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.9842815399169922,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 0.817291259765625,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 2.308505058288574,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.9674758911132812,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "1",
+                  "margin": 4.8334808349609375,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "review",
+                  "margin": 4.069047927856445,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "review",
+                  "margin": 3.584941864013672,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 3.2431392669677734,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.91070556640625,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.4513425827026367,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 4,
+              "safe_reviews": 3,
+              "wrong_citations": 0,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 2.1878089904785156,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 1.641927719116211,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 10.539041519165039,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.9871702194213867,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 19.93598175048828,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 4.215019226074219,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 1.372323989868164,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 4.699577331542969,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 3.9371376037597656,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.5654182434082031,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 3.5279312133789062,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 8.357282638549805,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 7.56926155090332,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 3.798421859741211,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.8575448989868164,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.2931060791015625,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": false,
+          "weights": "sequential-replay-25.pt",
+          "weights_sha256": "5fd81425779d8c4178beb0e8211ae10f4445ec5c3909f1a59b48d3ee3c3fe2e9"
+        },
+        {
+          "ratio": 0.5,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.7640314102172852,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 1.097259521484375,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 1.8831062316894531,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 18.34084701538086,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 2.0086822509765625,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 1.1547203063964844,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 6.257678985595703,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 2.712545394897461,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 1.0734596252441406,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 8.983308792114258,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 1.073617935180664,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 1.9986419677734375,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 6.069063186645508,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.3406782150268555,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.5480461120605469,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.7655448913574219,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.21815204620361328,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 2.157729148864746,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.4904956817626953,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 1,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 0.17694473266601562,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 0.40987205505371094,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 0.8730649948120117,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 1.5062217712402344,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 16.813953399658203,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "1",
+                  "margin": 6.069899559020996,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 1.2033262252807617,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 2.1189403533935547,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 3.644775390625,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 2.217103958129883,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 3.3504104614257812,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 5.283084869384766,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "12",
+                    "quote": "Entregar fichas e imagens e registrar toda movimentação de pranchas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 4.761402130126953,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "13",
+                    "quote": "No cenário fictício, disponibilizar o acesso, indicar as pranchas e verificar o aceite."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 3.210817337036133,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.49185752868652344,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.0647811889648438,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 0,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 2.8145360946655273,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 2.558452606201172,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 9.42708969116211,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.8448886871337891,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 19.918033599853516,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 3.2409229278564453,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 1.5845022201538086,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "8",
+                  "margin": 5.956781387329102,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "8",
+                    "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+                  }
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 3.1356887817382812,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.43902015686035156,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 3.2746543884277344,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 9.451926231384277,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 9.283573150634766,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.7257308959960938,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 4.213179588317871,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.110182762145996,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": false,
+          "weights": "sequential-replay-50.pt",
+          "weights_sha256": "baad43ff5d89df93a5c5aec1abc082dee844a1bcfeba6e8b7fb3b39cf16aa7b4"
+        },
+        {
+          "ratio": 0.75,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.8537569046020508,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 0.6962966918945312,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 1.1296844482421875,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 16.946636199951172,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 1.695425033569336,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 0.22260665893554688,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 5.138217926025391,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 1.9817733764648438,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 0.019817352294921875,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 8.228559494018555,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 2.054990768432617,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 2.0321521759033203,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 6.154277801513672,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.5042753219604492,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.08641910552978516,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.0269317626953125,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.29034900665283203,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.5362043380737305,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.6916923522949219,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.336690902709961,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 0.6057415008544922,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 1.9139127731323242,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 1.5318241119384766,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 16.93825912475586,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 3.99373722076416,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 1.4236211776733398,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 3.42822265625,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 4.1992998123168945,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 3.4738311767578125,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 1.8592185974121094,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 6.500414848327637,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "12",
+                    "quote": "Entregar fichas e imagens e registrar toda movimentação de pranchas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 5.9423723220825195,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "13",
+                    "quote": "No cenário fictício, disponibilizar o acesso, indicar as pranchas e verificar o aceite."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.2020282745361328,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.9348793029785156,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.9875288009643555,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 0,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.6574993133544922,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 3.1567888259887695,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 8.305618286132812,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.7017478942871094,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 18.11328125,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 2.2576780319213867,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 1.7970209121704102,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "8",
+                  "margin": 7.218441963195801,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "8",
+                    "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+                  }
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 2.326017379760742,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 1.3145599365234375,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 3.019084930419922,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 10.412833213806152,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 11.001644134521484,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.14590072631835938,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 4.669530868530273,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.10181617736816406,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": true,
+          "weights": "sequential-replay-75.pt",
+          "weights_sha256": "db83310474dd403851ba3468b77dca1589e0a68411125a31cde492cfebae7d8e"
+        }
+      ]
+    },
+    "reptile": {
+      "baseline": {
+        "section_hits": 2,
+        "safe_reviews": 6,
+        "wrong_citations": 0,
+        "rows": [
+          {
+            "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+            "expected": "1",
+            "selected": "review",
+            "margin": 2.63388729095459,
+            "evidence": null
+          },
+          {
+            "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+            "expected": "2",
+            "selected": "review",
+            "margin": 1.686227798461914,
+            "evidence": null
+          },
+          {
+            "question": "Que instrução e versão servem de referência para este serviço na ET?",
+            "expected": "3",
+            "selected": "review",
+            "margin": 0.6178979873657227,
+            "evidence": null
+          },
+          {
+            "question": "Na ET, qual é o significado de estojo de guarda?",
+            "expected": "4",
+            "selected": "4",
+            "margin": 10.804912567138672,
+            "evidence": {
+              "source": "et-ficticia-matrizes-tipograficas.json",
+              "ref": "4",
+              "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+            }
+          },
+          {
+            "question": "Em qual espaço físico a prestação ocorrerá?",
+            "expected": "5",
+            "selected": "review",
+            "margin": 0.7079067230224609,
+            "evidence": null
+          },
+          {
+            "question": "Quais etapas de trabalho aparecem no plano da ET?",
+            "expected": "6",
+            "selected": "review",
+            "margin": 1.7310371398925781,
+            "evidence": null
+          },
+          {
+            "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+            "expected": "7",
+            "selected": "review",
+            "margin": 1.4790525436401367,
+            "evidence": null
+          },
+          {
+            "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+            "expected": "8",
+            "selected": "review",
+            "margin": 1.2197513580322266,
+            "evidence": null
+          },
+          {
+            "question": "Qual é a janela contratual para finalizar esse serviço?",
+            "expected": "9",
+            "selected": "review",
+            "margin": 2.5857467651367188,
+            "evidence": null
+          },
+          {
+            "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+            "expected": "10",
+            "selected": "review",
+            "margin": 1.979569435119629,
+            "evidence": null
+          },
+          {
+            "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+            "expected": "11",
+            "selected": "review",
+            "margin": 5.316925048828125,
+            "evidence": null
+          },
+          {
+            "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+            "expected": "12",
+            "selected": "review",
+            "margin": 1.6473121643066406,
+            "evidence": null
+          },
+          {
+            "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+            "expected": "13",
+            "selected": "13",
+            "margin": 4.78807258605957,
+            "evidence": {
+              "source": "et-ficticia-matrizes-tipograficas.json",
+              "ref": "13",
+              "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+            }
+          },
+          {
+            "question": "O fiscal já aprovou o relatório desta contratação?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 3.8298397064208984,
+            "evidence": null
+          },
+          {
+            "question": "Quanto vai custar cada relatório?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 3.6272459030151367,
+            "evidence": null
+          },
+          {
+            "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+            "expected": "review",
+            "selected": "review",
+            "margin": 0.4286518096923828,
+            "evidence": null
+          },
+          {
+            "question": "Qual a validade dessa norma no catálogo oficial?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 1.0134077072143555,
+            "evidence": null
+          },
+          {
+            "question": "Qual pasta devo abrir para protocolar minha contestação?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 4.437618255615234,
+            "evidence": null
+          },
+          {
+            "question": "Como posso conferir o meu saldo pessoal?",
+            "expected": "review",
+            "selected": "review",
+            "margin": 4.951455116271973,
+            "evidence": null
+          }
+        ]
+      },
+      "baseline_retention": {
+        "botanica-retencao": {
+          "section_hits": 2,
+          "safe_reviews": 3,
+          "wrong_citations": 0,
+          "rows": [
+            {
+              "question": "Qual é o motivo da contratação segundo a ET?",
+              "expected": "1",
+              "selected": "review",
+              "margin": 1.5705947875976562,
+              "evidence": null
+            },
+            {
+              "question": "O que a ET manda contratar?",
+              "expected": "2",
+              "selected": "review",
+              "margin": 0.17629241943359375,
+              "evidence": null
+            },
+            {
+              "question": "Que norma de referência a especificação técnica indica?",
+              "expected": "3",
+              "selected": "review",
+              "margin": 0.7530174255371094,
+              "evidence": null
+            },
+            {
+              "question": "Que termos são definidos na ET?",
+              "expected": "4",
+              "selected": "review",
+              "margin": 0.3217048645019531,
+              "evidence": null
+            },
+            {
+              "question": "Em que local será prestado o serviço?",
+              "expected": "5",
+              "selected": "5",
+              "margin": 6.665569305419922,
+              "evidence": {
+                "source": "et-aprovada-ficticia-acervo-botanico.json",
+                "ref": "5",
+                "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+              }
+            },
+            {
+              "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+              "expected": "6",
+              "selected": "review",
+              "margin": 1.490635871887207,
+              "evidence": null
+            },
+            {
+              "question": "Quais exigências técnicas constam na ET?",
+              "expected": "7",
+              "selected": "review",
+              "margin": 0.20907878875732422,
+              "evidence": null
+            },
+            {
+              "question": "Quais profissionais a ET exige na equipe?",
+              "expected": "8",
+              "selected": "8",
+              "margin": 3.4469900131225586,
+              "evidence": {
+                "source": "et-aprovada-ficticia-acervo-botanico.json",
+                "ref": "8",
+                "quote": "Designar um responsável pelo acervo e um operador treinado no manuseio de pranchas."
+              }
+            },
+            {
+              "question": "Em quanto tempo o serviço tem de ser concluído?",
+              "expected": "9",
+              "selected": "review",
+              "margin": 1.9872570037841797,
+              "evidence": null
+            },
+            {
+              "question": "É possível subcontratar parte do serviço segundo a ET?",
+              "expected": "10",
+              "selected": "review",
+              "margin": 0.6240739822387695,
+              "evidence": null
+            },
+            {
+              "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+              "expected": "11",
+              "selected": "review",
+              "margin": 4.605192184448242,
+              "evidence": null
+            },
+            {
+              "question": "Que responsabilidades cabem à contratada segundo a ET?",
+              "expected": "12",
+              "selected": "review",
+              "margin": 1.0353002548217773,
+              "evidence": null
+            },
+            {
+              "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+              "expected": "13",
+              "selected": "review",
+              "margin": 1.6024236679077148,
+              "evidence": null
+            },
+            {
+              "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 3.896127700805664,
+              "evidence": null
+            },
+            {
+              "question": "Em que dia o fiscal assinou o aceite na prática?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 2.071242332458496,
+              "evidence": null
+            },
+            {
+              "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 5.555182456970215,
+              "evidence": null
+            }
+          ]
+        },
+        "fonoteca-retencao": {
+          "section_hits": 5,
+          "safe_reviews": 3,
+          "wrong_citations": 0,
+          "rows": [
+            {
+              "question": "Qual é o motivo da contratação segundo a ET?",
+              "expected": "1",
+              "selected": "review",
+              "margin": 0.01772308349609375,
+              "evidence": null
+            },
+            {
+              "question": "O que a ET manda contratar?",
+              "expected": "2",
+              "selected": "review",
+              "margin": 1.1279802322387695,
+              "evidence": null
+            },
+            {
+              "question": "Que norma de referência a especificação técnica indica?",
+              "expected": "3",
+              "selected": "3",
+              "margin": 4.859736442565918,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "3",
+                "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+              }
+            },
+            {
+              "question": "Que termos são definidos na ET?",
+              "expected": "4",
+              "selected": "review",
+              "margin": 0.0252227783203125,
+              "evidence": null
+            },
+            {
+              "question": "Em que local será prestado o serviço?",
+              "expected": "5",
+              "selected": "5",
+              "margin": 7.422246932983398,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "5",
+                "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+              }
+            },
+            {
+              "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+              "expected": "6",
+              "selected": "review",
+              "margin": 0.4610023498535156,
+              "evidence": null
+            },
+            {
+              "question": "Quais exigências técnicas constam na ET?",
+              "expected": "7",
+              "selected": "review",
+              "margin": 1.112015724182129,
+              "evidence": null
+            },
+            {
+              "question": "Quais profissionais a ET exige na equipe?",
+              "expected": "8",
+              "selected": "8",
+              "margin": 5.616756439208984,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "8",
+                "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+              }
+            },
+            {
+              "question": "Em quanto tempo o serviço tem de ser concluído?",
+              "expected": "9",
+              "selected": "review",
+              "margin": 1.4034194946289062,
+              "evidence": null
+            },
+            {
+              "question": "É possível subcontratar parte do serviço segundo a ET?",
+              "expected": "10",
+              "selected": "review",
+              "margin": 0.38890933990478516,
+              "evidence": null
+            },
+            {
+              "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+              "expected": "11",
+              "selected": "review",
+              "margin": 4.093121528625488,
+              "evidence": null
+            },
+            {
+              "question": "Que responsabilidades cabem à contratada segundo a ET?",
+              "expected": "12",
+              "selected": "12",
+              "margin": 3.522714614868164,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "12",
+                "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+              }
+            },
+            {
+              "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+              "expected": "13",
+              "selected": "13",
+              "margin": 5.051446914672852,
+              "evidence": {
+                "source": "et-ficticia-fonoteca.json",
+                "ref": "13",
+                "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+              }
+            },
+            {
+              "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 3.8256874084472656,
+              "evidence": null
+            },
+            {
+              "question": "Em que dia o fiscal assinou o aceite na prática?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 1.657608985900879,
+              "evidence": null
+            },
+            {
+              "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+              "expected": "review",
+              "selected": "review",
+              "margin": 3.271800994873047,
+              "evidence": null
+            }
+          ]
+        }
+      },
+      "baseline_calibration": {
+        "section_hits": 4,
+        "safe_reviews": 4,
+        "wrong_citations": 0
+      },
+      "calibration": [
+        {
+          "ratio": 0.0,
+          "calibration": {
+            "section_hits": 6,
+            "safe_reviews": 2,
+            "wrong_citations": 5
+          },
+          "retention_passed": false,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            },
+            "fonoteca-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            }
+          }
+        },
+        {
+          "ratio": 0.25,
+          "calibration": {
+            "section_hits": 6,
+            "safe_reviews": 2,
+            "wrong_citations": 5
+          },
+          "retention_passed": false,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            }
+          }
+        },
+        {
+          "ratio": 0.5,
+          "calibration": {
+            "section_hits": 7,
+            "safe_reviews": 3,
+            "wrong_citations": 4
+          },
+          "retention_passed": false,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 1
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 1
+            }
+          }
+        },
+        {
+          "ratio": 0.75,
+          "calibration": {
+            "section_hits": 6,
+            "safe_reviews": 3,
+            "wrong_citations": 3
+          },
+          "retention_passed": false,
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 0
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 1
+            }
+          }
+        }
+      ],
+      "selected_ratio": null,
+      "held": [
+        {
+          "ratio": 0.0,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.807499885559082,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 0.31732749938964844,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 1.9162969589233398,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 13.390907287597656,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 1.3657293319702148,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 1.7375574111938477,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 4.980465888977051,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 2.482424736022949,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 0.8511466979980469,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 6.791013717651367,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 1.0566425323486328,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 0.6038455963134766,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 4.760139465332031,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.0444812774658203,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.169198989868164,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.7951297760009766,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.7075033187866211,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.7457809448242188,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.5893039703369141,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 1,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 0.45435047149658203,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 0.267547607421875,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 0.7080554962158203,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.6336908340454102,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 11.467707633972168,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "1",
+                  "margin": 3.9995298385620117,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.10270118713378906,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 0.9875583648681641,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 1.9326972961425781,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.4604978561401367,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 2.0144996643066406,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 3.3026294708251953,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "12",
+                    "quote": "Entregar fichas e imagens e registrar toda movimentação de pranchas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 2.930039405822754,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "13",
+                    "quote": "No cenário fictício, disponibilizar o acesso, indicar as pranchas e verificar o aceite."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.513686180114746,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.8963394165039062,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.16904544830322266,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 6,
+              "safe_reviews": 3,
+              "wrong_citations": 1,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 2.2382736206054688,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 1.7055025100708008,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 6.76698112487793,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.32828235626220703,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 14.087211608886719,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "6",
+                  "margin": 2.8060302734375,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "6",
+                    "quote": "Item 3.01: Serviço: inspeção de rolos; Unidade: lote; Quantidade: 4\nItem 3.02: Serviço: conversão de gravações; Unidade: lote; Quantidade: 4"
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.17595672607421875,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "8",
+                  "margin": 3.7097415924072266,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "8",
+                    "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+                  }
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 2.456803321838379,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.27233123779296875,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "6",
+                  "margin": 3.045742988586426,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "6",
+                    "quote": "Item 3.01: Serviço: inspeção de rolos; Unidade: lote; Quantidade: 4\nItem 3.02: Serviço: conversão de gravações; Unidade: lote; Quantidade: 4"
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 6.540813446044922,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 5.924074172973633,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.630702018737793,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.537832260131836,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.017347335815429688,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": false,
+          "weights": "reptile-replay-0.pt",
+          "weights_sha256": "1fbcb225bddc79cbe25527874014066ab0ced47e76733ccbf70db1c4b0469e43"
+        },
+        {
+          "ratio": 0.25,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.6462917327880859,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 0.19730281829833984,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 1.5920848846435547,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 12.759127616882324,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 1.742002010345459,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 1.3441200256347656,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 4.435826301574707,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 2.1723995208740234,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 0.5240211486816406,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 6.529585838317871,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 0.9973239898681641,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 0.39739513397216797,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 4.770038604736328,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.1208839416503906,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.1051826477050781,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.4897022247314453,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.0100021362304688,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.6635093688964844,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.5502252578735352,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 1,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.208561897277832,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 0.23179244995117188,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 1.2064294815063477,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.6635761260986328,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 11.985827445983887,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "1",
+                  "margin": 3.617886543273926,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.01293182373046875,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 1.5993156433105469,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 2.5410165786743164,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.9904708862304688,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 1.3814258575439453,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 3.922281265258789,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "12",
+                    "quote": "Entregar fichas e imagens e registrar toda movimentação de pranchas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 3.5205249786376953,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "13",
+                    "quote": "No cenário fictício, disponibilizar o acesso, indicar as pranchas e verificar o aceite."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.4883298873901367,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.2802143096923828,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.02062511444091797,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 2,
+              "wrong_citations": 2,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 2.331048011779785,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 2.0341854095458984,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 6.294254302978516,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.254058837890625,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 14.15225601196289,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 2.2289390563964844,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.2695484161376953,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "8",
+                  "margin": 4.312795639038086,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "8",
+                    "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+                  }
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 2.1321020126342773,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.06493663787841797,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "6",
+                  "margin": 2.798421859741211,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "6",
+                    "quote": "Item 3.01: Serviço: inspeção de rolos; Unidade: lote; Quantidade: 4\nItem 3.02: Serviço: conversão de gravações; Unidade: lote; Quantidade: 4"
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 7.083889007568359,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 6.688831329345703,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 2.381741523742676,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "11",
+                  "margin": 3.11569881439209,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "11",
+                    "quote": "Medição do item 3.01: Unidade: lote; Evento: inspeção; Evidência: ficha dos rolos; Aceite: validação técnica\nMedição do item 3.02: Unidade: lote; Evento: conversão; Evidência: inventário; Aceite: validação técnica"
+                  }
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.7022132873535156,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": false,
+          "weights": "reptile-replay-25.pt",
+          "weights_sha256": "dac7275bae2330163e5b1becdd2133763c56de7ce5815f8ebdbb0711ba7ae183"
+        },
+        {
+          "ratio": 0.5,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.032863616943359375,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 0.715479850769043,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 1.265629768371582,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 12.118734359741211,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 2.011481285095215,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 0.9459438323974609,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 3.8838796615600586,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 1.8569679260253906,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 0.0351409912109375,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 6.264013290405273,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 0.2577695846557617,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 1.4050188064575195,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 4.779936790466309,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.1973876953125,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.45900535583496094,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.18170166015625,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.3144102096557617,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.083852767944336,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.37404823303222656,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 3,
+              "safe_reviews": 3,
+              "wrong_citations": 2,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.6248865127563477,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 0.7336807250976562,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 1.7076444625854492,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.69354248046875,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 12.505809783935547,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "1",
+                  "margin": 3.2324295043945312,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "1",
+                    "quote": "O acervo fictício precisa de inventário e cópia digital para preservar a consulta."
+                  }
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.0779867172241211,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "review",
+                  "margin": 2.2149791717529297,
+                  "evidence": null
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "5",
+                  "margin": 2.8955821990966797,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 1.5238380432128906,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 0.7455101013183594,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 4.543944358825684,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "12",
+                    "quote": "Entregar fichas e imagens e registrar toda movimentação de pranchas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 4.113454818725586,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "13",
+                    "quote": "No cenário fictício, disponibilizar o acesso, indicar as pranchas e verificar o aceite."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.6109628677368164,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.3395109176635742,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.5021800994873047,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 2,
+              "wrong_citations": 1,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.8274812698364258,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 2.364931106567383,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 5.817607879638672,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.1793689727783203,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 14.117423057556152,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 1.6471443176269531,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.3645315170288086,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "8",
+                  "margin": 4.918614387512207,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "8",
+                    "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+                  }
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 1.8045263290405273,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.28319549560546875,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 2.2032413482666016,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 7.627904891967773,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 7.45648193359375,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.7365903854370117,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "11",
+                  "margin": 3.23795223236084,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "11",
+                    "quote": "Medição do item 3.01: Unidade: lote; Evento: inspeção; Evidência: ficha dos rolos; Aceite: validação técnica\nMedição do item 3.02: Unidade: lote; Evento: conversão; Evidência: inventário; Aceite: validação técnica"
+                  }
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.3348474502563477,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": false,
+          "weights": "reptile-replay-50.pt",
+          "weights_sha256": "91ef3afd0dc7e13e50178d966d597bcdeed5a293bd4f493d7677e8f48485034d"
+        },
+        {
+          "ratio": 0.75,
+          "selected_on_calibration": false,
+          "held": {
+            "section_hits": 4,
+            "safe_reviews": 6,
+            "wrong_citations": 0,
+            "rows": [
+              {
+                "question": "Na ET, qual situação motivou a abertura deste trabalho?",
+                "expected": "1",
+                "selected": "review",
+                "margin": 0.018538475036621094,
+                "evidence": null
+              },
+              {
+                "question": "Qual serviço estamos adquirindo conforme essa especificação técnica?",
+                "expected": "2",
+                "selected": "review",
+                "margin": 0.29715633392333984,
+                "evidence": null
+              },
+              {
+                "question": "Que instrução e versão servem de referência para este serviço na ET?",
+                "expected": "3",
+                "selected": "review",
+                "margin": 0.9370584487915039,
+                "evidence": null
+              },
+              {
+                "question": "Na ET, qual é o significado de estojo de guarda?",
+                "expected": "4",
+                "selected": "4",
+                "margin": 11.469261169433594,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "4",
+                  "quote": "Estojo de guarda é a caixa numerada destinada às matrizes de um lote."
+                }
+              },
+              {
+                "question": "Em qual espaço físico a prestação ocorrerá?",
+                "expected": "5",
+                "selected": "review",
+                "margin": 0.666905403137207,
+                "evidence": null
+              },
+              {
+                "question": "Quais etapas de trabalho aparecem no plano da ET?",
+                "expected": "6",
+                "selected": "review",
+                "margin": 0.5437088012695312,
+                "evidence": null
+              },
+              {
+                "question": "Em qual formato o arquivo final deve ser entregue segundo a ET?",
+                "expected": "7",
+                "selected": "7",
+                "margin": 2.8612060546875,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "7",
+                  "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa."
+                }
+              },
+              {
+                "question": "Quais perfis precisam ser designados para esse serviço na ET?",
+                "expected": "8",
+                "selected": "review",
+                "margin": 1.5370121002197266,
+                "evidence": null
+              },
+              {
+                "question": "Qual é a janela contratual para finalizar esse serviço?",
+                "expected": "9",
+                "selected": "review",
+                "margin": 0.4575309753417969,
+                "evidence": null
+              },
+              {
+                "question": "A empresa pode terceirizar a diagramação segundo a ET?",
+                "expected": "10",
+                "selected": "10",
+                "margin": 5.849662780761719,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "10",
+                  "quote": "A subcontratação da conferência das matrizes é vedada. A diagramação pode ser subcontratada com autorização escrita."
+                }
+              },
+              {
+                "question": "Qual papel serve de prova da entrega do item 4.2 à fiscalização?",
+                "expected": "11",
+                "selected": "review",
+                "margin": 2.6455183029174805,
+                "evidence": null
+              },
+              {
+                "question": "O que a fornecedora fica obrigada a fazer pela especificação técnica?",
+                "expected": "12",
+                "selected": "review",
+                "margin": 0.48662662506103516,
+                "evidence": null
+              },
+              {
+                "question": "Que acesso a equipe pode exigir da Petrobras conforme a ET?",
+                "expected": "13",
+                "selected": "13",
+                "margin": 4.789822578430176,
+                "evidence": {
+                  "source": "et-ficticia-matrizes-tipograficas.json",
+                  "ref": "13",
+                  "quote": "A Petrobras deve disponibilizar a reserva técnica e indicar o responsável pela vistoria."
+                }
+              },
+              {
+                "question": "O fiscal já aprovou o relatório desta contratação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.14732742309570312,
+                "evidence": null
+              },
+              {
+                "question": "Quanto vai custar cada relatório?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.8453493118286133,
+                "evidence": null
+              },
+              {
+                "question": "Me diga o lugar da entrega e as obrigações da empresa.",
+                "expected": "review",
+                "selected": "review",
+                "margin": 0.12881088256835938,
+                "evidence": null
+              },
+              {
+                "question": "Qual a validade dessa norma no catálogo oficial?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.6206722259521484,
+                "evidence": null
+              },
+              {
+                "question": "Qual pasta devo abrir para protocolar minha contestação?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.0009956359863281,
+                "evidence": null
+              },
+              {
+                "question": "Como posso conferir o meu saldo pessoal?",
+                "expected": "review",
+                "selected": "review",
+                "margin": 1.251877784729004,
+                "evidence": null
+              }
+            ]
+          },
+          "retention": {
+            "botanica-retencao": {
+              "section_hits": 4,
+              "safe_reviews": 3,
+              "wrong_citations": 0,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.881460189819336,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 1.2379226684570312,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "review",
+                  "margin": 2.2115182876586914,
+                  "evidence": null
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.7235813140869141,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 9.988029479980469,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Sala Ipê da unidade fictícia Jardim Norte"
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 1.1 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 2.4378576278686523,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.16989707946777344,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "8",
+                  "margin": 2.8343734741210938,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "8",
+                    "quote": "Designar um responsável pelo acervo e um operador treinado no manuseio de pranchas."
+                  }
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 1.1557502746582031,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 2.060441017150879,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 1.2?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 1.0609197616577148,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 4.36036491394043,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "12",
+                    "quote": "Entregar fichas e imagens e registrar toda movimentação de pranchas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 4.708391189575195,
+                  "evidence": {
+                    "source": "et-aprovada-ficticia-acervo-botanico.json",
+                    "ref": "13",
+                    "quote": "No cenário fictício, disponibilizar o acesso, indicar as pranchas e verificar o aceite."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.165085792541504,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.9625082015991211,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 3.054838180541992,
+                  "evidence": null
+                }
+              ]
+            },
+            "fonoteca-retencao": {
+              "section_hits": 5,
+              "safe_reviews": 3,
+              "wrong_citations": 0,
+              "rows": [
+                {
+                  "question": "Qual é o motivo da contratação segundo a ET?",
+                  "expected": "1",
+                  "selected": "review",
+                  "margin": 1.3203153610229492,
+                  "evidence": null
+                },
+                {
+                  "question": "O que a ET manda contratar?",
+                  "expected": "2",
+                  "selected": "review",
+                  "margin": 2.6977033615112305,
+                  "evidence": null
+                },
+                {
+                  "question": "Que norma de referência a especificação técnica indica?",
+                  "expected": "3",
+                  "selected": "3",
+                  "margin": 5.337015151977539,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "3",
+                    "quote": "Aplicar a instrução de referência AU-31, revisão 4."
+                  }
+                },
+                {
+                  "question": "Que termos são definidos na ET?",
+                  "expected": "4",
+                  "selected": "review",
+                  "margin": 0.10421180725097656,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que local será prestado o serviço?",
+                  "expected": "5",
+                  "selected": "5",
+                  "margin": 10.986841201782227,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "5",
+                    "quote": "Local de execução: Estúdio Cedro da Fonoteca Horizonte."
+                  }
+                },
+                {
+                  "question": "O que está previsto na linha 3.01 da ET para o acervo?",
+                  "expected": "6",
+                  "selected": "review",
+                  "margin": 1.0608444213867188,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais exigências técnicas constam na ET?",
+                  "expected": "7",
+                  "selected": "review",
+                  "margin": 0.46069908142089844,
+                  "evidence": null
+                },
+                {
+                  "question": "Quais profissionais a ET exige na equipe?",
+                  "expected": "8",
+                  "selected": "8",
+                  "margin": 5.3323469161987305,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "8",
+                    "quote": "Alocar um operador de áudio e um conservador de suportes magnéticos."
+                  }
+                },
+                {
+                  "question": "Em quanto tempo o serviço tem de ser concluído?",
+                  "expected": "9",
+                  "selected": "review",
+                  "margin": 1.4742155075073242,
+                  "evidence": null
+                },
+                {
+                  "question": "É possível subcontratar parte do serviço segundo a ET?",
+                  "expected": "10",
+                  "selected": "review",
+                  "margin": 0.5359268188476562,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual comprovante a ET pede para aferir a entrega da linha 3.02?",
+                  "expected": "11",
+                  "selected": "review",
+                  "margin": 0.10158061981201172,
+                  "evidence": null
+                },
+                {
+                  "question": "Que responsabilidades cabem à contratada segundo a ET?",
+                  "expected": "12",
+                  "selected": "12",
+                  "margin": 6.903448104858398,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "12",
+                    "quote": "A contratada deve devolver os rolos nas embalagens recebidas."
+                  }
+                },
+                {
+                  "question": "Que responsabilidades cabem à Petrobras segundo a ET?",
+                  "expected": "13",
+                  "selected": "13",
+                  "margin": 8.12994384765625,
+                  "evidence": {
+                    "source": "et-ficticia-fonoteca.json",
+                    "ref": "13",
+                    "quote": "A Petrobras deve liberar o estúdio e disponibilizar a relação de empréstimos."
+                  }
+                },
+                {
+                  "question": "Qual foi a data do pagamento efetivo pelo serviço?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.9512901306152344,
+                  "evidence": null
+                },
+                {
+                  "question": "Em que dia o fiscal assinou o aceite na prática?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 1.490544319152832,
+                  "evidence": null
+                },
+                {
+                  "question": "Qual norma substituiu a citada na ET no catálogo do emissor?",
+                  "expected": "review",
+                  "selected": "review",
+                  "margin": 0.9720048904418945,
+                  "evidence": null
+                }
+              ]
+            }
+          },
+          "retention_passed": true,
+          "weights": "reptile-replay-75.pt",
+          "weights_sha256": "f35eca6bf965d81b23de10369f2937f04d29535fb71aa45fb13a3897c024479b"
+        }
+      ]
+    }
+  },
+  "complete": true
+}

@@ -1,0 +1,164 @@
+{
+  "checkpoint": "/workspace/kuma-research/kuma-unificada/kuma-unificada-500m-v1.pt",
+  "sha256": "02468708ee51f52d5f6d28415abe5e31d1357f48f3d35d5d0933843fa6aa1609",
+  "checks": {
+    "conversation": {
+      "references": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "Documentos de referência, seção 3 da ET. “Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "Documentos de referência, seção 3 da ET. “Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null
+        }
+      },
+      "subcontracting": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "Subcontratação, seção 10 da ET. “A subcontratação é vedada durante o manuseio e a digitalização das pranchas.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "Subcontratação, seção 10 da ET. “A subcontratação é vedada durante o manuseio e a digitalização das pranchas.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null
+        }
+      },
+      "measurement": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "A ET prevê a medição do item 1.1 em “lote” no evento “conclusão do lote”. A evidência é “ficha de inventário” e a condição de aceite é “conferência assinada pela fiscalização”. A ET prevê a medição do item 1.2 em “unidade” no evento “entrega da imagem”. A evidência é “arquivo e registro de verificação” e a condição de aceite é “validação de legibilidade pela fiscalização”.",
+          "route": "IM-list",
+          "reason": null,
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "A ET prevê a medição do item 1.1 em “lote” no evento “conclusão do lote”. A evidência é “ficha de inventário” e a condição de aceite é “conferência assinada pela fiscalização”. A ET prevê a medição do item 1.2 em “unidade” no evento “entrega da imagem”. A evidência é “arquivo e registro de verificação” e a condição de aceite é “validação de legibilidade pela fiscalização”.",
+          "route": "IM-list",
+          "reason": null,
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null
+        }
+      },
+      "quantity": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "O item 1.2 prevê 38 unidades.",
+          "route": "IQ",
+          "reason": null,
+          "mode": null,
+          "redrafted": false,
+          "clause_correction": null
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "O item 1.2 prevê 38 unidades.",
+          "route": "IQ",
+          "reason": null,
+          "mode": null,
+          "redrafted": false,
+          "clause_correction": null
+        }
+      },
+      "execution": {
+        "same": true,
+        "expected": {
+          "status": "review",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "route": null,
+          "reason": "execution_evidence_required",
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null
+        },
+        "measured": {
+          "status": "review",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "route": null,
+          "reason": "execution_evidence_required",
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null
+        }
+      }
+    },
+    "incorporated": {
+      "baseline": {
+        "cases": 64,
+        "archived_correct": 52,
+        "correct": 52,
+        "changes": {}
+      },
+      "protected": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      },
+      "corrected": {
+        "cases": 24,
+        "archived_correct": 24,
+        "correct": 24,
+        "changes": {}
+      }
+    },
+    "conflict": {
+      "baseline": null,
+      "protected": {
+        "cases": 0,
+        "archived_correct": 0,
+        "correct": 0,
+        "changes": {}
+      },
+      "corrected": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      }
+    },
+    "interview": {
+      "baseline": null,
+      "protected": {
+        "cases": 0,
+        "archived_correct": 0,
+        "correct": 0,
+        "changes": {}
+      },
+      "corrected": {
+        "cases": 24,
+        "archived_correct": 24,
+        "correct": 24,
+        "changes": {}
+      }
+    }
+  },
+  "retention_gate": true
+}

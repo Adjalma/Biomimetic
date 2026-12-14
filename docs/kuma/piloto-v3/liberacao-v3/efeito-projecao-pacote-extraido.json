@@ -1,0 +1,340 @@
+{
+  "complete": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "kaggle_version": 382236607,
+  "method": "reptile",
+  "band": "continued",
+  "fixtures_sha256": "9c23441d165bc044b5c5c1c9df1c440eef2f0ab854d4ddf57718605dc2df7bc8",
+  "promotion_report_sha256": "cdaefc37b4a2b74fae99cc5772ccaba00fffa1956edf8ea91b85ff207c581e2e",
+  "scope": "Archived writer cases on CPU. The installed retry is withheld only in memory.",
+  "archive_differences": {
+    "projection_disabled": {},
+    "projection_enabled": {}
+  },
+  "splits": {
+    "protected": {
+      "cases": 40,
+      "archived_correct": 40,
+      "correct": 40,
+      "changes": {},
+      "regressions": {}
+    },
+    "calibration": {
+      "cases": 48,
+      "archived_correct": 40,
+      "correct": 48,
+      "changes": {
+        "21312001/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21312003/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21312004/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+            "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+          }
+        },
+        "21312005/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21312006/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "Confirme o marco inicial da nova demanda. A referência anterior registra assinatura da ata anterior.",
+            "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+          }
+        },
+        "21312007/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21312009/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21312011/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "regressions": {}
+    },
+    "held": {
+      "cases": 72,
+      "archived_correct": 55,
+      "correct": 72,
+      "changes": {
+        "21313000/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313001/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313003/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313004/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "Confirme o comprovante de aceite da nova demanda. A referência anterior registra laudo de contrato encerrado.",
+            "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+          }
+        },
+        "21313004/incorporated": {
+          "expected": {
+            "group": "incorporated",
+            "answer": null,
+            "draft": " A atividade [S] integra o item [I] n"
+          },
+          "measured": {
+            "group": "incorporated",
+            "answer": "A atividade a conferência dos materiais integra o item 213130041 e segue a medição da entrega principal.",
+            "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+          }
+        },
+        "21313005/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313007/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313008/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313009/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313010/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313011/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313012/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra hora.",
+            "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+          }
+        },
+        "21313012/incorporated": {
+          "expected": {
+            "group": "incorporated",
+            "answer": null,
+            "draft": " A atividade [S] integra o item [I] n"
+          },
+          "measured": {
+            "group": "incorporated",
+            "answer": "A atividade a conferência dos materiais integra o item 213130121 e segue a medição da entrega principal.",
+            "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+          }
+        },
+        "21313013/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313015/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        },
+        "21313016/incorporated": {
+          "expected": {
+            "group": "incorporated",
+            "answer": null,
+            "draft": " A atividade [S] integra o item [I] n"
+          },
+          "measured": {
+            "group": "incorporated",
+            "answer": "A atividade a conferência dos materiais integra o item 213130161 e segue a medição da entrega principal.",
+            "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+          }
+        },
+        "21313017/historic": {
+          "expected": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "measured": {
+            "group": "historic",
+            "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "regressions": {}
+    }
+  }
+}

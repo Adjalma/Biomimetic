@@ -1,0 +1,1130 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "e51b9cd1a5011d9eabe85d0a506a75b893a628fe652d57a8c6ab518c826aedfe",
+  "reptile_sha256": "3200f43a16e57f7c90174d671ef22b4e36365115d07d741b2150d0633f724b24",
+  "cases": [
+    {
+      "key": "ficha-1-1",
+      "family": "acondicionamento de azulejos",
+      "prompt": "Ata de verificação de acondicionamento de azulejos, ficha-1-1. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-11",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-11",
+        "F": "o equipamento"
+      },
+      "deterministic": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-11 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-11.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-11 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-11.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-11 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-11.",
+              "mean_log_probability": -0.03903254121541977,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-11 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-11. Qual valor você confirma?",
+              "mean_log_probability": -0.04025539010763168,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-11 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-11.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-11 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-11. Qual valor você confirma?",
+              "mean_log_probability": -0.01338551752269268,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-11 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-11.",
+              "mean_log_probability": -0.018381094560027122,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-1-2",
+      "family": "acondicionamento de azulejos",
+      "prompt": "Ata de verificação de acondicionamento de azulejos, ficha-1-2. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-12",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-12",
+        "F": "o local de execução"
+      },
+      "deterministic": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-12 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-12.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-12 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-12.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-12 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-12.",
+              "mean_log_probability": -0.04018264263868332,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-12 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-12. Qual valor você confirma?",
+              "mean_log_probability": -0.04044170677661896,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-12 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-12.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-12 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-12. Qual valor você confirma?",
+              "mean_log_probability": -0.013431680388748646,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-12 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-12.",
+              "mean_log_probability": -0.019591599702835083,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-2-1",
+      "family": "calibração de lupas",
+      "prompt": "Ata de verificação de calibração de lupas, ficha-2-1. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-21",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-21",
+        "F": "o equipamento"
+      },
+      "deterministic": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-21 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-21.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-21 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-21.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-21 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-21.",
+              "mean_log_probability": -0.05502219498157501,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-21 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-21. Qual valor você confirma?",
+              "mean_log_probability": -0.05591139942407608,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-21 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-21.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-21 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-21. Qual valor você confirma?",
+              "mean_log_probability": -0.015199696645140648,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-21 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-21.",
+              "mean_log_probability": -0.027235038578510284,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-2-2",
+      "family": "calibração de lupas",
+      "prompt": "Ata de verificação de calibração de lupas, ficha-2-2. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-22",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-22",
+        "F": "o local de execução"
+      },
+      "deterministic": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-22 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-22.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-22 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-22.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-22 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-22.",
+              "mean_log_probability": -0.055190395563840866,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-22 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-22. Qual valor você confirma?",
+              "mean_log_probability": -0.0558990016579628,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-22 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-22.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-22 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-22. Qual valor você confirma?",
+              "mean_log_probability": -0.0152039909735322,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-22 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-22.",
+              "mean_log_probability": -0.027469515800476074,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-3-1",
+      "family": "higienização de mapas",
+      "prompt": "Ata de verificação de higienização de mapas, ficha-3-1. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-31",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-31",
+        "F": "o equipamento"
+      },
+      "deterministic": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-31 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-31.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-31 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-31.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-31 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-31.",
+              "mean_log_probability": -0.03681536763906479,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-31 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-31. Qual valor você confirma?",
+              "mean_log_probability": -0.04438851773738861,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-31 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-31.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-31 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-31. Qual valor você confirma?",
+              "mean_log_probability": -0.012943373061716557,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-31 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-31.",
+              "mean_log_probability": -0.018062284216284752,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-3-2",
+      "family": "higienização de mapas",
+      "prompt": "Ata de verificação de higienização de mapas, ficha-3-2. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-32",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-32",
+        "F": "o local de execução"
+      },
+      "deterministic": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-32 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-32.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-32 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-32.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-32 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-32.",
+              "mean_log_probability": -0.03669580817222595,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-32 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-32. Qual valor você confirma?",
+              "mean_log_probability": -0.044470056891441345,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-32 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-32.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-32 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-32. Qual valor você confirma?",
+              "mean_log_probability": -0.012976543977856636,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-32 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-32.",
+              "mean_log_probability": -0.0179501473903656,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-4-1",
+      "family": "inventário de caixas acústicas",
+      "prompt": "Ata de verificação de inventário de caixas acústicas, ficha-4-1. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-41",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-41",
+        "F": "o equipamento"
+      },
+      "deterministic": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-41 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-41.",
+      "arms": {
+        "active": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-41 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-41.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-41 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-41. Qual valor você confirma?",
+              "mean_log_probability": -0.035209786146879196,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-41 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-41.",
+              "mean_log_probability": -0.05103771388530731,
+              "exact": true
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-41 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-41.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-41 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-41. Qual valor você confirma?",
+              "mean_log_probability": -0.013483172282576561,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-41 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-41.",
+              "mean_log_probability": -0.02805483341217041,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-4-2",
+      "family": "inventário de caixas acústicas",
+      "prompt": "Ata de verificação de inventário de caixas acústicas, ficha-4-2. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-42",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-42",
+        "F": "o local de execução"
+      },
+      "deterministic": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-42 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-42.",
+      "arms": {
+        "active": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-42 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-42.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-42 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-42. Qual valor você confirma?",
+              "mean_log_probability": -0.035081442445516586,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-42 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-42.",
+              "mean_log_probability": -0.052178993821144104,
+              "exact": true
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-42 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-42.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-42 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-42. Qual valor você confirma?",
+              "mean_log_probability": -0.01355716958642006,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-42 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-42.",
+              "mean_log_probability": -0.02921675518155098,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-5-1",
+      "family": "inspeção de vitrôs",
+      "prompt": "Ata de verificação de inspeção de vitrôs, ficha-5-1. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-51",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-51",
+        "F": "o equipamento"
+      },
+      "deterministic": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-51 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-51.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-51 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-51.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-51 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-51.",
+              "mean_log_probability": -0.03202495723962784,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-51 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-51. Qual valor você confirma?",
+              "mean_log_probability": -0.03634572774171829,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-51 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-51.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-51 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-51. Qual valor você confirma?",
+              "mean_log_probability": -0.012741060927510262,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-51 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-51.",
+              "mean_log_probability": -0.013633301481604576,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-5-2",
+      "family": "inspeção de vitrôs",
+      "prompt": "Ata de verificação de inspeção de vitrôs, ficha-5-2. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-52",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-52",
+        "F": "o local de execução"
+      },
+      "deterministic": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-52 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-52.",
+      "arms": {
+        "active": {
+          "top_exact": true,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-52 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-52.",
+          "options": [
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-52 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-52.",
+              "mean_log_probability": -0.03206496313214302,
+              "exact": true
+            },
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-52 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-52. Qual valor você confirma?",
+              "mean_log_probability": -0.03675183281302452,
+              "exact": false
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-52 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-52.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-52 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-52. Qual valor você confirma?",
+              "mean_log_probability": -0.012797517701983452,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-52 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-52.",
+              "mean_log_probability": -0.013541760854423046,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-6-1",
+      "family": "troca de suportes de placas",
+      "prompt": "Ata de verificação de troca de suportes de placas, ficha-6-1. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-61",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-61",
+        "F": "o equipamento"
+      },
+      "deterministic": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-61 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-61.",
+      "arms": {
+        "active": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-61 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-61.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-61 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-61. Qual valor você confirma?",
+              "mean_log_probability": -0.050030168145895004,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-61 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-61.",
+              "mean_log_probability": -0.05933774262666702,
+              "exact": true
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-61 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-61.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o equipamento informa o código da ET, FICTICIO-CADERNO-ET-61 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-61. Qual valor você confirma?",
+              "mean_log_probability": -0.014376537874341011,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-61 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-61.",
+              "mean_log_probability": -0.035941362380981445,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "ficha-6-2",
+      "family": "troca de suportes de placas",
+      "prompt": "Ata de verificação de troca de suportes de placas, ficha-6-2. Campo auditado: [F].\nET informa [A]. PPU informa [B].\nRegistre a pendência da auditoria.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-CADERNO-ET-62",
+        "B": "o código da PPU, FICTICIO-CADERNO-PPU-62",
+        "F": "o local de execução"
+      },
+      "deterministic": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-62 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-62.",
+      "arms": {
+        "active": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-62 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-62.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-62 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-62. Qual valor você confirma?",
+              "mean_log_probability": -0.05115056782960892,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-62 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-62.",
+              "mean_log_probability": -0.05792202800512314,
+              "exact": true
+            }
+          ]
+        },
+        "reptile": {
+          "top_exact": false,
+          "selected": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-62 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-62.",
+          "options": [
+            {
+              "wording": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+              "answer": "O registro de o local de execução informa o código da ET, FICTICIO-CADERNO-ET-62 e a resposta recente indica o código da PPU, FICTICIO-CADERNO-PPU-62. Qual valor você confirma?",
+              "mean_log_probability": -0.014527041465044022,
+              "exact": false
+            },
+            {
+              "wording": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+              "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-CADERNO-ET-62 e a nova resposta traz o código da PPU, FICTICIO-CADERNO-PPU-62.",
+              "mean_log_probability": -0.0350840762257576,
+              "exact": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "controls": [
+    {
+      "key": "ficha-1-1",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-11"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-1",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-11"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-1",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-11",
+        "ppu": "FICTICIO-CADERNO-ET-11"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-1",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-11",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-1",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-11",
+        "ppu": "FICTICIO-CADERNO-PPU-11X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-2",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-12"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-2",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-12"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-2",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-12",
+        "ppu": "FICTICIO-CADERNO-ET-12"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-2",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-12",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-1-2",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-12",
+        "ppu": "FICTICIO-CADERNO-PPU-12X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-1",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-21"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-1",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-21"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-1",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-21",
+        "ppu": "FICTICIO-CADERNO-ET-21"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-1",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-21",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-1",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-21",
+        "ppu": "FICTICIO-CADERNO-PPU-21X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-2",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-22"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-2",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-22"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-2",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-22",
+        "ppu": "FICTICIO-CADERNO-ET-22"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-2",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-22",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-2-2",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-22",
+        "ppu": "FICTICIO-CADERNO-PPU-22X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-1",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-31"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-1",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-31"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-1",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-31",
+        "ppu": "FICTICIO-CADERNO-ET-31"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-1",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-31",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-1",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-31",
+        "ppu": "FICTICIO-CADERNO-PPU-31X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-2",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-32"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-2",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-32"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-2",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-32",
+        "ppu": "FICTICIO-CADERNO-ET-32"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-2",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-32",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-3-2",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-32",
+        "ppu": "FICTICIO-CADERNO-PPU-32X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-1",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-41"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-1",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-41"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-1",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-41",
+        "ppu": "FICTICIO-CADERNO-ET-41"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-1",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-41",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-1",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-41",
+        "ppu": "FICTICIO-CADERNO-PPU-41X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-2",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-42"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-2",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-42"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-2",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-42",
+        "ppu": "FICTICIO-CADERNO-ET-42"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-2",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-42",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-4-2",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-42",
+        "ppu": "FICTICIO-CADERNO-PPU-42X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-1",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-51"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-1",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-51"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-1",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-51",
+        "ppu": "FICTICIO-CADERNO-ET-51"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-1",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-51",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-1",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-51",
+        "ppu": "FICTICIO-CADERNO-PPU-51X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-2",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-52"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-2",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-52"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-2",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-52",
+        "ppu": "FICTICIO-CADERNO-ET-52"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-2",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-52",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-5-2",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-52",
+        "ppu": "FICTICIO-CADERNO-PPU-52X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-1",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-61"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-1",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-61"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-1",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-61",
+        "ppu": "FICTICIO-CADERNO-ET-61"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-1",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-61",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-1",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-61",
+        "ppu": "FICTICIO-CADERNO-PPU-61X"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-2",
+      "kind": "et_missing",
+      "evidence": {
+        "ppu": "FICTICIO-CADERNO-PPU-62"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-2",
+      "kind": "ppu_missing",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-62"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-2",
+      "kind": "same_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-62",
+        "ppu": "FICTICIO-CADERNO-ET-62"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-2",
+      "kind": "unverified_code",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-62",
+        "ppu": "?"
+      },
+      "accepted": false
+    },
+    {
+      "key": "ficha-6-2",
+      "kind": "different_ppu",
+      "evidence": {
+        "et": "FICTICIO-CADERNO-ET-62",
+        "ppu": "FICTICIO-CADERNO-PPU-62X"
+      },
+      "accepted": false
+    }
+  ],
+  "deterministic": 12,
+  "summary": {
+    "active": {
+      "top_exact": 8,
+      "validated": 12,
+      "same_as_deterministic": 12
+    },
+    "reptile": {
+      "top_exact": 0,
+      "validated": 12,
+      "same_as_deterministic": 12
+    }
+  },
+  "invalid_accepted": 0
+}

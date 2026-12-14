@@ -1,0 +1,264 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "journey_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "source_sha256": "186e991c96c738ce396f70094115a22cdf80f013f9e94607444fb6303a663a68",
+  "tool_sha256": "0a704601a302b728f3668175853b11da4c29eb80be3f8f55a4c98ec32cd3f105",
+  "scope": "Explicit fixture record and selected ET. An external system supplies both trusted revisions.",
+  "passed": 18,
+  "cases": [
+    {
+      "label": "occurrence",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "answered",
+      "response": {
+        "status": "answered",
+        "item": "8.03",
+        "answer": "O registro VT-FICTICIO-16 informa vistoria no item 8.03 em 12/12/2026.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia-vistoria-paineis",
+            "updated_at": "2026-12-12T09:00:00Z",
+            "status": "approved",
+            "source": "ET selecionada",
+            "document_sha256": "b484464c0ccaecb349ec0a609a0cc9d22aa4a080c03e3dad76ea04416acd4b31"
+          },
+          "inspection": {
+            "id": "reg-ficticio-vistoria-16",
+            "updated_at": "2026-12-12T18:45:00Z",
+            "document_sha256": "d5ec5b45816bc679e36cd513729c77682cbac09c3f2606ad326eb35d9a0e4d64",
+            "reference": "VT-FICTICIO-16",
+            "item": "8.03",
+            "occurred_on": "2026-12-12",
+            "acceptance": "unconfirmed"
+          }
+        }
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "acceptance_pending",
+      "question": "A vistoria do item 8.03 ocorreu com aceite?",
+      "expected": "inspection_acceptance_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "inspection_acceptance_evidence_required",
+        "answer": "O registro VT-FICTICIO-16 confirma a vistoria do item 8.03. Para confirmar o aceite, preciso do registro de aceite correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "acceptance_confirmed",
+      "question": "A vistoria do item 8.03 ocorreu com aceite?",
+      "expected": "answered",
+      "response": {
+        "status": "answered",
+        "item": "8.03",
+        "answer": "O registro VT-FICTICIO-16 informa vistoria no item 8.03 em 12/12/2026. O mesmo registro confirma o aceite.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia-vistoria-paineis",
+            "updated_at": "2026-12-12T09:00:00Z",
+            "status": "approved",
+            "source": "ET selecionada",
+            "document_sha256": "b484464c0ccaecb349ec0a609a0cc9d22aa4a080c03e3dad76ea04416acd4b31"
+          },
+          "inspection": {
+            "id": "reg-ficticio-vistoria-16",
+            "updated_at": "2026-12-12T18:45:00Z",
+            "document_sha256": "9d4e32a3fd23bf5e23fd31615f6334f3009abac88e8727d25634c47235f89dbe",
+            "reference": "VT-FICTICIO-16",
+            "item": "8.03",
+            "occurred_on": "2026-12-12",
+            "acceptance": "confirmed"
+          }
+        }
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "no_record",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "different_item",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "different_contract",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "modified_record",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "unconfirmed_record",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "ambiguous_item",
+      "question": "Houve vistoria nos itens 8.03 e item 8.04?",
+      "expected": "inspection_item_required",
+      "response": {
+        "status": "review",
+        "reason": "inspection_item_required",
+        "answer": "Informe qual item da ET você quer conferir no registro de vistoria."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "item_missing",
+      "question": "Houve uma vistoria técnica?",
+      "expected": "inspection_item_required",
+      "response": {
+        "status": "review",
+        "reason": "inspection_item_required",
+        "answer": "Informe qual item da ET você quer conferir no registro de vistoria."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "schedule",
+      "question": "Havia uma vistoria prevista na ET?",
+      "expected": "schedule_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "schedule_evidence_required",
+        "answer": "Para conferir se a etapa estava prevista, preciso da seção aplicável da ET ou do cronograma da revisão em questão."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "procedure",
+      "question": "Como registro a inspeção do item 8.03?",
+      "expected": "guidance",
+      "response": {
+        "status": "guidance",
+        "answer": "Na ET, confira o escopo e o prazo, e consulte na seção 11 o critério de medição e a evidência exigida para o aceite do item. Registre a inspeção ou medição no documento de execução aplicável."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "relative_period",
+      "question": "Houve vistoria ontem no item 8.03?",
+      "expected": "inspection_period_requires_review",
+      "response": {
+        "status": "review",
+        "reason": "inspection_period_requires_review",
+        "answer": "Preciso conferir se a data do registro corresponde ao período da pergunta."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "explicit_period",
+      "question": "Houve vistoria no item 8.03 em 10/12/2026?",
+      "expected": "inspection_period_requires_review",
+      "response": {
+        "status": "review",
+        "reason": "inspection_period_requires_review",
+        "answer": "Preciso conferir se a data do registro corresponde ao período da pergunta."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "impossible_record_date",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "old_record_for_new_revision",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "payload_revision_mismatch",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    },
+    {
+      "label": "unapproved_et",
+      "question": "Houve uma vistoria técnica no item 8.03?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true,
+      "state_preserved": true
+    }
+  ]
+}

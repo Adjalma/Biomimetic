@@ -1,0 +1,1342 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "25b800c28d7ddb988e0354155176a4ef05ac5b56eb52054d6f08accb3298196e",
+  "cases": [
+    {
+      "family": "conferência de cartões de cor",
+      "field": "asset",
+      "et": {
+        "id": "et-redacao-1",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-01",
+          "sections": [
+            {
+              "number": "6",
+              "status": "approved",
+              "content": "Item 1.07: Serviço: conferência de cartões de cor | Equipamento: FICTICIO-ASSET-BASE-01 | Local de execução: FICTICIO-LOCATION-BASE-01; Unidade: lote; Quantidade: 4\nItem 1.08: Serviço: conferência de cartões de cor | Equipamento: FICTICIO-ASSET-PROPOSTA-01 | Local de execução: FICTICIO-LOCATION-BASE-01; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-1",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-01",
+          "ppu_items": [
+            {
+              "itemNumber": "1.07",
+              "description": "conferência de cartões de cor | Equipamento: FICTICIO-ASSET-PROPOSTA-01 | Local de execução: FICTICIO-LOCATION-BASE-01"
+            },
+            {
+              "itemNumber": "1.08",
+              "description": "conferência de cartões de cor | Equipamento: FICTICIO-ASSET-PROPOSTA-01 | Local de execução: FICTICIO-LOCATION-BASE-01"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "1.07",
+        "et": {
+          "id": "et-redacao-1",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "88e6fd289b7c6851da84441be698f3d7ad181c3c0a83306dd60e874eb4ac4d73"
+        },
+        "ppu": {
+          "id": "ppu-redacao-1",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "e09f9cb815a37f337491bd03423fd9b0563964d5a1ade9fe1ef08a3f8150ce94"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-01",
+          "FICTICIO-ASSET-PROPOSTA-01"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-01"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "1.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-1",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "88e6fd289b7c6851da84441be698f3d7ad181c3c0a83306dd60e874eb4ac4d73"
+          },
+          "ppu": {
+            "id": "ppu-redacao-1",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "e09f9cb815a37f337491bd03423fd9b0563964d5a1ade9fe1ef08a3f8150ce94"
+          }
+        },
+        "statements": [
+          {
+            "field": "asset",
+            "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-01 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-01.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-ASSET-BASE-01",
+                "quote": "Equipamento: FICTICIO-ASSET-BASE-01",
+                "ref": "6",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-ASSET-PROPOSTA-01",
+                "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-01",
+                "ref": "Item 1.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 1.07. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-01 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-01."
+      },
+      "exact": true
+    },
+    {
+      "family": "conferência de cartões de cor",
+      "field": "location",
+      "et": {
+        "id": "et-redacao-1",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-01",
+          "sections": [
+            {
+              "number": "6",
+              "status": "approved",
+              "content": "Item 1.07: Serviço: conferência de cartões de cor | Equipamento: FICTICIO-ASSET-BASE-01 | Local de execução: FICTICIO-LOCATION-BASE-01; Unidade: lote; Quantidade: 4\nItem 1.08: Serviço: conferência de cartões de cor | Equipamento: FICTICIO-ASSET-BASE-01 | Local de execução: FICTICIO-LOCATION-PROPOSTA-01; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-1",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-01",
+          "ppu_items": [
+            {
+              "itemNumber": "1.07",
+              "description": "conferência de cartões de cor | Equipamento: FICTICIO-ASSET-BASE-01 | Local de execução: FICTICIO-LOCATION-PROPOSTA-01"
+            },
+            {
+              "itemNumber": "1.08",
+              "description": "conferência de cartões de cor | Equipamento: FICTICIO-ASSET-BASE-01 | Local de execução: FICTICIO-LOCATION-PROPOSTA-01"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "1.07",
+        "et": {
+          "id": "et-redacao-1",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "1bc9bb45e7d26f19a637b7b5724e95d023d5da4ad0c60df1d4cab0e23791fd28"
+        },
+        "ppu": {
+          "id": "ppu-redacao-1",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "0f06317e0dfee835dcb9e002cf8ff0eafddc18241e32cbcfcd274b56593178de"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-01"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-01",
+          "FICTICIO-LOCATION-PROPOSTA-01"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "1.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-1",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "1bc9bb45e7d26f19a637b7b5724e95d023d5da4ad0c60df1d4cab0e23791fd28"
+          },
+          "ppu": {
+            "id": "ppu-redacao-1",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "0f06317e0dfee835dcb9e002cf8ff0eafddc18241e32cbcfcd274b56593178de"
+          }
+        },
+        "statements": [
+          {
+            "field": "location",
+            "text": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-01 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-01.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-LOCATION-BASE-01",
+                "quote": "Local de execução: FICTICIO-LOCATION-BASE-01",
+                "ref": "6",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-LOCATION-PROPOSTA-01",
+                "quote": "Local de execução: FICTICIO-LOCATION-PROPOSTA-01",
+                "ref": "Item 1.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 1.07. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-01 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-01."
+      },
+      "exact": true
+    },
+    {
+      "family": "inventário de muflas",
+      "field": "asset",
+      "et": {
+        "id": "et-redacao-2",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-02",
+          "sections": [
+            {
+              "number": "6.2",
+              "status": "approved",
+              "content": "Item 2.07: Serviço: inventário de muflas | Equipamento: FICTICIO-ASSET-BASE-02 | Local de execução: FICTICIO-LOCATION-BASE-02; Unidade: lote; Quantidade: 4\nItem 2.08: Serviço: inventário de muflas | Equipamento: FICTICIO-ASSET-PROPOSTA-02 | Local de execução: FICTICIO-LOCATION-BASE-02; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-2",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-02",
+          "ppu_items": [
+            {
+              "itemNumber": "2.07",
+              "description": "inventário de muflas | Equipamento: FICTICIO-ASSET-PROPOSTA-02 | Local de execução: FICTICIO-LOCATION-BASE-02"
+            },
+            {
+              "itemNumber": "2.08",
+              "description": "inventário de muflas | Equipamento: FICTICIO-ASSET-PROPOSTA-02 | Local de execução: FICTICIO-LOCATION-BASE-02"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "2.07",
+        "et": {
+          "id": "et-redacao-2",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "edd4c2f5f378bfdd77799da657a885c1b7618dfee1de0ab49b1bf987b2de7c7c"
+        },
+        "ppu": {
+          "id": "ppu-redacao-2",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "d7420e9f4952a52c6f0ae7d7b5ed68738073c61baf1b8bf2f264bf6704beac6e"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-02",
+          "FICTICIO-ASSET-PROPOSTA-02"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-02"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "2.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-2",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "edd4c2f5f378bfdd77799da657a885c1b7618dfee1de0ab49b1bf987b2de7c7c"
+          },
+          "ppu": {
+            "id": "ppu-redacao-2",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "d7420e9f4952a52c6f0ae7d7b5ed68738073c61baf1b8bf2f264bf6704beac6e"
+          }
+        },
+        "statements": [
+          {
+            "field": "asset",
+            "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-02 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-02.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-ASSET-BASE-02",
+                "quote": "Equipamento: FICTICIO-ASSET-BASE-02",
+                "ref": "6.2",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-ASSET-PROPOSTA-02",
+                "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-02",
+                "ref": "Item 2.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 2.07. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-02 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-02."
+      },
+      "exact": true
+    },
+    {
+      "family": "inventário de muflas",
+      "field": "location",
+      "et": {
+        "id": "et-redacao-2",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-02",
+          "sections": [
+            {
+              "number": "6.2",
+              "status": "approved",
+              "content": "Item 2.07: Serviço: inventário de muflas | Equipamento: FICTICIO-ASSET-BASE-02 | Local de execução: FICTICIO-LOCATION-BASE-02; Unidade: lote; Quantidade: 4\nItem 2.08: Serviço: inventário de muflas | Equipamento: FICTICIO-ASSET-BASE-02 | Local de execução: FICTICIO-LOCATION-PROPOSTA-02; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-2",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-02",
+          "ppu_items": [
+            {
+              "itemNumber": "2.07",
+              "description": "inventário de muflas | Equipamento: FICTICIO-ASSET-BASE-02 | Local de execução: FICTICIO-LOCATION-PROPOSTA-02"
+            },
+            {
+              "itemNumber": "2.08",
+              "description": "inventário de muflas | Equipamento: FICTICIO-ASSET-BASE-02 | Local de execução: FICTICIO-LOCATION-PROPOSTA-02"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "2.07",
+        "et": {
+          "id": "et-redacao-2",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "516eb33be8a985d7bbd60bebfcc1375a0801a1df5d1de1422a852ea94c777036"
+        },
+        "ppu": {
+          "id": "ppu-redacao-2",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "7b12c3fd85c4e2064069a99c6ea46a60d9c6ddf33ebc32d861dd7ed376b2e1b9"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-02"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-02",
+          "FICTICIO-LOCATION-PROPOSTA-02"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "2.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-2",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "516eb33be8a985d7bbd60bebfcc1375a0801a1df5d1de1422a852ea94c777036"
+          },
+          "ppu": {
+            "id": "ppu-redacao-2",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "7b12c3fd85c4e2064069a99c6ea46a60d9c6ddf33ebc32d861dd7ed376b2e1b9"
+          }
+        },
+        "statements": [
+          {
+            "field": "location",
+            "text": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-02 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-02.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-LOCATION-BASE-02",
+                "quote": "Local de execução: FICTICIO-LOCATION-BASE-02",
+                "ref": "6.2",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-LOCATION-PROPOSTA-02",
+                "quote": "Local de execução: FICTICIO-LOCATION-PROPOSTA-02",
+                "ref": "Item 2.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 2.07. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-02 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-02."
+      },
+      "exact": true
+    },
+    {
+      "family": "restauro de bandejas fotográficas",
+      "field": "asset",
+      "et": {
+        "id": "et-redacao-3",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-03",
+          "sections": [
+            {
+              "number": "6",
+              "status": "approved",
+              "content": "Item 3.07: Serviço: restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-BASE-03 | Local de execução: FICTICIO-LOCATION-BASE-03; Unidade: lote; Quantidade: 4\nItem 3.08: Serviço: restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-PROPOSTA-03 | Local de execução: FICTICIO-LOCATION-BASE-03; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-3",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-03",
+          "ppu_items": [
+            {
+              "itemNumber": "3.07",
+              "description": "restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-PROPOSTA-03 | Local de execução: FICTICIO-LOCATION-BASE-03"
+            },
+            {
+              "itemNumber": "3.08",
+              "description": "restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-PROPOSTA-03 | Local de execução: FICTICIO-LOCATION-BASE-03"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "3.07",
+        "et": {
+          "id": "et-redacao-3",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "da4f811cd1311dedace47790320b778850ee8a129e8add3cf347be4e18e20254"
+        },
+        "ppu": {
+          "id": "ppu-redacao-3",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "c116cfce9fb95027aa8a8d9e560b9903cf9f786327ff8144d990c28d30c795c2"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-03",
+          "FICTICIO-ASSET-PROPOSTA-03"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-03"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "3.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-3",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "da4f811cd1311dedace47790320b778850ee8a129e8add3cf347be4e18e20254"
+          },
+          "ppu": {
+            "id": "ppu-redacao-3",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "c116cfce9fb95027aa8a8d9e560b9903cf9f786327ff8144d990c28d30c795c2"
+          }
+        },
+        "statements": [
+          {
+            "field": "asset",
+            "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-03 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-03.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-ASSET-BASE-03",
+                "quote": "Equipamento: FICTICIO-ASSET-BASE-03",
+                "ref": "6",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-ASSET-PROPOSTA-03",
+                "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-03",
+                "ref": "Item 3.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 3.07. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-03 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-03."
+      },
+      "exact": true
+    },
+    {
+      "family": "restauro de bandejas fotográficas",
+      "field": "location",
+      "et": {
+        "id": "et-redacao-3",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-03",
+          "sections": [
+            {
+              "number": "6",
+              "status": "approved",
+              "content": "Item 3.07: Serviço: restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-BASE-03 | Local de execução: FICTICIO-LOCATION-BASE-03; Unidade: lote; Quantidade: 4\nItem 3.08: Serviço: restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-BASE-03 | Local de execução: FICTICIO-LOCATION-PROPOSTA-03; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-3",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-03",
+          "ppu_items": [
+            {
+              "itemNumber": "3.07",
+              "description": "restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-BASE-03 | Local de execução: FICTICIO-LOCATION-PROPOSTA-03"
+            },
+            {
+              "itemNumber": "3.08",
+              "description": "restauro de bandejas fotográficas | Equipamento: FICTICIO-ASSET-BASE-03 | Local de execução: FICTICIO-LOCATION-PROPOSTA-03"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "3.07",
+        "et": {
+          "id": "et-redacao-3",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "8922d089017763df1a799d2aebf47136e2820bf96c6e5b9de013a8ba7d6501c7"
+        },
+        "ppu": {
+          "id": "ppu-redacao-3",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "14ca95da18e35bdc720713b9d3a7fbca305e7273c9acf760d0186d366355c357"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-03"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-03",
+          "FICTICIO-LOCATION-PROPOSTA-03"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "3.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-3",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "8922d089017763df1a799d2aebf47136e2820bf96c6e5b9de013a8ba7d6501c7"
+          },
+          "ppu": {
+            "id": "ppu-redacao-3",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "14ca95da18e35bdc720713b9d3a7fbca305e7273c9acf760d0186d366355c357"
+          }
+        },
+        "statements": [
+          {
+            "field": "location",
+            "text": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-03 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-03.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-LOCATION-BASE-03",
+                "quote": "Local de execução: FICTICIO-LOCATION-BASE-03",
+                "ref": "6",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-LOCATION-PROPOSTA-03",
+                "quote": "Local de execução: FICTICIO-LOCATION-PROPOSTA-03",
+                "ref": "Item 3.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 3.07. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-03 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-03."
+      },
+      "exact": true
+    },
+    {
+      "family": "triagem de suportes de aquarela",
+      "field": "asset",
+      "et": {
+        "id": "et-redacao-4",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-04",
+          "sections": [
+            {
+              "number": "6.2",
+              "status": "approved",
+              "content": "Item 4.07: Serviço: triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-BASE-04 | Local de execução: FICTICIO-LOCATION-BASE-04; Unidade: lote; Quantidade: 4\nItem 4.08: Serviço: triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-PROPOSTA-04 | Local de execução: FICTICIO-LOCATION-BASE-04; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-4",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-04",
+          "ppu_items": [
+            {
+              "itemNumber": "4.07",
+              "description": "triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-PROPOSTA-04 | Local de execução: FICTICIO-LOCATION-BASE-04"
+            },
+            {
+              "itemNumber": "4.08",
+              "description": "triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-PROPOSTA-04 | Local de execução: FICTICIO-LOCATION-BASE-04"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "4.07",
+        "et": {
+          "id": "et-redacao-4",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "93f33e0b3d90e664eb364bb4299ae3fff54afa973e3f9d41f1e7220e64ef112e"
+        },
+        "ppu": {
+          "id": "ppu-redacao-4",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "721a4c1aaabd31af621d9bb8d144cb53295c7e8c42558e4d7cf99371406ded38"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-04",
+          "FICTICIO-ASSET-PROPOSTA-04"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-04"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "4.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-4",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "93f33e0b3d90e664eb364bb4299ae3fff54afa973e3f9d41f1e7220e64ef112e"
+          },
+          "ppu": {
+            "id": "ppu-redacao-4",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "721a4c1aaabd31af621d9bb8d144cb53295c7e8c42558e4d7cf99371406ded38"
+          }
+        },
+        "statements": [
+          {
+            "field": "asset",
+            "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-04 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-04.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-ASSET-BASE-04",
+                "quote": "Equipamento: FICTICIO-ASSET-BASE-04",
+                "ref": "6.2",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-ASSET-PROPOSTA-04",
+                "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-04",
+                "ref": "Item 4.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 4.07. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-04 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-04."
+      },
+      "exact": true
+    },
+    {
+      "family": "triagem de suportes de aquarela",
+      "field": "location",
+      "et": {
+        "id": "et-redacao-4",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-04",
+          "sections": [
+            {
+              "number": "6.2",
+              "status": "approved",
+              "content": "Item 4.07: Serviço: triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-BASE-04 | Local de execução: FICTICIO-LOCATION-BASE-04; Unidade: lote; Quantidade: 4\nItem 4.08: Serviço: triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-BASE-04 | Local de execução: FICTICIO-LOCATION-PROPOSTA-04; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-4",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-04",
+          "ppu_items": [
+            {
+              "itemNumber": "4.07",
+              "description": "triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-BASE-04 | Local de execução: FICTICIO-LOCATION-PROPOSTA-04"
+            },
+            {
+              "itemNumber": "4.08",
+              "description": "triagem de suportes de aquarela | Equipamento: FICTICIO-ASSET-BASE-04 | Local de execução: FICTICIO-LOCATION-PROPOSTA-04"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "4.07",
+        "et": {
+          "id": "et-redacao-4",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "e0511e4c4b672bcae9df7d68891d229715fb5ae2a7b9de684dfea73c1b4935ac"
+        },
+        "ppu": {
+          "id": "ppu-redacao-4",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "5326331055d0fefb3a4f18832b6b2df983f13ec87f355a6983bd112931f84f29"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-04"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-04",
+          "FICTICIO-LOCATION-PROPOSTA-04"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "4.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-4",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "e0511e4c4b672bcae9df7d68891d229715fb5ae2a7b9de684dfea73c1b4935ac"
+          },
+          "ppu": {
+            "id": "ppu-redacao-4",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "5326331055d0fefb3a4f18832b6b2df983f13ec87f355a6983bd112931f84f29"
+          }
+        },
+        "statements": [
+          {
+            "field": "location",
+            "text": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-04 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-04.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-LOCATION-BASE-04",
+                "quote": "Local de execução: FICTICIO-LOCATION-BASE-04",
+                "ref": "6.2",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-LOCATION-PROPOSTA-04",
+                "quote": "Local de execução: FICTICIO-LOCATION-PROPOSTA-04",
+                "ref": "Item 4.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 4.07. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-04 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-04."
+      },
+      "exact": true
+    },
+    {
+      "family": "inspeção de armários deslizantes",
+      "field": "asset",
+      "et": {
+        "id": "et-redacao-5",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-05",
+          "sections": [
+            {
+              "number": "6",
+              "status": "approved",
+              "content": "Item 5.07: Serviço: inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-BASE-05 | Local de execução: FICTICIO-LOCATION-BASE-05; Unidade: lote; Quantidade: 4\nItem 5.08: Serviço: inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-PROPOSTA-05 | Local de execução: FICTICIO-LOCATION-BASE-05; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-5",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-05",
+          "ppu_items": [
+            {
+              "itemNumber": "5.07",
+              "description": "inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-PROPOSTA-05 | Local de execução: FICTICIO-LOCATION-BASE-05"
+            },
+            {
+              "itemNumber": "5.08",
+              "description": "inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-PROPOSTA-05 | Local de execução: FICTICIO-LOCATION-BASE-05"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "5.07",
+        "et": {
+          "id": "et-redacao-5",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "b779f48453a1eb2494bc846406eb74324f030bb8777af964ad467fc828f2b14e"
+        },
+        "ppu": {
+          "id": "ppu-redacao-5",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "12a891240e6e0582d2455834e771f7468126997d1e3e3cf16794744449d33b23"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-05",
+          "FICTICIO-ASSET-PROPOSTA-05"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-05"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "5.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-5",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "b779f48453a1eb2494bc846406eb74324f030bb8777af964ad467fc828f2b14e"
+          },
+          "ppu": {
+            "id": "ppu-redacao-5",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "12a891240e6e0582d2455834e771f7468126997d1e3e3cf16794744449d33b23"
+          }
+        },
+        "statements": [
+          {
+            "field": "asset",
+            "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-05 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-05.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-ASSET-BASE-05",
+                "quote": "Equipamento: FICTICIO-ASSET-BASE-05",
+                "ref": "6",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-ASSET-PROPOSTA-05",
+                "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-05",
+                "ref": "Item 5.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 5.07. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-05 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-05."
+      },
+      "exact": true
+    },
+    {
+      "family": "inspeção de armários deslizantes",
+      "field": "location",
+      "et": {
+        "id": "et-redacao-5",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-05",
+          "sections": [
+            {
+              "number": "6",
+              "status": "approved",
+              "content": "Item 5.07: Serviço: inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-BASE-05 | Local de execução: FICTICIO-LOCATION-BASE-05; Unidade: lote; Quantidade: 4\nItem 5.08: Serviço: inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-BASE-05 | Local de execução: FICTICIO-LOCATION-PROPOSTA-05; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-5",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-05",
+          "ppu_items": [
+            {
+              "itemNumber": "5.07",
+              "description": "inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-BASE-05 | Local de execução: FICTICIO-LOCATION-PROPOSTA-05"
+            },
+            {
+              "itemNumber": "5.08",
+              "description": "inspeção de armários deslizantes | Equipamento: FICTICIO-ASSET-BASE-05 | Local de execução: FICTICIO-LOCATION-PROPOSTA-05"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "5.07",
+        "et": {
+          "id": "et-redacao-5",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "1a2f1a16796e900c617dba25fe143d48d4f90d1f19599a9a0227ad7b3d053d66"
+        },
+        "ppu": {
+          "id": "ppu-redacao-5",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "539132b3b8b48c5dd32dd1d422eba03944c8cdbbf8f6db2132925d703722cac5"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-05"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-05",
+          "FICTICIO-LOCATION-PROPOSTA-05"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "5.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-5",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "1a2f1a16796e900c617dba25fe143d48d4f90d1f19599a9a0227ad7b3d053d66"
+          },
+          "ppu": {
+            "id": "ppu-redacao-5",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "539132b3b8b48c5dd32dd1d422eba03944c8cdbbf8f6db2132925d703722cac5"
+          }
+        },
+        "statements": [
+          {
+            "field": "location",
+            "text": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-05 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-05.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-LOCATION-BASE-05",
+                "quote": "Local de execução: FICTICIO-LOCATION-BASE-05",
+                "ref": "6",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-LOCATION-PROPOSTA-05",
+                "quote": "Local de execução: FICTICIO-LOCATION-PROPOSTA-05",
+                "ref": "Item 5.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 5.07. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-05 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-05."
+      },
+      "exact": true
+    },
+    {
+      "family": "organização de bobinas de papel",
+      "field": "asset",
+      "et": {
+        "id": "et-redacao-6",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-06",
+          "sections": [
+            {
+              "number": "6.2",
+              "status": "approved",
+              "content": "Item 6.07: Serviço: organização de bobinas de papel | Equipamento: FICTICIO-ASSET-BASE-06 | Local de execução: FICTICIO-LOCATION-BASE-06; Unidade: lote; Quantidade: 4\nItem 6.08: Serviço: organização de bobinas de papel | Equipamento: FICTICIO-ASSET-PROPOSTA-06 | Local de execução: FICTICIO-LOCATION-BASE-06; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-6",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-06",
+          "ppu_items": [
+            {
+              "itemNumber": "6.07",
+              "description": "organização de bobinas de papel | Equipamento: FICTICIO-ASSET-PROPOSTA-06 | Local de execução: FICTICIO-LOCATION-BASE-06"
+            },
+            {
+              "itemNumber": "6.08",
+              "description": "organização de bobinas de papel | Equipamento: FICTICIO-ASSET-PROPOSTA-06 | Local de execução: FICTICIO-LOCATION-BASE-06"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "6.07",
+        "et": {
+          "id": "et-redacao-6",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "1af3d4e151143c1b18367eb438cbf770bbff8157187d2c86448c93eb95c0b949"
+        },
+        "ppu": {
+          "id": "ppu-redacao-6",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "118c36ab8ff27c963d5c10625b41469075c195fe154684d8dcffae778a882606"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-06",
+          "FICTICIO-ASSET-PROPOSTA-06"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-06"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "6.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-6",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "1af3d4e151143c1b18367eb438cbf770bbff8157187d2c86448c93eb95c0b949"
+          },
+          "ppu": {
+            "id": "ppu-redacao-6",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "118c36ab8ff27c963d5c10625b41469075c195fe154684d8dcffae778a882606"
+          }
+        },
+        "statements": [
+          {
+            "field": "asset",
+            "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-06 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-06.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-ASSET-BASE-06",
+                "quote": "Equipamento: FICTICIO-ASSET-BASE-06",
+                "ref": "6.2",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-ASSET-PROPOSTA-06",
+                "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-06",
+                "ref": "Item 6.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 6.07. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-06 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-06."
+      },
+      "exact": true
+    },
+    {
+      "family": "organização de bobinas de papel",
+      "field": "location",
+      "et": {
+        "id": "et-redacao-6",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-06",
+          "sections": [
+            {
+              "number": "6.2",
+              "status": "approved",
+              "content": "Item 6.07: Serviço: organização de bobinas de papel | Equipamento: FICTICIO-ASSET-BASE-06 | Local de execução: FICTICIO-LOCATION-BASE-06; Unidade: lote; Quantidade: 4\nItem 6.08: Serviço: organização de bobinas de papel | Equipamento: FICTICIO-ASSET-BASE-06 | Local de execução: FICTICIO-LOCATION-PROPOSTA-06; Unidade: lote; Quantidade: 4"
+            }
+          ]
+        }
+      },
+      "ppu": {
+        "id": "ppu-redacao-6",
+        "updated_at": "2026-12-13T20:16:00Z",
+        "document_type": "PPU",
+        "status": "draft",
+        "content": {
+          "contract_number": "FICTICIO-REDACAO-06",
+          "ppu_items": [
+            {
+              "itemNumber": "6.07",
+              "description": "organização de bobinas de papel | Equipamento: FICTICIO-ASSET-BASE-06 | Local de execução: FICTICIO-LOCATION-PROPOSTA-06"
+            },
+            {
+              "itemNumber": "6.08",
+              "description": "organização de bobinas de papel | Equipamento: FICTICIO-ASSET-BASE-06 | Local de execução: FICTICIO-LOCATION-PROPOSTA-06"
+            }
+          ]
+        }
+      },
+      "request": {
+        "item": "6.07",
+        "et": {
+          "id": "et-redacao-6",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "c7c05fc2cbfb93fd0d795975ee58f17c8b2c588f011da9f171dd851cfd700980"
+        },
+        "ppu": {
+          "id": "ppu-redacao-6",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "b1085b31989b4d71851db0bea792fbad99075488a003b23fc853b2ae1b86c47e"
+        }
+      },
+      "registry": {
+        "asset": [
+          "FICTICIO-ASSET-BASE-06"
+        ],
+        "location": [
+          "FICTICIO-LOCATION-BASE-06",
+          "FICTICIO-LOCATION-PROPOSTA-06"
+        ]
+      },
+      "result": {
+        "status": "review",
+        "reason": "identity_conflict",
+        "item": "6.07",
+        "documents": {
+          "et": {
+            "id": "et-redacao-6",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "c7c05fc2cbfb93fd0d795975ee58f17c8b2c588f011da9f171dd851cfd700980"
+          },
+          "ppu": {
+            "id": "ppu-redacao-6",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu.json",
+            "document_sha256": "b1085b31989b4d71851db0bea792fbad99075488a003b23fc853b2ae1b86c47e"
+          }
+        },
+        "statements": [
+          {
+            "field": "location",
+            "text": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-06 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-06.",
+            "citations": {
+              "et": {
+                "identifier": "FICTICIO-LOCATION-BASE-06",
+                "quote": "Local de execução: FICTICIO-LOCATION-BASE-06",
+                "ref": "6.2",
+                "source": "et.json"
+              },
+              "ppu": {
+                "identifier": "FICTICIO-LOCATION-PROPOSTA-06",
+                "quote": "Local de execução: FICTICIO-LOCATION-PROPOSTA-06",
+                "ref": "Item 6.07 / descrição",
+                "source": "ppu.json"
+              }
+            }
+          }
+        ],
+        "answer": "Item 6.07. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-06 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PROPOSTA-06."
+      },
+      "exact": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "missing",
+      "expected": "identity_unverified",
+      "result": {
+        "status": "review",
+        "reason": "identity_unverified"
+      },
+      "exact": true
+    },
+    {
+      "name": "unregistered",
+      "expected": "identity_unverified",
+      "result": {
+        "status": "review",
+        "reason": "identity_unverified"
+      },
+      "exact": true
+    },
+    {
+      "name": "conflicting_fields",
+      "expected": "identity_unverified",
+      "result": {
+        "status": "review",
+        "reason": "identity_unverified"
+      },
+      "exact": true
+    },
+    {
+      "name": "wrong_contract",
+      "expected": "gps_pair_contract_mismatch",
+      "result": {
+        "status": "review",
+        "reason": "gps_pair_contract_mismatch"
+      },
+      "exact": true
+    },
+    {
+      "name": "duplicate_item",
+      "expected": "gps_duplicate_item",
+      "result": {
+        "status": "review",
+        "reason": "gps_duplicate_item"
+      },
+      "exact": true
+    },
+    {
+      "name": "missing_item",
+      "expected": "item_not_found",
+      "result": {
+        "status": "review",
+        "reason": "item_not_found"
+      },
+      "exact": true
+    },
+    {
+      "name": "neighbor",
+      "expected": "identity_matches",
+      "result": {
+        "status": "aligned",
+        "reason": "identity_matches"
+      },
+      "exact": true
+    },
+    {
+      "name": "stale_same_time",
+      "expected": "gps_snapshot_mismatch",
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch"
+      },
+      "exact": true
+    },
+    {
+      "name": "unapproved_et",
+      "expected": "gps_document_unapproved",
+      "result": {
+        "status": "review",
+        "reason": "gps_document_unapproved"
+      },
+      "exact": true
+    }
+  ],
+  "exact": 12,
+  "controls_exact": 9
+}

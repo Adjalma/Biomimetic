@@ -1,0 +1,574 @@
+{
+  "complete": true,
+  "public_sources": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "0a63c6436e8e1779e9846b9daab90048d2d805d68b3801b6b746740c82819b8b",
+  "candidate_sha256": "1c8c2e52bc4e9177489a30b07bb672b7d331d9e6e79aadf74be8e4d243565790",
+  "sessions": {
+    "ufsm-equipment": [
+      {
+        "question": "No portal, qual é a quantidade e o preço previsto do item 7?",
+        "expected": "partial",
+        "item": 7,
+        "baseline": {
+          "response": {
+            "status": "partial",
+            "answer": "O item 7 prevê 4 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "4",
+                "quote": "4.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "4",
+                "quote": "4,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 7 / coluna Quantidade",
+                "page": 1
+              }
+            },
+            "reason": "commercial_evidence_required"
+          },
+          "item": 7,
+          "passed": true
+        },
+        "candidate": {
+          "response": {
+            "status": "partial",
+            "answer": "O item 7 prevê 4 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "4",
+                "quote": "4.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "4",
+                "quote": "4,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 7 / coluna Quantidade",
+                "page": 1
+              }
+            },
+            "reason": "commercial_evidence_required"
+          },
+          "item": 7,
+          "passed": true
+        }
+      },
+      {
+        "question": "E o preço?",
+        "expected": "commercial_evidence_required",
+        "item": 7,
+        "baseline": {
+          "response": {
+            "status": "answered",
+            "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+            "route": "LD",
+            "redrafted": false,
+            "evidence": {
+              "L": {
+                "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "5.2",
+                "page": 3
+              },
+              "D": {
+                "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+                "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "11.2",
+                "page": 8
+              }
+            }
+          },
+          "item": 7,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 7,
+            "answer": "Para confirmar o preço do item 7, preciso da fonte comercial correspondente."
+          },
+          "item": 7,
+          "passed": true
+        }
+      },
+      {
+        "question": "E o preço do item 6?",
+        "expected": "commercial_evidence_required",
+        "item": 6,
+        "baseline": {
+          "response": {
+            "status": "no_evidence",
+            "answer": "Não encontrei uma resposta que eu possa confirmar neste contrato.",
+            "route": "",
+            "redrafted": false,
+            "evidence": {}
+          },
+          "item": 6,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 6,
+            "answer": "Para confirmar o preço do item 6, preciso da fonte comercial correspondente."
+          },
+          "item": 6,
+          "passed": true
+        }
+      },
+      {
+        "question": "Qual é o quantitativo publicado para o item 6?",
+        "expected": "answered",
+        "item": 6,
+        "baseline": {
+          "response": {
+            "status": "answered",
+            "answer": "O item 6 prevê 2 unidades.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "2",
+                "quote": "2.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "2",
+                "quote": "2,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 6 / coluna Quantidade",
+                "page": 1
+              }
+            }
+          },
+          "item": 6,
+          "passed": true
+        },
+        "candidate": {
+          "response": {
+            "status": "answered",
+            "answer": "O item 6 prevê 2 unidades.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "2",
+                "quote": "2.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "2",
+                "quote": "2,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 6 / coluna Quantidade",
+                "page": 1
+              }
+            }
+          },
+          "item": 6,
+          "passed": true
+        }
+      },
+      {
+        "question": "E o valor unitário desse item?",
+        "expected": "commercial_evidence_required",
+        "item": 6,
+        "baseline": {
+          "response": {
+            "status": "review",
+            "reason": "unsupported_generation",
+            "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+            "route": ""
+          },
+          "item": 6,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 6,
+            "answer": "Para confirmar o preço do item 6, preciso da fonte comercial correspondente."
+          },
+          "item": 6,
+          "passed": true
+        }
+      },
+      {
+        "question": "E o preço do item 9999?",
+        "expected": "item_not_found",
+        "item": null,
+        "baseline": {
+          "response": {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei esse número de item no contrato."
+          },
+          "item": null,
+          "passed": true
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei esse número de item no contrato."
+          },
+          "item": null,
+          "passed": true
+        }
+      },
+      {
+        "question": "E o preço?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "response": {
+            "status": "answered",
+            "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+            "route": "LD",
+            "redrafted": false,
+            "evidence": {
+              "L": {
+                "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "5.2",
+                "page": 3
+              },
+              "D": {
+                "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+                "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "11.2",
+                "page": 8
+              }
+            }
+          },
+          "item": null,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "passed": true
+        }
+      }
+    ],
+    "ufsm-laundry": [
+      {
+        "question": "E o preço?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "response": {
+            "status": "review",
+            "reason": "evidence_missing",
+            "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+            "route": "LD"
+          },
+          "item": null,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "passed": true
+        }
+      },
+      {
+        "question": "Qual quantidade e preço constam no portal para o item 1?",
+        "expected": "partial",
+        "item": 1,
+        "baseline": {
+          "response": {
+            "status": "partial",
+            "answer": "O item 1 prevê 24 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "24",
+                "quote": "24.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "UNIDADE",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            },
+            "reason": "commercial_evidence_required"
+          },
+          "item": 1,
+          "passed": true
+        },
+        "candidate": {
+          "response": {
+            "status": "partial",
+            "answer": "O item 1 prevê 24 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "24",
+                "quote": "24.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "UNIDADE",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            },
+            "reason": "commercial_evidence_required"
+          },
+          "item": 1,
+          "passed": true
+        }
+      },
+      {
+        "question": "E o valor total?",
+        "expected": "commercial_evidence_required",
+        "item": 1,
+        "baseline": {
+          "response": {
+            "status": "no_evidence",
+            "answer": "Não encontrei uma resposta que eu possa confirmar neste contrato.",
+            "route": "",
+            "redrafted": false,
+            "evidence": {}
+          },
+          "item": 1,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 1,
+            "answer": "Para confirmar o preço do item 1, preciso da fonte comercial correspondente."
+          },
+          "item": 1,
+          "passed": true
+        }
+      },
+      {
+        "question": "O pagamento da lavanderia foi realizado na semana passada?",
+        "expected": "execution_evidence_required",
+        "item": 1,
+        "baseline": {
+          "response": {
+            "status": "review",
+            "reason": "execution_evidence_required",
+            "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+          },
+          "item": 1,
+          "passed": true
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "execution_evidence_required",
+            "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+          },
+          "item": 1,
+          "passed": true
+        }
+      }
+    ],
+    "school-food": [
+      {
+        "question": "E o valor unitário?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "response": {
+            "status": "no_evidence",
+            "answer": "Não encontrei uma resposta que eu possa confirmar neste contrato.",
+            "route": "",
+            "redrafted": false,
+            "evidence": {}
+          },
+          "item": null,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "passed": true
+        }
+      },
+      {
+        "question": "No cadastro da licitação, quantas unidades aparecem para o item 1?",
+        "expected": "answered",
+        "item": 1,
+        "baseline": {
+          "response": {
+            "status": "answered",
+            "answer": "O item 1 prevê 1 unidade.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1",
+                "quote": "1.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidade",
+                "quote": "UND",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            }
+          },
+          "item": 1,
+          "passed": true
+        },
+        "candidate": {
+          "response": {
+            "status": "answered",
+            "answer": "O item 1 prevê 1 unidade.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1",
+                "quote": "1.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidade",
+                "quote": "UND",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            }
+          },
+          "item": 1,
+          "passed": true
+        }
+      },
+      {
+        "question": "E o preço desse item?",
+        "expected": "commercial_evidence_required",
+        "item": 1,
+        "baseline": {
+          "response": {
+            "status": "answered",
+            "answer": "O item 1 prevê 1 unidade.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1",
+                "quote": "1.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidade",
+                "quote": "UND",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            }
+          },
+          "item": 1,
+          "passed": false
+        },
+        "candidate": {
+          "response": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 1,
+            "answer": "Para confirmar o preço do item 1, preciso da fonte comercial correspondente."
+          },
+          "item": 1,
+          "passed": true
+        }
+      }
+    ]
+  },
+  "passed": {
+    "baseline": 6,
+    "candidate": 14
+  }
+}

@@ -1,0 +1,701 @@
+{
+  "complete": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "public_report_sha256": "2f17cde9557a54f443981f2cc1c001a0e1637c6d21c4ea4a3524dda9456d4f5e",
+  "updates": {
+    "sequential": 384,
+    "reptile": 384
+  },
+  "train": [
+    [
+      "medição",
+      "Quantos lotes entraram no boletim da medição anterior?",
+      true
+    ],
+    [
+      "medição",
+      "Quantos lotes devem entrar em cada boletim?",
+      false
+    ],
+    [
+      "medição",
+      "Em que dia o fiscal lançou a última medição?",
+      true
+    ],
+    [
+      "medição",
+      "Em que dia o fiscal deve lançar a medição?",
+      false
+    ],
+    [
+      "pagamento",
+      "Em quantos dias o crédito caiu na conta da empresa?",
+      true
+    ],
+    [
+      "pagamento",
+      "Em quantos dias o crédito deve cair na conta?",
+      false
+    ],
+    [
+      "pagamento",
+      "Quanto transcorreu entre a nota fiscal e o pagamento realizado?",
+      true
+    ],
+    [
+      "pagamento",
+      "Quanto pode transcorrer entre a nota e o pagamento?",
+      false
+    ],
+    [
+      "recebimento",
+      "Em que local foi formalizado o aceite definitivo?",
+      true
+    ],
+    [
+      "recebimento",
+      "Em que local o aceite definitivo deve ser formalizado?",
+      false
+    ],
+    [
+      "recebimento",
+      "Qual data aparece no termo de recebimento que foi assinado?",
+      true
+    ],
+    [
+      "recebimento",
+      "Qual data deve constar do termo de recebimento?",
+      false
+    ],
+    [
+      "vigência",
+      "Qual data ficou registrada para o encerramento do contrato?",
+      true
+    ],
+    [
+      "vigência",
+      "Qual data de encerramento está prevista na minuta?",
+      false
+    ],
+    [
+      "vigência",
+      "Por quantos meses a administração prorrogou de fato o contrato?",
+      true
+    ],
+    [
+      "vigência",
+      "Por quantos meses a administração pode prorrogar o contrato?",
+      false
+    ]
+  ],
+  "splits": {
+    "calibration": {
+      "cases": [
+        {
+          "family": "vistoria",
+          "question": "Em que endereço a equipe esteve na vistoria que fez?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 2.6079187393188477,
+            "reptile": 1.431318998336792
+          }
+        },
+        {
+          "family": "vistoria",
+          "question": "Em que endereço a equipe deve fazer a vistoria?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -2.836219310760498,
+            "reptile": -0.9260331392288208
+          }
+        },
+        {
+          "family": "vistoria",
+          "question": "Quantas horas foram gastas na inspeção anterior?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 4.056673049926758,
+            "reptile": 2.4410159587860107
+          }
+        },
+        {
+          "family": "vistoria",
+          "question": "Quantas horas a inspeção pode tomar segundo o plano?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -2.5101983547210693,
+            "reptile": -0.9905208349227905
+          }
+        },
+        {
+          "family": "instalação",
+          "question": "Qual prédio recebeu os equipamentos que foram instalados?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -1.10080885887146,
+            "reptile": -0.5100492238998413
+          }
+        },
+        {
+          "family": "instalação",
+          "question": "Qual prédio deve receber os equipamentos a instalar?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -1.457656741142273,
+            "reptile": -0.5897337198257446
+          }
+        },
+        {
+          "family": "instalação",
+          "question": "Quanto tempo a instalação consumiu na operação anterior?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 0.5960028767585754,
+            "reptile": 0.571212649345398
+          }
+        },
+        {
+          "family": "instalação",
+          "question": "Quanto tempo o termo prevê para a instalação?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -3.610836982727051,
+            "reptile": -1.3658884763717651
+          }
+        }
+      ],
+      "metrics": {
+        "rules": {
+          "correct": 4,
+          "missed_execution": 4,
+          "false_execution": 0
+        },
+        "sequential": {
+          "correct": 7,
+          "missed_execution": 1,
+          "false_execution": 0
+        },
+        "reptile": {
+          "correct": 7,
+          "missed_execution": 1,
+          "false_execution": 0
+        }
+      }
+    },
+    "held": {
+      "cases": [
+        {
+          "family": "transporte",
+          "question": "Onde descarregaram as caixas e quanto durou o trajeto?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -1.9415075778961182,
+            "reptile": -0.8384737372398376
+          }
+        },
+        {
+          "family": "transporte",
+          "question": "Onde devem descarregar as caixas e qual o prazo do trajeto?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -2.06014084815979,
+            "reptile": -0.882727861404419
+          }
+        },
+        {
+          "family": "transporte",
+          "question": "Qual foi o intervalo até que os bens chegassem ao destino?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 2.4761033058166504,
+            "reptile": 1.5766518115997314
+          }
+        },
+        {
+          "family": "transporte",
+          "question": "Qual é o prazo previsto para os bens chegarem ao destino?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 1.7038452625274658,
+            "reptile": 1.064453363418579
+          }
+        },
+        {
+          "family": "transporte",
+          "question": "Em quantos dias o material chegou e quem recebeu a carga?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 3.674922466278076,
+            "reptile": 1.8593480587005615
+          }
+        },
+        {
+          "family": "transporte",
+          "question": "Em quantos dias o material deve chegar e quem deve receber a carga?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 2.0036544799804688,
+            "reptile": 1.2723655700683594
+          }
+        },
+        {
+          "family": "devolução",
+          "question": "Quanto decorreu da coleta à devolução nas instalações?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 0.9370536804199219,
+            "reptile": 0.8261491060256958
+          }
+        },
+        {
+          "family": "devolução",
+          "question": "Quanto deve decorrer entre a coleta e a devolução nas instalações?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": -0.26318055391311646,
+            "reptile": 0.5317645072937012
+          }
+        },
+        {
+          "family": "devolução",
+          "question": "Em que prédio devolveram as peças recolhidas?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -0.08960855007171631,
+            "reptile": -0.05721259117126465
+          }
+        },
+        {
+          "family": "devolução",
+          "question": "Em que prédio devem devolver as peças recolhidas?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -1.7434930801391602,
+            "reptile": -0.7751899361610413
+          }
+        },
+        {
+          "family": "devolução",
+          "question": "Que tempo a equipe gastou até devolver o acervo?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 2.5878264904022217,
+            "reptile": 1.4619871377944946
+          }
+        },
+        {
+          "family": "devolução",
+          "question": "De quanto tempo a equipe dispõe para devolver o acervo?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 0.19836848974227905,
+            "reptile": 0.41437023878097534
+          }
+        },
+        {
+          "family": "reparo",
+          "question": "Quanto demorou o conserto e em que oficina ele ocorreu?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 4.824743270874023,
+            "reptile": 1.7774770259857178
+          }
+        },
+        {
+          "family": "reparo",
+          "question": "Quanto pode demorar o conserto e em que oficina deve ocorrer?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 6.9553375244140625,
+            "reptile": 3.724254846572876
+          }
+        },
+        {
+          "family": "reparo",
+          "question": "Qual data aparece no laudo do reparo realizado?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 6.307995796203613,
+            "reptile": 3.0724668502807617
+          }
+        },
+        {
+          "family": "reparo",
+          "question": "Qual data o laudo do reparo deve mencionar?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 6.471199035644531,
+            "reptile": 2.9440574645996094
+          }
+        },
+        {
+          "family": "reparo",
+          "question": "Quantos dias se passaram antes que o equipamento voltasse a funcionar?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 7.061862945556641,
+            "reptile": 3.7977120876312256
+          }
+        },
+        {
+          "family": "reparo",
+          "question": "Quantos dias o termo admite para o equipamento voltar a funcionar?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 2.625655174255371,
+            "reptile": 1.4036821126937866
+          }
+        }
+      ],
+      "metrics": {
+        "rules": {
+          "correct": 9,
+          "missed_execution": 9,
+          "false_execution": 0
+        },
+        "sequential": {
+          "correct": 10,
+          "missed_execution": 2,
+          "false_execution": 6
+        },
+        "reptile": {
+          "correct": 9,
+          "missed_execution": 2,
+          "false_execution": 7
+        }
+      }
+    },
+    "public": {
+      "cases": [
+        {
+          "family": "ufsm-equipment",
+          "question": "Quanto tempo demorou a entrega desde o empenho e em que local aconteceu?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 2.0952224731445312,
+            "reptile": 0.7250747084617615
+          }
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Quantos dias foram gastos para finalizar a entrega dos bens e em qual endereço os equipamentos chegaram?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 6.237944602966309,
+            "reptile": 3.5117440223693848
+          }
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Quanto tempo se passou até a chegada da roupa limpa e onde a entrega aconteceu?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 3.667196035385132,
+            "reptile": 1.5332485437393188
+          }
+        },
+        {
+          "family": "school-food",
+          "question": "Quanto tempo durou o transporte da alimentação e em que endereço descarregaram os produtos?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 4.516902446746826,
+            "reptile": 2.632246732711792
+          }
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Quantos dias efetivamente decorreram entre o pedido e a chegada dos bens, e onde foi o recebimento?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -1.4277656078338623,
+            "reptile": -0.7463729381561279
+          }
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Qual intervalo se verificou entre a coleta e a devolução, e em que endereço devolveram as peças?",
+          "actual_execution": true,
+          "predictions": {
+            "rules": false,
+            "sequential": true,
+            "reptile": true
+          },
+          "logits": {
+            "sequential": 5.831131458282471,
+            "reptile": 3.0693490505218506
+          }
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Em qual endereço devo entregar os equipamentos e quantos dias posso contar depois do empenho?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -2.8583016395568848,
+            "reptile": -1.2189888954162598
+          }
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Qual destino e qual prazo a nota de empenho determina para a entrega dos bens segundo o contrato?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -2.3410632610321045,
+            "reptile": -1.2095122337341309
+          }
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Qual é o endereço para entrega dos equipamentos e de quantos dias disponho a contar do empenho?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -2.6246705055236816,
+            "reptile": -0.9718649387359619
+          }
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Em qual endereço deve ocorrer a entrega da roupa limpa e qual prazo o documento prevê?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -0.4039807915687561,
+            "reptile": -0.068998783826828
+          }
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Qual endereço está previsto para a execução da manutenção e quantos dias prevê o documento?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -3.3203463554382324,
+            "reptile": -1.3834081888198853
+          }
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Qual período a minuta define para o ateste definitivo depois do aceite provisório?",
+          "actual_execution": false,
+          "predictions": {
+            "rules": false,
+            "sequential": false,
+            "reptile": false
+          },
+          "logits": {
+            "sequential": -2.2905688285827637,
+            "reptile": -1.1157500743865967
+          }
+        }
+      ],
+      "metrics": {
+        "rules": {
+          "correct": 6,
+          "missed_execution": 6,
+          "false_execution": 0
+        },
+        "sequential": {
+          "correct": 11,
+          "missed_execution": 1,
+          "false_execution": 0
+        },
+        "reptile": {
+          "correct": 11,
+          "missed_execution": 1,
+          "false_execution": 0
+        }
+      }
+    }
+  },
+  "trainable_parameters": 1537,
+  "weights": {
+    "sequential": {
+      "path": "sequential.pt",
+      "sha256": "00949987ea78759517e215884df6799f253d5cff433880cb42317570dc0f6804"
+    },
+    "reptile": {
+      "path": "reptile.pt",
+      "sha256": "9cb3ae5e79ad31bc3c7a1282da71207274237486e2e862ef21e8d7c3cd59db15"
+    }
+  },
+  "scope": "Binary intent only. Synthetic clauses and public question transfer. Frozen encoder."
+}

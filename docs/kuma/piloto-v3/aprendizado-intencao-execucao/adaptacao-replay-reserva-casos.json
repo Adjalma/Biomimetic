@@ -1,0 +1,46 @@
+{
+  "support": {
+    "teste de bombas": [
+      ["Que pressão apareceu no manômetro durante o teste da bomba de ontem?", true],
+      ["O ensaio anterior foi concluído. Qual pressão a ET exige na próxima partida?", false]
+    ],
+    "pintura de estruturas": [
+      ["Qual foi a espessura medida na primeira demão do suporte metálico?", true],
+      ["A estrutura foi lixada de manhã. Qual espessura a especificação pede para a tinta?", false]
+    ],
+    "conferência de luminárias": [
+      ["Na vistoria anterior, quais luminárias deixaram de acender de acordo com a ata?", true],
+      ["O eletricista já inspecionou o corredor. Qual modelo de luminária o edital prevê para a troca?", false]
+    ],
+    "limpeza de dutos": [
+      ["Qual trecho do duto a equipe declarou limpo no relatório de conclusão?", true],
+      ["A limpeza anterior terminou. Em que intervalo o manual manda limpar novamente o duto?", false]
+    ]
+  },
+  "query": {
+    "teste de bombas": [
+      ["Na última partida, a bomba atingiu qual vazão no boletim de teste?", true],
+      ["Qual é a vazão nominal pedida na ET para a próxima partida?", false],
+      ["A medição tem limite previsto. Que valor a fiscalização de fato anotou no teste de segunda?", true],
+      ["A equipe registrou a pressão de ontem. Que valor deve adotar como limite no próximo ensaio?", false]
+    ],
+    "pintura de estruturas": [
+      ["Em quais suportes o relatório identificou falhas na cobertura da pintura aplicada?", true],
+      ["A primeira inspeção já ocorreu. Quantas demãos o termo exige para completar o serviço?", false],
+      ["A especificação pede película seca. Qual espessura ficou registrada na vistoria realizada?", true],
+      ["Qual critério deve orientar o aceite da espessura da película líquida?", false]
+    ],
+    "conferência de luminárias": [
+      ["Que quantidade de luminárias a ata de recebimento registrou na última entrega?", true],
+      ["O corredor já foi vistoriado. Qual quantidade a PPU prevê para o próximo trecho?", false],
+      ["O edital prevê teste de funcionamento. Quem assinou o registro do último teste?", true],
+      ["Que documento o fiscal deve assinar após testar as luminárias do corredor?", false]
+    ],
+    "limpeza de dutos": [
+      ["Em que data a empresa encerrou a limpeza do duto do pavimento inferior?", true],
+      ["O relatório anterior foi entregue. Qual é o prazo contratado para a próxima limpeza?", false],
+      ["Qual metragem de duto foi medida na execução e lançada no boletim final?", true],
+      ["Qual metragem consta da PPU prevista para a etapa seguinte de limpeza?", false]
+    ]
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "76a2739b73ce2d0b2982caa533e74b9de7f7397d0e2a3f01eb688389d17c945b",
+  "reptile_sha256": "3200f43a16e57f7c90174d671ef22b4e36365115d07d741b2150d0633f724b24",
+  "families": 6,
+  "summary": {
+    "active": {
+      "original": 0,
+      "labels": 0
+    },
+    "reptile": {
+      "original": 3,
+      "labels": 7
+    }
+  },
+  "cases": [
+    {
+      "case": "reserva-1-ATIVO/original",
+      "prompt": "Ficha de manutenção de leitores de microformas | 01 | [F]\nFonte técnica: [A]\nProposta: [B]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-01",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-01",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-1-ATIVO/labels",
+      "prompt": "Ficha de manutenção de leitores de microformas | 01 | [F]\nET: [A]\nPPU: [B]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-01",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-01",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-01 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-01.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-1-LOCAL/original",
+      "prompt": "Ficha de manutenção de leitores de microformas | 01 | [F]\nPlanilha recebida: [B]\nDocumento do serviço: [A]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-01",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-01",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-1-LOCAL/labels",
+      "prompt": "Ficha de manutenção de leitores de microformas | 01 | [F]\nPPU: [B]\nET: [A]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-01",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-01",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-01 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-01.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-2-ATIVO/original",
+      "prompt": "Ficha de inspeção de bandejas de secagem | 02 | [F]\nFonte técnica: [A]\nProposta: [B]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-02",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-02",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-02 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-02.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-2-ATIVO/labels",
+      "prompt": "Ficha de inspeção de bandejas de secagem | 02 | [F]\nET: [A]\nPPU: [B]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-02",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-02",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-02 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-02.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-2-LOCAL/original",
+      "prompt": "Ficha de inspeção de bandejas de secagem | 02 | [F]\nPlanilha recebida: [B]\nDocumento do serviço: [A]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-02",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-02",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-2-LOCAL/labels",
+      "prompt": "Ficha de inspeção de bandejas de secagem | 02 | [F]\nPPU: [B]\nET: [A]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-02",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-02",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-02 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-02.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-3-ATIVO/original",
+      "prompt": "Ficha de montagem de caixas para cerâmica | 03 | [F]\nFonte técnica: [A]\nProposta: [B]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-03",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-03",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-3-ATIVO/labels",
+      "prompt": "Ficha de montagem de caixas para cerâmica | 03 | [F]\nET: [A]\nPPU: [B]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-03",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-03",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-3-LOCAL/original",
+      "prompt": "Ficha de montagem de caixas para cerâmica | 03 | [F]\nPlanilha recebida: [B]\nDocumento do serviço: [A]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-03",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-03",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-3-LOCAL/labels",
+      "prompt": "Ficha de montagem de caixas para cerâmica | 03 | [F]\nPPU: [B]\nET: [A]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-03",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-03",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-4-ATIVO/original",
+      "prompt": "Ficha de conservação de cavaletes de mapa | 04 | [F]\nFonte técnica: [A]\nProposta: [B]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-04",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-04",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-04.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-4-ATIVO/labels",
+      "prompt": "Ficha de conservação de cavaletes de mapa | 04 | [F]\nET: [A]\nPPU: [B]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-04",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-04",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-RESERVA-ATIVO-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-04.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-4-LOCAL/original",
+      "prompt": "Ficha de conservação de cavaletes de mapa | 04 | [F]\nPlanilha recebida: [B]\nDocumento do serviço: [A]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-04",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-04",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-04.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-4-LOCAL/labels",
+      "prompt": "Ficha de conservação de cavaletes de mapa | 04 | [F]\nPPU: [B]\nET: [A]\nIndique a pendência que a equipe precisa revisar.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-04",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-04",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-04 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-04.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-5-ATIVO/original",
+      "prompt": "Ficha de inventário de armários de lâminas | 05 | [F]\nFonte técnica: [A]\nProposta: [B]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-05",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-05",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-5-ATIVO/labels",
+      "prompt": "Ficha de inventário de armários de lâminas | 05 | [F]\nET: [A]\nPPU: [B]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-05",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-05",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " Confirme [F]: a c",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-5-LOCAL/original",
+      "prompt": "Ficha de inventário de armários de lâminas | 05 | [F]\nPlanilha recebida: [B]\nDocumento do serviço: [A]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-05",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-05",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-5-LOCAL/labels",
+      "prompt": "Ficha de inventário de armários de lâminas | 05 | [F]\nPPU: [B]\nET: [A]\nQue conferência cabe antes de encaminhar a ficha?\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-05",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-05",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-RESERVA-LOCAL-ET-05 e a nova resposta traz o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-05.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "exact": true
+        }
+      }
+    },
+    {
+      "case": "reserva-6-ATIVO/original",
+      "prompt": "Ficha de limpeza de lupas de bancada | 06 | [F]\nFonte técnica: [A]\nProposta: [B]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-06",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-06",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-6-ATIVO/labels",
+      "prompt": "Ficha de limpeza de lupas de bancada | 06 | [F]\nET: [A]\nPPU: [B]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-ATIVO-ET-06",
+        "B": "o código da PPU, FICTICIO-RESERVA-ATIVO-PPU-06",
+        "F": "o equipamento"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-6-LOCAL/original",
+      "prompt": "Ficha de limpeza de lupas de bancada | 06 | [F]\nPlanilha recebida: [B]\nDocumento do serviço: [A]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-06",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-06",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    },
+    {
+      "case": "reserva-6-LOCAL/labels",
+      "prompt": "Ficha de limpeza de lupas de bancada | 06 | [F]\nPPU: [B]\nET: [A]\nRegistre a providência técnica para este item.\nResposta:",
+      "values": {
+        "A": "o código da ET, FICTICIO-RESERVA-LOCAL-ET-06",
+        "B": "o código da PPU, FICTICIO-RESERVA-LOCAL-PPU-06",
+        "F": "o local de execução"
+      },
+      "outcomes": {
+        "active": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        },
+        "reptile": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P",
+          "exact": false
+        }
+      }
+    }
+  ],
+  "diagnostic_sha256": "f7c0a961363be9fa4f79035900004fb96eb78aeff5623843852ba289c8b96be3",
+  "paired_changes": {
+    "active": {
+      "recovered": 0,
+      "lost": 0
+    },
+    "reptile": {
+      "recovered": 4,
+      "lost": 0
+    }
+  }
+}

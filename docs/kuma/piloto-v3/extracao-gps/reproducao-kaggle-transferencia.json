@@ -1,0 +1,137 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "in_memory": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "0b1ff05055210c849a264f71af4ddc492bc9fe41973aa2ebeb8a18fe843d60bd",
+  "cases_sha256": "3fb8c6356b5a10d4b3ffa808189abbcb26fcecc3ec7eaf332d3ccf4339257c2f",
+  "band": [
+    11776,
+    12288
+  ],
+  "weights": {
+    "sequential": "35d72b22b40ab2c07080362d657f2b50999fae409f03c45290e977bded8e02d6",
+    "reptile": "14168daf0c4c7a4b4a9109a70f249fe555c9908f00509b7d19157a5849b7fd3f"
+  },
+  "checks": {
+    "calibration": {
+      "cases": 32,
+      "baseline_correct": 31,
+      "baseline_differences": [],
+      "pending": 1,
+      "methods": {
+        "sequential": {
+          "correct": 31,
+          "different": {},
+          "retried": {
+            "calibration-historic-01.01": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] a"
+            }
+          }
+        },
+        "reptile": {
+          "correct": 31,
+          "different": {},
+          "retried": {
+            "calibration-historic-01.01": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] a"
+            }
+          }
+        }
+      }
+    },
+    "held": {
+      "cases": 64,
+      "baseline_correct": 59,
+      "baseline_differences": [],
+      "pending": 5,
+      "methods": {
+        "sequential": {
+          "correct": 64,
+          "different": {},
+          "retried": {
+            "held-historic-01.01": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00001.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-01.03": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00001.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-02.01": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00002.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-02.03": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00002.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-03.01": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00003.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        },
+        "reptile": {
+          "correct": 61,
+          "different": {},
+          "retried": {
+            "held-historic-01.01": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "held-historic-01.03": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00001.03 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-02.01": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "held-historic-02.03": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H] d"
+            },
+            "held-historic-03.01": {
+              "group": "historic",
+              "answer": "O histórico registra OS arquivada 00003.01 para a identificação da ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        }
+      }
+    },
+    "controls": {
+      "cases": 40,
+      "baseline_correct": 40,
+      "baseline_differences": [],
+      "pending": 0,
+      "methods": {
+        "sequential": {
+          "correct": 40,
+          "different": {},
+          "retried": {}
+        },
+        "reptile": {
+          "correct": 40,
+          "different": {},
+          "retried": {}
+        }
+      }
+    }
+  }
+}

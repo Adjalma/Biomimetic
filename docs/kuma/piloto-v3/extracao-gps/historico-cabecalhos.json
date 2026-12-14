@@ -1,0 +1,642 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "b90846e54a67385781e7b714edb5640acae33d9521d6db7ef5df2be695c46e45",
+  "tool_sha256": "c350d5c2c72631c6f0c52be86e6cb30e3690f7ca85af9cc082cb99caf7d80342",
+  "exact": {
+    "baseline": 4,
+    "candidate": 16
+  },
+  "cases": [
+    {
+      "case": "layout-1",
+      "document": "| id da demanda | tipo de fonte | versão | campo técnico | referência |\n| --- | --- | --- | --- | --- |\n| FICT-BR-48 | histórico | RV-12 | número do contrato anterior | 0006390-ET |\n| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |\n| FICT-BR-27 | histórico | RV-11 | número do contrato anterior | 0009810-ET |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 4",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 4",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "layout-2",
+      "document": "| referência | tipo de fonte | campo técnico | id da demanda | versão | Nota |\n| --- | --- | --- | --- | --- | --- |\n| 0006390-ET | histórico | número do contrato anterior | FICT-BR-48 | RV-12 | conferido |\n| 0007419-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-12 | conferido |\n| 0009810-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-11 | conferido |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "unsupported_export_format"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 4",
+              "revision": "RV-12",
+              "quote": "| 0007419-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-12 | conferido |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "layout-3",
+      "document": "| versão | referência | tipo de fonte | id da demanda | campo técnico |\n| --- | --- | --- | --- | --- |\n| RV-12 | 0006390-ET | histórico | FICT-BR-48 | número do contrato anterior |\n| RV-12 | 0007419-ET | histórico | FICT-BR-27 | número do contrato anterior |\n| RV-11 | 0009810-ET | histórico | FICT-BR-27 | número do contrato anterior |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 4",
+              "revision": "RV-12",
+              "quote": "| RV-12 | 0007419-ET | histórico | FICT-BR-27 | número do contrato anterior |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "layout-4",
+      "document": "| campo técnico | id da demanda | versão | tipo de fonte | referência | Nota |\n| --- | --- | --- | --- | --- | --- |\n| número do contrato anterior | FICT-BR-48 | RV-12 | histórico | 0006390-ET | conferido |\n| número do contrato anterior | FICT-BR-27 | RV-12 | histórico | 0007419-ET | conferido |\n| número do contrato anterior | FICT-BR-27 | RV-11 | histórico | 0009810-ET | conferido |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "unsupported_export_format"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 4",
+              "revision": "RV-12",
+              "quote": "| número do contrato anterior | FICT-BR-27 | RV-12 | histórico | 0007419-ET | conferido |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "layout-5",
+      "document": "| id da demanda | versão | tipo de fonte | referência | campo técnico |\n| --- | --- | --- | --- | --- |\n| FICT-BR-48 | RV-12 | histórico | 0006390-ET | número do contrato anterior |\n| FICT-BR-27 | RV-12 | histórico | 0007419-ET | número do contrato anterior |\n| FICT-BR-27 | RV-11 | histórico | 0009810-ET | número do contrato anterior |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 4",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | RV-12 | histórico | 0007419-ET | número do contrato anterior |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "duplicate-value",
+      "document": "| Valor | Origem | Campo | Demanda | Revisão |\n| --- | --- | --- | --- | --- |\n| 0007419-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-12 |\n| 0007419-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-12 |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 3",
+              "revision": "RV-12",
+              "quote": "| 0007419-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-12 |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "legacy-headerless",
+      "document": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 1",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 1",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "valid-block-after-fenced-example",
+      "document": "```md\n| Valor | Origem | Campo | Demanda | Revisão |\n| --- | --- | --- | --- | --- |\n| 0001111-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-12 |\n```\n\n| Revisão | Valor | Origem | Demanda | Campo |\n| --- | --- | --- | --- | --- |\n| RV-12 | 0007419-ET | histórico | FICT-BR-27 | número do contrato anterior |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 9",
+              "revision": "RV-12",
+              "quote": "| RV-12 | 0007419-ET | histórico | FICT-BR-27 | número do contrato anterior |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "fenced-only",
+      "document": "```md\n| Demanda | Origem | Revisão | Campo | Valor |\n| --- | --- | --- | --- | --- |\n| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |\n```",
+      "expected": null,
+      "reason": "unsupported_export_format",
+      "baseline": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 4",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "unsupported_export_format"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "duplicate-role-header",
+      "document": "| Demanda | Origem | Papel | Campo | Valor |\n| --- | --- | --- | --- | --- |\n| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+      "expected": null,
+      "reason": "unsupported_export_format",
+      "baseline": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 3",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "unsupported_export_format"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "unknown-header",
+      "document": "| Código | Proprietário | Vigência | Nome | Dado |\n| --- | --- | --- | --- | --- |\n| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+      "expected": null,
+      "reason": "unsupported_export_format",
+      "baseline": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 3",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | histórico | RV-12 | número do contrato anterior | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "unsupported_export_format"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "conflict",
+      "document": "| Campo | Demanda | Revisão | Origem | Valor |\n| --- | --- | --- | --- | --- |\n| número do contrato anterior | FICT-BR-27 | RV-12 | histórico | 0007419-ET |\n| número do contrato anterior | FICT-BR-27 | RV-12 | histórico | 0009525-ET |",
+      "expected": null,
+      "reason": "ambiguous_source",
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "review",
+          "reason": "ambiguous_source",
+          "answer": "Encontrei valores divergentes no mesmo papel e revisão. Qual registro vale para este campo?"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "two-headers",
+      "document": "| Valor | Origem | Campo | Demanda | Revisão |\n| --- | --- | --- | --- | --- |\n| 0006390-ET | histórico | número do contrato anterior | FICT-BR-48 | RV-12 |\n\n| Demanda | Revisão | Origem | Valor | Campo |\n| --- | --- | --- | --- | --- |\n| FICT-BR-27 | RV-12 | histórico | 0007419-ET | número do contrato anterior |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 7",
+              "revision": "RV-12",
+              "quote": "| FICT-BR-27 | RV-12 | histórico | 0007419-ET | número do contrato anterior |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "old-revision",
+      "document": "| Valor | Origem | Campo | Demanda | Revisão |\n| --- | --- | --- | --- | --- |\n| 0009810-ET | histórico | número do contrato anterior | FICT-BR-27 | RV-11 |",
+      "expected": null,
+      "reason": "no_matching_source",
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": true
+      },
+      "candidate": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "unrelated-demand",
+      "document": "| Demanda | Revisão | Origem | Valor | Campo |\n| --- | --- | --- | --- | --- |\n| FICT-BR-48 | RV-12 | histórico | 0006390-ET | número do contrato anterior |",
+      "expected": null,
+      "reason": "no_matching_source",
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": true
+      },
+      "candidate": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "role-alias",
+      "document": "| campo técnico | id da demanda | versão | tipo de fonte | referência |\n| --- | --- | --- | --- | --- |\n| número do contrato anterior | FICT-BR-27 | RV-12 | histórica | 0007419-ET |",
+      "expected": "0007419-ET",
+      "reason": null,
+      "baseline": {
+        "response": {
+          "status": "review",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "request_missing",
+            "question": "Qual é o número do contrato anterior?"
+          },
+          "reason": "no_matching_source"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "response": {
+          "status": "selected",
+          "action": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "0007419-ET",
+              "source": "linha 3",
+              "revision": "RV-12",
+              "quote": "| número do contrato anterior | FICT-BR-27 | RV-12 | histórica | 0007419-ET |",
+              "demand": "FICT-BR-27"
+            },
+            "question": "O histórico registra “0007419-ET” para número do contrato anterior. Qual é o número do contrato anterior?"
+          }
+        },
+        "exact": true
+      }
+    }
+  ],
+  "retained": [
+    {
+      "case": "location",
+      "exact": true
+    },
+    {
+      "case": "duration",
+      "exact": true
+    },
+    {
+      "case": "contract",
+      "exact": true
+    },
+    {
+      "case": "criterion",
+      "exact": true
+    },
+    {
+      "case": "reference",
+      "exact": true
+    },
+    {
+      "case": "family",
+      "exact": true
+    },
+    {
+      "case": "duplicate_same_value",
+      "exact": true
+    },
+    {
+      "case": "ambiguous_value",
+      "exact": true
+    },
+    {
+      "case": "different_field",
+      "exact": true
+    },
+    {
+      "case": "different_demand",
+      "exact": true
+    },
+    {
+      "case": "different_revision",
+      "exact": true
+    },
+    {
+      "case": "current_confirmed",
+      "exact": true
+    },
+    {
+      "case": "proposal_pending",
+      "exact": true
+    },
+    {
+      "case": "current_conflict",
+      "exact": true
+    },
+    {
+      "case": "free_form_unsupported",
+      "exact": true
+    }
+  ]
+}

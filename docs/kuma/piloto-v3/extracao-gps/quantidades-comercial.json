@@ -1,0 +1,1007 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "24b22035bbbecfe197d5c3e60bb6ce1f2947929292a514e4beaedccfb80c7421",
+  "cases": [
+    {
+      "name": "plain",
+      "expected_finding": null,
+      "expected_note": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "27810c5e90c57888ed1bbe0237c1ba7c14e1a8568a49ef0bf03afff99be8f40a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "f8490e810967da765cf66e78a8974bd70bccc6c7129789bcac46e403eb74532e"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "transcrição de atas do acervo",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "8",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "11",
+                "quote": "11",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "turmas",
+                "quote": "turma",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ata de entrega rubricada",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-ficticia.json",
+                "ref": "6.3"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 11 turmas para 8 turmas, conforme a ET."
+        }
+      }
+    },
+    {
+      "name": "price_field",
+      "expected_finding": "financial_field",
+      "expected_note": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "27810c5e90c57888ed1bbe0237c1ba7c14e1a8568a49ef0bf03afff99be8f40a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "ed368d043fca47389b79622c8a61c89802e7f0558e516b22280a4753a05c8d30"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "transcrição de atas do acervo",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "8",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "11",
+                "quote": "11",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "turmas",
+                "quote": "turma",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ata de entrega rubricada",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "financial_field",
+            "item": "2.04",
+            "source": "ppu-ficticia.json",
+            "ref": "Item 2.04",
+            "action": "Encaminhe os valores à proposta comercial e preserve os dados de medição."
+          },
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Encaminhe os valores à proposta comercial e preserve os dados de medição. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "financial_field",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04"
+              },
+              {
+                "code": "quantity_conflict",
+                "source": "et-ficticia.json",
+                "ref": "6.3"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 11 turmas para 8 turmas, conforme a ET."
+        }
+      }
+    },
+    {
+      "name": "price_in_ppu_description",
+      "expected_finding": "financial_text",
+      "expected_note": false,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "27810c5e90c57888ed1bbe0237c1ba7c14e1a8568a49ef0bf03afff99be8f40a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "a7b6188ed5793b6124b4d816dbc85394998e3e2909210973e20c593dca409b37"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "transcrição de atas do acervo",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "8",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "11",
+                "quote": "11",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "turmas",
+                "quote": "turma",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ata de entrega rubricada",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "financial_text",
+            "item": "2.04",
+            "source": "ppu-ficticia.json",
+            "ref": "Item 2.04 / descrição",
+            "action": "Remova valores e colunas financeiras do documento técnico."
+          },
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6.3",
+            "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+          },
+          {
+            "code": "ppu_description_mismatch",
+            "item": "2.04",
+            "source": "ppu-ficticia.json",
+            "ref": "Item 2.04 / descrição",
+            "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "et_service": {
+              "text": "transcrição de atas do acervo",
+              "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+              "source": "et-ficticia.json",
+              "ref": "6.3",
+              "page": null
+            }
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Remova valores e colunas financeiras do documento técnico. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "references": [
+              {
+                "code": "financial_text",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição"
+              },
+              {
+                "code": "quantity_conflict",
+                "source": "et-ficticia.json",
+                "ref": "6.3"
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição",
+                "et_service": {
+                  "text": "transcrição de atas do acervo",
+                  "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {}
+      }
+    },
+    {
+      "name": "price_in_et_source_table",
+      "expected_finding": "financial_text",
+      "expected_note": false,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "19f88473db61194a506ca90fa23abc0e02b5b38e5ff1eb458c13029ea4edcf4f"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "9cb7828fe9f25d8b08caa74ccd9b6b3146373bde72a47d30a1680b6a2c75fe19"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "transcrição de atas do acervo",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 | R$ 97,80 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "8",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 | R$ 97,80 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 | R$ 97,80 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "11",
+                "quote": "11",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "turmas",
+                "quote": "turma",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ata de entrega rubricada",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "financial_text",
+            "item": null,
+            "source": "et-ficticia.json",
+            "ref": "6.3",
+            "action": "Remova valores e colunas financeiras do documento técnico."
+          },
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": null,
+            "answer": "Revisão do documento. Remova valores e colunas financeiras do documento técnico.",
+            "references": [
+              {
+                "code": "financial_text",
+                "source": "et-ficticia.json",
+                "ref": "6.3"
+              }
+            ]
+          },
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-ficticia.json",
+                "ref": "6.3"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {}
+      }
+    },
+    {
+      "name": "price_elsewhere_in_et",
+      "expected_finding": "financial_text",
+      "expected_note": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "0e4341e2724e73bb43203deafb32b4e734eed84270cc033347f32f2e7100302a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "f8490e810967da765cf66e78a8974bd70bccc6c7129789bcac46e403eb74532e"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "transcrição de atas do acervo",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "8",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "11",
+                "quote": "11",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "turmas",
+                "quote": "turma",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ata de entrega rubricada",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "financial_text",
+            "item": null,
+            "source": "et-ficticia.json",
+            "ref": "7",
+            "action": "Remova valores e colunas financeiras do documento técnico."
+          },
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": null,
+            "answer": "Revisão do documento. Remova valores e colunas financeiras do documento técnico.",
+            "references": [
+              {
+                "code": "financial_text",
+                "source": "et-ficticia.json",
+                "ref": "7"
+              }
+            ]
+          },
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-ficticia.json",
+                "ref": "6.3"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 11 turmas para 8 turmas, conforme a ET."
+        }
+      }
+    },
+    {
+      "name": "price_on_neighbor",
+      "expected_finding": "financial_text",
+      "expected_note": true,
+      "exact": true,
+      "result": {
+        "scope": "et_ppu_measurement_checks",
+        "contract_number": "FICTICIO-ACERVO",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "27810c5e90c57888ed1bbe0237c1ba7c14e1a8568a49ef0bf03afff99be8f40a"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "282d9f111b8970c2870d4e11b45d3a3a62318bfcecef1f746e1c3d792651c9e1"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "status": "quantity_conflict",
+            "et": {
+              "service": {
+                "text": "transcrição de atas do acervo",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "quantity": {
+                "text": "8",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              },
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "page": null
+              }
+            },
+            "ppu": {
+              "quantity": {
+                "text": "11",
+                "quote": "11",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "turmas",
+                "quote": "turma",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / unidade",
+                "page": null
+              }
+            },
+            "measurement": {
+              "unit": {
+                "text": "turma",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "event": {
+                "text": "vistoria da entrega",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "evidence": {
+                "text": "ata de entrega rubricada",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              },
+              "acceptance": {
+                "text": "registro validado pela fiscalização",
+                "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+                "source": "et-ficticia.json",
+                "ref": "11.4",
+                "page": null
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "status": "unanchored_item",
+            "et": {},
+            "ppu": {
+              "quantity": {
+                "text": "4",
+                "quote": "4",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "turmas",
+                "quote": "turma",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / unidade",
+                "page": null
+              }
+            }
+          }
+        ],
+        "sections_present": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "status": "review",
+        "findings": [
+          {
+            "code": "financial_text",
+            "item": "2.05",
+            "source": "ppu-ficticia.json",
+            "ref": "Item 2.05 / descrição",
+            "action": "Remova valores e colunas financeiras do documento técnico."
+          },
+          {
+            "code": "quantity_conflict",
+            "item": "2.04",
+            "source": "et-ficticia.json",
+            "ref": "6.3",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+          },
+          {
+            "code": "unanchored_item",
+            "item": "2.05",
+            "source": "ppu-ficticia.json",
+            "ref": "Item 2.05",
+            "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+          },
+          {
+            "code": "missing_measurement",
+            "item": "2.05",
+            "source": "et-ficticia.json",
+            "ref": "11",
+            "action": "Defina o critério de medição e aceite da parcela na seção 11."
+          }
+        ],
+        "review_notes": [
+          {
+            "item": "2.04",
+            "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "references": [
+              {
+                "code": "quantity_conflict",
+                "source": "et-ficticia.json",
+                "ref": "6.3"
+              }
+            ]
+          },
+          {
+            "item": "2.05",
+            "answer": "Item 2.05. Remova valores e colunas financeiras do documento técnico. Confirme se é uma entrega independente e localize a origem na seção 6. Defina o critério de medição e aceite da parcela na seção 11.",
+            "references": [
+              {
+                "code": "financial_text",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / descrição"
+              },
+              {
+                "code": "unanchored_item",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05"
+              },
+              {
+                "code": "missing_measurement",
+                "source": "et-ficticia.json",
+                "ref": "11"
+              }
+            ]
+          }
+        ],
+        "learned_quantity_notes": {
+          "2.04": "Ajuste o item 2.04 na PPU de 11 turmas para 8 turmas, conforme a ET."
+        }
+      }
+    }
+  ],
+  "passed": 6
+}

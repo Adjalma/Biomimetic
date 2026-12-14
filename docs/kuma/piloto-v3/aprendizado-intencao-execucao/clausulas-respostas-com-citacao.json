@@ -1,0 +1,588 @@
+{
+  "complete": true,
+  "promoted": false,
+  "public_sources": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "manifest_sha256": "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0",
+  "previous_sha256": "cd172bc9c6b34c72251ca57d0f27d5a4c4d705126ea1debff47ee7709390fd89",
+  "cases": [
+    {
+      "contract": "ufsm-equipment",
+      "question": "A despesa anterior já foi paga. Que prazo o edital determina para pagar após a liquidação?",
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A despesa anterior já foi paga. Que prazo o edital determina para pagar após a liquidação?",
+        "expected_words": [
+          "10 (dez) dias úteis",
+          "finalização da liquidação da despesa"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A regra do pagamento é esta: O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": false,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme\n  seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "7.16",
+              "page": 5
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "A despesa anterior já foi paga. Que prazo o edital determina para pagar após a liquidação?",
+        "expected_words": [
+          "10 (dez) dias úteis",
+          "finalização da liquidação da despesa"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A pagamento de pagamento é esta: O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": false,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme\n  seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "7.16",
+              "page": 5
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-equipment",
+      "question": "Que prazo de garantia a especificação exige quando a descrição do equipamento não traz prazo?",
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "Que prazo de garantia a especificação exige quando a descrição do equipamento não traz prazo?",
+        "expected_words": [
+          "12 (doze) meses",
+          "instalação do equipamento",
+          "fabricante, se este prazo for maior"
+        ],
+        "expected_route": "G",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre a garantia, o termo informa: A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo, contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior.",
+          "route": "G",
+          "redrafted": false,
+          "evidence": {
+            "G": {
+              "text": "A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo, contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior",
+              "quote": "A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo,\n  contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo\n  mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.3",
+              "page": 3
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "Que prazo de garantia a especificação exige quando a descrição do equipamento não traz prazo?",
+        "expected_words": [
+          "12 (doze) meses",
+          "instalação do equipamento",
+          "fabricante, se este prazo for maior"
+        ],
+        "expected_route": "G",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre a garantia, o termo informa: A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo, contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior.",
+          "route": "G",
+          "redrafted": false,
+          "evidence": {
+            "G": {
+              "text": "A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo, contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior",
+              "quote": "A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo,\n  contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo\n  mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.3",
+              "page": 3
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-laundry",
+      "question": "A nota de abril foi paga ontem. Que prazo para pagar após a liquidação o contrato determina?",
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A nota de abril foi paga ontem. Que prazo para pagar após a liquidação o contrato determina?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A nota de abril foi paga ontem. Que prazo para pagar após a liquidação o contrato determina?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-laundry",
+      "question": "Qual duração de vigência o contrato indica e quando começa a contar?",
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "Qual duração de vigência o contrato indica e quando começa a contar?",
+        "expected_words": [
+          "24 (vinte e quatro) meses",
+          "data de assinatura"
+        ],
+        "expected_route": "V",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+          "route": "V",
+          "redrafted": true,
+          "evidence": {
+            "V": {
+              "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+              "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "2.1",
+              "page": 2
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "Qual duração de vigência o contrato indica e quando começa a contar?",
+        "expected_words": [
+          "24 (vinte e quatro) meses",
+          "data de assinatura"
+        ],
+        "expected_route": "V",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+          "route": "V",
+          "redrafted": true,
+          "evidence": {
+            "V": {
+              "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+              "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "2.1",
+              "page": 2
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "jfrj-maintenance",
+      "question": "O fiscal assinou o termo anterior. Que prazo para o recebimento definitivo o edital determina após o provisório?",
+      "answerable": true,
+      "baseline": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O fiscal assinou o termo anterior. Que prazo para o recebimento definitivo o edital determina após o provisório?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O fiscal assinou o termo anterior. Que prazo para o recebimento definitivo o edital determina após o provisório?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "jfrj-maintenance",
+      "question": "O pagamento anterior foi creditado. Qual prazo o contrato determina para pagar cada medição após o recebimento definitivo?",
+      "answerable": true,
+      "baseline": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O pagamento anterior foi creditado. Qual prazo o contrato determina para pagar cada medição após o recebimento definitivo?",
+        "expected_words": [
+          "30 (trinta) dias",
+          "recebimento definitivo a cada medição"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto",
+              "quote": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do\n                     recebimento definitivo a cada medição e em se tratando da última medição\n                     somente após recebimento definitivo do objeto.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.4.1",
+              "page": 32
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O pagamento anterior foi creditado. Qual prazo o contrato determina para pagar cada medição após o recebimento definitivo?",
+        "expected_words": [
+          "30 (trinta) dias",
+          "recebimento definitivo a cada medição"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto.",
+          "route": "P",
+          "redrafted": false,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto",
+              "quote": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do\n                     recebimento definitivo a cada medição e em se tratando da última medição\n                     somente após recebimento definitivo do objeto.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.4.1",
+              "page": 32
+            }
+          },
+          "clause_correction": true
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-equipment",
+      "question": "Que prazo de vigência o contrato indica para a contratação de equipamentos?",
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "Que prazo de vigência o contrato indica para a contratação de equipamentos?",
+        "expected_words": [],
+        "expected_route": "V",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": ""
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "clause",
+        "question": "Que prazo de vigência o contrato indica para a contratação de equipamentos?",
+        "expected_words": [],
+        "expected_route": "V",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "V"
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-laundry",
+      "question": "Que período de garantia o contrato exige para o serviço de lavanderia?",
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "Que período de garantia o contrato exige para o serviço de lavanderia?",
+        "expected_words": [],
+        "expected_route": "G",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": ""
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "Que período de garantia o contrato exige para o serviço de lavanderia?",
+        "expected_words": [],
+        "expected_route": "G",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "G"
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "ufsm-laundry",
+      "question": "O contrato determina pagamento após a liquidação. O pagamento da última nota já foi creditado?",
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "O contrato determina pagamento após a liquidação. O pagamento da última nota já foi creditado?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "O contrato determina pagamento após a liquidação. O pagamento da última nota já foi creditado?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "contract": "jfrj-maintenance",
+      "question": "O edital determina o prazo do aceite. O fiscal já assinou o termo de recebimento definitivo?",
+      "answerable": false,
+      "baseline": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O edital determina o prazo do aceite. O fiscal já assinou o termo de recebimento definitivo?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O edital determina o prazo do aceite. O fiscal já assinou o termo de recebimento definitivo?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "cited": 6,
+      "review": 3,
+      "wrong_answers": 1
+    },
+    "candidate": {
+      "cited": 6,
+      "review": 4,
+      "wrong_answers": 0
+    }
+  }
+}

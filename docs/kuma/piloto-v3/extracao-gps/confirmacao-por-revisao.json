@@ -1,0 +1,239 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "passed": 8,
+  "scope": "Research-only annotation over real pilot responses; no workflow mutation.",
+  "promoted": false,
+  "checks": {
+    "same": true,
+    "conflicting": true,
+    "stale_ppu": true,
+    "stale_et": true,
+    "neighbor": true,
+    "new_ppu": true,
+    "new_et": true,
+    "other_pair": true
+  },
+  "results": {
+    "same": {
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu-ficticia.json",
+          "document_sha256": "2412cc45322725828229d3382f54c791ca8dc6bdef6365d2b9035cd302a6e3d2"
+        }
+      },
+      "comparison": "matched_quantity",
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+      "findings": [
+        {
+          "code": "ppu_description_mismatch",
+          "item": "2.04",
+          "source": "ppu-ficticia.json",
+          "ref": "Item 2.04 / descrição",
+          "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+          "et_service": {
+            "text": "transcrição de atas do acervo",
+            "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+            "source": "et-ficticia.json",
+            "ref": "6",
+            "page": null
+          }
+        }
+      ],
+      "description_review": "equivalent_text"
+    },
+    "conflicting": {
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu-ficticia.json",
+          "document_sha256": "2412cc45322725828229d3382f54c791ca8dc6bdef6365d2b9035cd302a6e3d2"
+        }
+      },
+      "comparison": "matched_quantity",
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+      "findings": [
+        {
+          "code": "ppu_description_mismatch",
+          "item": "2.04",
+          "source": "ppu-ficticia.json",
+          "ref": "Item 2.04 / descrição",
+          "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+          "et_service": {
+            "text": "transcrição de atas do acervo",
+            "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+            "source": "et-ficticia.json",
+            "ref": "6",
+            "page": null
+          }
+        }
+      ],
+      "description_review": "conflicting_reviews"
+    },
+    "stale_ppu": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "new_ppu": {
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu-ficticia.json",
+          "document_sha256": "2cee42ca17c365d2048364eed10ac41354e3b9f3c319a542e673a6559bfcd3b4"
+        }
+      },
+      "comparison": "matched_quantity",
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+      "findings": [
+        {
+          "code": "ppu_description_mismatch",
+          "item": "2.04",
+          "source": "ppu-ficticia.json",
+          "ref": "Item 2.04 / descrição",
+          "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+          "et_service": {
+            "text": "transcrição de atas do acervo",
+            "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+            "source": "et-ficticia.json",
+            "ref": "6",
+            "page": null
+          }
+        }
+      ]
+    },
+    "stale_et": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "new_et": {
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "c22dd46941dd45f16af7c0c52e0c4d7dc6dd75ffeae422a1b0d77284ed2c9975"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu-ficticia.json",
+          "document_sha256": "2412cc45322725828229d3382f54c791ca8dc6bdef6365d2b9035cd302a6e3d2"
+        }
+      },
+      "comparison": "matched_quantity",
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Confirme o trecho da seção 6 que identifica esta mesma parcela. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+      "findings": [
+        {
+          "code": "unconfirmed_ppu_source",
+          "item": "2.04",
+          "source": "ppu-ficticia.json",
+          "ref": "Item 2.04 / trecho da ET",
+          "action": "Confirme o trecho da seção 6 que identifica esta mesma parcela."
+        },
+        {
+          "code": "ppu_description_mismatch",
+          "item": "2.04",
+          "source": "ppu-ficticia.json",
+          "ref": "Item 2.04 / descrição",
+          "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+          "et_service": {
+            "text": "revisão de atas do acervo",
+            "quote": "| 2.04 | revisão de atas do acervo | turma | 8 |",
+            "source": "et-ficticia.json",
+            "ref": "6",
+            "page": null
+          }
+        }
+      ]
+    },
+    "neighbor": {
+      "status": "review",
+      "reason": "item_not_found",
+      "answer": "Não encontrei o item 2.99 nas revisões selecionadas.",
+      "item": "2.99"
+    },
+    "other_pair": {
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-duplicada-com-outro-id",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu-duplicada-com-outro-id.json",
+          "document_sha256": "320f880385943e1766771cbe111dfb8ab9fbebf74b274147f481e046aae6fe45"
+        }
+      },
+      "comparison": "matched_quantity",
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+      "findings": [
+        {
+          "code": "ppu_description_mismatch",
+          "item": "2.04",
+          "source": "ppu-duplicada-com-outro-id.json",
+          "ref": "Item 2.04 / descrição",
+          "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+          "et_service": {
+            "text": "transcrição de atas do acervo",
+            "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+            "source": "et-ficticia.json",
+            "ref": "6",
+            "page": null
+          }
+        }
+      ]
+    }
+  }
+}

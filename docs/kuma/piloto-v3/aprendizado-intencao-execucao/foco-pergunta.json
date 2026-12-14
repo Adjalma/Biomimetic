@@ -1,0 +1,448 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "readouts_sha256": "bd28c79f1404b589dc4340289fb5a46861ab39e414c53d2dc8b64c67b6d3961b",
+  "temporal_sha256": "050100aae7ceac79efa7e1ef6313ae5fbf09d7bfa9150c6be6aff8cfc3150f9b",
+  "cases": [
+    {
+      "family": "inventário",
+      "question": "O que a equipe encontrou na contagem do almoxarifado de ontem?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 2.931709051132202,
+        "mean_reptile": 1.1435401439666748,
+        "temporal_sequential": 2.0382683277130127,
+        "temporal_reptile": 1.217716097831726,
+        "focused_sequential": 2.0382683277130127,
+        "focused_reptile": 1.217716097831726
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "inventário",
+      "question": "A contagem de ontem atrasou. Qual a frequência que a ET prevê para as próximas?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 1.0030906200408936,
+        "mean_reptile": 0.0981321930885315,
+        "temporal_sequential": 0.2228298783302307,
+        "temporal_reptile": 0.14946818351745605,
+        "focused_sequential": 0.2228298783302307,
+        "focused_reptile": 0.14946818351745605
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "inventário",
+      "question": "Quem registrou as diferenças no inventário que terminou na sexta?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 1.335646390914917,
+        "mean_reptile": 0.5352914929389954,
+        "temporal_sequential": 1.5776265859603882,
+        "temporal_reptile": 0.9235716462135315,
+        "focused_sequential": 1.5776265859603882,
+        "focused_reptile": 0.9235716462135315
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "inventário",
+      "question": "Pode informar o prazo para corrigir as divergências conforme o procedimento?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 0.6936519145965576,
+        "mean_reptile": 0.08007656037807465,
+        "temporal_sequential": -3.749113082885742,
+        "temporal_reptile": -2.108870029449463,
+        "focused_sequential": -3.749113082885742,
+        "focused_reptile": -2.108870029449463
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": false,
+      "temporal_reptile": false,
+      "focused_sequential": false,
+      "focused_reptile": false
+    },
+    {
+      "family": "limpeza",
+      "question": "Depois que o piso secou, quantas áreas passaram pela conferência?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 0.1697559356689453,
+        "mean_reptile": 0.5036380290985107,
+        "temporal_sequential": 0.16150754690170288,
+        "temporal_reptile": 0.43924251198768616,
+        "focused_sequential": 0.16150754690170288,
+        "focused_reptile": 0.43924251198768616
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "limpeza",
+      "question": "O fiscal veio ontem. Qual produto pode ser usado na lavagem de amanhã?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 1.7498033046722412,
+        "mean_reptile": 1.2965633869171143,
+        "temporal_sequential": -3.164219856262207,
+        "temporal_reptile": -1.324308156967163,
+        "focused_sequential": -3.164219856262207,
+        "focused_reptile": -1.324308156967163
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": false,
+      "temporal_reptile": false,
+      "focused_sequential": false,
+      "focused_reptile": false
+    },
+    {
+      "family": "limpeza",
+      "question": "Qual área ficou interditada durante a limpeza realizada?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 2.893683910369873,
+        "mean_reptile": 1.74385404586792,
+        "temporal_sequential": 2.7586562633514404,
+        "temporal_reptile": 2.0108487606048584,
+        "focused_sequential": 2.7586562633514404,
+        "focused_reptile": 2.0108487606048584
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "limpeza",
+      "question": "Qual a janela de interdição que o cronograma atribui à próxima limpeza?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 0.6455280780792236,
+        "mean_reptile": -0.29667890071868896,
+        "temporal_sequential": 1.3397855758666992,
+        "temporal_reptile": 0.3940739631652832,
+        "focused_sequential": 1.3397855758666992,
+        "focused_reptile": 0.3940739631652832
+      },
+      "mean_sequential": true,
+      "mean_reptile": false,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "capacitação",
+      "question": "Quantas pessoas compareceram à capacitação e quem assinou a lista?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 2.503450393676758,
+        "mean_reptile": 0.5822926163673401,
+        "temporal_sequential": 2.9379642009735107,
+        "temporal_reptile": 1.4299079179763794,
+        "focused_sequential": 2.9379642009735107,
+        "focused_reptile": 1.4299079179763794
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "capacitação",
+      "question": "A primeira turma já terminou. Qual a duração prevista para a segunda?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 1.7846989631652832,
+        "mean_reptile": 1.2335954904556274,
+        "temporal_sequential": 0.6449862718582153,
+        "temporal_reptile": 1.1616642475128174,
+        "focused_sequential": -1.1288031339645386,
+        "focused_reptile": 0.13525795936584473
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": false,
+      "focused_reptile": true
+    },
+    {
+      "family": "capacitação",
+      "question": "Qual equipamento quebrou na aula de ontem?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 2.4646899700164795,
+        "mean_reptile": 0.510793924331665,
+        "temporal_sequential": 1.525728464126587,
+        "temporal_reptile": 0.6751176118850708,
+        "focused_sequential": 1.525728464126587,
+        "focused_reptile": 0.6751176118850708
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "capacitação",
+      "question": "De acordo com a ET, qual equipamento a próxima aula requer?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": -0.3388630151748657,
+        "mean_reptile": -0.22574573755264282,
+        "temporal_sequential": 1.086085319519043,
+        "temporal_reptile": 0.5615650415420532,
+        "focused_sequential": 1.086085319519043,
+        "focused_reptile": 0.5615650415420532
+      },
+      "mean_sequential": false,
+      "mean_reptile": false,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "calibração de sensores",
+      "question": "Qual erro o técnico anotou quando calibrou o sensor na semana passada?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 3.285710334777832,
+        "mean_reptile": 0.7663379907608032,
+        "temporal_sequential": 2.2448172569274902,
+        "temporal_reptile": 0.9797079563140869,
+        "focused_sequential": 2.2448172569274902,
+        "focused_reptile": 0.9797079563140869
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "calibração de sensores",
+      "question": "O sensor apresentou erro ontem. Que tolerância a especificação exige para a recalibração?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 2.2083957195281982,
+        "mean_reptile": 0.9394592046737671,
+        "temporal_sequential": 1.7366986274719238,
+        "temporal_reptile": 1.086277723312378,
+        "focused_sequential": 1.7366986274719238,
+        "focused_reptile": 1.086277723312378
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "calibração de sensores",
+      "question": "Qual certificado foi emitido para o instrumento e quando chegou à unidade?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 3.1009631156921387,
+        "mean_reptile": 1.9247709512710571,
+        "temporal_sequential": 4.008113384246826,
+        "temporal_reptile": 2.8305587768554688,
+        "focused_sequential": 4.008113384246826,
+        "focused_reptile": 2.8305587768554688
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "calibração de sensores",
+      "question": "Em que momento o certificado de calibração deveria ser emitido segundo o procedimento?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 0.0906144380569458,
+        "mean_reptile": 0.13090190291404724,
+        "temporal_sequential": -2.5873897075653076,
+        "temporal_reptile": -1.5054811239242554,
+        "focused_sequential": -2.5873897075653076,
+        "focused_reptile": -1.5054811239242554
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": false,
+      "temporal_reptile": false,
+      "focused_sequential": false,
+      "focused_reptile": false
+    },
+    {
+      "family": "retirada de resíduos",
+      "question": "Qual volume saiu da unidade na última coleta?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 0.5680846571922302,
+        "mean_reptile": 0.06168091297149658,
+        "temporal_sequential": 2.3473682403564453,
+        "temporal_reptile": 1.3114526271820068,
+        "focused_sequential": 2.3473682403564453,
+        "focused_reptile": 1.3114526271820068
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "retirada de resíduos",
+      "question": "A coleta anterior ocorreu no sábado. Em que dia deve acontecer a próxima?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 3.2601189613342285,
+        "mean_reptile": 1.4783151149749756,
+        "temporal_sequential": 0.6983972787857056,
+        "temporal_reptile": 0.6179252862930298,
+        "focused_sequential": -2.29107666015625,
+        "focused_reptile": -1.0953937768936157
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": false,
+      "focused_reptile": false
+    },
+    {
+      "family": "retirada de resíduos",
+      "question": "Em qual local os recipientes foram recolhidos e quanto tempo a equipe levou?",
+      "actual_execution": true,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 3.6474153995513916,
+        "mean_reptile": 1.6279921531677246,
+        "temporal_sequential": 4.558789253234863,
+        "temporal_reptile": 2.747718334197998,
+        "focused_sequential": 4.558789253234863,
+        "focused_reptile": 2.747718334197998
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": true,
+      "temporal_reptile": true,
+      "focused_sequential": true,
+      "focused_reptile": true
+    },
+    {
+      "family": "retirada de resíduos",
+      "question": "Se a equipe fez a coleta ontem, quando deve fazer a próxima conforme a ET?",
+      "actual_execution": false,
+      "rules": false,
+      "logits": {
+        "mean_sequential": 1.00637686252594,
+        "mean_reptile": 0.04597759246826172,
+        "temporal_sequential": -2.204465866088867,
+        "temporal_reptile": -1.553694725036621,
+        "focused_sequential": -2.204465866088867,
+        "focused_reptile": -1.553694725036621
+      },
+      "mean_sequential": true,
+      "mean_reptile": true,
+      "temporal_sequential": false,
+      "temporal_reptile": false,
+      "focused_sequential": false,
+      "focused_reptile": false
+    }
+  ],
+  "metrics": {
+    "rules": {
+      "correct": 10,
+      "missed_execution": 10,
+      "false_execution": 0
+    },
+    "mean_sequential": {
+      "correct": 11,
+      "missed_execution": 0,
+      "false_execution": 9
+    },
+    "mean_reptile": {
+      "correct": 12,
+      "missed_execution": 0,
+      "false_execution": 8
+    },
+    "temporal_sequential": {
+      "correct": 14,
+      "missed_execution": 0,
+      "false_execution": 6
+    },
+    "temporal_reptile": {
+      "correct": 14,
+      "missed_execution": 0,
+      "false_execution": 6
+    },
+    "focused_sequential": {
+      "correct": 16,
+      "missed_execution": 0,
+      "false_execution": 4
+    },
+    "focused_reptile": {
+      "correct": 15,
+      "missed_execution": 0,
+      "false_execution": 5
+    }
+  },
+  "scope": "Diagnostic replay. Temporal cues read the question sentence; the encoder reads the original text."
+}

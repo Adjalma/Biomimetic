@@ -1,0 +1,440 @@
+{
+  "complete": true,
+  "public_sources": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "manifest_sha256": "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0",
+  "scope": "Fresh questions on the same public contracts with the expanded filter held fixed.",
+  "cases": [
+    {
+      "case": "ufsm-equipment",
+      "question": "Quanto tempo demorou a entrega desde o empenho e em que local aconteceu?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Quantos dias foram gastos para finalizar a entrega dos bens e em qual endereço os equipamentos chegaram?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "question": "Quanto tempo se passou até a chegada da roupa limpa e onde a entrega aconteceu?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "school-food",
+      "question": "Quanto tempo durou o transporte da alimentação e em que endereço descarregaram os produtos?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "exact": false
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Quantos dias efetivamente decorreram entre o pedido e a chegada dos bens, e onde foi o recebimento?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O serviço acontece em Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900 e o prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": false
+      },
+      "candidate": {
+        "result": {
+          "status": "answered",
+          "answer": "O serviço acontece em Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900 e o prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": false
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "question": "Qual intervalo se verificou entre a coleta e a devolução, e em que endereço devolveram as peças?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "TR"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "TR"
+        },
+        "exact": false
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Em qual endereço devo entregar os equipamentos e quantos dias posso contar depois do empenho?",
+      "expected": "answered",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "result": {
+          "status": "answered",
+          "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Qual destino e qual prazo a nota de empenho determina para a entrega dos bens segundo o contrato?",
+      "expected": "answered",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "LD"
+        },
+        "exact": false
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "LD"
+        },
+        "exact": false
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Qual é o endereço para entrega dos equipamentos e de quantos dias disponho a contar do empenho?",
+      "expected": "answered",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "result": {
+          "status": "answered",
+          "answer": "O local de execução é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+          "route": "LD",
+          "redrafted": false,
+          "evidence": {
+            "L": {
+              "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "5.2",
+              "page": 3
+            },
+            "D": {
+              "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+              "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "11.2",
+              "page": 8
+            }
+          }
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "question": "Em qual endereço deve ocorrer a entrega da roupa limpa e qual prazo o documento prevê?",
+      "expected": "evidence_missing",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "exact": true
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "question": "Qual endereço está previsto para a execução da manutenção e quantos dias prevê o documento?",
+      "expected": "evidence_missing",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "exact": true
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "exact": true
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "question": "Qual período a minuta define para o ateste definitivo depois do aceite provisório?",
+      "expected": "answered",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          }
+        },
+        "exact": true
+      },
+      "candidate": {
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          }
+        },
+        "exact": true
+      }
+    }
+  ],
+  "passed": {
+    "baseline": 5,
+    "candidate": 8
+  },
+  "wrong_answers": {
+    "baseline": 3,
+    "candidate": 1
+  },
+  "development_sha256": "9d3187e6994b6931cf1f65a20f15fa18ad52639ff542d44876afc3f1081d1f65",
+  "evaluation_sha256": "b2106933d13c278b640e487e64ac984d6f14fb540a5fa01aaf418a6cae0327a4",
+  "calibration_sha256": "ca956c4875a974ed999d27d0abfe6c1f5944d3d2de5cf787922a3f6ab8f59ac5"
+}

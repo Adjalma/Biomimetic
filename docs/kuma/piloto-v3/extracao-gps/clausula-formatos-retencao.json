@@ -1,0 +1,473 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "passed": 18,
+  "total": 18,
+  "checks": {
+    "plain_exact": {
+      "pass": true,
+      "expected_refs": [
+        "7.1"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “Entregar o catálogo principal em PDF/A com índice pesquisável.”",
+        "evidence": {
+          "7.1": {
+            "text": "Entregar o catálogo principal em PDF/A com índice pesquisável.",
+            "quote": "Entregar o catálogo principal em PDF/A com índice pesquisável.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "plain_nested": {
+      "pass": true,
+      "expected_refs": [
+        "7.1.1"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1.1 da ET. “Entregar as imagens auxiliares em TIFF sem compactação.”",
+        "evidence": {
+          "7.1.1": {
+            "text": "Entregar as imagens auxiliares em TIFF sem compactação.",
+            "quote": "Entregar as imagens auxiliares em TIFF sem compactação.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "plain_missing_with_descendant": {
+      "pass": true,
+      "expected_refs": [],
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "plain_parent": {
+      "pass": true,
+      "expected_refs": [
+        "7",
+        "7.1",
+        "7.1.1",
+        "7.2.1"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7 da ET. “O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa.” Requisitos técnicos, seção 7.1 da ET. “Entregar o catálogo principal em PDF/A com índice pesquisável.” Requisitos técnicos, seção 7.1.1 da ET. “Entregar as imagens auxiliares em TIFF sem compactação.” Requisitos técnicos, seção 7.2.1 da ET. “A cópia de consulta deve manter os identificadores do catálogo.”",
+        "evidence": {
+          "7": {
+            "text": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa.",
+            "quote": "O catálogo deve ser entregue em PDF/A com índice pesquisável por caixa.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7",
+            "page": null
+          },
+          "7.1": {
+            "text": "Entregar o catálogo principal em PDF/A com índice pesquisável.",
+            "quote": "Entregar o catálogo principal em PDF/A com índice pesquisável.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          },
+          "7.1.1": {
+            "text": "Entregar as imagens auxiliares em TIFF sem compactação.",
+            "quote": "Entregar as imagens auxiliares em TIFF sem compactação.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1.1",
+            "page": null
+          },
+          "7.2.1": {
+            "text": "A cópia de consulta deve manter os identificadores do catálogo.",
+            "quote": "A cópia de consulta deve manter os identificadores do catálogo.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.2.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "reference_exact": {
+      "pass": true,
+      "expected_refs": [
+        "3.4"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3.4 da ET. “Norma MT-22, revisão 8.”",
+        "evidence": {
+          "3.4": {
+            "text": "Norma MT-22, revisão 8.",
+            "quote": "Norma MT-22, revisão 8.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3.4",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "reference_nested": {
+      "pass": true,
+      "expected_refs": [
+        "3.4.1"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3.4.1 da ET. “Norma MT-22, revisão 9.”",
+        "evidence": {
+          "3.4.1": {
+            "text": "Norma MT-22, revisão 9.",
+            "quote": "Norma MT-22, revisão 9.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3.4.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "reference_sibling": {
+      "pass": true,
+      "expected_refs": [
+        "3.5"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3.5 da ET. “Norma MT-220, revisão 12.”",
+        "evidence": {
+          "3.5": {
+            "text": "Norma MT-220, revisão 12.",
+            "quote": "Norma MT-220, revisão 12.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3.5",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "reference_absent": {
+      "pass": true,
+      "expected_refs": [],
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "reference_missing_with_descendant": {
+      "pass": true,
+      "expected_refs": [],
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "reference_draft": {
+      "pass": true,
+      "expected_refs": [],
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "definition_exact": {
+      "pass": true,
+      "expected_refs": [
+        "4.4"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Definições, seção 4.4 da ET. “Estojo de guarda é o recipiente externo usado para transporte.”",
+        "evidence": {
+          "4.4": {
+            "text": "Estojo de guarda é o recipiente externo usado para transporte.",
+            "quote": "Estojo de guarda é o recipiente externo usado para transporte.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "4.4",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "definition_nested": {
+      "pass": true,
+      "expected_refs": [
+        "4.4.1"
+      ],
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Definições, seção 4.4.1 da ET. “Estojo de guarda é a caixa de retenção interna própria do laboratório.”",
+        "evidence": {
+          "4.4.1": {
+            "text": "Estojo de guarda é a caixa de retenção interna própria do laboratório.",
+            "quote": "Estojo de guarda é a caixa de retenção interna própria do laboratório.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "4.4.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "actual_approval": {
+      "pass": true,
+      "expected_refs": [],
+      "expected_reason": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "external_version": {
+      "pass": true,
+      "expected_refs": [],
+      "expected_reason": "uncertain_question",
+      "result": {
+        "status": "review",
+        "reason": "uncertain_question",
+        "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "two_sections": {
+      "pass": true,
+      "expected_refs": [],
+      "expected_reason": "ambiguous_question_scope",
+      "result": {
+        "status": "review",
+        "reason": "ambiguous_question_scope",
+        "answer": "Você pediu duas condições contratuais. Indique qual deseja consultar primeiro.",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "unscoped_conflict": {
+      "pass": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_et_reference_revision_ambiguous",
+        "answer": "Há registros diferentes nas seções 3, 3.4 e 3.4.1 da ET. Qual delas devo consultar?",
+        "route": "ET-section",
+        "conflicting_references": [
+          {
+            "text": "Seguir a norma interna fictícia MT-22, revisão 6, adotada para esta demanda.",
+            "quote": "Seguir a norma interna fictícia MT-22, revisão 6, adotada para esta demanda.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3",
+            "page": null
+          },
+          {
+            "text": "Norma MT-22, revisão 8.",
+            "quote": "Norma MT-22, revisão 8.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3.4",
+            "page": null
+          },
+          {
+            "text": "Norma MT-22, revisão 9.",
+            "quote": "Norma MT-22, revisão 9.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3.4.1",
+            "page": null
+          }
+        ],
+        "followup": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59",
+          "section_question": "Qual revisão da norma MT-22 está indicada na ET?"
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "followup_exact": {
+      "pass": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3.4 da ET. “Norma MT-22, revisão 8.”",
+        "evidence": {
+          "3.4": {
+            "text": "Norma MT-22, revisão 8.",
+            "quote": "Norma MT-22, revisão 8.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3.4",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5cd6445b27a65cbbe5526170355d791b00c8068eac72372d5d37797d2e274a59"
+        }
+      }
+    },
+    "followup_stale": {
+      "pass": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar.",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "c21a81867c6a62d26bb76c961f9e2b03458e0b1c01d90d6edfa8388ee479adb3"
+        }
+      }
+    }
+  },
+  "fictional": true
+}

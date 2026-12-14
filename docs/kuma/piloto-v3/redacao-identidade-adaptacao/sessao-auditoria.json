@@ -1,0 +1,1021 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "cc5c0afd99f08caa3a2775f26ce698c2203054bf16411d131af5271ba996491b",
+  "checks": {
+    "request_order": true,
+    "preserve_audit_references": true,
+    "asset_on_requested_item": true,
+    "location_on_neighbor": true,
+    "quantity_and_unit_preserved": true,
+    "literal_citations": true,
+    "aligned_item_preserved": true,
+    "absent_item_preserved": true,
+    "follow_up_keeps_same_evidence": true,
+    "review_status": true,
+    "duplicate": true,
+    "commercial": true,
+    "execution": true,
+    "stale": true
+  },
+  "passed": 14,
+  "exchanges": {
+    "mixed": {
+      "question": "O que falta conferir nestes itens da ET e da PPU?",
+      "request": {
+        "question": "O que falta conferir nestes itens da ET e da PPU?",
+        "items": [
+          "8.08",
+          "8.07",
+          "8.10",
+          "8.09"
+        ],
+        "et": {
+          "document_id": "et-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+        },
+        "ppu": {
+          "document_id": "ppu-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+        }
+      },
+      "baseline": {
+        "status": "review",
+        "answer": "Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Não encontrei o item 8.10 nas revisões selecionadas. Para o item 8.09, a ET prevê 4 lotes na seção 6.2 e a PPU propõe 4 lotes. Os quantitativos coincidem.",
+        "documents": {
+          "et": {
+            "id": "et-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et-redacao-8.json",
+            "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+          },
+          "ppu": {
+            "id": "ppu-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu-redacao-8.json",
+            "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+          }
+        },
+        "items": [
+          {
+            "item": "8.08",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "unit_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "unit_conflict",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.08",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.08 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.08: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          },
+          {
+            "item": "8.07",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.07",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.07 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.07: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 8.10 nas revisões selecionadas.",
+            "item": "8.10"
+          },
+          {
+            "item": "8.09",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 8.09, a ET prevê 4 lotes na seção 6.2 e a PPU propõe 4 lotes. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "Item 8.09: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                },
+                "unit": {
+                  "text": "lote",
+                  "quote": "Item 8.09: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "4",
+                  "source": "ppu-redacao-8.json",
+                  "ref": "Item 8.09 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "lotes",
+                  "quote": "lote",
+                  "source": "ppu-redacao-8.json",
+                  "ref": "Item 8.09 / unidade",
+                  "page": null
+                }
+              }
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": "review",
+        "answer": "Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-LOCAL-ANEXO-08. Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-08. Não encontrei o item 8.10 nas revisões selecionadas. Para o item 8.09, a ET prevê 4 lotes na seção 6.2 e a PPU propõe 4 lotes. Os quantitativos coincidem.",
+        "documents": {
+          "et": {
+            "id": "et-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et-redacao-8.json",
+            "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+          },
+          "ppu": {
+            "id": "ppu-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu-redacao-8.json",
+            "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+          }
+        },
+        "items": [
+          {
+            "item": "8.08",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "unit_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-LOCAL-ANEXO-08.",
+            "findings": [
+              {
+                "code": "unit_conflict",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.08",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.08 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.08: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ],
+            "identity_statements": [
+              {
+                "field": "location",
+                "text": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-LOCAL-ANEXO-08.",
+                "citations": {
+                  "et": {
+                    "identifier": "FICTICIO-LOCATION-BASE-08",
+                    "quote": "Local de execução: FICTICIO-LOCATION-BASE-08",
+                    "ref": "6.2",
+                    "source": "et.json"
+                  },
+                  "ppu": {
+                    "identifier": "FICTICIO-LOCAL-ANEXO-08",
+                    "quote": "Local de execução: FICTICIO-LOCAL-ANEXO-08",
+                    "ref": "Item 8.08 / descrição",
+                    "source": "ppu.json"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "item": "8.07",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-08.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.07",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.07 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.07: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ],
+            "identity_statements": [
+              {
+                "field": "asset",
+                "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-08.",
+                "citations": {
+                  "et": {
+                    "identifier": "FICTICIO-ASSET-BASE-08",
+                    "quote": "Equipamento: FICTICIO-ASSET-BASE-08",
+                    "ref": "6.2",
+                    "source": "et.json"
+                  },
+                  "ppu": {
+                    "identifier": "FICTICIO-ASSET-PROPOSTA-08",
+                    "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-08",
+                    "ref": "Item 8.07 / descrição",
+                    "source": "ppu.json"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 8.10 nas revisões selecionadas.",
+            "item": "8.10"
+          },
+          {
+            "item": "8.09",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 8.09, a ET prevê 4 lotes na seção 6.2 e a PPU propõe 4 lotes. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "Item 8.09: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                },
+                "unit": {
+                  "text": "lote",
+                  "quote": "Item 8.09: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "4",
+                  "quote": "4",
+                  "source": "ppu-redacao-8.json",
+                  "ref": "Item 8.09 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "lotes",
+                  "quote": "lote",
+                  "source": "ppu-redacao-8.json",
+                  "ref": "Item 8.09 / unidade",
+                  "page": null
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "follow_up": {
+      "question": "Confira só o item 8.07.",
+      "request": {
+        "question": "Confira só o item 8.07.",
+        "items": [
+          "8.07"
+        ],
+        "et": {
+          "document_id": "et-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+        },
+        "ppu": {
+          "document_id": "ppu-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+        }
+      },
+      "baseline": {
+        "status": "review",
+        "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+        "documents": {
+          "et": {
+            "id": "et-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et-redacao-8.json",
+            "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+          },
+          "ppu": {
+            "id": "ppu-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu-redacao-8.json",
+            "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+          }
+        },
+        "items": [
+          {
+            "item": "8.07",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.07",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.07 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.07: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          }
+        ]
+      },
+      "response": {
+        "status": "review",
+        "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-08.",
+        "documents": {
+          "et": {
+            "id": "et-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et-redacao-8.json",
+            "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+          },
+          "ppu": {
+            "id": "ppu-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu-redacao-8.json",
+            "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+          }
+        },
+        "items": [
+          {
+            "item": "8.07",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-08.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.07",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.07 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.07: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ],
+            "identity_statements": [
+              {
+                "field": "asset",
+                "text": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-BASE-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PROPOSTA-08.",
+                "citations": {
+                  "et": {
+                    "identifier": "FICTICIO-ASSET-BASE-08",
+                    "quote": "Equipamento: FICTICIO-ASSET-BASE-08",
+                    "ref": "6.2",
+                    "source": "et.json"
+                  },
+                  "ppu": {
+                    "identifier": "FICTICIO-ASSET-PROPOSTA-08",
+                    "quote": "Equipamento: FICTICIO-ASSET-PROPOSTA-08",
+                    "ref": "Item 8.07 / descrição",
+                    "source": "ppu.json"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "duplicate": {
+      "question": "Confira os dois lançamentos do item 8.07.",
+      "request": {
+        "question": "Confira os dois lançamentos do item 8.07.",
+        "items": [
+          "8.07",
+          "8.07"
+        ],
+        "et": {
+          "document_id": "et-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+        },
+        "ppu": {
+          "document_id": "ppu-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+        }
+      },
+      "baseline": {
+        "status": "review",
+        "reason": "gps_invalid_request",
+        "answer": "Informe o documento, a revisão selecionada e a pergunta."
+      },
+      "response": {
+        "status": "review",
+        "reason": "gps_invalid_request",
+        "answer": "Informe o documento, a revisão selecionada e a pergunta."
+      }
+    },
+    "commercial": {
+      "question": "Qual o preço do item 8.07?",
+      "request": {
+        "question": "Qual o preço do item 8.07?",
+        "items": [
+          "8.07"
+        ],
+        "et": {
+          "document_id": "et-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+        },
+        "ppu": {
+          "document_id": "ppu-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+        }
+      },
+      "baseline": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      },
+      "response": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      }
+    },
+    "execution": {
+      "question": "O item 8.07 foi executado?",
+      "request": {
+        "question": "O item 8.07 foi executado?",
+        "items": [
+          "8.07"
+        ],
+        "et": {
+          "document_id": "et-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+        },
+        "ppu": {
+          "document_id": "ppu-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+        }
+      },
+      "baseline": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      }
+    },
+    "stale": {
+      "question": "Confira os itens 8.07 e 8.08.",
+      "request": {
+        "question": "Confira os itens 8.07 e 8.08.",
+        "items": [
+          "8.07",
+          "8.08"
+        ],
+        "et": {
+          "document_id": "et-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+        },
+        "ppu": {
+          "document_id": "ppu-redacao-8",
+          "updated_at": "2026-12-13T20:16:00Z",
+          "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+        }
+      },
+      "baseline": {
+        "status": "review",
+        "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+        "documents": {
+          "et": {
+            "id": "et-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et-redacao-8.json",
+            "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+          },
+          "ppu": {
+            "id": "ppu-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu-redacao-8.json",
+            "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+          }
+        },
+        "items": [
+          {
+            "item": "8.07",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.07",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.07 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.07: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          },
+          {
+            "item": "8.08",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "unit_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "unit_conflict",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.08",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.08 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.08: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          }
+        ]
+      },
+      "response": {
+        "status": "review",
+        "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+        "documents": {
+          "et": {
+            "id": "et-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "approved",
+            "source": "et-redacao-8.json",
+            "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+          },
+          "ppu": {
+            "id": "ppu-redacao-8",
+            "updated_at": "2026-12-13T20:16:00Z",
+            "status": "draft",
+            "source": "ppu-redacao-8.json",
+            "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+          }
+        },
+        "items": [
+          {
+            "item": "8.07",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.07. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.07",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.07 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.07: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-BASE-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.07",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          },
+          {
+            "item": "8.08",
+            "documents": {
+              "et": {
+                "id": "et-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "approved",
+                "source": "et-redacao-8.json",
+                "document_sha256": "9aa5f817e1ed32f6e987410e9655f7d0bc07a7e09ed6d52512543b9c8a4e1ce1"
+              },
+              "ppu": {
+                "id": "ppu-redacao-8",
+                "updated_at": "2026-12-13T20:16:00Z",
+                "status": "draft",
+                "source": "ppu-redacao-8.json",
+                "document_sha256": "493adf7318ce5ab566a895a4059f1f368883298e94f5399cb7a25ca4a983224e"
+              }
+            },
+            "comparison": "unit_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 8.08. Verifique a unidade de medição nas duas fontes antes de confrontar quantidades. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "unit_conflict",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "6.2",
+                "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "8.08",
+                "source": "ppu-redacao-8.json",
+                "ref": "Item 8.08 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08",
+                  "quote": "Item 8.08: Serviço: organização de porta-mapas | Equipamento: FICTICIO-ASSET-PROPOSTA-08 | Local de execução: FICTICIO-LOCATION-BASE-08; Unidade: lote; Quantidade: 4",
+                  "source": "et-redacao-8.json",
+                  "ref": "6.2",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "8.08",
+                "source": "et-redacao-8.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

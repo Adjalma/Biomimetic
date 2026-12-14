@@ -1,0 +1,119 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "ea13ebf7c8ca8e02d48addc1d5b7d648c24f8251698c1bafdcbb973c3bfe2275",
+  "benchmark_sha256": "e51d7a54c529a9375f6a7c68090d54f4b9b9b975dd1fb09123a7cc70db80a056",
+  "scope": "Same archived prompts and writer order, with phrase prefix constraint removed and output validation retained.",
+  "groups": {
+    "audit": {
+      "constrained": 2,
+      "free_accepted": 2,
+      "cases": 2,
+      "attempts": {
+        "reference": {
+          "12.04": {
+            "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+            "bound_values": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+            "exact": true
+          },
+          "12.4": {
+            "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+            "bound_values": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET.",
+            "exact": true
+          }
+        }
+      },
+      "accepted": {
+        "12.04": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+        "12.4": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET."
+      },
+      "constrained_answers": {
+        "12.04": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+        "12.4": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET."
+      }
+    },
+    "handoff": {
+      "constrained": 2,
+      "free_accepted": 2,
+      "cases": 2,
+      "attempts": {
+        "reference": {
+          "12.04": {
+            "draft": " Ajuste o item [I] ainda precisa de confirmação na ET.",
+            "bound_values": null,
+            "exact": false
+          },
+          "12.4": {
+            "draft": " Ajuste o item [I] ainda pira capa.",
+            "bound_values": null,
+            "exact": false
+          }
+        },
+        "reptile-4": {
+          "12.04": {
+            "draft": " Ajuste o item [I] ainda pira [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo.",
+            "bound_values": null,
+            "exact": false
+          },
+          "12.4": {
+            "draft": " Ajuste o item [I] ainda pira [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo.",
+            "bound_values": null,
+            "exact": false
+          }
+        },
+        "reptile-13": {
+          "12.04": {
+            "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo.",
+            "bound_values": "A ET confirma 12 lotes para o item 12.04 e a PPU registra 16 lotes. Corrija o quantitativo.",
+            "exact": true
+          },
+          "12.4": {
+            "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo.",
+            "bound_values": "A ET confirma 7 unidades para o item 12.4 e a PPU registra 5 unidades. Corrija o quantitativo.",
+            "exact": true
+          }
+        }
+      },
+      "accepted": {
+        "12.04": "A ET confirma 12 lotes para o item 12.04 e a PPU registra 16 lotes. Corrija o quantitativo.",
+        "12.4": "A ET confirma 7 unidades para o item 12.4 e a PPU registra 5 unidades. Corrija o quantitativo."
+      },
+      "constrained_answers": {
+        "12.04": "A ET confirma 12 lotes para o item 12.04 e a PPU registra 16 lotes. Corrija o quantitativo.",
+        "12.4": "A ET confirma 7 unidades para o item 12.4 e a PPU registra 5 unidades. Corrija o quantitativo."
+      }
+    },
+    "columns": {
+      "constrained": 2,
+      "free_accepted": 2,
+      "cases": 2,
+      "attempts": {
+        "reference": {
+          "12.04": {
+            "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+            "bound_values": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+            "exact": true
+          },
+          "12.4": {
+            "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+            "bound_values": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET.",
+            "exact": true
+          }
+        }
+      },
+      "accepted": {
+        "12.04": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+        "12.4": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET."
+      },
+      "constrained_answers": {
+        "12.04": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+        "12.4": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET."
+      }
+    }
+  },
+  "constrained": 6,
+  "free_accepted": 6,
+  "cases": 6
+}

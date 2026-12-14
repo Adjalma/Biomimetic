@@ -1,0 +1,647 @@
+{
+  "complete": true,
+  "public_sources": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "91a36ad16f5c5ca5aa61aa15dc014df87d57d3be8737ddac60995f8cc3051eb5",
+  "original_sha256": "c7e5f18cabd2ffd8352c0241713dcd3ddb88981f62f03f5e1c1f8ce0f45a0381",
+  "candidate_sha256": "c47ddcb935c2cd04f7be466dce77f13a79ee6e33b2a6592fc9f0fc842b7709d1",
+  "sequences": {
+    "ufsm-equipment": [
+      {
+        "question": "Que quantitativo foi publicado para o item 7?",
+        "expected": "answered",
+        "item": 7,
+        "baseline": {
+          "result": {
+            "status": "answered",
+            "answer": "O item 7 prevê 4 unidades.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "4",
+                "quote": "4.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "4",
+                "quote": "4,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 7 / coluna Quantidade",
+                "page": 1
+              }
+            }
+          },
+          "item": 7,
+          "exact": true
+        },
+        "candidate": {
+          "result": {
+            "status": "answered",
+            "answer": "O item 7 prevê 4 unidades.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "4",
+                "quote": "4.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 7 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "4",
+                "quote": "4,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 7 / coluna Quantidade",
+                "page": 1
+              }
+            }
+          },
+          "item": 7,
+          "exact": true
+        }
+      },
+      {
+        "question": "E o preço?",
+        "expected": "commercial_evidence_required",
+        "item": 7,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 7,
+            "answer": "Para confirmar o preço do item 7, preciso da fonte comercial correspondente."
+          },
+          "item": 7,
+          "exact": true
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 7,
+            "answer": "Para confirmar o preço do item 7, preciso da fonte comercial correspondente."
+          },
+          "item": 7,
+          "exact": true
+        }
+      },
+      {
+        "question": "Qual é a vigência prevista para o contrato como um todo?",
+        "expected": "review",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "evidence_missing",
+            "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+            "route": "V"
+          },
+          "item": 7,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "evidence_missing",
+            "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+            "route": "V"
+          },
+          "item": null,
+          "exact": true
+        }
+      },
+      {
+        "question": "E o preço?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 7,
+            "answer": "Para confirmar o preço do item 7, preciso da fonte comercial correspondente."
+          },
+          "item": 7,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "exact": true
+        }
+      },
+      {
+        "question": "Qual é o quantitativo publicado para o item 6?",
+        "expected": "answered",
+        "item": 6,
+        "baseline": {
+          "result": {
+            "status": "answered",
+            "answer": "O item 6 prevê 2 unidades.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "2",
+                "quote": "2.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "2",
+                "quote": "2,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 6 / coluna Quantidade",
+                "page": 1
+              }
+            }
+          },
+          "item": 6,
+          "exact": true
+        },
+        "candidate": {
+          "result": {
+            "status": "answered",
+            "answer": "O item 6 prevê 2 unidades.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "2",
+                "quote": "2.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "Unidade",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+                "ref": "Item 6 / unidadeMedida",
+                "page": null
+              },
+              "quantity_pdf": {
+                "text": "2",
+                "quote": "2,00",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "Item 6 / coluna Quantidade",
+                "page": 1
+              }
+            }
+          },
+          "item": 6,
+          "exact": true
+        }
+      },
+      {
+        "question": "Qual é o preço do item 7?",
+        "expected": "commercial_evidence_required",
+        "item": 7,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 7,
+            "answer": "Para confirmar o preço do item 7, preciso da fonte comercial correspondente."
+          },
+          "item": 7,
+          "exact": true
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 7,
+            "answer": "Para confirmar o preço do item 7, preciso da fonte comercial correspondente."
+          },
+          "item": 7,
+          "exact": true
+        }
+      },
+      {
+        "question": "Qual o endereço para entregar os equipamentos e quanto tempo terei depois da nota de empenho?",
+        "expected": "answered",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "answered",
+            "answer": "O executo é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+            "route": "LD",
+            "redrafted": false,
+            "evidence": {
+              "L": {
+                "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "5.2",
+                "page": 3
+              },
+              "D": {
+                "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+                "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "11.2",
+                "page": 8
+              }
+            }
+          },
+          "item": 7,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "answered",
+            "answer": "O executo é Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900. O prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+            "route": "LD",
+            "redrafted": false,
+            "evidence": {
+              "L": {
+                "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "5.2",
+                "page": 3
+              },
+              "D": {
+                "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+                "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+                "ref": "11.2",
+                "page": 8
+              }
+            }
+          },
+          "item": null,
+          "exact": true
+        }
+      },
+      {
+        "question": "E o preço desse item?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 7,
+            "answer": "Para confirmar o preço do item 7, preciso da fonte comercial correspondente."
+          },
+          "item": 7,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "exact": true
+        }
+      }
+    ],
+    "ufsm-laundry": [
+      {
+        "question": "No cadastro, qual é o quantitativo e o preço publicados para o item 1?",
+        "expected": "partial",
+        "item": 1,
+        "baseline": {
+          "result": {
+            "status": "partial",
+            "answer": "O item 1 prevê 24 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "24",
+                "quote": "24.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "UNIDADE",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            },
+            "reason": "commercial_evidence_required"
+          },
+          "item": 1,
+          "exact": true
+        },
+        "candidate": {
+          "result": {
+            "status": "partial",
+            "answer": "O item 1 prevê 24 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "24",
+                "quote": "24.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidades",
+                "quote": "UNIDADE",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            },
+            "reason": "commercial_evidence_required"
+          },
+          "item": 1,
+          "exact": true
+        }
+      },
+      {
+        "question": "Qual prazo de pagamento está escrito na minuta da lavanderia?",
+        "expected": "answered",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "unsupported_generation",
+            "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+            "route": ""
+          },
+          "item": 1,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "unsupported_generation",
+            "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+            "route": ""
+          },
+          "item": null,
+          "exact": false
+        }
+      },
+      {
+        "question": "E o valor unitário?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 1,
+            "answer": "Para confirmar o preço do item 1, preciso da fonte comercial correspondente."
+          },
+          "item": 1,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "exact": true
+        }
+      },
+      {
+        "question": "Qual o preço do item 1?",
+        "expected": "commercial_evidence_required",
+        "item": 1,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 1,
+            "answer": "Para confirmar o preço do item 1, preciso da fonte comercial correspondente."
+          },
+          "item": 1,
+          "exact": true
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 1,
+            "answer": "Para confirmar o preço do item 1, preciso da fonte comercial correspondente."
+          },
+          "item": 1,
+          "exact": true
+        }
+      },
+      {
+        "question": "A vigência do contrato de lavanderia ainda está em vigor hoje?",
+        "expected": "execution_evidence_required",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "execution_evidence_required",
+            "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+          },
+          "item": 1,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "execution_evidence_required",
+            "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+          },
+          "item": null,
+          "exact": true
+        }
+      },
+      {
+        "question": "E o preço?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 1,
+            "answer": "Para confirmar o preço do item 1, preciso da fonte comercial correspondente."
+          },
+          "item": 1,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "exact": true
+        }
+      }
+    ],
+    "jfrj-maintenance": [
+      {
+        "question": "Qual é o quantitativo e qual a unidade de medida do item 1 conforme a relação publicada?",
+        "expected": "answered",
+        "item": 1,
+        "baseline": {
+          "result": {
+            "status": "answered",
+            "answer": "O item 1 prevê 1 unidade.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1",
+                "quote": "1.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidade",
+                "quote": "  UN",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            }
+          },
+          "item": 1,
+          "exact": true
+        },
+        "candidate": {
+          "result": {
+            "status": "answered",
+            "answer": "O item 1 prevê 1 unidade.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1",
+                "quote": "1.0",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                "ref": "Item 1 / quantidade",
+                "page": null
+              },
+              "unit": {
+                "text": "unidade",
+                "quote": "  UN",
+                "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+                "ref": "Item 1 / unidadeMedida",
+                "page": null
+              }
+            }
+          },
+          "item": 1,
+          "exact": true
+        }
+      },
+      {
+        "question": "Depois do recebimento provisório, qual é o prazo do ateste definitivo na manutenção?",
+        "expected": "answered",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "answered",
+            "answer": "A regra do recebimento definitivo é esta: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+            "route": "R",
+            "redrafted": false,
+            "evidence": {
+              "R": {
+                "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+                "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+                "ref": "7.3.3",
+                "page": 31
+              }
+            }
+          },
+          "item": 1,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "answered",
+            "answer": "A regra do recebimento definitivo é esta: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+            "route": "R",
+            "redrafted": false,
+            "evidence": {
+              "R": {
+                "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+                "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+                "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+                "ref": "7.3.3",
+                "page": 31
+              }
+            }
+          },
+          "item": null,
+          "exact": true
+        }
+      },
+      {
+        "question": "E o preço?",
+        "expected": "which_item",
+        "item": null,
+        "baseline": {
+          "result": {
+            "status": "review",
+            "reason": "commercial_evidence_required",
+            "item": 1,
+            "answer": "Para confirmar o preço do item 1, preciso da fonte comercial correspondente."
+          },
+          "item": 1,
+          "exact": false
+        },
+        "candidate": {
+          "result": {
+            "status": "review",
+            "reason": "which_item",
+            "answer": "De qual item do contrato você está falando?"
+          },
+          "item": null,
+          "exact": true
+        }
+      }
+    ]
+  },
+  "passed": {
+    "baseline": 7,
+    "candidate": 16
+  }
+}

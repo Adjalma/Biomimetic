@@ -1,0 +1,2444 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "1ca7077cf287f7967845cad50d4b7df7a078b00ddc315532188fc843791a5247",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "extractor_sha256": "b9bd03c39e4f22081d4598286a00852865b300772a7a74473ddbf2efccca8e32",
+  "passed": 9,
+  "total": 16,
+  "groups": {
+    "obrigacao": {
+      "passed": 0,
+      "total": 4
+    },
+    "mudanca": {
+      "passed": 1,
+      "total": 4
+    },
+    "contexto": {
+      "passed": 4,
+      "total": 4
+    },
+    "ambiguo": {
+      "passed": 4,
+      "total": 4
+    }
+  },
+  "false_matches": 1,
+  "candidate_passed": 10,
+  "candidate_false_matches": 0,
+  "candidate_control_passed": 4,
+  "candidate_controls": [
+    {
+      "name": "sinonimo_proibido",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul. É proibido usar o coletor da linha central.",
+      "expected_status": "review",
+      "pass": true,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "35dcf3b36ba2d9072fbe8a122eb5d74a022854edc46498a38d81ba6c7aa56a9c"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "asset": "identity_requirement_prohibited"
+          }
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "name": "outro_equipamento_proibido",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul. Não utilizar o coletor de névoa auxiliar.",
+      "expected_status": "identities_match",
+      "pass": true,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "b2137628e20065185a560c8c8d62567ad7730f1f5cb9f81ae5d72f74fd056d13"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "name": "proibicao_citada",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.\n> Não usar o coletor de névoa central.",
+      "expected_status": "identities_match",
+      "pass": true,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "5a4933a866e3946e2719147c429903d4c5797e3bf3f12c2360d2c6fcd0b8f7d0"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "name": "proibicao_em_exemplo",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.\n```text\nNão usar o coletor de névoa central.\n```",
+      "expected_status": "identities_match",
+      "pass": true,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "851d90609d3cdae9b22bc6c37839b3fb1f6789347cfc6f042db244782ae382db"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    }
+  ],
+  "candidate_retention": [
+    {
+      "name": "paraphrase",
+      "pass": true
+    },
+    {
+      "name": "asset_swap",
+      "pass": true
+    },
+    {
+      "name": "location_swap",
+      "pass": true
+    },
+    {
+      "name": "both_swapped",
+      "pass": true
+    },
+    {
+      "name": "context_only",
+      "pass": true
+    },
+    {
+      "name": "negation",
+      "pass": true
+    },
+    {
+      "name": "tentative",
+      "pass": true
+    },
+    {
+      "name": "quotation",
+      "pass": true
+    },
+    {
+      "name": "quoted_explicit_field",
+      "pass": true
+    },
+    {
+      "name": "fenced_example",
+      "pass": true
+    },
+    {
+      "name": "unknown_asset",
+      "pass": true
+    },
+    {
+      "name": "alternative_location",
+      "pass": true
+    },
+    {
+      "name": "conflicting_asset",
+      "pass": true
+    },
+    {
+      "name": "mixed_format_match",
+      "pass": true
+    },
+    {
+      "name": "mixed_format_conflict",
+      "pass": true
+    }
+  ],
+  "diagnostic_manual_rewrites": [
+    {
+      "name": "equipamento_posposto",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "identities_match",
+      "pass": true,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "61caaf97db1cd39a3b859c31af37f9378adde48b2fb8ed7784ac32928ea274b0"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "name": "local_posposto",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "identities_match",
+      "pass": true,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "61caaf97db1cd39a3b859c31af37f9378adde48b2fb8ed7784ac32928ea274b0"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "name": "duas_oracoes",
+      "description": "O serviço deve utilizar o equipamento coletor da linha central. Executar obrigatoriamente em galeria sul de amostragem.",
+      "expected_status": "identities_match",
+      "pass": true,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "aa04fdd89c0a01801bd4681828251c5e99832d7d66ac6b7a259fc2a6484a446a"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "O serviço deve utilizar o equipamento coletor da linha central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "Executar obrigatoriamente em galeria sul de amostragem.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "name": "espacos",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "identities_match",
+      "pass": true,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "61caaf97db1cd39a3b859c31af37f9378adde48b2fb8ed7784ac32928ea274b0"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "name": "equipamento",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa auxiliar. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "review",
+      "pass": true,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "c9c6204a0aa3b0f9ae96aa6f29615c53210a3d9e60d571c1c47d440300c0a0ea"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-02",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa auxiliar.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "local",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras norte.",
+      "expected_status": "review",
+      "pass": true,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "7f6bcf27ddc58605a8f68663bbcaeb6b9fb7e58924508d417188b5797c4fed69"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-08",
+              "quote": "A execução deve ocorrer em galeria de amostras norte.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": [
+          "location"
+        ]
+      }
+    }
+  ],
+  "cases": [
+    {
+      "group": "obrigacao",
+      "name": "equipamento_posposto",
+      "description": "O coletor de névoa central é o equipamento exigido. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "identities_match",
+      "pass": false,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "6306f591759f58c98e53e9209b47312a261f8861e37197c4417cb77f85a3f3ae"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": false,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "6306f591759f58c98e53e9209b47312a261f8861e37197c4417cb77f85a3f3ae"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "obrigacao",
+      "name": "local_posposto",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A galeria de amostras sul é o local obrigatório de execução.",
+      "expected_status": "identities_match",
+      "pass": false,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "1f44ec720409a715802e5e87a391c1cf702e7952673cfe8c2c232bd55b792191"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": false,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "1f44ec720409a715802e5e87a391c1cf702e7952673cfe8c2c232bd55b792191"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "obrigacao",
+      "name": "duas_oracoes",
+      "description": "Para realizar o serviço, utilizar o coletor da linha central e executar a atividade na galeria sul de amostragem.",
+      "expected_status": "identities_match",
+      "pass": false,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "6481aad2e63a950568cb46a1451e6f5e4ee527bb4b7b927d282d862dbacb7fb2"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {}
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": false,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "6481aad2e63a950568cb46a1451e6f5e4ee527bb4b7b927d282d862dbacb7fb2"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {}
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "obrigacao",
+      "name": "espacos",
+      "description": "Usar obrigatoriamente o equipamento  coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "identities_match",
+      "pass": false,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "c192eead0f3c0b6fb0fe26c696b72bbd87746eff779919ef3f5778f6636e8f5b"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "asset": "unresolved_identity_requirement"
+          }
+        },
+        "conflicts": []
+      },
+      "candidate_pass": false,
+      "candidate": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "c192eead0f3c0b6fb0fe26c696b72bbd87746eff779919ef3f5778f6636e8f5b"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "asset": "unresolved_identity_requirement"
+          }
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "mudanca",
+      "name": "equipamento",
+      "description": "Deverá ser empregado o coletor de névoa auxiliar. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "review",
+      "pass": false,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "c0e75814b30d39c8d76b84a5b1f73305dbc6fc0957e3e2ba910c86ae339bb89c"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": false,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "c0e75814b30d39c8d76b84a5b1f73305dbc6fc0957e3e2ba910c86ae339bb89c"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "mudanca",
+      "name": "local",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. É obrigatória a execução na galeria de amostras norte.",
+      "expected_status": "review",
+      "pass": false,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "287cc25b024cc2e995432939e029a23c1cf47220f48ff72735eb953fe3ebcbe0"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": false,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "287cc25b024cc2e995432939e029a23c1cf47220f48ff72735eb953fe3ebcbe0"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "mudanca",
+      "name": "dentro_do_padrao",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. Executar obrigatoriamente em sala de ensaios úmidos.",
+      "expected_status": "review",
+      "pass": true,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "60dc93be0c86d4507185444b1cae76600aaf6ab971728da34b14030b041d45a7"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "SALA-ENSAIO-10",
+              "quote": "Executar obrigatoriamente em sala de ensaios úmidos.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": [
+          "location"
+        ]
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "60dc93be0c86d4507185444b1cae76600aaf6ab971728da34b14030b041d45a7"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "SALA-ENSAIO-10",
+              "quote": "Executar obrigatoriamente em sala de ensaios úmidos.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": [
+          "location"
+        ]
+      }
+    },
+    {
+      "group": "mudanca",
+      "name": "proibicao",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul. É vedada a utilização do coletor de névoa central.",
+      "expected_status": "review",
+      "pass": false,
+      "result": {
+        "status": "identities_match",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "2edd27fe77a41762a80f88487051a683ba427578556376cc743126c6129dbd2f"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "2edd27fe77a41762a80f88487051a683ba427578556376cc743126c6129dbd2f"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "asset": "identity_requirement_prohibited"
+          }
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "contexto",
+      "name": "historico",
+      "description": "O coletor de névoa central foi utilizado na vistoria anterior. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "unverified",
+      "pass": true,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "dc7744114ad4808fc56f896c83d26037a89305e4882cc633306d986a3fa238ce"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "dc7744114ad4808fc56f896c83d26037a89305e4882cc633306d986a3fa238ce"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "contexto",
+      "name": "candidato",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. A galeria de amostras sul está em avaliação para uso futuro.",
+      "expected_status": "unverified",
+      "pass": true,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "0af82c849f4ead7f51f0f6d56b5c7c59fe9961ca0f878157985a1150bf39e279"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "0af82c849f4ead7f51f0f6d56b5c7c59fe9961ca0f878157985a1150bf39e279"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "contexto",
+      "name": "citacao_indireta",
+      "description": "O exemplo de proposta diz: usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "unverified",
+      "pass": true,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "b605ff225e14b4e69e905ac09c63f3c36256b3c30abe8dbdd16b3741a02f5a8e"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "b605ff225e14b4e69e905ac09c63f3c36256b3c30abe8dbdd16b3741a02f5a8e"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "contexto",
+      "name": "lista_de_exemplo",
+      "description": "Exemplo de equipamento: coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "unverified",
+      "pass": true,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "060e0eec767679cbc383f18bae731a93a39f47f9da045a631a744e76ff527625"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "060e0eec767679cbc383f18bae731a93a39f47f9da045a631a744e76ff527625"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "ambiguo",
+      "name": "condicao_inicial",
+      "description": "Se a manutenção for concluída, usar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "unverified",
+      "pass": true,
+      "result": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "1469a88f66387caf0ca7332f7f8a56cf12454b9e87c28aec7d86153d7a2b648e"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "unverified",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "1469a88f66387caf0ca7332f7f8a56cf12454b9e87c28aec7d86153d7a2b648e"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {}
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "ambiguo",
+      "name": "condicao_final",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central se disponível. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "review",
+      "pass": true,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "b3af78ee7367c57e9323e8ad02221f0bdc70bdb9c1b2a305b211c97bdefebb41"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "asset": "unresolved_identity_requirement"
+          }
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "b3af78ee7367c57e9323e8ad02221f0bdc70bdb9c1b2a305b211c97bdefebb41"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "asset": "unresolved_identity_requirement"
+          }
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "ambiguo",
+      "name": "campo_em_conflito",
+      "description": "Local de execução: GAL-AMOSTRA-08\nUsar obrigatoriamente o equipamento coletor de névoa central. A execução deve ocorrer em galeria de amostras sul.",
+      "expected_status": "review",
+      "pass": true,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "aae3299039ca320ee58c7a6ed5a784a4712a4f050234f1534df3d8b27ec333ec"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "location": "conflicting_identifiers"
+          }
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "aae3299039ca320ee58c7a6ed5a784a4712a4f050234f1534df3d8b27ec333ec"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "location": "conflicting_identifiers"
+          }
+        },
+        "conflicts": []
+      }
+    },
+    {
+      "group": "ambiguo",
+      "name": "alternativa",
+      "description": "Usar obrigatoriamente o equipamento coletor de névoa central. Executar obrigatoriamente em galeria de amostras sul ou sala de ensaios úmidos.",
+      "expected_status": "review",
+      "pass": true,
+      "result": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "f8986b07ea60bba4371ea2d347283798b896eb8cafe78961590b52042928921d"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "location": "unresolved_identity_requirement"
+          }
+        },
+        "conflicts": []
+      },
+      "candidate_pass": true,
+      "candidate": {
+        "status": "review",
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et.json",
+            "document_sha256": "d381495c3a1b004e4fef495f47fdbdc58a9f0b25b7d9e9f654c8aab47aa609e8"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu.json",
+            "document_sha256": "f8986b07ea60bba4371ea2d347283798b896eb8cafe78961590b52042928921d"
+          }
+        },
+        "evidence": {
+          "et": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "6.3",
+              "source": "et.json"
+            },
+            "location": {
+              "identifier": "GAL-AMOSTRA-07",
+              "quote": "A execução deve ocorrer em galeria de amostras sul.",
+              "ref": "6.3",
+              "source": "et.json"
+            }
+          },
+          "ppu": {
+            "asset": {
+              "identifier": "COL-NEVOA-01",
+              "quote": "Usar obrigatoriamente o equipamento coletor de névoa central.",
+              "ref": "Item 2.04 / descrição",
+              "source": "ppu.json"
+            }
+          }
+        },
+        "issues": {
+          "et": {},
+          "ppu": {
+            "location": "unresolved_identity_requirement"
+          }
+        },
+        "conflicts": []
+      }
+    }
+  ]
+}

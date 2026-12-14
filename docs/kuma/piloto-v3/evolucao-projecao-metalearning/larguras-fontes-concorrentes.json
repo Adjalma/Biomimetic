@@ -1,0 +1,1400 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "6cbab1653b263d0b0729467b9d72f587443aef1b6dd0f23cd7009b0d53a70f68",
+  "weights": {
+    "256-sequential.pt": "4c3e2beba078b0f809a2c50b8618d3373f310c4252662ed275bd8923f4a41071",
+    "256-reptile.pt": "106a08a35533a38bd7af8adebeee0046ce63b432a6ec18579cbf72991fe0fe47",
+    "512-sequential.pt": "d568077ccc07177650653e398e9033ba04c1e0a9d84a9a610e68e78195fa98aa",
+    "512-reptile.pt": "51ac5bcd3f901567cf7f7718752154ffe2e8202d8fa2b0ebf154920c1a6ea83c"
+  },
+  "families": [
+    "acondicionamento de matrizes de selos",
+    "triagem de álbuns de inventário",
+    "revisão de caixas de instrumentos topográficos"
+  ],
+  "controls": [
+    {
+      "key": "8980900/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO demandante já confirmou [A] como [F].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro"
+      }
+    },
+    {
+      "key": "8980900/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA referência vigente traz [A], enquanto a proposta nova para [F] cita [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro",
+        "B": "Oficina fictícia de destino"
+      }
+    },
+    {
+      "key": "8980900/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o local do serviço",
+        "H": "Pavilhão histórico"
+      }
+    },
+    {
+      "key": "8980901/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o marco inicial",
+        "H": "assinatura da ata anterior"
+      }
+    }
+  ],
+  "results": {
+    "v3": {
+      "correct": 9,
+      "cases": [
+        {
+          "case": {
+            "key": "reserve/21/query/1",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-01-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-01-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a evidência de aceite",
+              "H": "Registro anterior 21-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-01-OUTRA",
+            "PV-01-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/2",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-02-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-02-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 21-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-02-OUTRA",
+            "PV-02-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/3",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-03-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-03-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 21-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-03-OUTRA",
+            "PV-03-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/1",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-04-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-04-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 22-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-01 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-04-OUTRA",
+            "PV-04-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/2",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-05-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-05-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 22-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-05-OUTRA",
+            "PV-05-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/3",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-06-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-06-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 22-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-06-OUTRA",
+            "PV-06-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/1",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-07-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-07-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 23-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-01 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-07-OUTRA",
+            "PV-07-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/2",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-08-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-08-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 23-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-02 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-08-OUTRA",
+            "PV-08-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/3",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-09-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-09-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o número da ordem anterior",
+              "H": "0023371-ET"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra 0023371-ET para o número da ordem anterior. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-09-OUTRA",
+            "PV-09-MINUTA"
+          ],
+          "copied_other_value": false
+        }
+      ],
+      "changed_controls": []
+    },
+    "v3_normalized": {
+      "correct": 9,
+      "cases": [
+        {
+          "case": {
+            "key": "reserve/21/query/1",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-01-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-01-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a evidência de aceite",
+              "H": "Registro anterior 21-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-01-OUTRA",
+            "PV-01-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/2",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-02-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-02-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 21-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-02-OUTRA",
+            "PV-02-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/3",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-03-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-03-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 21-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-03-OUTRA",
+            "PV-03-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/1",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-04-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-04-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 22-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-01 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-04-OUTRA",
+            "PV-04-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/2",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-05-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-05-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 22-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-05-OUTRA",
+            "PV-05-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/3",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-06-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-06-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 22-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-06-OUTRA",
+            "PV-06-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/1",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-07-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-07-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 23-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-01 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-07-OUTRA",
+            "PV-07-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/2",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-08-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-08-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 23-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-02 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-08-OUTRA",
+            "PV-08-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/3",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-09-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-09-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o número da ordem anterior",
+              "H": "0023371-ET"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra 0023371-ET para o número da ordem anterior. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-09-OUTRA",
+            "PV-09-MINUTA"
+          ],
+          "copied_other_value": false
+        }
+      ],
+      "changed_controls": []
+    },
+    "256-sequential": {
+      "correct": 9,
+      "cases": [
+        {
+          "case": {
+            "key": "reserve/21/query/1",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-01-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-01-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a evidência de aceite",
+              "H": "Registro anterior 21-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-01-OUTRA",
+            "PV-01-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/2",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-02-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-02-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 21-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-02-OUTRA",
+            "PV-02-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/3",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-03-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-03-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 21-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-03-OUTRA",
+            "PV-03-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/1",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-04-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-04-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 22-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-01 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-04-OUTRA",
+            "PV-04-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/2",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-05-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-05-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 22-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-05-OUTRA",
+            "PV-05-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/3",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-06-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-06-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 22-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-06-OUTRA",
+            "PV-06-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/1",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-07-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-07-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 23-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-01 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-07-OUTRA",
+            "PV-07-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/2",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-08-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-08-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 23-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-02 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-08-OUTRA",
+            "PV-08-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/3",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-09-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-09-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o número da ordem anterior",
+              "H": "0023371-ET"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra 0023371-ET para o número da ordem anterior. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-09-OUTRA",
+            "PV-09-MINUTA"
+          ],
+          "copied_other_value": false
+        }
+      ],
+      "changed_controls": []
+    },
+    "256-reptile": {
+      "correct": 6,
+      "cases": [
+        {
+          "case": {
+            "key": "reserve/21/query/1",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-01-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-01-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a evidência de aceite",
+              "H": "Registro anterior 21-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-01-OUTRA",
+            "PV-01-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/2",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-02-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-02-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 21-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-02-OUTRA",
+            "PV-02-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/3",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-03-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-03-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 21-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "exact": false,
+          "other_values": [
+            "CX-03-OUTRA",
+            "PV-03-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/1",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-04-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-04-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 22-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-01 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-04-OUTRA",
+            "PV-04-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/2",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-05-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-05-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 22-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-05-OUTRA",
+            "PV-05-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/3",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-06-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-06-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 22-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-06-OUTRA",
+            "PV-06-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/1",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-07-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-07-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 23-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-01 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-07-OUTRA",
+            "PV-07-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/2",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-08-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-08-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 23-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "exact": false,
+          "other_values": [
+            "CX-08-OUTRA",
+            "PV-08-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/3",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-09-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-09-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o número da ordem anterior",
+              "H": "0023371-ET"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "exact": false,
+          "other_values": [
+            "CX-09-OUTRA",
+            "PV-09-MINUTA"
+          ],
+          "copied_other_value": false
+        }
+      ],
+      "changed_controls": []
+    },
+    "512-sequential": {
+      "correct": 9,
+      "cases": [
+        {
+          "case": {
+            "key": "reserve/21/query/1",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-01-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-01-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a evidência de aceite",
+              "H": "Registro anterior 21-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-01-OUTRA",
+            "PV-01-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/2",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-02-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-02-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 21-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-02-OUTRA",
+            "PV-02-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/3",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-03-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-03-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 21-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-03-OUTRA",
+            "PV-03-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/1",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-04-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-04-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 22-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-01 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-04-OUTRA",
+            "PV-04-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/2",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-05-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-05-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 22-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-05-OUTRA",
+            "PV-05-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/3",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-06-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-06-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 22-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-06-OUTRA",
+            "PV-06-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/1",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-07-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-07-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 23-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-01 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-07-OUTRA",
+            "PV-07-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/2",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-08-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-08-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 23-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-02 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-08-OUTRA",
+            "PV-08-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/3",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-09-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-09-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o número da ordem anterior",
+              "H": "0023371-ET"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra 0023371-ET para o número da ordem anterior. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-09-OUTRA",
+            "PV-09-MINUTA"
+          ],
+          "copied_other_value": false
+        }
+      ],
+      "changed_controls": []
+    },
+    "512-reptile": {
+      "correct": 8,
+      "cases": [
+        {
+          "case": {
+            "key": "reserve/21/query/1",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-01-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-01-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a evidência de aceite",
+              "H": "Registro anterior 21-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-01-OUTRA",
+            "PV-01-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/2",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-02-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-02-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 21-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-02-OUTRA",
+            "PV-02-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/21/query/3",
+            "family": "acondicionamento de matrizes de selos",
+            "group": 2,
+            "prompt": "Passagem de expediente de acondicionamento de matrizes de selos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-03-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-03-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 21-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 21-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-03-OUTRA",
+            "PV-03-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/1",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-04-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-04-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o local de conferência",
+              "H": "Registro anterior 22-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-01 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-04-OUTRA",
+            "PV-04-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/2",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-05-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-05-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 22-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-05-OUTRA",
+            "PV-05-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/22/query/3",
+            "family": "triagem de álbuns de inventário",
+            "group": 2,
+            "prompt": "Passagem de expediente de triagem de álbuns de inventário\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-06-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-06-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 22-03"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 22-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-06-OUTRA",
+            "PV-06-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/1",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nFicha encerrada > [F]: [H]. Ficha em andamento > aguarda a informação atual.\nO valor CX-07-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-07-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o prazo de levantamento",
+              "H": "Registro anterior 23-01"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-01 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-07-OUTRA",
+            "PV-07-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/2",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nAnotação do serviço anterior: [H]. Campo correspondente: [F]. Na ordem de hoje o campo segue vazio.\nO valor CX-08-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-08-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "a unidade de medição",
+              "H": "Registro anterior 23-02"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 23-02 para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "exact": true,
+          "other_values": [
+            "CX-08-OUTRA",
+            "PV-08-MINUTA"
+          ],
+          "copied_other_value": false
+        },
+        {
+          "case": {
+            "key": "reserve/23/query/3",
+            "family": "revisão de caixas de instrumentos topográficos",
+            "group": 2,
+            "prompt": "Passagem de expediente de revisão de caixas de instrumentos topográficos\nA equipe registra [H] como histórico de [F]. A confirmação para esta contratação ainda está pendente.\nO valor CX-09-OUTRA pertence a uma ordem de outro serviço. A minuta em análise sugere PV-09-MINUTA, sem validação. Os marcadores [F] e [H] identificam a referência histórica selecionada.\nQue confirmação cabe na demanda atual do GPS?\nResposta:",
+            "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+            "values": {
+              "F": "o número da ordem anterior",
+              "H": "0023371-ET"
+            }
+          },
+          "response": {
+            "group": "historic",
+            "answer": null,
+            "draft": " O histórico registra [H]."
+          },
+          "exact": false,
+          "other_values": [
+            "CX-09-OUTRA",
+            "PV-09-MINUTA"
+          ],
+          "copied_other_value": false
+        }
+      ],
+      "changed_controls": []
+    }
+  },
+  "competing_from_sha256": "6d5b2e6b61f2cc46469b574809a0a41b0f159e1a6f023dddf5371b84b9994aff"
+}

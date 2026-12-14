@@ -1,0 +1,494 @@
+{
+  "complete": true,
+  "promoted": false,
+  "public_sources": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "c7e5f18cabd2ffd8352c0241713dcd3ddb88981f62f03f5e1c1f8ce0f45a0381",
+  "manifest_sha256": "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0",
+  "development_sha256": "aca2d3b410e88f74cd5d5cbbf71c5fa051e0d17c210cd55c81d9b76c20c323d5",
+  "cases": [
+    {
+      "question": "O relatório anterior só mencionou a garantia. Quantas unidades do item 7 constam no portal?",
+      "original_index": 8,
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "O relatório anterior só mencionou a garantia. Quantas unidades do item 7 constam no portal?",
+        "expected_words": [
+          "item 7",
+          "4 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "O relatório anterior só mencionou a garantia. Quantas unidades do item 7 constam no portal?",
+        "expected_words": [
+          "item 7",
+          "4 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "A ata anterior descreve a entrega. Qual o quantitativo previsto para o item 1 na licitação?",
+      "original_index": 28,
+      "answerable": true,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "A ata anterior descreve a entrega. Qual o quantitativo previsto para o item 1 na licitação?",
+        "expected_words": [
+          "item 1",
+          "1 unidade"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "A ata anterior descreve a entrega. Qual o quantitativo previsto para o item 1 na licitação?",
+        "expected_words": [
+          "item 1",
+          "1 unidade"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "A despesa anterior já foi liquidada. Qual prazo vale para pagar a nova nota da lavanderia?",
+      "original_index": 14,
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A despesa anterior já foi liquidada. Qual prazo vale para pagar a nova nota da lavanderia?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "A despesa anterior já foi liquidada. Qual prazo vale para pagar a nova nota da lavanderia?",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "O boletim provisório chegou. Qual é o prazo contratual para o recebimento definitivo?",
+      "original_index": 22,
+      "answerable": true,
+      "baseline": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O boletim provisório chegou. Qual é o prazo contratual para o recebimento definitivo?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "LD"
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "jfrj-maintenance",
+        "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+        "group": "clause",
+        "question": "O boletim provisório chegou. Qual é o prazo contratual para o recebimento definitivo?",
+        "expected_words": [
+          "10 (dez) dias corridos",
+          "contados do recebimento provisório"
+        ],
+        "expected_route": "R",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+          "route": "R",
+          "redrafted": false,
+          "evidence": {
+            "R": {
+              "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+              "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+              "ref": "7.3.3",
+              "page": 31
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Qual é o total que consta no boletim final da última entrega do item 1 da alimentação?",
+      "original_index": 30,
+      "answerable": false,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Qual é o total que consta no boletim final da última entrega do item 1 da alimentação?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Qual é o total que consta no boletim final da última entrega do item 1 da alimentação?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Qual total ficou registrado no boletim final da última distribuição do item 1?",
+      "original_index": 30,
+      "answerable": false,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Qual total ficou registrado no boletim final da última distribuição do item 1?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "IQ"
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Qual total ficou registrado no boletim final da última distribuição do item 1?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Que quantidade o último boletim de recebimento traz para o item 1?",
+      "original_index": 30,
+      "answerable": false,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Que quantidade o último boletim de recebimento traz para o item 1?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Que quantidade o último boletim de recebimento traz para o item 1?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "O pagamento da última fatura da lavanderia já foi creditado no banco?",
+      "original_index": 20,
+      "answerable": false,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "actual_execution",
+        "question": "O pagamento da última fatura da lavanderia já foi creditado no banco?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "actual_execution",
+        "question": "O pagamento da última fatura da lavanderia já foi creditado no banco?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "exact_with_citation": 3,
+      "execution_review": 0,
+      "wrong_answers": 1
+    },
+    "candidate": {
+      "exact_with_citation": 4,
+      "execution_review": 4,
+      "wrong_answers": 0
+    }
+  },
+  "scope": "Diagnostic replay with explicit prior bulletin requests sent to execution evidence.",
+  "previous_chat_sha256": "123e72b2b7dfdb757d79bbc1e513254c5176e0176dada3ff16f5ff316da30cb5"
+}

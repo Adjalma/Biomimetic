@@ -1,0 +1,998 @@
+{
+  "scope": "Official PNCP amounts and units in fictional ET/PPU overlays",
+  "notices": 5,
+  "cases": 18,
+  "exact": 18,
+  "records": [
+    {
+      "notice": "official-materials",
+      "published_item": 1,
+      "change": "equivalente",
+      "layout": "negrito",
+      "sources": {
+        "quantity": {
+          "text": "100",
+          "quote": "100.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "100",
+        "ppu_quantity": "100",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 100 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "100",
+        "ppu_quantity": "100",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 100 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "official-materials",
+      "published_item": 1,
+      "change": "proposta_alterada",
+      "layout": "negrito",
+      "sources": {
+        "quantity": {
+          "text": "100",
+          "quote": "100.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "100",
+        "ppu_quantity": "100,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 100 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "100",
+        "ppu_quantity": "100,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 100 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "official-materials",
+      "published_item": 56,
+      "change": "equivalente",
+      "layout": "rotulos_estendidos",
+      "sources": {
+        "quantity": {
+          "text": "50",
+          "quote": "50.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 56 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 56 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "50",
+        "ppu_quantity": "50",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 50 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "50",
+        "ppu_quantity": "50",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 50 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "official-materials",
+      "published_item": 56,
+      "change": "proposta_alterada",
+      "layout": "rotulos_estendidos",
+      "sources": {
+        "quantity": {
+          "text": "50",
+          "quote": "50.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 56 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 56 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "50",
+        "ppu_quantity": "50,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 50 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "50",
+        "ppu_quantity": "50,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 50 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "official-materials",
+      "published_item": 110,
+      "change": "equivalente",
+      "layout": "negrito",
+      "sources": {
+        "quantity": {
+          "text": "200",
+          "quote": "200.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 110 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 110 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "200",
+        "ppu_quantity": "200",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 200 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "200",
+        "ppu_quantity": "200",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 200 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "official-materials",
+      "published_item": 110,
+      "change": "proposta_alterada",
+      "layout": "negrito",
+      "sources": {
+        "quantity": {
+          "text": "200",
+          "quote": "200.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 110 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/34023077000107/compras/2024/85/itens",
+          "ref": "Item 110 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "200",
+        "ppu_quantity": "200,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 200 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "200",
+        "ppu_quantity": "200,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 200 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "ufsm-equipment",
+      "published_item": 1,
+      "change": "equivalente",
+      "layout": "sublinhado",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "ufsm-equipment",
+      "published_item": 1,
+      "change": "proposta_alterada",
+      "layout": "sublinhado",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "ufsm-equipment",
+      "published_item": 37,
+      "change": "equivalente",
+      "layout": "abreviada",
+      "sources": {
+        "quantity": {
+          "text": "2",
+          "quote": "2.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 37 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 37 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "2",
+        "ppu_quantity": "2",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 2 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "2",
+        "ppu_quantity": "2",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 2 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "ufsm-equipment",
+      "published_item": 37,
+      "change": "proposta_alterada",
+      "layout": "abreviada",
+      "sources": {
+        "quantity": {
+          "text": "2",
+          "quote": "2.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 37 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 37 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "2",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 2 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "2",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 2 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "ufsm-equipment",
+      "published_item": 72,
+      "change": "equivalente",
+      "layout": "sublinhado",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 72 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 72 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "ufsm-equipment",
+      "published_item": 72,
+      "change": "proposta_alterada",
+      "layout": "sublinhado",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 72 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "Unidade",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+          "ref": "Item 72 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "ufsm-laundry",
+      "published_item": 1,
+      "change": "equivalente",
+      "layout": "rotulos_estendidos",
+      "sources": {
+        "quantity": {
+          "text": "24",
+          "quote": "24.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "UNIDADE",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "24",
+        "ppu_quantity": "24",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 24 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "24",
+        "ppu_quantity": "24",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 24 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "ufsm-laundry",
+      "published_item": 1,
+      "change": "proposta_alterada",
+      "layout": "rotulos_estendidos",
+      "sources": {
+        "quantity": {
+          "text": "24",
+          "quote": "24.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "UNIDADE",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "24",
+        "ppu_quantity": "24,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 24 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "24",
+        "ppu_quantity": "24,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidades | 24 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidades | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "jfrj-maintenance",
+      "published_item": 1,
+      "change": "equivalente",
+      "layout": "sublinhado",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "  UN",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "jfrj-maintenance",
+      "published_item": 1,
+      "change": "proposta_alterada",
+      "layout": "sublinhado",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "  UN",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    {
+      "notice": "school-food",
+      "published_item": 1,
+      "change": "equivalente",
+      "layout": "negrito",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "UND",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    {
+      "notice": "school-food",
+      "published_item": 1,
+      "change": "proposta_alterada",
+      "layout": "negrito",
+      "sources": {
+        "quantity": {
+          "text": "1",
+          "quote": "1.0",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+          "ref": "Item 1 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "UND",
+          "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+          "ref": "Item 1 / unidadeMedida",
+          "page": null
+        }
+      },
+      "exact": true,
+      "measured": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "conferência fictícia de itens publicados",
+        "et_quantity": "1",
+        "ppu_quantity": "1,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conferência fictícia de itens publicados | unidade | 1 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | registro fictício de vistoria | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "registro fictício de vistoria",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    }
+  ]
+}

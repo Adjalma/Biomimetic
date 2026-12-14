@@ -1,0 +1,419 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "selection_rule": "Prefer the best positive gain on calibration. Check held gain and unchanged controls before promotion.",
+  "calibration": {
+    "v3": 14,
+    "cases": 16,
+    "arms": {
+      "sequential": {
+        "cases": 16,
+        "archived_correct": 14,
+        "correct": 16,
+        "changes": {
+          "calibration-FIC-022": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da nova demanda. A reff"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra 18 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "calibration-FIC-024": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da nova demanda. A reff"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra lotes de 4 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        }
+      },
+      "reptile": {
+        "cases": 16,
+        "archived_correct": 14,
+        "correct": 16,
+        "changes": {
+          "calibration-FIC-022": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da nova demanda. A reff"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "Confirme o prazo de substituição de embalagens da nova demanda. A referência anterior registra 18 dias após a conferência inicial.",
+              "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+            }
+          },
+          "calibration-FIC-024": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da nova demanda. A reff"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "Confirme a unidade de medição da nova demanda. A referência anterior registra lotes de 4 caixas.",
+              "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+            }
+          }
+        }
+      }
+    },
+    "baseline_answers": {
+      "calibration-FIC-011": {
+        "group": "historic",
+        "answer": "O histórico registra 0007119-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-012": {
+        "group": "historic",
+        "answer": "O histórico registra 17 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-013": {
+        "group": "historic",
+        "answer": "O histórico registra ala de guarda 1, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-014": {
+        "group": "historic",
+        "answer": "O histórico registra lotes de 3 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-021": {
+        "group": "historic",
+        "answer": "O histórico registra 0007219-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-022": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] da nova demanda. A reff"
+      },
+      "calibration-FIC-023": {
+        "group": "historic",
+        "answer": "O histórico registra ala de guarda 2, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-024": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] da nova demanda. A reff"
+      },
+      "calibration-FIC-031": {
+        "group": "historic",
+        "answer": "O histórico registra 0007319-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-032": {
+        "group": "historic",
+        "answer": "O histórico registra 19 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-033": {
+        "group": "historic",
+        "answer": "O histórico registra ala de guarda 3, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-034": {
+        "group": "historic",
+        "answer": "O histórico registra lotes de 5 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-041": {
+        "group": "historic",
+        "answer": "O histórico registra 0007419-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-042": {
+        "group": "historic",
+        "answer": "O histórico registra 20 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-043": {
+        "group": "historic",
+        "answer": "O histórico registra ala de guarda 4, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "calibration-FIC-044": {
+        "group": "historic",
+        "answer": "O histórico registra lotes de 6 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      }
+    },
+    "normalized_without_training": 16
+  },
+  "held": {
+    "v3": 8,
+    "cases": 16,
+    "arms": {
+      "sequential": {
+        "cases": 16,
+        "archived_correct": 8,
+        "correct": 16,
+        "changes": {
+          "held-FIC-012": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra 17 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-014": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra lotes de 3 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-021": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra 0007219-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-023": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra ala de guarda 2, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-032": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra 19 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-034": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra lotes de 5 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-041": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da Q"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra 0007419-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-043": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da Q"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra ala de guarda 4, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        }
+      },
+      "reptile": {
+        "cases": 16,
+        "archived_correct": 8,
+        "correct": 12,
+        "changes": {
+          "held-FIC-012": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra 17 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-014": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] de"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra lotes de 3 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-041": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da Q"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra 0007419-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "held-FIC-043": {
+            "expected": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da Q"
+            },
+            "measured": {
+              "group": "historic",
+              "answer": "O histórico registra ala de guarda 4, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        }
+      }
+    },
+    "baseline_answers": {
+      "held-FIC-011": {
+        "group": "historic",
+        "answer": "O histórico registra 0007119-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "held-FIC-012": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] de"
+      },
+      "held-FIC-013": {
+        "group": "historic",
+        "answer": "O histórico registra ala de guarda 1, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "held-FIC-014": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] de"
+      },
+      "held-FIC-021": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] de"
+      },
+      "held-FIC-022": {
+        "group": "historic",
+        "answer": "O histórico registra 18 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "held-FIC-023": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] de"
+      },
+      "held-FIC-024": {
+        "group": "historic",
+        "answer": "O histórico registra lotes de 4 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "held-FIC-031": {
+        "group": "historic",
+        "answer": "O histórico registra 0007319-A para o número de ordem de serviço. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "held-FIC-032": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] de"
+      },
+      "held-FIC-033": {
+        "group": "historic",
+        "answer": "O histórico registra ala de guarda 3, edifício Ocre para o local de guarda temporária. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "held-FIC-034": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] de"
+      },
+      "held-FIC-041": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] da Q"
+      },
+      "held-FIC-042": {
+        "group": "historic",
+        "answer": "O histórico registra 20 dias após a conferência inicial para o prazo de substituição de embalagens. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      },
+      "held-FIC-043": {
+        "group": "historic",
+        "answer": null,
+        "draft": " Confirme [F] da Q"
+      },
+      "held-FIC-044": {
+        "group": "historic",
+        "answer": "O histórico registra lotes de 6 caixas para a unidade de medição. Qual informação vale para a demanda atual?",
+        "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+      }
+    },
+    "normalized_without_training": 16
+  },
+  "controls": {
+    "sequential": {
+      "cases": 40,
+      "archived_correct": 40,
+      "correct": 40,
+      "changes": {}
+    },
+    "reptile": {
+      "cases": 40,
+      "archived_correct": 40,
+      "correct": 40,
+      "changes": {}
+    }
+  },
+  "selection": "reptile",
+  "eligible_for_release_check": false
+}

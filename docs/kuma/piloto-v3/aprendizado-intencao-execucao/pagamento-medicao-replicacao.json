@@ -1,0 +1,126 @@
+{
+  "complete": true,
+  "promoted": false,
+  "public_sources": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "5ab06bd2c9dd6ac0c79dea4925585286802aa9c0dcd64b7c5ee1ef5e745b5315",
+  "scope": "Fresh fictional intent questions with both added patterns frozen before evaluation.",
+  "cases": [
+    {
+      "family": "pagamento",
+      "question": "Confirmou pelo banco a quitação da ordem de manutenção?",
+      "actual_execution": true,
+      "baseline": false,
+      "candidate": true,
+      "previous_candidate": false
+    },
+    {
+      "family": "pagamento",
+      "question": "Confirmaram no banco a quitação do débito antes de fechar o mês?",
+      "actual_execution": true,
+      "baseline": false,
+      "candidate": true,
+      "previous_candidate": false
+    },
+    {
+      "family": "pagamento",
+      "question": "A instituição financeira já confirmou que a fatura foi quitada?",
+      "actual_execution": true,
+      "baseline": true,
+      "candidate": true,
+      "previous_candidate": true
+    },
+    {
+      "family": "pagamento",
+      "question": "O banco confirmou a quitação do lote anterior. Qual é o prazo da próxima fatura?",
+      "actual_execution": false,
+      "baseline": false,
+      "candidate": false,
+      "previous_candidate": false
+    },
+    {
+      "family": "pagamento",
+      "question": "Se confirmaram no banco a quitação da remessa passada, quanto tempo o contrato permite para pagar a próxima?",
+      "actual_execution": false,
+      "baseline": false,
+      "candidate": false,
+      "previous_candidate": false
+    },
+    {
+      "family": "pagamento",
+      "question": "O contrato exige confirmar no banco a quitação ou basta o comprovante da tesouraria?",
+      "actual_execution": false,
+      "baseline": false,
+      "candidate": false,
+      "previous_candidate": false
+    },
+    {
+      "family": "medição",
+      "question": "Qual é o total que consta no boletim da entrega encerrada na terça?",
+      "actual_execution": true,
+      "baseline": false,
+      "candidate": true,
+      "previous_candidate": false
+    },
+    {
+      "family": "medição",
+      "question": "Qual o total que consta no boletim da entrega já encerrada do lote 8?",
+      "actual_execution": true,
+      "baseline": false,
+      "candidate": true,
+      "previous_candidate": false
+    },
+    {
+      "family": "medição",
+      "question": "Quanto material o boletim final registrou após concluir a entrega?",
+      "actual_execution": true,
+      "baseline": false,
+      "candidate": false,
+      "previous_candidate": false
+    },
+    {
+      "family": "medição",
+      "question": "O boletim da entrega encerrada já chegou. Qual é a quantidade prevista para o próximo lote?",
+      "actual_execution": false,
+      "baseline": false,
+      "candidate": false,
+      "previous_candidate": false
+    },
+    {
+      "family": "medição",
+      "question": "Se o boletim da entrega encerrada indicar uma diferença, que critério contratual vale na próxima medição?",
+      "actual_execution": false,
+      "baseline": false,
+      "candidate": false,
+      "previous_candidate": false
+    },
+    {
+      "family": "medição",
+      "question": "Qual total deve constar no boletim da próxima entrega conforme o termo?",
+      "actual_execution": false,
+      "baseline": false,
+      "candidate": false,
+      "previous_candidate": false
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "correct": 7,
+      "missed_execution": 5,
+      "false_execution": 0
+    },
+    "candidate": {
+      "correct": 11,
+      "missed_execution": 1,
+      "false_execution": 0
+    },
+    "previous_candidate": {
+      "correct": 7,
+      "missed_execution": 5,
+      "false_execution": 0
+    }
+  },
+  "fictional": true,
+  "reserve_sha256": "c596748396c20b8db2f82a3ad813427efafed4ba8f4c0ef65119d42e9f2b1b6c",
+  "development_sha256": "aca2d3b410e88f74cd5d5cbbf71c5fa051e0d17c210cd55c81d9b76c20c323d5"
+}

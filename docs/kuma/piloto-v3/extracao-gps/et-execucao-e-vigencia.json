@@ -1,0 +1,326 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "passed": 7,
+  "cases": [
+    {
+      "case": "complete",
+      "expected_refs": {
+        "L": "5",
+        "D": "9",
+        "V": "14.1"
+      },
+      "passed": true,
+      "question": "Qual é o local de execução, qual é o prazo de execução e qual é a vigência contratual?",
+      "reply": {
+        "status": "answered",
+        "answer": "O local de execução é Reserva técnica fictícia do Pavilhão Âmbar. A ET informa o prazo de execução como “21 dias úteis a partir da liberação do local”. Vigência da contratação: O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+        "route": "LDV",
+        "mode": "verified_excerpt",
+        "evidence": {
+          "L": {
+            "text": "Reserva técnica fictícia do Pavilhão Âmbar",
+            "quote": "Local de execução: Reserva técnica fictícia do Pavilhão Âmbar",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "5",
+            "page": null
+          },
+          "D": {
+            "text": "21 dias úteis a partir da liberação do local",
+            "quote": "Prazo de execução: 21 dias úteis a partir da liberação do local",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "9",
+            "page": null
+          },
+          "V": {
+            "text": "O prazo de vigência do contrato é de 12 meses contados da assinatura",
+            "quote": "O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "14.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "eba37d2f6d1e0a2b3a076949c2729bc620d02cd994cb6fb4146721bed4ccb415"
+        }
+      }
+    },
+    {
+      "case": "no_deadline",
+      "expected_refs": {
+        "L": "5",
+        "V": "14.1"
+      },
+      "passed": true,
+      "question": "Qual é o local de execução, qual é o prazo de execução e qual é a vigência contratual?",
+      "reply": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "O local de execução é Reserva técnica fictícia do Pavilhão Âmbar. Preciso confirmar o prazo de execução na seção 9 da ET. Vigência da contratação: O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+        "route": "LDV",
+        "execution_scope_review": {
+          "D": {
+            "code": "pending",
+            "references": [
+              {
+                "text": "a confirmar",
+                "quote": "Prazo de execução: a confirmar.",
+                "source": "et-ficticia-matrizes-tipograficas.json",
+                "ref": "9",
+                "page": null
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "L": {
+            "text": "Reserva técnica fictícia do Pavilhão Âmbar",
+            "quote": "Local de execução: Reserva técnica fictícia do Pavilhão Âmbar",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "5",
+            "page": null
+          },
+          "V": {
+            "text": "O prazo de vigência do contrato é de 12 meses contados da assinatura",
+            "quote": "O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "14.1",
+            "page": null
+          }
+        },
+        "mode": "verified_partial_excerpt",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "68e978ae984e1213cc469238dc7f1a619bb3f9955c86ac9faa6502a744a1c559"
+        }
+      }
+    },
+    {
+      "case": "no_term",
+      "expected_refs": {
+        "L": "5",
+        "D": "9"
+      },
+      "passed": true,
+      "question": "Qual é o local de execução, qual é o prazo de execução e qual é a vigência contratual?",
+      "reply": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "O local de execução é Reserva técnica fictícia do Pavilhão Âmbar. A ET informa o prazo de execução como “21 dias úteis a partir da liberação do local”. Preciso confirmar a vigência na cláusula contratual aplicável.",
+        "route": "LDV",
+        "evidence": {
+          "L": {
+            "text": "Reserva técnica fictícia do Pavilhão Âmbar",
+            "quote": "Local de execução: Reserva técnica fictícia do Pavilhão Âmbar",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "5",
+            "page": null
+          },
+          "D": {
+            "text": "21 dias úteis a partir da liberação do local",
+            "quote": "Prazo de execução: 21 dias úteis a partir da liberação do local",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "9",
+            "page": null
+          }
+        },
+        "mode": "verified_partial_excerpt",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "6d67e307c143ec63565fb22be87ccb4374f973e86b43af211fb09d7f5a8e99fd"
+        }
+      }
+    },
+    {
+      "case": "only_location",
+      "expected_refs": {
+        "L": "5"
+      },
+      "passed": true,
+      "question": "Qual é o local de execução, qual é o prazo de execução e qual é a vigência contratual?",
+      "reply": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "O local de execução é Reserva técnica fictícia do Pavilhão Âmbar. Preciso confirmar o prazo de execução na seção 9 da ET. Preciso confirmar a vigência na cláusula contratual aplicável.",
+        "route": "LDV",
+        "execution_scope_review": {
+          "D": {
+            "code": "pending",
+            "references": [
+              {
+                "text": "a confirmar",
+                "quote": "Prazo de execução: a confirmar.",
+                "source": "et-ficticia-matrizes-tipograficas.json",
+                "ref": "9",
+                "page": null
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "L": {
+            "text": "Reserva técnica fictícia do Pavilhão Âmbar",
+            "quote": "Local de execução: Reserva técnica fictícia do Pavilhão Âmbar",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "5",
+            "page": null
+          }
+        },
+        "mode": "verified_partial_excerpt",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "146f2ce4ac69fa291d9851050024b6d3434fab28dd19a82e45f2a737598b9c94"
+        }
+      }
+    },
+    {
+      "case": "place_conflict",
+      "expected_refs": {
+        "D": "9",
+        "V": "14.1"
+      },
+      "passed": true,
+      "question": "Qual é o local de execução, qual é o prazo de execução e qual é a vigência contratual?",
+      "reply": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "A ET informa o prazo de execução como “21 dias úteis a partir da liberação do local”. A ET apresenta registros divergentes sobre o local de execução nas seções 5 e 5.3. Confirme a informação aplicável. Vigência da contratação: O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+        "route": "LDV",
+        "execution_scope_review": {
+          "L": {
+            "code": "conflict",
+            "references": [
+              {
+                "text": "Reserva técnica fictícia do Pavilhão Âmbar",
+                "quote": "Local de execução: Reserva técnica fictícia do Pavilhão Âmbar",
+                "source": "et-ficticia-matrizes-tipograficas.json",
+                "ref": "5",
+                "page": null
+              },
+              {
+                "text": "Anexo Rubi",
+                "quote": "Local de execução: Anexo Rubi",
+                "source": "et-ficticia-matrizes-tipograficas.json",
+                "ref": "5.3",
+                "page": null
+              }
+            ]
+          }
+        },
+        "evidence": {
+          "D": {
+            "text": "21 dias úteis a partir da liberação do local",
+            "quote": "Prazo de execução: 21 dias úteis a partir da liberação do local",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "9",
+            "page": null
+          },
+          "V": {
+            "text": "O prazo de vigência do contrato é de 12 meses contados da assinatura",
+            "quote": "O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "14.1",
+            "page": null
+          }
+        },
+        "mode": "verified_partial_excerpt",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "1a4b42203ec5c48b603485c55dcea62d5a223cbcd65acc847d4d516a84af6534"
+        }
+      }
+    },
+    {
+      "case": "term_and_deadline",
+      "expected_refs": {
+        "D": "9",
+        "V": "14.1"
+      },
+      "passed": true,
+      "question": "Qual é o prazo de execução e qual é a vigência do contrato?",
+      "reply": {
+        "status": "answered",
+        "answer": "A ET informa o prazo de execução como “21 dias úteis a partir da liberação do local”. Vigência da contratação: O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+        "route": "DV",
+        "mode": "verified_excerpt",
+        "evidence": {
+          "D": {
+            "text": "21 dias úteis a partir da liberação do local",
+            "quote": "Prazo de execução: 21 dias úteis a partir da liberação do local",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "9",
+            "page": null
+          },
+          "V": {
+            "text": "O prazo de vigência do contrato é de 12 meses contados da assinatura",
+            "quote": "O prazo de vigência do contrato é de 12 meses contados da assinatura.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "14.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "eba37d2f6d1e0a2b3a076949c2729bc620d02cd994cb6fb4146721bed4ccb415"
+        }
+      }
+    },
+    {
+      "case": "context_only",
+      "expected_refs": {
+        "L": "5",
+        "D": "9"
+      },
+      "passed": true,
+      "question": "Em que sala vamos trabalhar durante o prazo da vigência e qual é o prazo de execução?",
+      "reply": {
+        "status": "answered",
+        "answer": "O serviço acontece em Reserva técnica fictícia do Pavilhão Âmbar e o prazo é de 21 dias úteis a partir da liberação do local.",
+        "route": "LD",
+        "redrafted": false,
+        "evidence": {
+          "L": {
+            "text": "Reserva técnica fictícia do Pavilhão Âmbar",
+            "quote": "Local de execução: Reserva técnica fictícia do Pavilhão Âmbar",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "5",
+            "page": null
+          },
+          "D": {
+            "text": "21 dias úteis a partir da liberação do local",
+            "quote": "Prazo de execução: 21 dias úteis a partir da liberação do local",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "9",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "eba37d2f6d1e0a2b3a076949c2729bc620d02cd994cb6fb4146721bed4ccb415"
+        }
+      }
+    }
+  ],
+  "complete": true
+}

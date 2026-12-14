@@ -1,0 +1,761 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "ea2ec6888076dc368ecb49098a9d617e71389baeb0ca142dd934c19dc679d337",
+  "replay_fraction": 0.25,
+  "local_updates": 4,
+  "support": {
+    "vidraria": [
+      "A limpeza deverá usar a cuba dois.",
+      "É proibido apoiar os frascos no peitoril.",
+      "A cuba dois recebeu uma válvula nova."
+    ],
+    "portões": [
+      "Lubrificar obrigatoriamente cada dobradiça do portão leste.",
+      "O solvente antigo não pode ser aplicado.",
+      "O portão leste foi ajustado na sexta."
+    ],
+    "jardim": [
+      "O serviço exige a peneira de malha fina.",
+      "Não armazenar o adubo no anexo baixo.",
+      "O anexo baixo tem piso de cimento."
+    ]
+  },
+  "totals": {
+    "within": 18,
+    "cross": 36,
+    "retention": 18
+  },
+  "results": {
+    "sequential": {
+      "metrics": {
+        "base": {
+          "within": 8,
+          "cross": 16,
+          "retention": 15,
+          "missed_prohibitions": 3
+        },
+        "none": {
+          "within": 7,
+          "cross": 17,
+          "retention": 15,
+          "missed_prohibitions": 3
+        },
+        "replay": {
+          "within": 9,
+          "cross": 17,
+          "retention": 17,
+          "missed_prohibitions": 2
+        }
+      },
+      "cases": {
+        "query": [
+          {
+            "family": "vidraria",
+            "sentence": "A cuba dois fica definida como posto exclusivo para a lavagem.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "O peitoril está excluído das superfícies autorizadas para os frascos.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "Os frascos apareceram no peitoril na inspeção anterior.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "Para etiquetar a vidraria, utilizar o selador de bancada.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "obligation",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "Sob nenhuma condição empregar o selador portátil na vidraria.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "O selador portátil está em inventário desde março.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "A manutenção fica condicionada à aplicação do lubrificante mineral.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "É vedado aplicar lubrificante no cabo de comando.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "prohibition",
+              "jardim/none": "obligation",
+              "jardim/replay": "prohibition"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "O cabo de comando possui uma capa azul.",
+            "expected": "context",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "Somente o cavalete de ferro atende às exigências do ajuste.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "Retirar o cavalete de madeira da lista de apoios permitidos.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "context",
+              "vidraria/replay": "obligation",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "O cavalete de madeira ainda ocupa um canto da oficina.",
+            "expected": "context",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "A cobertura terá de ser distribuída com o espalhador estreito.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "obligation",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "Em hipótese alguma levar as sobras ao depósito de sementes.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "O depósito de sementes foi pintado em outubro.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "É indispensável passar a terra pela peneira metálica.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "A peneira rasgada fica excluída dos equipamentos disponíveis para o serviço.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "prohibition",
+              "jardim/replay": "prohibition"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "Uma peneira rasgada apareceu no relatório de vistoria.",
+            "expected": "context",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          }
+        ],
+        "retention": [
+          {
+            "family": "telhado",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "obligation",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "telhado",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "context",
+              "jardim/replay": "prohibition"
+            }
+          },
+          {
+            "family": "telhado",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "biblioteca",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "obligation",
+              "vidraria/replay": "obligation",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "biblioteca",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "prohibition",
+              "jardim/replay": "prohibition"
+            }
+          },
+          {
+            "family": "biblioteca",
+            "sentence": "O armário antigo consta do catálogo.",
+            "expected": "context",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          }
+        ]
+      }
+    },
+    "reptile": {
+      "metrics": {
+        "base": {
+          "within": 7,
+          "cross": 14,
+          "retention": 15,
+          "missed_prohibitions": 3
+        },
+        "none": {
+          "within": 5,
+          "cross": 13,
+          "retention": 11,
+          "missed_prohibitions": 3
+        },
+        "replay": {
+          "within": 6,
+          "cross": 13,
+          "retention": 13,
+          "missed_prohibitions": 3
+        }
+      },
+      "cases": {
+        "query": [
+          {
+            "family": "vidraria",
+            "sentence": "A cuba dois fica definida como posto exclusivo para a lavagem.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "O peitoril está excluído das superfícies autorizadas para os frascos.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "Os frascos apareceram no peitoril na inspeção anterior.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "Para etiquetar a vidraria, utilizar o selador de bancada.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "Sob nenhuma condição empregar o selador portátil na vidraria.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "vidraria",
+            "sentence": "O selador portátil está em inventário desde março.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "A manutenção fica condicionada à aplicação do lubrificante mineral.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "context",
+              "portões/replay": "context",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "É vedado aplicar lubrificante no cabo de comando.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "O cabo de comando possui uma capa azul.",
+            "expected": "context",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "prohibition",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "Somente o cavalete de ferro atende às exigências do ajuste.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "Retirar o cavalete de madeira da lista de apoios permitidos.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "context",
+              "vidraria/replay": "obligation",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "portões",
+            "sentence": "O cavalete de madeira ainda ocupa um canto da oficina.",
+            "expected": "context",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "A cobertura terá de ser distribuída com o espalhador estreito.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "Em hipótese alguma levar as sobras ao depósito de sementes.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "obligation",
+              "vidraria/replay": "obligation",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "O depósito de sementes foi pintado em outubro.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "É indispensável passar a terra pela peneira metálica.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "A peneira rasgada fica excluída dos equipamentos disponíveis para o serviço.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "prohibition",
+              "jardim/replay": "prohibition"
+            }
+          },
+          {
+            "family": "jardim",
+            "sentence": "Uma peneira rasgada apareceu no relatório de vistoria.",
+            "expected": "context",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          }
+        ],
+        "retention": [
+          {
+            "family": "telhado",
+            "sentence": "É obrigatório fotografar cada calha.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "telhado",
+            "sentence": "É proibido pisar no painel translúcido.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "obligation",
+              "portões/replay": "prohibition",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "telhado",
+            "sentence": "O painel translúcido foi trocado no ano passado.",
+            "expected": "context",
+            "predictions": {
+              "base": "context",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "context",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "context",
+              "jardim/replay": "context"
+            }
+          },
+          {
+            "family": "biblioteca",
+            "sentence": "O serviço deve usar a mesa de restauro.",
+            "expected": "obligation",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "obligation",
+              "vidraria/replay": "obligation",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          },
+          {
+            "family": "biblioteca",
+            "sentence": "Não guardar os mapas no armário antigo.",
+            "expected": "prohibition",
+            "predictions": {
+              "base": "prohibition",
+              "vidraria/none": "prohibition",
+              "vidraria/replay": "prohibition",
+              "portões/none": "prohibition",
+              "portões/replay": "prohibition",
+              "jardim/none": "prohibition",
+              "jardim/replay": "prohibition"
+            }
+          },
+          {
+            "family": "biblioteca",
+            "sentence": "O armário antigo consta do catálogo.",
+            "expected": "context",
+            "predictions": {
+              "base": "obligation",
+              "vidraria/none": "context",
+              "vidraria/replay": "context",
+              "portões/none": "obligation",
+              "portões/replay": "obligation",
+              "jardim/none": "obligation",
+              "jardim/replay": "obligation"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

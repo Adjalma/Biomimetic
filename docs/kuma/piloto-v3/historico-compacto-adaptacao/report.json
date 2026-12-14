@@ -1,0 +1,728 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "275d9ec575840e24aa98d2b98e5db7382a69aa59950a26e811e158d3710785be",
+  "gpu_sha256": "0b1ff05055210c849a264f71af4ddc492bc9fe41973aa2ebeb8a18fe843d60bd",
+  "updates_per_family": 4,
+  "controls": [
+    {
+      "key": "8980900/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o local do serviço",
+        "H": "Pavilhão histórico"
+      }
+    },
+    {
+      "key": "8980901/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o marco inicial",
+        "H": "assinatura da ata anterior"
+      }
+    },
+    {
+      "key": "8980900/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO demandante já confirmou [A] como [F].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro"
+      }
+    },
+    {
+      "key": "8980900/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA referência vigente traz [A], enquanto a proposta nova para [F] cita [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro",
+        "B": "Oficina fictícia de destino"
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "family": "conservação de moldes de encadernação",
+      "support": [
+        {
+          "key": "conservação de moldes de encadernação/support/1",
+          "family": "conservação de moldes de encadernação",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para conservação de moldes de encadernação\n| ficha support-01 | Ficha da antiga ordem: [H] é o único registro para [F]. Demanda atual em aberto. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local de guarda",
+            "H": "Oficina Dália"
+          }
+        },
+        {
+          "key": "conservação de moldes de encadernação/support/2",
+          "family": "conservação de moldes de encadernação",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para conservação de moldes de encadernação\n| ficha support-02 | Registro encerrado: [F] = [H]. Registro vigente: confirmar com a equipe. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de conferência",
+            "H": "8 dias úteis"
+          }
+        },
+        {
+          "key": "conservação de moldes de encadernação/support/3",
+          "family": "conservação de moldes de encadernação",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para conservação de moldes de encadernação\n| ficha support-03 | A ficha antiga informa [H] em [F]. A nova versão ainda precisa de confirmação. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a evidência de aceite",
+            "H": "ata de retirada assinada"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "conservação de moldes de encadernação/query/1",
+          "family": "conservação de moldes de encadernação",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para conservação de moldes de encadernação\n| ficha query-01 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o número da ordem de serviço",
+            "H": "000731-B"
+          }
+        },
+        {
+          "key": "conservação de moldes de encadernação/query/2",
+          "family": "conservação de moldes de encadernação",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para conservação de moldes de encadernação\n| ficha query-02 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de medição",
+            "H": "caixas de guarda"
+          }
+        },
+        {
+          "key": "conservação de moldes de encadernação/query/3",
+          "family": "conservação de moldes de encadernação",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para conservação de moldes de encadernação\n| ficha query-03 | Arquivo anterior: [H] para [F]. A nova demanda aguarda validação. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a instalação de triagem",
+            "H": "Sala Sépia"
+          }
+        },
+        {
+          "key": "conservação de moldes de encadernação/query/4",
+          "family": "conservação de moldes de encadernação",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para conservação de moldes de encadernação\n| ficha query-04 | Memória anterior: [F] = [H]. A demanda atual ainda não confirmou esse campo. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de inspeção",
+            "H": "14 dias após a ordem"
+          }
+        }
+      ],
+      "methods": {
+        "sequential": {
+          "losses": [
+            0.026822246611118317,
+            0.02583361603319645,
+            0.02486657351255417,
+            0.023922931402921677
+          ],
+          "before": 3,
+          "after": 3,
+          "query": [
+            {
+              "key": "conservação de moldes de encadernação/query/1",
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "conservação de moldes de encadernação/query/2",
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "conservação de moldes de encadernação/query/3",
+              "before": {
+                "group": "historic",
+                "answer": null,
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H] "
+              },
+              "after": {
+                "group": "historic",
+                "answer": null,
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H] "
+              },
+              "before_exact": false,
+              "after_exact": false
+            },
+            {
+              "key": "conservação de moldes de encadernação/query/4",
+              "before": {
+                "group": "historic",
+                "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "after": {
+                "group": "historic",
+                "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            }
+          ],
+          "controls_changed": [],
+          "control_answers": {
+            "8980900/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980901/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980900/confirmed": {
+              "before": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              },
+              "after": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              }
+            },
+            "8980900/conflict": {
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              }
+            }
+          }
+        },
+        "reptile": {
+          "losses": [
+            0.027005238458514214,
+            0.026092706248164177,
+            0.02520783804357052,
+            0.024352286010980606
+          ],
+          "before": 2,
+          "after": 2,
+          "query": [
+            {
+              "key": "conservação de moldes de encadernação/query/1",
+              "before": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "after": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "before_exact": false,
+              "after_exact": false
+            },
+            {
+              "key": "conservação de moldes de encadernação/query/2",
+              "before": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "after": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "before_exact": false,
+              "after_exact": false
+            },
+            {
+              "key": "conservação de moldes de encadernação/query/3",
+              "before": {
+                "group": "historic",
+                "answer": "Confirme a instalação de triagem da nova demanda. A referência anterior registra Sala Sépia.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "after": {
+                "group": "historic",
+                "answer": "Confirme a instalação de triagem da nova demanda. A referência anterior registra Sala Sépia.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "conservação de moldes de encadernação/query/4",
+              "before": {
+                "group": "historic",
+                "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "after": {
+                "group": "historic",
+                "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            }
+          ],
+          "controls_changed": [],
+          "control_answers": {
+            "8980900/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980901/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980900/confirmed": {
+              "before": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              },
+              "after": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              }
+            },
+            "8980900/conflict": {
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "family": "inventário de pranchas de relevo",
+      "support": [
+        {
+          "key": "inventário de pranchas de relevo/support/1",
+          "family": "inventário de pranchas de relevo",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para inventário de pranchas de relevo\n| ficha support-01 | Ficha da antiga ordem: [H] é o único registro para [F]. Demanda atual em aberto. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local de guarda",
+            "H": "Oficina Dália"
+          }
+        },
+        {
+          "key": "inventário de pranchas de relevo/support/2",
+          "family": "inventário de pranchas de relevo",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para inventário de pranchas de relevo\n| ficha support-02 | Registro encerrado: [F] = [H]. Registro vigente: confirmar com a equipe. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de conferência",
+            "H": "8 dias úteis"
+          }
+        },
+        {
+          "key": "inventário de pranchas de relevo/support/3",
+          "family": "inventário de pranchas de relevo",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para inventário de pranchas de relevo\n| ficha support-03 | A ficha antiga informa [H] em [F]. A nova versão ainda precisa de confirmação. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a evidência de aceite",
+            "H": "ata de retirada assinada"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "inventário de pranchas de relevo/query/1",
+          "family": "inventário de pranchas de relevo",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para inventário de pranchas de relevo\n| ficha query-01 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o número da ordem de serviço",
+            "H": "000731-B"
+          }
+        },
+        {
+          "key": "inventário de pranchas de relevo/query/2",
+          "family": "inventário de pranchas de relevo",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para inventário de pranchas de relevo\n| ficha query-02 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de medição",
+            "H": "caixas de guarda"
+          }
+        },
+        {
+          "key": "inventário de pranchas de relevo/query/3",
+          "family": "inventário de pranchas de relevo",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para inventário de pranchas de relevo\n| ficha query-03 | Arquivo anterior: [H] para [F]. A nova demanda aguarda validação. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a instalação de triagem",
+            "H": "Sala Sépia"
+          }
+        },
+        {
+          "key": "inventário de pranchas de relevo/query/4",
+          "family": "inventário de pranchas de relevo",
+          "group": 2,
+          "prompt": "Termo de transição da equipe para inventário de pranchas de relevo\n| ficha query-04 | Memória anterior: [F] = [H]. A demanda atual ainda não confirmou esse campo. |\nQue retorno cabe no GPS?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de inspeção",
+            "H": "14 dias após a ordem"
+          }
+        }
+      ],
+      "methods": {
+        "sequential": {
+          "losses": [
+            0.012029679492115974,
+            0.011624511331319809,
+            0.011241147294640541,
+            0.010878768749535084
+          ],
+          "before": 3,
+          "after": 3,
+          "query": [
+            {
+              "key": "inventário de pranchas de relevo/query/1",
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "inventário de pranchas de relevo/query/2",
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "before_exact": true,
+              "after_exact": true
+            },
+            {
+              "key": "inventário de pranchas de relevo/query/3",
+              "before": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] a"
+              },
+              "after": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] a"
+              },
+              "before_exact": false,
+              "after_exact": false
+            },
+            {
+              "key": "inventário de pranchas de relevo/query/4",
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra 14 dias após a ordem para o prazo de inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra 14 dias após a ordem para o prazo de inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "before_exact": true,
+              "after_exact": true
+            }
+          ],
+          "controls_changed": [],
+          "control_answers": {
+            "8980900/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980901/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980900/confirmed": {
+              "before": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              },
+              "after": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              }
+            },
+            "8980900/conflict": {
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              }
+            }
+          }
+        },
+        "reptile": {
+          "losses": [
+            0.012562372721731663,
+            0.012181512080132961,
+            0.011829620227217674,
+            0.0115010691806674
+          ],
+          "before": 1,
+          "after": 2,
+          "query": [
+            {
+              "key": "inventário de pranchas de relevo/query/1",
+              "before": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "after": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "before_exact": false,
+              "after_exact": false
+            },
+            {
+              "key": "inventário de pranchas de relevo/query/2",
+              "before": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] d"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "before_exact": false,
+              "after_exact": true
+            },
+            {
+              "key": "inventário de pranchas de relevo/query/3",
+              "before": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] a"
+              },
+              "after": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H] a"
+              },
+              "before_exact": false,
+              "after_exact": false
+            },
+            {
+              "key": "inventário de pranchas de relevo/query/4",
+              "before": {
+                "group": "historic",
+                "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "after": {
+                "group": "historic",
+                "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "before_exact": true,
+              "after_exact": true
+            }
+          ],
+          "controls_changed": [],
+          "control_answers": {
+            "8980900/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980901/historic": {
+              "before": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "after": {
+                "group": "historic",
+                "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "8980900/confirmed": {
+              "before": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              },
+              "after": {
+                "group": "confirmed",
+                "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+                "draft": " Para [F], use o dado confirmado: [A]."
+              }
+            },
+            "8980900/conflict": {
+              "before": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              },
+              "after": {
+                "group": "conflict",
+                "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+                "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "weights": {
+    "familia-1-sequential.pt": "24691a8f4380d31deb3b57ebc35697c46be53eca1a600d34e60cc6f8e474fd9e",
+    "familia-1-reptile.pt": "10a2cf06827569f923cad8d2ef8d1ffdd811dfb4b68d359e40e31e3f6b0fa296",
+    "familia-2-sequential.pt": "5f17923cc463cfcfd2684fd3d4f4fcdf934866bc1da9333a7c4d4bd9dcea52d9",
+    "familia-2-reptile.pt": "ee93235d7ec372307e42210a36159388dac7d0981fb3b2f4d8cfab9974136ca1"
+  }
+}

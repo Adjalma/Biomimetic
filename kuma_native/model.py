@@ -5,11 +5,14 @@ Não reivindica uma nova descoberta de arquitetura ou inteligência biológica.
 """
 
 from dataclasses import asdict, dataclass
+from collections.abc import Callable
 from pathlib import Path
 
 import torch
 from torch import nn
 from torch.nn import functional as F
+
+from .utf8_decoding import Utf8Continuation
 
 
 @dataclass(frozen=True)
@@ -55,11 +58,11 @@ class RMSNorm(nn.Module):
         return x * torch.rsqrt(x.float().square().mean(-1, keepdim=True) + 1e-5) * self.weight
 
 
-def rotary(x: torch.Tensor) -> torch.Tensor:
+def rotary(x: torch.Tensor, offset: int = 0) -> torch.Tensor:
     """RoPE em pares adjacentes, base 10000, sem estado treinável."""
     d = x.shape[-1]
     inv = 10000.0 ** (-torch.arange(0, d, 2, device=x.device).float() / d)
-    phase = torch.arange(x.shape[-2], device=x.device).float()[:, None] * inv
+    phase = torch.arange(offset, offset + x.shape[-2], device=x.device).float()[:, None] * inv
     a, b = x[..., 0::2], x[..., 1::2]
     return torch.stack((a * phase.cos() - b * phase.sin(),
                         a * phase.sin() + b * phase.cos()), dim=-1).flatten(-2).to(x.dtype)
@@ -79,6 +82,9 @@ class Block(nn.Module):
         self.up = nn.Linear(cfg.width, cfg.hidden, bias=False)
         self.down = nn.Linear(cfg.hidden, cfg.width, bias=False)
 
+    def feed_forward(self, value):
+        return self.down(F.silu(self.gate(value)) * self.up(value))
+
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         b, t, d = x.shape
         z = self.attn_norm(x)
@@ -89,18 +95,43 @@ class Block(nn.Module):
         )
         x = x + self.o(attention.transpose(1, 2).contiguous().view(b, t, d))
         z = self.ffn_norm(x)
-        return x + self.down(F.silu(self.gate(z)) * self.up(z))
+        return x + self.feed_forward(z)
+
+
+    def forward_cached(self, x: torch.Tensor, cache=None, *, attention_mask=None):
+        """Inference-only KV cache; prefill or one new token per step."""
+        b, t, d = x.shape
+        if cache is not None and t != 1:
+            raise ValueError("Cached decode requires one token")
+        z = self.attn_norm(x)
+        def heads(layer):
+            return layer(z).view(b, t, self.heads, d // self.heads).transpose(1, 2)
+        offset = 0 if cache is None else cache[0].shape[-2]
+        q = rotary(heads(self.q), offset)
+        k = rotary(heads(self.k), offset)
+        v = heads(self.v)
+        if cache is not None:
+            k = torch.cat((cache[0], k), dim=-2)
+            v = torch.cat((cache[1], v), dim=-2)
+        attention = F.scaled_dot_product_attention(
+            q, k, v, attn_mask=attention_mask, is_causal=cache is None and attention_mask is None
+        )
+        x = x + self.o(attention.transpose(1, 2).contiguous().view(b, t, d))
+        z = self.ffn_norm(x)
+        return x + self.feed_forward(z), (k, v)
 
 
 class NativeLM(nn.Module):
     """Modelo de pesquisa; não está habilitado como gerador contratual do GPS."""
+
+    block_type = Block
 
     def __init__(self, cfg: ModelConfig = ModelConfig()) -> None:
         super().__init__()
         self.cfg = cfg
         self.gradient_checkpointing = False
         self.embedding = nn.Embedding(cfg.vocab, cfg.width)
-        self.blocks = nn.ModuleList(Block(cfg) for _ in range(cfg.layers))
+        self.blocks = nn.ModuleList(self.block_type(cfg) for _ in range(cfg.layers))
         self.norm = RMSNorm(cfg.width)
         self.output = nn.Linear(cfg.width, cfg.vocab, bias=False)
         self.apply(self._init)
@@ -123,21 +154,99 @@ class NativeLM(nn.Module):
         return self.output(self.norm(x))
 
     @torch.no_grad()
-    def generate(self, prompt: str, limit: int = 64) -> str:
+    def forward_cached(self, ids: torch.Tensor, caches=None, *, valid_tokens=None):
+        if self.training:
+            raise ValueError("KV cache is inference only")
+        if ids.ndim != 2 or not ids.shape[1]:
+            raise ValueError("Invalid cached input")
+        if caches is not None and (len(caches) != len(self.blocks) or ids.shape[1] != 1):
+            raise ValueError("Invalid caches or decode length")
+        offset = 0 if caches is None else caches[0][0].shape[-2]
+        if offset + ids.shape[1] > self.cfg.context:
+            raise ValueError("Context exceeded")
+        attention_mask = None
+        if valid_tokens is not None:
+            length = offset + ids.shape[1]
+            if valid_tokens.shape != (ids.shape[0], length) or valid_tokens.dtype != torch.bool:
+                raise ValueError('Invalid cached attention mask')
+            attention_mask = valid_tokens[:, None, None, :]
+            if caches is None:
+                positions = torch.arange(length, device=ids.device)
+                causal = positions[:, None] >= positions[None, :]
+                identity = positions[:, None] == positions[None, :]
+                attention_mask = (attention_mask & causal) | (~valid_tokens[:, None, :, None] & identity)
+        x = self.embedding(ids)
+        updated = []
+        for i, block in enumerate(self.blocks):
+            x, cache = block.forward_cached(x, None if caches is None else caches[i], attention_mask=attention_mask)
+            updated.append(cache)
+        return self.output(self.norm(x)), updated
+
+    @torch.no_grad()
+    def generate(self, prompt: str, limit: int = 64, *, use_cache: bool = True,
+                 valid_utf8: bool = False) -> str:
         """Geração greedy experimental; falha em excesso de contexto, sem truncar."""
         tokens = [ByteCodec.bos, *ByteCodec.encode(prompt)]
         if not 1 <= limit or len(tokens) + limit > self.cfg.context:
             raise ValueError("Prompt + saída ultrapassam o contexto")
         self.eval()
         result = []
-        for _ in range(limit):
-            batch = torch.tensor([tokens], device=self.embedding.weight.device)
-            value = int(self(batch)[0, -1].argmax())
+        caches = None
+        utf8 = Utf8Continuation() if valid_utf8 else None
+        for index in range(limit):
+            batch = torch.tensor([tokens if caches is None else tokens[-1:]], device=self.embedding.weight.device)
+            if use_cache:
+                logits, caches = self.forward_cached(batch, caches)
+            else:
+                logits = self(batch)
+            next_logits = logits[0, -1]
+            value = utf8.choose(next_logits, limit - index) if utf8 else int(next_logits.argmax())
             if value == ByteCodec.eos:
                 break
             result.append(value)
             tokens.append(value)
         return ByteCodec.decode(result)
+
+    @torch.inference_mode()
+    def generate_many(self, prompts: list[str], limit: int = 64, *, valid_utf8: bool = False,
+                      prefix_ok: Callable[[str], bool] | None = None) -> list[str]:
+        """Greedy decoding for independent prompts that share weights and a generation budget."""
+        if not prompts or limit < 1:
+            raise ValueError('At least one prompt and a positive budget are required')
+        if prefix_ok is not None and not valid_utf8:
+            raise ValueError('Prefix checking requires valid UTF-8 decoding')
+        prefixes = [[ByteCodec.bos, *ByteCodec.encode(prompt)] for prompt in prompts]
+        size = max(map(len, prefixes))
+        if size + limit > self.cfg.context:
+            raise ValueError('Prompt and output exceed the model context')
+        self.eval()
+        device = self.embedding.weight.device
+        batch = torch.tensor([[ByteCodec.pad] * (size - len(prefix)) + prefix for prefix in prefixes], device=device)
+        lengths = torch.tensor([len(prefix) for prefix in prefixes], device=device)
+        columns = torch.arange(size + limit, device=device)
+        valid = columns[None, :] >= (size - lengths[:, None])
+        buffers = [[] for _ in prompts]
+        ended = [False] * len(prompts)
+        utf8_states = [Utf8Continuation() for _ in prompts] if valid_utf8 else None
+        caches = None
+        for index in range(limit):
+            logits, caches = self.forward_cached(batch, caches, valid_tokens=valid[:, :size + index])
+            if utf8_states is None:
+                selected = logits[:, -1].argmax(-1).tolist()
+            else:
+                selected = [ByteCodec.eos if done else state.choose(row, limit - index)
+                            for done, state, row in zip(ended, utf8_states, logits[:, -1])]
+            for row, value in enumerate(selected):
+                if value == ByteCodec.eos:
+                    ended[row] = True
+                if not ended[row]:
+                    buffers[row].append(value)
+                    if prefix_ok is not None and not utf8_states[row].pending:
+                        ended[row] = not prefix_ok(ByteCodec.decode(buffers[row]))
+            if all(ended):
+                break
+            batch = torch.tensor(selected, device=device).unsqueeze(-1)
+        return [ByteCodec.decode(reply) for reply in buffers]
 
     def save(self, path: Path, metadata: dict) -> None:
         """Checkpoint local com declaração explícita de estágio experimental."""

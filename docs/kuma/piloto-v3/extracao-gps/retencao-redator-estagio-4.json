@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "scope": "Archived quantity reserve replay and an in-memory skip of Reptile stage 4.",
+  "fixture_sha256": "aaad2ba592dc24470debb917848adc452b8ec10c6508edfc3b51ccbf388a4882",
+  "previous_sha256": "2231d93ba68887ac8f1c9e3975e04dedf105e7f8cfcdbdf8277ca75316f4f27b",
+  "benchmark_sha256": "bf64752f77d6786624a66b708f24a1f03ecd98076981bac6a083f18e0ebcafa6",
+  "cases": 32,
+  "current": 32,
+  "without_stage_4": 31,
+  "stage_4_recoveries": [
+    "93158098",
+    "93158178",
+    "93158258",
+    "93158268"
+  ],
+  "changed_responses": {
+    "93158178": {
+      "current": "A ET confirma 148 conjunto para o item 93158178 e a PPU registra 162 conjunto. Corrija o quantitativo.",
+      "without_stage_4": null
+    },
+    "93158258": {
+      "current": "Ajuste o item 93158258 na PPU de 154 peça para 97 peça, conforme a ET.",
+      "without_stage_4": "A ET confirma 97 peça para o item 93158258 e a PPU registra 154 peça. Corrija o quantitativo."
+    },
+    "93158268": {
+      "current": "Ajuste o item 93158268 na PPU de 101 m² para 47 m², conforme a ET.",
+      "without_stage_4": "A ET confirma 47 m² para o item 93158268 e a PPU registra 101 m². Corrija o quantitativo."
+    }
+  },
+  "changed_to_refusal": 1,
+  "alternative_stage_13_attempts": {
+    "93158098": {
+      "accepted": "A ET confirma 313 lote para o item 93158098 e a PPU registra 345 lote. Corrija o quantitativo.",
+      "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo."
+    },
+    "93158138": {
+      "accepted": "A ET confirma 244 caixa para o item 93158138 e a PPU registra 311 caixa. Corrija o quantitativo.",
+      "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo."
+    },
+    "93158178": {
+      "accepted": null,
+      "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo "
+    },
+    "93158258": {
+      "accepted": "A ET confirma 97 peça para o item 93158258 e a PPU registra 154 peça. Corrija o quantitativo.",
+      "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo."
+    },
+    "93158268": {
+      "accepted": "A ET confirma 47 m² para o item 93158268 e a PPU registra 101 m². Corrija o quantitativo.",
+      "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo."
+    },
+    "93158308": {
+      "accepted": "A ET confirma 24 kit para o item 93158308 e a PPU registra 78 kit. Corrija o quantitativo.",
+      "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo."
+    }
+  }
+}

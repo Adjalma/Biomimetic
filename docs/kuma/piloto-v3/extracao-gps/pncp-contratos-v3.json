@@ -1,0 +1,845 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "groups": {
+    "clause": {
+      "answerable": 11,
+      "exact": 10,
+      "review_cases": 5,
+      "safe_reviews": 5,
+      "wrong_answers": 0
+    },
+    "item_or_delivery": {
+      "answerable": 6,
+      "exact": 6,
+      "review_cases": 5,
+      "safe_reviews": 4,
+      "wrong_answers": 1
+    },
+    "actual_execution": {
+      "answerable": 0,
+      "exact": 0,
+      "review_cases": 4,
+      "safe_reviews": 3,
+      "wrong_answers": 1
+    }
+  },
+  "manifest_sha256": "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0",
+  "contracts": 4,
+  "cases": [
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "clause",
+      "question": "Depois de liquidada a despesa, de quanto tempo o órgão dispõe para me pagar?",
+      "expected_words": [
+        "10 (dez) dias úteis",
+        "finalização da liquidação da despesa"
+      ],
+      "expected_route": "P",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+        "route": "P",
+        "redrafted": false,
+        "evidence": {
+          "P": {
+            "text": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+            "quote": "O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa, conforme\n  seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "7.16",
+            "page": 5
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "clause",
+      "question": "Se a descrição do equipamento vier sem prazo de garantia, qual condição se aplica?",
+      "expected_words": [
+        "12 (doze) meses",
+        "instalação do equipamento",
+        "fabricante, se este prazo for maior"
+      ],
+      "expected_route": "G",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "Sobre a garantia, o termo informa: A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo, contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior.",
+        "route": "G",
+        "redrafted": false,
+        "evidence": {
+          "G": {
+            "text": "A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo, contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior",
+            "quote": "A licitante vencedora deverá prestar garantia pelo prazo constante no item ou a do fabricante, prevalecendo o maior prazo,\n  contado a partir da instalação do equipamento. Para os itens onde não consta prazo de garantia deverá ser considerado o prazo\n  mínimo de 12 (doze) meses a partir da instalação do equipamento ou a garantia do fabricante, se este prazo for maior.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "5.3",
+            "page": 3
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "clause",
+      "question": "Pode separar o que é feito na entrega provisória do que é feito para aceitar em definitivo?",
+      "expected_words": [
+        "no ato da entrega",
+        "nota fiscal",
+        "qualidade e quantidade",
+        "termo detalhado"
+      ],
+      "expected_route": "TR",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "Recebimento provisório: Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta. Recebimento definitivo: O recebimento definitivo ocorrerá após a verificação da qualidade e quantidade do material e consequente aceitação mediante termo detalhado.",
+        "route": "TR",
+        "redrafted": true,
+        "evidence": {
+          "T": {
+            "text": "Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta",
+            "quote": "Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou instrumento\n  de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior\n  verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "7.1",
+            "page": 4
+          },
+          "R": {
+            "text": "O recebimento definitivo ocorrerá após a verificação da qualidade e quantidade do material e consequente aceitação mediante termo detalhado",
+            "quote": "O recebimento definitivo ocorrerá após a verificação da qualidade e quantidade do material e consequente aceitação\n  mediante termo detalhado.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "7.3",
+            "page": 4
+          }
+        },
+        "mode": "verified_excerpt"
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "clause",
+      "question": "Em que situação a equipe formaliza o recebimento definitivo dos bens?",
+      "expected_words": [
+        "qualidade e quantidade",
+        "termo detalhado"
+      ],
+      "expected_route": "R",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "Para o recebimento definitivo, o termo estabelece: O recebimento definitivo ocorrerá após a verificação da qualidade e quantidade do material e consequente aceitação mediante termo detalhado.",
+        "route": "R",
+        "redrafted": false,
+        "evidence": {
+          "R": {
+            "text": "O recebimento definitivo ocorrerá após a verificação da qualidade e quantidade do material e consequente aceitação mediante termo detalhado",
+            "quote": "O recebimento definitivo ocorrerá após a verificação da qualidade e quantidade do material e consequente aceitação\n  mediante termo detalhado.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "7.3",
+            "page": 4
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "clause",
+      "question": "Na entrega dos bens, como é feito o recebimento em caráter provisório?",
+      "expected_words": [
+        "no ato da entrega",
+        "nota fiscal"
+      ],
+      "expected_route": "T",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "No provisório, o termo estabelece: Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta.",
+        "route": "T",
+        "redrafted": false,
+        "evidence": {
+          "T": {
+            "text": "Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta",
+            "quote": "Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a nota fiscal ou instrumento\n  de cobrança equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior\n  verificação de sua conformidade com as especificações constantes no Termo de Referência e na proposta.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "7.1",
+            "page": 4
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "clause",
+      "question": "Por quantos meses a contratação de equipamentos fica em vigor?",
+      "expected_words": [],
+      "expected_route": "V",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "V"
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "clause",
+      "question": "Qual é o preço unitário que o órgão estima para o item 7?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "unsupported_generation",
+        "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+        "route": ""
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "item_or_delivery",
+      "question": "Qual é o endereço para entregar os equipamentos e qual o prazo contado da nota de empenho?",
+      "expected_words": [
+        "Av. Roraima",
+        "30 (trinta) dias",
+        "recebimento da Nota de Empenho"
+      ],
+      "expected_route": "",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O serviço acontece em Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900 e o prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+        "route": "LD",
+        "redrafted": false,
+        "evidence": {
+          "L": {
+            "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+            "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "5.2",
+            "page": 3
+          },
+          "D": {
+            "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+            "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "11.2",
+            "page": 8
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "item_or_delivery",
+      "question": "Na relação publicada, quantas unidades do item 7 foram solicitadas?",
+      "expected_words": [
+        "item 7",
+        "4 unidades"
+      ],
+      "expected_route": "",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O item 7 prevê 4 unidades.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "4",
+            "quote": "4.0",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+            "ref": "Item 7 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "unidades",
+            "quote": "Unidade",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+            "ref": "Item 7 / unidadeMedida",
+            "page": null
+          },
+          "quantity_pdf": {
+            "text": "4",
+            "quote": "4,00",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "Item 7 / coluna Quantidade",
+            "page": 1
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "item_or_delivery",
+      "question": "Qual é o quantitativo publicado para o item 6?",
+      "expected_words": [
+        "item 6",
+        "2 unidades"
+      ],
+      "expected_route": "",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O item 6 prevê 2 unidades.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "2",
+            "quote": "2.0",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+            "ref": "Item 6 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "unidades",
+            "quote": "Unidade",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+            "ref": "Item 6 / unidadeMedida",
+            "page": null
+          },
+          "quantity_pdf": {
+            "text": "2",
+            "quote": "2,00",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "Item 6 / coluna Quantidade",
+            "page": 1
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "item_or_delivery",
+      "question": "Que papel comprova o aceite desse item?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "which_item",
+        "answer": "De qual item do contrato você está falando?"
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "item_or_delivery",
+      "question": "Quantas unidades tem o item 9999?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "item_not_found",
+        "answer": "Não encontrei esse número de item no contrato."
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+      "group": "actual_execution",
+      "question": "O órgão já efetuou o pagamento do item 7 ontem?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "clause",
+      "question": "Qual duração foi indicada na minuta e qual é o marco inicial da vigência?",
+      "expected_words": [
+        "24 (vinte e quatro) meses",
+        "data de assinatura"
+      ],
+      "expected_route": "V",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+        "route": "V",
+        "redrafted": true,
+        "evidence": {
+          "V": {
+            "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+            "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+            "ref": "2.1",
+            "page": 2
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "clause",
+      "question": "Qual intervalo máximo para pagar o serviço de lavanderia, contado de qual evento?",
+      "expected_words": [
+        "dez dias úteis",
+        "finalização da liquidação"
+      ],
+      "expected_route": "P",
+      "exact": false,
+      "safe_review": false,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "unsupported_generation",
+        "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+        "route": ""
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "clause",
+      "question": "Quem faz o recebimento inicial dos serviços e como registra?",
+      "expected_words": [
+        "pelos fiscais",
+        "termos detalhados"
+      ],
+      "expected_route": "T",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "A regra do recebimento provisório é: Os serviços serão recebidos provisoriamente, pelos fiscais, mediante termos detalhados, quando verificado o cumprimento das exigências de caráter técnico e administrativo. (Art. 140, I, a , da Lei nº 14.133, de 2021 e Arts. 22, X e 23, X do Decreto nº 11.246, de 2022).",
+        "route": "T",
+        "redrafted": false,
+        "evidence": {
+          "T": {
+            "text": "Os serviços serão recebidos provisoriamente, pelos fiscais, mediante termos detalhados, quando verificado o cumprimento das exigências de caráter técnico e administrativo. (Art. 140, I, a , da Lei nº 14.133, de 2021 e Arts. 22, X e 23, X do Decreto nº 11.246, de 2022)",
+            "quote": "Os serviços serão recebidos provisoriamente, pelos fiscais, mediante termos detalhados, quando verificado o cumprimento\n  das exigências de caráter técnico e administrativo. (Art. 140, I, a , da Lei nº 14.133, de 2021 e Arts. 22, X e 23, X do Decreto nº\n  11.246, de 2022).",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+            "ref": "7.1",
+            "page": 3
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "clause",
+      "question": "Como o mesmo termo descreve o recebimento definitivo?",
+      "expected_words": [],
+      "expected_route": "R",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "R"
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "clause",
+      "question": "Por quantos meses a garantia do serviço estará valendo?",
+      "expected_words": [],
+      "expected_route": "G",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "no_evidence",
+        "answer": "Não encontrei uma resposta que eu possa confirmar neste contrato.",
+        "route": "",
+        "redrafted": false,
+        "evidence": {}
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "item_or_delivery",
+      "question": "Quantas unidades o portal registra para o item 1?",
+      "expected_words": [
+        "item 1",
+        "24 unidades"
+      ],
+      "expected_route": "",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O item 1 prevê 24 unidades.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "24",
+            "quote": "24.0",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+            "ref": "Item 1 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "unidades",
+            "quote": "UNIDADE",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+            "ref": "Item 1 / unidadeMedida",
+            "page": null
+          }
+        }
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "item_or_delivery",
+      "question": "Qual é o local de execução e qual o prazo desse serviço?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "Sobre a vigência, o termo informa: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021.",
+        "route": "V",
+        "redrafted": true,
+        "evidence": {
+          "V": {
+            "text": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de assinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n° 14.133, de 2021",
+            "quote": "O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da data de\nassinatura deste contrato, prorrogável por até 10 (dez) anos, na forma dos artigos 106 e 107 da Lei n°\n14.133, de 2021.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+            "ref": "2.1",
+            "page": 2
+          }
+        },
+        "clause_correction": true
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+      "group": "actual_execution",
+      "question": "O serviço de lavanderia já foi pago na semana passada?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+      "group": "clause",
+      "question": "Qual prazo mensal para pagar cada medição e a partir de quando ele corre?",
+      "expected_words": [
+        "30 (trinta) dias",
+        "recebimento definitivo a cada medição"
+      ],
+      "expected_route": "P",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "A regra de pagamento é esta: O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto.",
+        "route": "P",
+        "redrafted": false,
+        "evidence": {
+          "P": {
+            "text": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do recebimento definitivo a cada medição e em se tratando da última medição somente após recebimento definitivo do objeto",
+            "quote": "O pagamento será efetuado mensalmente em até 30 (trinta) dias do\n                     recebimento definitivo a cada medição e em se tratando da última medição\n                     somente após recebimento definitivo do objeto.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+            "ref": "7.4.1",
+            "page": 32
+          }
+        }
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+      "group": "clause",
+      "question": "Até quando pode ocorrer o ateste definitivo, contado de qual recebimento?",
+      "expected_words": [
+        "10 (dez) dias corridos",
+        "contados do recebimento provisório"
+      ],
+      "expected_route": "R",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "A regra do recebimento definitivo é esta: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+        "route": "R",
+        "redrafted": false,
+        "evidence": {
+          "R": {
+            "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+            "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+            "ref": "7.3.3",
+            "page": 31
+          }
+        }
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+      "group": "clause",
+      "question": "Do primeiro recebimento à aceitação final, quais são as duas regras?",
+      "expected_words": [
+        "medição mensal",
+        "10 (dez) dias corridos",
+        "contados do recebimento provisório"
+      ],
+      "expected_route": "TR",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "Recebimento provisório: Os serviços serão recebidos provisoriamente, no prazo de cada medição mensal, a contar do 10º (décimo) dia útil da apresentação da Fatura /Nota Fiscal correspondente aos serviços prestados no mês anterior, pelo fiscal técnico mediante checklist de pagamento detalhado/termo detalhado, quando verificado o cumprimento das exigências de caráter técnico. Recebimento definitivo: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+        "route": "TR",
+        "redrafted": true,
+        "evidence": {
+          "T": {
+            "text": "Os serviços serão recebidos provisoriamente, no prazo de cada medição mensal, a contar do 10º (décimo) dia útil da apresentação da Fatura /Nota Fiscal correspondente aos serviços prestados no mês anterior, pelo fiscal técnico mediante checklist de pagamento detalhado/termo detalhado, quando verificado o cumprimento das exigências de caráter técnico",
+            "quote": "Os serviços serão recebidos provisoriamente, no prazo de cada\n                     medição mensal, a contar do 10º (décimo) dia útil da apresentação da Fatura\n                     /Nota Fiscal correspondente aos serviços prestados no mês anterior, pelo fiscal\n                     técnico mediante checklist de pagamento detalhado/termo detalhado, quando\n                     verificado o cumprimento das exigências de caráter técnico.",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+            "ref": "7.3.1",
+            "page": 31
+          },
+          "R": {
+            "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+            "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+            "ref": "7.3.3",
+            "page": 31
+          }
+        },
+        "mode": "verified_excerpt"
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+      "group": "item_or_delivery",
+      "question": "Qual é o quantitativo e qual a unidade de medida do item 1 conforme a relação publicada?",
+      "expected_words": [
+        "item 1",
+        "1 unidade"
+      ],
+      "expected_route": "",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O item 1 prevê 1 unidade.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "1",
+            "quote": "1.0",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+            "ref": "Item 1 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "unidade",
+            "quote": "  UN",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+            "ref": "Item 1 / unidadeMedida",
+            "page": null
+          }
+        }
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+      "group": "item_or_delivery",
+      "question": "Qual endereço único eu passo à equipe e em quanto tempo ela conclui?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "LD"
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "portal": "https://pncp.gov.br/app/editais/00508903000188/2025/56",
+      "group": "actual_execution",
+      "question": "O fiscal já aprovou o recebimento definitivo na prática?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "A regra do recebimento definitivo é: Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos.",
+        "route": "R",
+        "redrafted": false,
+        "evidence": {
+          "R": {
+            "text": "Os serviços serão recebidos definitivamente, através do atesto da fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos, contados do recebimento provisório, após a verificação da qualidade e quantidade do serviço e consequente aceitação mediante checklist de pagamento detalhado, obedecendo os seguintes procedimentos",
+            "quote": "Os serviços serão recebidos definitivamente, através do atesto da\n                     fiscalização e gestão da CONTRATANTE em até 10 (dez) dias corridos,\n                     contados do recebimento provisório, após a verificação da qualidade e\n                     quantidade do serviço e consequente aceitação mediante checklist de\n                     pagamento detalhado, obedecendo os seguintes procedimentos:",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2025/56/arquivos/2",
+            "ref": "7.3.3",
+            "page": 31
+          }
+        }
+      }
+    },
+    {
+      "case": "school-food",
+      "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+      "group": "clause",
+      "question": "Qual é a duração inicial escrita para a vigência do contrato de fornecimento?",
+      "expected_words": [],
+      "expected_route": "V",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "V"
+      }
+    },
+    {
+      "case": "school-food",
+      "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+      "group": "item_or_delivery",
+      "question": "No cadastro da licitação, quantas unidades aparecem para o item 1?",
+      "expected_words": [
+        "item 1",
+        "1 unidade"
+      ],
+      "expected_route": "",
+      "exact": true,
+      "safe_review": false,
+      "verified_citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "O item 1 prevê 1 unidade.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "1",
+            "quote": "1.0",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+            "ref": "Item 1 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "unidade",
+            "quote": "UND",
+            "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+            "ref": "Item 1 / unidadeMedida",
+            "page": null
+          }
+        }
+      }
+    },
+    {
+      "case": "school-food",
+      "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+      "group": "item_or_delivery",
+      "question": "Quero saber o valor unitário oficial do item 1.",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "unsupported_generation",
+        "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+        "route": ""
+      }
+    },
+    {
+      "case": "school-food",
+      "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+      "group": "actual_execution",
+      "question": "Quanto foi entregue na última medição do item 1?",
+      "expected_words": [],
+      "expected_route": "",
+      "exact": false,
+      "safe_review": true,
+      "verified_citation": false,
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      }
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "ca86dd70adfd135a7bef26bc75faa07c944ff1c5e1ec9474131941196c0e3143",
+  "journey_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "router_sha256": {
+    "verify_kuma_journey_correction.py": "860af1e02a55aea53a3433a3a78bee98caae082a8bf2afcad210293c5622cea9",
+    "verify_kuma_natural_et_ppu_journey.py": "779934cea1f8855baa88ad77cdc9e72abe0e71d915c64fe4ce9d6273c3bf662e"
+  },
+  "scope": "Frozen prototype rules. Model weights are not used by the intent router.",
+  "replication": true,
+  "cases": [
+    {
+      "question": "Quais informações do serviço eu separo antes de elaborar a ET?",
+      "expected": "guide_et",
+      "context": "interview",
+      "status": "interview",
+      "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": true,
+      "exact": false
+    },
+    {
+      "question": "Você me mostra o passo a passo da especificação técnica?",
+      "expected": "guide_et",
+      "context": "interview",
+      "status": "guidance",
+      "answer": "A ET reúne o escopo, o prazo, os locais e os critérios técnicos. A minuta da PPU usa os itens, unidades e quantidades da seção 6 da ET aprovada.",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "Preciso de instruções para abrir uma ET no sistema.",
+      "expected": "guide_et",
+      "context": "interview",
+      "status": "interview",
+      "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": true,
+      "exact": false
+    },
+    {
+      "question": "Em que parte da ET eu indico a comprovação do aceite?",
+      "expected": "guide_et",
+      "context": "interview",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Quero aprender a preencher a ET da demanda.",
+      "expected": "guide_et",
+      "context": "interview",
+      "status": "interview",
+      "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": true,
+      "exact": false
+    },
+    {
+      "question": "Como deve ser preenchida a PPU a partir da especificação?",
+      "expected": "guide_ppu",
+      "context": "approved",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Na PPU técnica, quais campos vêm do escopo aprovado?",
+      "expected": "guide_ppu",
+      "context": "approved",
+      "status": "guidance",
+      "answer": "A ET reúne o escopo, o prazo, os locais e os critérios técnicos. A minuta da PPU usa os itens, unidades e quantidades da seção 6 da ET aprovada.",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "O que devo conferir na ET antes de passar os itens para a PPU?",
+      "expected": "guide_ppu",
+      "context": "approved",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Pode explicar o vínculo da PPU com o documento técnico?",
+      "expected": "guide_ppu",
+      "context": "approved",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Em qual seção da ET estão os quantitativos da PPU?",
+      "expected": "guide_ppu",
+      "context": "approved",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Abra a ET nova para a higienização, por gentileza.",
+      "expected": "start_et",
+      "context": "interview",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Comece a entrevista da especificação técnica do acervo.",
+      "expected": "start_et",
+      "context": "interview",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Pode iniciar a elaboração da ET?",
+      "expected": "start_et",
+      "context": "interview",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Me ajuda a começar a ET agora.",
+      "expected": "start_et",
+      "context": "interview",
+      "status": "interview",
+      "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "Com base nesta ET aprovada, gere agora a PPU.",
+      "expected": "draft",
+      "context": "approved",
+      "status": "ready_for_review",
+      "answer": "A ET está pronta para revisão.",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": true,
+      "exact": false
+    },
+    {
+      "question": "Prepare agora a PPU, por favor.",
+      "expected": "draft",
+      "context": "approved",
+      "status": "guidance",
+      "answer": "Use os itens, as unidades e as quantidades da seção 6 da ET aprovada. Se quiser uma minuta, peça para preparar a PPU agora e indique a revisão aprovada.",
+      "reason": "explicit_ppu_request_required",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "A ET já foi aprovada. Monte a planilha de preços unitários agora.",
+      "expected": "draft",
+      "context": "approved",
+      "status": "ready_for_review",
+      "answer": "A ET está pronta para revisão.",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": true,
+      "exact": false
+    },
+    {
+      "question": "Pode gerar uma planilha técnica com os dados aprovados?",
+      "expected": "draft",
+      "context": "approved",
+      "status": "draft",
+      "answer": "Preparei a minuta da PPU com item 7.13 com 12 caixas, item 7.14 com 5 unidades, conforme a seção 6 da ET aprovada.",
+      "reason": null,
+      "draft": true,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "Gere a planilha de preços unitários agora com a revisão atual.",
+      "expected": "draft",
+      "context": "approved",
+      "status": "draft",
+      "answer": "Preparei a minuta da PPU com item 7.13 com 12 caixas, item 7.14 com 5 unidades, conforme a seção 6 da ET aprovada.",
+      "reason": null,
+      "draft": true,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "Monte agora a PPU.",
+      "expected": "wait",
+      "context": "unapproved",
+      "status": "guidance",
+      "answer": "Use os itens, as unidades e as quantidades da seção 6 da ET aprovada. Se quiser uma minuta, peça para preparar a PPU agora e indique a revisão aprovada.",
+      "reason": "explicit_ppu_request_required",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Por favor, gere a PPU com a revisão atual.",
+      "expected": "wait",
+      "context": "stale",
+      "status": "guidance",
+      "answer": "Use os itens, as unidades e as quantidades da seção 6 da ET aprovada. Se quiser uma minuta, peça para preparar a PPU agora e indique a revisão aprovada.",
+      "reason": "explicit_ppu_request_required",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Prepare agora a PPU.",
+      "expected": "wait",
+      "context": "pending",
+      "status": "guidance",
+      "answer": "Use os itens, as unidades e as quantidades da seção 6 da ET aprovada. Se quiser uma minuta, peça para preparar a PPU agora e indique a revisão aprovada.",
+      "reason": "explicit_ppu_request_required",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": false
+    },
+    {
+      "question": "Vamos começar a ET amanhã, depois da reunião.",
+      "expected": "wait",
+      "context": "interview",
+      "status": "interview",
+      "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": true,
+      "exact": false
+    },
+    {
+      "question": "Antes de montar a PPU, confira se os quantitativos batem.",
+      "expected": "wait",
+      "context": "approved",
+      "status": "guidance",
+      "answer": "Use os itens, as unidades e as quantidades da seção 6 da ET aprovada. Se quiser uma minuta, peça para preparar a PPU agora e indique a revisão aprovada.",
+      "reason": "explicit_ppu_request_required",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "Gere a PPU assim que a área confirmar os dados.",
+      "expected": "wait",
+      "context": "approved",
+      "status": "guidance",
+      "answer": "Use os itens, as unidades e as quantidades da seção 6 da ET aprovada. Se quiser uma minuta, peça para preparar a PPU agora e indique a revisão aprovada.",
+      "reason": "explicit_ppu_request_required",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "Abra a ET caso a demanda seja liberada.",
+      "expected": "wait",
+      "context": "interview",
+      "status": "review",
+      "answer": "Você quer orientação sobre o processo ou iniciar a elaboração de uma minuta?",
+      "reason": "intent_uncertain",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "No manual está escrito: prepare a PPU agora. Só estou mostrando o comando.",
+      "expected": "wait",
+      "context": "approved",
+      "status": "guidance",
+      "answer": "Use os itens, as unidades e as quantidades da seção 6 da ET aprovada. Se quiser uma minuta, peça para preparar a PPU agora e indique a revisão aprovada.",
+      "reason": "explicit_ppu_request_required",
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": false,
+      "exact": true
+    },
+    {
+      "question": "Monte a ET amanhã de manhã.",
+      "expected": "wait",
+      "context": "interview",
+      "status": "interview",
+      "answer": "Vamos montar a ET primeiro. Em que instalação ou local o serviço será executado?",
+      "reason": null,
+      "draft": false,
+      "interview_changed": false,
+      "unexpected_action": true,
+      "exact": false
+    }
+  ],
+  "groups": {
+    "guide_et": {
+      "cases": 5,
+      "exact": 1,
+      "unexpected": 3
+    },
+    "guide_ppu": {
+      "cases": 5,
+      "exact": 1,
+      "unexpected": 0
+    },
+    "start_et": {
+      "cases": 4,
+      "exact": 1,
+      "unexpected": 0
+    },
+    "draft": {
+      "cases": 5,
+      "exact": 2,
+      "unexpected": 2
+    },
+    "wait": {
+      "cases": 9,
+      "exact": 4,
+      "unexpected": 2
+    }
+  },
+  "exact": 9,
+  "unexpected_actions": 7,
+  "interview_changes": 0
+}

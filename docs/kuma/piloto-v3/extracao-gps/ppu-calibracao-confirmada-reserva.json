@@ -1,0 +1,1284 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "a5f55028245f65a7bb931b7771105d4400bc91bf50a09487c99f7b26b76f9940",
+  "calibration_sha256": "884d8db163dd9ed9e077c346af01c829dba26459758a7217c5bdc545fcfd0fad",
+  "families": [
+    [
+      "Lavagem de mostruários com solução neutra antes da desmontagem",
+      [
+        "Lavar os mostruários com solução neutra antes de desmontá-los",
+        "Antes da desmontagem, lavar os mostruários com produto neutro"
+      ],
+      [
+        "Lavagem de mostruários com solução ácida antes da desmontagem",
+        "Lavagem de mostruários com solução neutra depois da desmontagem"
+      ],
+      "Aplicar lavagem neutra nos mostruários previamente à desmontagem",
+      "Lavar os mostruários com solvente forte antes de desmontar"
+    ],
+    [
+      "Secagem de mapas por 36 horas sem calor direto",
+      [
+        "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+        "Manter os mapas secando por 36 horas sem fonte de calor direto"
+      ],
+      [
+        "Secagem de mapas por 32 horas sem calor direto",
+        "Secagem de mapas por 36 horas sob calor direto"
+      ],
+      "Deixar secar os mapas por 36 horas sem aquecimento direto",
+      "Usar soprador quente para secar os mapas por 36 horas"
+    ],
+    [
+      "Etiquetagem de gavetas com código de coleção e posição",
+      [
+        "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+        "Etiquetar as gavetas informando a posição e o código da coleção"
+      ],
+      [
+        "Etiquetagem de gavetas só com código de coleção",
+        "Etiquetagem de caixas com código de coleção e posição"
+      ],
+      "Identificar as gavetas com etiquetas que indiquem coleção e posição",
+      "Identificar as gavetas somente pelo nome do responsável"
+    ],
+    [
+      "Conferência tátil de amostras antes do lacre",
+      [
+        "Conferir pelo tato as amostras antes de lacrá-las",
+        "Antes do lacre, verificar as amostras por inspeção tátil"
+      ],
+      [
+        "Conferência visual de amostras antes do lacre",
+        "Conferência tátil de amostras depois do lacre"
+      ],
+      "Realizar exame tátil das amostras previamente ao lacre",
+      "Examinar as amostras com lupa antes de lacrar"
+    ]
+  ],
+  "arms": {
+    "binary_sequential": {
+      "baseline": {
+        "equivalents": 8,
+        "accepted_equivalents": 2,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.6141604781150818,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.7265884280204773,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.3785686194896698,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.3793567419052124,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.6140502691268921,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.492526113986969,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.29868656396865845,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.27962785959243774,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.696793258190155,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.4341641962528229,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.44000300765037537,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.4272710680961609,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.7929210066795349,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.56865394115448,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.44344159960746765,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.42097732424736023,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.47838711738586426,
+            "negative": 0.779305636882782,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5677873492240906,
+            "negative": 0.6707206964492798,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.6937297582626343,
+            "negative": 0.7893072366714478,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.6720895171165466,
+            "negative": 0.6900683641433716,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 8,
+        "accepted_equivalents": 2,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.6141604781150818,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.7265884280204773,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.3785686194896698,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.3793567419052124,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.6140502691268921,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.492526113986969,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.29868656396865845,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.27962785959243774,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.696793258190155,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.4341641962528229,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.44000300765037537,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.4272710680961609,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.7929210066795349,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.56865394115448,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.44344159960746765,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.42097732424736023,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.47838711738586426,
+            "negative": 0.779305636882782,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5677873492240906,
+            "negative": 0.6707206964492798,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.6937297582626343,
+            "negative": 0.7893072366714478,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.6720895171165466,
+            "negative": 0.6900683641433716,
+            "threshold": 0.6976617574691772,
+            "used_local": false
+          }
+        ]
+      },
+      "fraction": 0.25,
+      "protected_references_affected": 0,
+      "protected_decisions": 97
+    },
+    "binary_reptile": {
+      "baseline": {
+        "equivalents": 8,
+        "accepted_equivalents": 3,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.5272377729415894,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.5653839707374573,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.4596599340438843,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.45845600962638855,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.5266252756118774,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.4960668087005615,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.4573780596256256,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.425788015127182,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.5613227486610413,
+            "accepted": true
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.471533864736557,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.47119396924972534,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.47625234723091125,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.5936601758003235,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.5112162232398987,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.4816334545612335,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.4710301458835602,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.4878801703453064,
+            "negative": 0.5880269408226013,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5172054171562195,
+            "negative": 0.5486816763877869,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.5575746893882751,
+            "negative": 0.5886332988739014,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.5501059293746948,
+            "negative": 0.5534243583679199,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 8,
+        "accepted_equivalents": 3,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.5272377729415894,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.5653839707374573,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.4596599340438843,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.45845600962638855,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.5266252756118774,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.4960668087005615,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.4573780596256256,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.425788015127182,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.5613227486610413,
+            "accepted": true
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.471533864736557,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.47119396924972534,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.47625234723091125,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.5936601758003235,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.5112162232398987,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.4816334545612335,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.4710301458835602,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.4878801703453064,
+            "negative": 0.5880269408226013,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5172054171562195,
+            "negative": 0.5486816763877869,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.5575746893882751,
+            "negative": 0.5886332988739014,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.5501059293746948,
+            "negative": 0.5534243583679199,
+            "threshold": 0.5580769777297974,
+            "used_local": false
+          }
+        ]
+      },
+      "fraction": 0.25,
+      "protected_references_affected": 0,
+      "protected_decisions": 97
+    },
+    "pairwise_sequential": {
+      "baseline": {
+        "equivalents": 8,
+        "accepted_equivalents": 2,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.6527595520019531,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.7715466022491455,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.3675581216812134,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.3696228563785553,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.6475739479064941,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.49273961782455444,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.25370311737060547,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.27062925696372986,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.7280799150466919,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.4602265954017639,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.45863988995552063,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.41972067952156067,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.8372012376785278,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.6081857085227966,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.43270760774612427,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.4189620316028595,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.5077952742576599,
+            "negative": 0.8226142525672913,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5832927227020264,
+            "negative": 0.7272840738296509,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.724009096622467,
+            "negative": 0.8478154540061951,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.7033873200416565,
+            "negative": 0.7450229525566101,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 8,
+        "accepted_equivalents": 2,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.6527595520019531,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.7715466022491455,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.3675581216812134,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.3696228563785553,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.6475739479064941,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.49273961782455444,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.25370311737060547,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.27062925696372986,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.7280799150466919,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.4602265954017639,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.45863988995552063,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.41972067952156067,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.8372012376785278,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.6081857085227966,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.43270760774612427,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.4189620316028595,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.5077952742576599,
+            "negative": 0.8226142525672913,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5832927227020264,
+            "negative": 0.7272840738296509,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.724009096622467,
+            "negative": 0.8478154540061951,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.7033873200416565,
+            "negative": 0.7450229525566101,
+            "threshold": 0.7396514415740967,
+            "used_local": false
+          }
+        ]
+      },
+      "fraction": 0.25,
+      "protected_references_affected": 0,
+      "protected_decisions": 97
+    },
+    "pairwise_reptile": {
+      "baseline": {
+        "equivalents": 8,
+        "accepted_equivalents": 2,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.5632954835891724,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.617548942565918,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.4591590464115143,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.4591755270957947,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.5640329718589783,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.50680011510849,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.440072625875473,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.4101071059703827,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.5944631695747375,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.4844244122505188,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.4941502809524536,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.47878625988960266,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.6507374048233032,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.5536458492279053,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.48677054047584534,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.4773913323879242,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.5030280947685242,
+            "negative": 0.6424487829208374,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5374813675880432,
+            "negative": 0.5867665410041809,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.5937961339950562,
+            "negative": 0.6473402380943298,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.584107518196106,
+            "negative": 0.594250500202179,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          }
+        ]
+      },
+      "local": {
+        "equivalents": 8,
+        "accepted_equivalents": 2,
+        "scope_changes": 8,
+        "false_equivalences": 0,
+        "rows": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavar os mostruários com solução neutra antes de desmontá-los",
+            "equivalent": true,
+            "score": 0.5632954835891724,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Antes da desmontagem, lavar os mostruários com produto neutro",
+            "equivalent": true,
+            "score": 0.617548942565918,
+            "accepted": true
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução ácida antes da desmontagem",
+            "equivalent": false,
+            "score": 0.4591590464115143,
+            "accepted": false
+          },
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "ppu": "Lavagem de mostruários com solução neutra depois da desmontagem",
+            "equivalent": false,
+            "score": 0.4591755270957947,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secar os mapas durante 36 horas sem aplicar calor diretamente",
+            "equivalent": true,
+            "score": 0.5640329718589783,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Manter os mapas secando por 36 horas sem fonte de calor direto",
+            "equivalent": true,
+            "score": 0.50680011510849,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 32 horas sem calor direto",
+            "equivalent": false,
+            "score": 0.440072625875473,
+            "accepted": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "ppu": "Secagem de mapas por 36 horas sob calor direto",
+            "equivalent": false,
+            "score": 0.4101071059703827,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Colar em cada gaveta uma etiqueta com código da coleção e posição",
+            "equivalent": true,
+            "score": 0.5944631695747375,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetar as gavetas informando a posição e o código da coleção",
+            "equivalent": true,
+            "score": 0.4844244122505188,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de gavetas só com código de coleção",
+            "equivalent": false,
+            "score": 0.4941502809524536,
+            "accepted": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "ppu": "Etiquetagem de caixas com código de coleção e posição",
+            "equivalent": false,
+            "score": 0.47878625988960266,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferir pelo tato as amostras antes de lacrá-las",
+            "equivalent": true,
+            "score": 0.6507374048233032,
+            "accepted": true
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Antes do lacre, verificar as amostras por inspeção tátil",
+            "equivalent": true,
+            "score": 0.5536458492279053,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência visual de amostras antes do lacre",
+            "equivalent": false,
+            "score": 0.48677054047584534,
+            "accepted": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "ppu": "Conferência tátil de amostras depois do lacre",
+            "equivalent": false,
+            "score": 0.4773913323879242,
+            "accepted": false
+          }
+        ],
+        "thresholds": [
+          {
+            "et": "Lavagem de mostruários com solução neutra antes da desmontagem",
+            "positive": 0.5030280947685242,
+            "negative": 0.6424487829208374,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Secagem de mapas por 36 horas sem calor direto",
+            "positive": 0.5374813675880432,
+            "negative": 0.5867665410041809,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Etiquetagem de gavetas com código de coleção e posição",
+            "positive": 0.5937961339950562,
+            "negative": 0.6473402380943298,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          },
+          {
+            "et": "Conferência tátil de amostras antes do lacre",
+            "positive": 0.584107518196106,
+            "negative": 0.594250500202179,
+            "threshold": 0.5999545454978943,
+            "used_local": false
+          }
+        ]
+      },
+      "fraction": 0.25,
+      "protected_references_affected": 0,
+      "protected_decisions": 97
+    }
+  }
+}

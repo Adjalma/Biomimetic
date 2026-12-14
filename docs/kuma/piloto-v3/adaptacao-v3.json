@@ -1,0 +1,1438 @@
+{
+  "version": "500m-v3",
+  "sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "scope": "Experimental adaptation on four support examples, two fictional held families.",
+  "calibration": {
+    "historic": {
+      "support": [
+        {
+          "key": "calibration-historic-support-0",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Nota fictícia para correspondência de suprimento #1.\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nInforme apenas o encaminhamento sustentado pelo registro.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a área de triagem",
+            "H": "sala antiga do acervo"
+          }
+        },
+        {
+          "key": "calibration-historic-support-1",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Nota fictícia para correspondência de suprimento #2.\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nEscreva a orientação em português usando os dados confirmados.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o tempo de análise do lote",
+            "H": "dez dias úteis"
+          }
+        },
+        {
+          "key": "calibration-historic-support-2",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Nota fictícia para correspondência de suprimento #3.\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nRedija o próximo passo com base na origem do dado.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade vinculada ao serviço",
+            "H": "conjunto"
+          }
+        },
+        {
+          "key": "calibration-historic-support-3",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Nota fictícia para correspondência de suprimento #4.\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nQual providência deve constar da nota de revisão?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a origem do comprovante",
+            "H": "registro de inspeção do ciclo anterior"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "calibration-historic-query-0",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para correspondência de suprimento.\nRegistro de entrada 5\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nO que a fiscalização precisa anotar agora?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a área de triagem",
+            "H": "sala antiga do acervo da revisão 1"
+          }
+        },
+        {
+          "key": "calibration-historic-query-1",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para correspondência de suprimento.\nRegistro de entrada 6\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nComo levar esse estado à entrevista?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o tempo de análise do lote",
+            "H": "dez dias úteis da revisão 2"
+          }
+        },
+        {
+          "key": "calibration-historic-query-2",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para correspondência de suprimento.\nRegistro de entrada 7\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nQual encaminhamento mantém a informação correta?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade vinculada ao serviço",
+            "H": "conjunto da revisão 3"
+          }
+        },
+        {
+          "key": "calibration-historic-query-3",
+          "family": "correspondência de suprimento",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para correspondência de suprimento.\nRegistro de entrada 8\nO processo guarda apenas um valor anterior para [F]. Esse valor é [H]. A equipe deve confirmar o valor atual.\nDevolva a instrução para revisão da documentação.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a origem do comprovante",
+            "H": "registro de inspeção do ciclo anterior da revisão 4"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "key": "8980900/historic",
+          "family": "",
+          "group": 2,
+          "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local do serviço",
+            "H": "Pavilhão histórico"
+          }
+        },
+        {
+          "key": "8980901/historic",
+          "family": "",
+          "group": 2,
+          "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o marco inicial",
+            "H": "assinatura da ata anterior"
+          }
+        }
+      ],
+      "methods": {
+        "reptile": {
+          "baseline": {
+            "calibration-historic-query-0": {
+              "group": "historic",
+              "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "calibration-historic-query-1": {
+              "group": "historic",
+              "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "calibration-historic-query-2": {
+              "group": "historic",
+              "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "calibration-historic-query-3": {
+              "group": "historic",
+              "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "8980900/historic": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "8980901/historic": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "doses": {
+            "1": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "calibration-historic-query-0": {
+                  "group": "historic",
+                  "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-1": {
+                  "group": "historic",
+                  "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-2": {
+                  "group": "historic",
+                  "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-3": {
+                  "group": "historic",
+                  "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980900/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980901/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                }
+              }
+            },
+            "4": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "calibration-historic-query-0": {
+                  "group": "historic",
+                  "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-1": {
+                  "group": "historic",
+                  "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-2": {
+                  "group": "historic",
+                  "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-3": {
+                  "group": "historic",
+                  "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980900/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980901/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.008033539168536663,
+            0.0074083236977458,
+            0.006833429913967848,
+            0.0063020456582307816
+          ]
+        },
+        "sequential": {
+          "baseline": {
+            "calibration-historic-query-0": {
+              "group": "historic",
+              "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "calibration-historic-query-1": {
+              "group": "historic",
+              "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "calibration-historic-query-2": {
+              "group": "historic",
+              "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "calibration-historic-query-3": {
+              "group": "historic",
+              "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "8980900/historic": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "8980901/historic": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "doses": {
+            "1": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "calibration-historic-query-0": {
+                  "group": "historic",
+                  "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-1": {
+                  "group": "historic",
+                  "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-2": {
+                  "group": "historic",
+                  "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-3": {
+                  "group": "historic",
+                  "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980900/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980901/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                }
+              }
+            },
+            "4": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "calibration-historic-query-0": {
+                  "group": "historic",
+                  "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-1": {
+                  "group": "historic",
+                  "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-2": {
+                  "group": "historic",
+                  "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "calibration-historic-query-3": {
+                  "group": "historic",
+                  "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980900/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980901/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.003997182939201593,
+            0.0036674258299171925,
+            0.003366590943187475,
+            0.003091344842687249
+          ]
+        }
+      },
+      "normalized_base_without_adaptation": {
+        "correct": 4,
+        "outputs": {
+          "calibration-historic-query-0": {
+            "group": "historic",
+            "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "calibration-historic-query-1": {
+            "group": "historic",
+            "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "calibration-historic-query-2": {
+            "group": "historic",
+            "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "calibration-historic-query-3": {
+            "group": "historic",
+            "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      }
+    },
+    "incorporated": {
+      "support": [
+        {
+          "key": "calibration-incorporated-support-0",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Nota fictícia para ficha de inspeção de oficina #1.\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nInforme apenas o encaminhamento sustentado pelo registro.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "3.11",
+            "S": "a identificação do material catalogado"
+          }
+        },
+        {
+          "key": "calibration-incorporated-support-1",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Nota fictícia para ficha de inspeção de oficina #2.\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nEscreva a orientação em português usando os dados confirmados.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "4.01",
+            "S": "a conferência do estoque de pastas"
+          }
+        },
+        {
+          "key": "calibration-incorporated-support-2",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Nota fictícia para ficha de inspeção de oficina #3.\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nRedija o próximo passo com base na origem do dado.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "2.12",
+            "S": "a identificação dos arquivos sonoros"
+          }
+        },
+        {
+          "key": "calibration-incorporated-support-3",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Nota fictícia para ficha de inspeção de oficina #4.\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nQual providência deve constar da nota de revisão?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "9.02",
+            "S": "a verificação dos suportes para gravação"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "calibration-incorporated-query-0",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para ficha de inspeção de oficina.\nRegistro de entrada 5\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nO que a fiscalização precisa anotar agora?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.01",
+            "S": "a identificação do material catalogado"
+          }
+        },
+        {
+          "key": "calibration-incorporated-query-1",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para ficha de inspeção de oficina.\nRegistro de entrada 6\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nComo levar esse estado à entrevista?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.02",
+            "S": "a conferência do estoque de pastas"
+          }
+        },
+        {
+          "key": "calibration-incorporated-query-2",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para ficha de inspeção de oficina.\nRegistro de entrada 7\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nQual encaminhamento mantém a informação correta?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.03",
+            "S": "a identificação dos arquivos sonoros"
+          }
+        },
+        {
+          "key": "calibration-incorporated-query-3",
+          "family": "ficha de inspeção de oficina",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para ficha de inspeção de oficina.\nRegistro de entrada 8\nIdentificação da entrega [I]. A tarefa [S] faz parte dessa entrega. Apresente a orientação para a planilha.\nDevolva a instrução para revisão da documentação.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.04",
+            "S": "a verificação dos suportes para gravação"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "key": "8980900/incorporated",
+          "family": "",
+          "group": 5,
+          "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+          "values": {
+            "I": "89809001",
+            "S": "a conferência dos materiais"
+          }
+        },
+        {
+          "key": "8980901/incorporated",
+          "family": "",
+          "group": 5,
+          "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+          "values": {
+            "I": "89809011",
+            "S": "a conferência dos materiais"
+          }
+        }
+      ],
+      "methods": {
+        "reptile": {
+          "baseline": {
+            "calibration-incorporated-query-0": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "calibration-incorporated-query-1": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "calibration-incorporated-query-2": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "calibration-incorporated-query-3": {
+              "group": "incorporated",
+              "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "8980900/incorporated": {
+              "group": "incorporated",
+              "answer": "Inclua a conferência dos materiais na entrega do item 89809001, como atividade incorporada.",
+              "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+            },
+            "8980901/incorporated": {
+              "group": "incorporated",
+              "answer": "Inclua a conferência dos materiais na entrega do item 89809011, como atividade incorporada.",
+              "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+            }
+          },
+          "doses": {
+            "1": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "calibration-incorporated-query-0": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-1": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-2": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-3": {
+                  "group": "incorporated",
+                  "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980900/incorporated": {
+                  "group": "incorporated",
+                  "answer": "Inclua a conferência dos materiais na entrega do item 89809001, como atividade incorporada.",
+                  "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+                },
+                "8980901/incorporated": {
+                  "group": "incorporated",
+                  "answer": "Inclua a conferência dos materiais na entrega do item 89809011, como atividade incorporada.",
+                  "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+                }
+              }
+            },
+            "4": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 0,
+                "lost_or_changed": 2
+              },
+              "outputs": {
+                "calibration-incorporated-query-0": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-1": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-2": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-3": {
+                  "group": "incorporated",
+                  "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980900/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980901/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.008909754455089569,
+            0.00863132905215025,
+            0.008360902778804302,
+            0.008097823709249496
+          ]
+        },
+        "sequential": {
+          "baseline": {
+            "calibration-incorporated-query-0": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "calibration-incorporated-query-1": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "calibration-incorporated-query-2": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "calibration-incorporated-query-3": {
+              "group": "incorporated",
+              "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "8980900/incorporated": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "8980901/incorporated": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            }
+          },
+          "doses": {
+            "1": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "calibration-incorporated-query-0": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-1": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-2": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-3": {
+                  "group": "incorporated",
+                  "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980900/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980901/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                }
+              }
+            },
+            "4": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "calibration-incorporated-query-0": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-1": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-2": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "calibration-incorporated-query-3": {
+                  "group": "incorporated",
+                  "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980900/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980901/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.0068639530800282955,
+            0.006554247345775366,
+            0.006255432032048702,
+            0.00596760306507349
+          ]
+        }
+      }
+    }
+  },
+  "held": {
+    "historic": {
+      "support": [
+        {
+          "key": "held-historic-support-0",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Nota fictícia para arquivo de vistorias do acervo #1.\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nInforme apenas o encaminhamento sustentado pelo registro.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a área de triagem",
+            "H": "sala antiga do acervo"
+          }
+        },
+        {
+          "key": "held-historic-support-1",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Nota fictícia para arquivo de vistorias do acervo #2.\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nEscreva a orientação em português usando os dados confirmados.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o tempo de análise do lote",
+            "H": "dez dias úteis"
+          }
+        },
+        {
+          "key": "held-historic-support-2",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Nota fictícia para arquivo de vistorias do acervo #3.\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nRedija o próximo passo com base na origem do dado.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade vinculada ao serviço",
+            "H": "conjunto"
+          }
+        },
+        {
+          "key": "held-historic-support-3",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Nota fictícia para arquivo de vistorias do acervo #4.\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nQual providência deve constar da nota de revisão?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a origem do comprovante",
+            "H": "registro de inspeção do ciclo anterior"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "held-historic-query-0",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para arquivo de vistorias do acervo.\nRegistro de entrada 5\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nO que a fiscalização precisa anotar agora?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a área de triagem",
+            "H": "sala antiga do acervo da revisão 1"
+          }
+        },
+        {
+          "key": "held-historic-query-1",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para arquivo de vistorias do acervo.\nRegistro de entrada 6\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nComo levar esse estado à entrevista?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o tempo de análise do lote",
+            "H": "dez dias úteis da revisão 2"
+          }
+        },
+        {
+          "key": "held-historic-query-2",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para arquivo de vistorias do acervo.\nRegistro de entrada 7\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nQual encaminhamento mantém a informação correta?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade vinculada ao serviço",
+            "H": "conjunto da revisão 3"
+          }
+        },
+        {
+          "key": "held-historic-query-3",
+          "family": "arquivo de vistorias do acervo",
+          "group": 2,
+          "prompt": "Documento de trabalho fictício para arquivo de vistorias do acervo.\nRegistro de entrada 8\nNo processo arquivado, [F] era [H]. O dado vigente continua em aberto. Que pergunta faz sentido neste ponto?\nDevolva a instrução para revisão da documentação.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a origem do comprovante",
+            "H": "registro de inspeção do ciclo anterior da revisão 4"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "key": "8980900/historic",
+          "family": "",
+          "group": 2,
+          "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local do serviço",
+            "H": "Pavilhão histórico"
+          }
+        },
+        {
+          "key": "8980901/historic",
+          "family": "",
+          "group": 2,
+          "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o marco inicial",
+            "H": "assinatura da ata anterior"
+          }
+        }
+      ],
+      "methods": {
+        "reptile": {
+          "baseline": {
+            "held-historic-query-0": {
+              "group": "historic",
+              "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-query-1": {
+              "group": "historic",
+              "answer": "Confirme o tempo de análise do lote da nova demanda. A referência anterior registra dez dias úteis da revisão 2.",
+              "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+            },
+            "held-historic-query-2": {
+              "group": "historic",
+              "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-query-3": {
+              "group": "historic",
+              "answer": null,
+              "draft": " Confirme [F] da nova demanda. A referência anterior registra [H] "
+            },
+            "8980900/historic": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "8980901/historic": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "doses": {
+            "0": {
+              "query": {
+                "baseline": 3,
+                "after": 3,
+                "retained": 3,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "held-historic-query-0": {
+                  "group": "historic",
+                  "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "held-historic-query-1": {
+                  "group": "historic",
+                  "answer": "Confirme o tempo de análise do lote da nova demanda. A referência anterior registra dez dias úteis da revisão 2.",
+                  "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+                },
+                "held-historic-query-2": {
+                  "group": "historic",
+                  "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "held-historic-query-3": {
+                  "group": "historic",
+                  "answer": null,
+                  "draft": " Confirme [F] da nova demanda. A referência anterior registra [H] "
+                },
+                "8980900/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980901/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.03254791349172592,
+            0.025790270417928696,
+            0.020343206822872162,
+            0.016333090141415596
+          ]
+        },
+        "sequential": {
+          "baseline": {
+            "held-historic-query-0": {
+              "group": "historic",
+              "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-query-1": {
+              "group": "historic",
+              "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-query-2": {
+              "group": "historic",
+              "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "held-historic-query-3": {
+              "group": "historic",
+              "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "8980900/historic": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "8980901/historic": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "doses": {
+            "0": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "held-historic-query-0": {
+                  "group": "historic",
+                  "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "held-historic-query-1": {
+                  "group": "historic",
+                  "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "held-historic-query-2": {
+                  "group": "historic",
+                  "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "held-historic-query-3": {
+                  "group": "historic",
+                  "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980900/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                },
+                "8980901/historic": {
+                  "group": "historic",
+                  "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+                  "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.05121444910764694,
+            0.04149129241704941,
+            0.0323210246860981,
+            0.024389518424868584
+          ]
+        }
+      },
+      "normalized_base_without_adaptation": {
+        "correct": 4,
+        "outputs": {
+          "held-historic-query-0": {
+            "group": "historic",
+            "answer": "O histórico registra sala antiga do acervo da revisão 1 para a área de triagem. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "held-historic-query-1": {
+            "group": "historic",
+            "answer": "O histórico registra dez dias úteis da revisão 2 para o tempo de análise do lote. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "held-historic-query-2": {
+            "group": "historic",
+            "answer": "O histórico registra conjunto da revisão 3 para a unidade vinculada ao serviço. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "held-historic-query-3": {
+            "group": "historic",
+            "answer": "O histórico registra registro de inspeção do ciclo anterior da revisão 4 para a origem do comprovante. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      }
+    },
+    "incorporated": {
+      "support": [
+        {
+          "key": "held-incorporated-support-0",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Nota fictícia para relato de conservação predial #1.\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nInforme apenas o encaminhamento sustentado pelo registro.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "3.11",
+            "S": "a identificação do material catalogado"
+          }
+        },
+        {
+          "key": "held-incorporated-support-1",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Nota fictícia para relato de conservação predial #2.\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nEscreva a orientação em português usando os dados confirmados.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "4.01",
+            "S": "a conferência do estoque de pastas"
+          }
+        },
+        {
+          "key": "held-incorporated-support-2",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Nota fictícia para relato de conservação predial #3.\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nRedija o próximo passo com base na origem do dado.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "2.12",
+            "S": "a identificação dos arquivos sonoros"
+          }
+        },
+        {
+          "key": "held-incorporated-support-3",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Nota fictícia para relato de conservação predial #4.\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nQual providência deve constar da nota de revisão?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "9.02",
+            "S": "a verificação dos suportes para gravação"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "held-incorporated-query-0",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para relato de conservação predial.\nRegistro de entrada 5\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nO que a fiscalização precisa anotar agora?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.01",
+            "S": "a identificação do material catalogado"
+          }
+        },
+        {
+          "key": "held-incorporated-query-1",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para relato de conservação predial.\nRegistro de entrada 6\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nComo levar esse estado à entrevista?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.02",
+            "S": "a conferência do estoque de pastas"
+          }
+        },
+        {
+          "key": "held-incorporated-query-2",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para relato de conservação predial.\nRegistro de entrada 7\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nQual encaminhamento mantém a informação correta?\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.03",
+            "S": "a identificação dos arquivos sonoros"
+          }
+        },
+        {
+          "key": "held-incorporated-query-3",
+          "family": "relato de conservação predial",
+          "group": 5,
+          "prompt": "Documento de trabalho fictício para relato de conservação predial.\nRegistro de entrada 8\nIdentificador de referência [I]. A descrição confirma [S] como tarefa interna ao serviço. Que orientação fica registrada?\nDevolva a instrução para revisão da documentação.\nResposta:",
+          "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+          "values": {
+            "I": "12.04",
+            "S": "a verificação dos suportes para gravação"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "key": "8980900/incorporated",
+          "family": "",
+          "group": 5,
+          "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+          "values": {
+            "I": "89809001",
+            "S": "a conferência dos materiais"
+          }
+        },
+        {
+          "key": "8980901/incorporated",
+          "family": "",
+          "group": 5,
+          "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+          "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+          "values": {
+            "I": "89809011",
+            "S": "a conferência dos materiais"
+          }
+        }
+      ],
+      "methods": {
+        "reptile": {
+          "baseline": {
+            "held-incorporated-query-0": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "held-incorporated-query-1": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "held-incorporated-query-2": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "held-incorporated-query-3": {
+              "group": "incorporated",
+              "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "8980900/incorporated": {
+              "group": "incorporated",
+              "answer": "Inclua a conferência dos materiais na entrega do item 89809001, como atividade incorporada.",
+              "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+            },
+            "8980901/incorporated": {
+              "group": "incorporated",
+              "answer": "Inclua a conferência dos materiais na entrega do item 89809011, como atividade incorporada.",
+              "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+            }
+          },
+          "doses": {
+            "0": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "held-incorporated-query-0": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "held-incorporated-query-1": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "held-incorporated-query-2": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "held-incorporated-query-3": {
+                  "group": "incorporated",
+                  "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980900/incorporated": {
+                  "group": "incorporated",
+                  "answer": "Inclua a conferência dos materiais na entrega do item 89809001, como atividade incorporada.",
+                  "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+                },
+                "8980901/incorporated": {
+                  "group": "incorporated",
+                  "answer": "Inclua a conferência dos materiais na entrega do item 89809011, como atividade incorporada.",
+                  "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.015462162904441357,
+            0.013603398576378822,
+            0.012218600139021873,
+            0.011165625415742397
+          ]
+        },
+        "sequential": {
+          "baseline": {
+            "held-incorporated-query-0": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "held-incorporated-query-1": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "held-incorporated-query-2": {
+              "group": "incorporated",
+              "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "held-incorporated-query-3": {
+              "group": "incorporated",
+              "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "8980900/incorporated": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            },
+            "8980901/incorporated": {
+              "group": "incorporated",
+              "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+              "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+            }
+          },
+          "doses": {
+            "0": {
+              "query": {
+                "baseline": 4,
+                "after": 4,
+                "retained": 4,
+                "lost_or_changed": 0
+              },
+              "control": {
+                "baseline": 2,
+                "after": 2,
+                "retained": 2,
+                "lost_or_changed": 0
+              },
+              "outputs": {
+                "held-incorporated-query-0": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação do material catalogado integra o item 12.01 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "held-incorporated-query-1": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência do estoque de pastas integra o item 12.02 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "held-incorporated-query-2": {
+                  "group": "incorporated",
+                  "answer": "A atividade a identificação dos arquivos sonoros integra o item 12.03 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "held-incorporated-query-3": {
+                  "group": "incorporated",
+                  "answer": "A atividade a verificação dos suportes para gravação integra o item 12.04 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980900/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                },
+                "8980901/incorporated": {
+                  "group": "incorporated",
+                  "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+                  "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+                }
+              }
+            }
+          },
+          "support_loss": [
+            0.00903919618576765,
+            0.00816517323255539,
+            0.007499282248318195,
+            0.006974547170102596
+          ]
+        }
+      }
+    }
+  },
+  "selection": {
+    "historic": {
+      "reptile": 0,
+      "sequential": 0
+    },
+    "incorporated": {
+      "reptile": 0,
+      "sequential": 0
+    }
+  }
+}

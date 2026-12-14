@@ -1,0 +1,444 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "passed": 9,
+  "checks": {
+    "one_unique_move": true,
+    "literal_dual_evidence": true,
+    "reconciles_counts": true,
+    "duplicate_unresolved": true,
+    "near_match_kept_as_two_events": true,
+    "draft_unresolved": true,
+    "same_number_retention": true,
+    "explicit_order": true,
+    "stale_snapshot": true
+  },
+  "cases": {
+    "previous": {
+      "status": "partial",
+      "route": "ET-revision-comparison",
+      "answer": "Comparei 22 seções. Alteradas: 0. Adicionadas: 3. Removidas: 4. Iguais: 14. Para revisão: 1.",
+      "counts": {
+        "modified": 0,
+        "added": 3,
+        "removed": 4,
+        "unchanged": 14,
+        "review": 1
+      },
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-anterior.json",
+          "document_sha256": "d9a1a253972a3246cd25ae0f843feb7d410feca2307ff5163f027857fa9b1845"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T17:00:00Z",
+          "status": "approved",
+          "source": "et-posterior.json",
+          "document_sha256": "29c6e7d26af0b282ad6bf12ade99ec1021d771a5a539409f9ac5bfa0d37b46e2"
+        }
+      },
+      "changes": [
+        {
+          "section": "7.2",
+          "change": "removed",
+          "answer": "A seção 7.2 aparece apenas na primeira revisão. Antes: “Anexar um inventário autenticado de todas as matrizes de teste.”",
+          "evidence": {
+            "before": {
+              "text": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "quote": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "source": "et-anterior.json",
+              "ref": "7.2",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.3",
+          "change": "removed",
+          "answer": "A seção 7.3 aparece apenas na primeira revisão. Antes: “Encaminhar os comprovantes ao gestor documental.”",
+          "evidence": {
+            "before": {
+              "text": "Encaminhar os comprovantes ao gestor documental.",
+              "quote": "Encaminhar os comprovantes ao gestor documental.",
+              "source": "et-anterior.json",
+              "ref": "7.3",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.4",
+          "change": "added",
+          "answer": "A seção 7.4 aparece apenas na segunda revisão. Depois: “Anexar um inventário autenticado de todas as matrizes de teste.”",
+          "evidence": {
+            "after": {
+              "text": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "quote": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "source": "et-posterior.json",
+              "ref": "7.4",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.5",
+          "change": "added",
+          "answer": "A seção 7.5 aparece apenas na segunda revisão. Depois: “Encaminhar os comprovantes ao gestor documental.”",
+          "evidence": {
+            "after": {
+              "text": "Encaminhar os comprovantes ao gestor documental.",
+              "quote": "Encaminhar os comprovantes ao gestor documental.",
+              "source": "et-posterior.json",
+              "ref": "7.5",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.6",
+          "change": "removed",
+          "answer": "A seção 7.6 aparece apenas na primeira revisão. Antes: “Enviar o catálogo a cada 20 dias úteis.”",
+          "evidence": {
+            "before": {
+              "text": "Enviar o catálogo a cada 20 dias úteis.",
+              "quote": "Enviar o catálogo a cada 20 dias úteis.",
+              "source": "et-anterior.json",
+              "ref": "7.6",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.7",
+          "change": "added",
+          "answer": "A seção 7.7 aparece apenas na segunda revisão. Depois: “Enviar o catálogo a cada 30 dias úteis.”",
+          "evidence": {
+            "after": {
+              "text": "Enviar o catálogo a cada 30 dias úteis.",
+              "quote": "Enviar o catálogo a cada 30 dias úteis.",
+              "source": "et-posterior.json",
+              "ref": "7.7",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.8",
+          "change": "removed",
+          "answer": "A seção 7.8 aparece apenas na primeira revisão. Antes: “Registrar os lotes com identificação individual.”",
+          "evidence": {
+            "before": {
+              "text": "Registrar os lotes com identificação individual.",
+              "quote": "Registrar os lotes com identificação individual.",
+              "source": "et-anterior.json",
+              "ref": "7.8",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pending": [
+        {
+          "section": "7.9",
+          "reason": "evidence_missing"
+        }
+      ]
+    },
+    "renumbering": {
+      "status": "partial",
+      "route": "ET-revision-comparison",
+      "answer": "Comparei 22 seções. Alteradas: 0. Adicionadas: 2. Removidas: 3. Iguais: 14. Renumerações: 1. Para revisão: 1.",
+      "counts": {
+        "modified": 0,
+        "added": 2,
+        "removed": 3,
+        "unchanged": 14,
+        "review": 1,
+        "renumbered": 1
+      },
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-anterior.json",
+          "document_sha256": "d9a1a253972a3246cd25ae0f843feb7d410feca2307ff5163f027857fa9b1845"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T17:00:00Z",
+          "status": "approved",
+          "source": "et-posterior.json",
+          "document_sha256": "29c6e7d26af0b282ad6bf12ade99ec1021d771a5a539409f9ac5bfa0d37b46e2"
+        }
+      },
+      "changes": [
+        {
+          "section": "7.3",
+          "change": "removed",
+          "answer": "A seção 7.3 aparece apenas na primeira revisão. Antes: “Encaminhar os comprovantes ao gestor documental.”",
+          "evidence": {
+            "before": {
+              "text": "Encaminhar os comprovantes ao gestor documental.",
+              "quote": "Encaminhar os comprovantes ao gestor documental.",
+              "source": "et-anterior.json",
+              "ref": "7.3",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.5",
+          "change": "added",
+          "answer": "A seção 7.5 aparece apenas na segunda revisão. Depois: “Encaminhar os comprovantes ao gestor documental.”",
+          "evidence": {
+            "after": {
+              "text": "Encaminhar os comprovantes ao gestor documental.",
+              "quote": "Encaminhar os comprovantes ao gestor documental.",
+              "source": "et-posterior.json",
+              "ref": "7.5",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.6",
+          "change": "removed",
+          "answer": "A seção 7.6 aparece apenas na primeira revisão. Antes: “Enviar o catálogo a cada 20 dias úteis.”",
+          "evidence": {
+            "before": {
+              "text": "Enviar o catálogo a cada 20 dias úteis.",
+              "quote": "Enviar o catálogo a cada 20 dias úteis.",
+              "source": "et-anterior.json",
+              "ref": "7.6",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.7",
+          "change": "added",
+          "answer": "A seção 7.7 aparece apenas na segunda revisão. Depois: “Enviar o catálogo a cada 30 dias úteis.”",
+          "evidence": {
+            "after": {
+              "text": "Enviar o catálogo a cada 30 dias úteis.",
+              "quote": "Enviar o catálogo a cada 30 dias úteis.",
+              "source": "et-posterior.json",
+              "ref": "7.7",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.8",
+          "change": "removed",
+          "answer": "A seção 7.8 aparece apenas na primeira revisão. Antes: “Registrar os lotes com identificação individual.”",
+          "evidence": {
+            "before": {
+              "text": "Registrar os lotes com identificação individual.",
+              "quote": "Registrar os lotes com identificação individual.",
+              "source": "et-anterior.json",
+              "ref": "7.8",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pending": [
+        {
+          "section": "7.9",
+          "reason": "evidence_missing"
+        }
+      ],
+      "renumbered": [
+        {
+          "before_section": "7.2",
+          "after_section": "7.4",
+          "answer": "O mesmo trecho aparece na seção 7.2 da primeira revisão e na seção 7.4 da segunda. “Anexar um inventário autenticado de todas as matrizes de teste.”",
+          "evidence": {
+            "before": {
+              "text": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "quote": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "source": "et-anterior.json",
+              "ref": "7.2",
+              "page": null
+            },
+            "after": {
+              "text": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "quote": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "source": "et-posterior.json",
+              "ref": "7.4",
+              "page": null
+            }
+          }
+        }
+      ],
+      "ambiguous_renumbering": [
+        {
+          "before": [
+            "7.3",
+            "12.1"
+          ],
+          "after": [
+            "7.5",
+            "12.1"
+          ]
+        }
+      ]
+    },
+    "reverse": {
+      "status": "partial",
+      "route": "ET-revision-comparison",
+      "answer": "Comparei 22 seções. Alteradas: 0. Adicionadas: 3. Removidas: 2. Iguais: 14. Renumerações: 1. Para revisão: 1.",
+      "counts": {
+        "modified": 0,
+        "added": 3,
+        "removed": 2,
+        "unchanged": 14,
+        "review": 1,
+        "renumbered": 1
+      },
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T17:00:00Z",
+          "status": "approved",
+          "source": "et-anterior.json",
+          "document_sha256": "29c6e7d26af0b282ad6bf12ade99ec1021d771a5a539409f9ac5bfa0d37b46e2"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-posterior.json",
+          "document_sha256": "d9a1a253972a3246cd25ae0f843feb7d410feca2307ff5163f027857fa9b1845"
+        }
+      },
+      "changes": [
+        {
+          "section": "7.3",
+          "change": "added",
+          "answer": "A seção 7.3 aparece apenas na segunda revisão. Depois: “Encaminhar os comprovantes ao gestor documental.”",
+          "evidence": {
+            "after": {
+              "text": "Encaminhar os comprovantes ao gestor documental.",
+              "quote": "Encaminhar os comprovantes ao gestor documental.",
+              "source": "et-posterior.json",
+              "ref": "7.3",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.5",
+          "change": "removed",
+          "answer": "A seção 7.5 aparece apenas na primeira revisão. Antes: “Encaminhar os comprovantes ao gestor documental.”",
+          "evidence": {
+            "before": {
+              "text": "Encaminhar os comprovantes ao gestor documental.",
+              "quote": "Encaminhar os comprovantes ao gestor documental.",
+              "source": "et-anterior.json",
+              "ref": "7.5",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.6",
+          "change": "added",
+          "answer": "A seção 7.6 aparece apenas na segunda revisão. Depois: “Enviar o catálogo a cada 20 dias úteis.”",
+          "evidence": {
+            "after": {
+              "text": "Enviar o catálogo a cada 20 dias úteis.",
+              "quote": "Enviar o catálogo a cada 20 dias úteis.",
+              "source": "et-posterior.json",
+              "ref": "7.6",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.7",
+          "change": "removed",
+          "answer": "A seção 7.7 aparece apenas na primeira revisão. Antes: “Enviar o catálogo a cada 30 dias úteis.”",
+          "evidence": {
+            "before": {
+              "text": "Enviar o catálogo a cada 30 dias úteis.",
+              "quote": "Enviar o catálogo a cada 30 dias úteis.",
+              "source": "et-anterior.json",
+              "ref": "7.7",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.8",
+          "change": "added",
+          "answer": "A seção 7.8 aparece apenas na segunda revisão. Depois: “Registrar os lotes com identificação individual.”",
+          "evidence": {
+            "after": {
+              "text": "Registrar os lotes com identificação individual.",
+              "quote": "Registrar os lotes com identificação individual.",
+              "source": "et-posterior.json",
+              "ref": "7.8",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pending": [
+        {
+          "section": "7.9",
+          "reason": "evidence_missing"
+        }
+      ],
+      "renumbered": [
+        {
+          "before_section": "7.4",
+          "after_section": "7.2",
+          "answer": "O mesmo trecho aparece na seção 7.4 da primeira revisão e na seção 7.2 da segunda. “Anexar um inventário autenticado de todas as matrizes de teste.”",
+          "evidence": {
+            "before": {
+              "text": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "quote": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "source": "et-anterior.json",
+              "ref": "7.4",
+              "page": null
+            },
+            "after": {
+              "text": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "quote": "Anexar um inventário autenticado de todas as matrizes de teste.",
+              "source": "et-posterior.json",
+              "ref": "7.2",
+              "page": null
+            }
+          }
+        }
+      ],
+      "ambiguous_renumbering": [
+        {
+          "before": [
+            "7.5",
+            "12.1"
+          ],
+          "after": [
+            "7.3",
+            "12.1"
+          ]
+        }
+      ]
+    },
+    "stale": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar.",
+      "route": "ET-revision-comparison"
+    }
+  }
+}

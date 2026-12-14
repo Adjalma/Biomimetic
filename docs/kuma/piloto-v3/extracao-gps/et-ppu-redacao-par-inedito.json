@@ -1,0 +1,179 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "scope": "Constrained neural drafting with verified placeholders bound to the source after generation.",
+  "source_sha256": "0178e78424160c12f4cffcb8bdb07cabeb1e98d1492b7e10e668cf0d84433543",
+  "benchmark_sha256": "7926bbaf84a72888b91bd03d66ac5b19062d6427fe9ed8c87ba58c6eeeef3137",
+  "evidence": {
+    "12.04": {
+      "et": {
+        "quantity": {
+          "text": "12",
+          "quote": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12",
+          "source": "et-ficticia-ventilacao.json",
+          "ref": "6",
+          "page": null
+        },
+        "unit": {
+          "text": "lote",
+          "quote": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12",
+          "source": "et-ficticia-ventilacao.json",
+          "ref": "6",
+          "page": null
+        }
+      },
+      "ppu": {
+        "quantity": {
+          "text": "16",
+          "quote": "16",
+          "source": "ppu-ficticia-ventilacao.json",
+          "ref": "Item 12.04 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "lotes",
+          "quote": "lote",
+          "source": "ppu-ficticia-ventilacao.json",
+          "ref": "Item 12.04 / unidade",
+          "page": null
+        }
+      }
+    },
+    "12.4": {
+      "et": {
+        "quantity": {
+          "text": "7",
+          "quote": "Item 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7",
+          "source": "et-ficticia-ventilacao.json",
+          "ref": "6",
+          "page": null
+        },
+        "unit": {
+          "text": "unidade",
+          "quote": "Item 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7",
+          "source": "et-ficticia-ventilacao.json",
+          "ref": "6",
+          "page": null
+        }
+      },
+      "ppu": {
+        "quantity": {
+          "text": "5",
+          "quote": "5",
+          "source": "ppu-ficticia-ventilacao.json",
+          "ref": "Item 12.4 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "unidades",
+          "quote": "unidade",
+          "source": "ppu-ficticia-ventilacao.json",
+          "ref": "Item 12.4 / unidade",
+          "page": null
+        }
+      }
+    }
+  },
+  "outcomes": {
+    "audit": {
+      "cases": {
+        "12.04": {
+          "prompt": "Conferência do item [I] de inspeção de trocadores. A revisão aprovada fixa [E]. A proposta informa [P]. Qual correção deve ser registrada na PPU?\nResposta:",
+          "values": {
+            "I": "12.04",
+            "E": "12 lotes",
+            "P": "16 lotes"
+          },
+          "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+          "answer": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+          "exact": true
+        },
+        "12.4": {
+          "prompt": "Conferência do item [I] de inventário de válvulas. A revisão aprovada fixa [E]. A proposta informa [P]. Qual correção deve ser registrada na PPU?\nResposta:",
+          "values": {
+            "I": "12.4",
+            "E": "7 unidades",
+            "P": "5 unidades"
+          },
+          "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+          "answer": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET.",
+          "exact": true
+        }
+      },
+      "passed": 2,
+      "attempted_writers": [
+        "reference"
+      ]
+    },
+    "handoff": {
+      "cases": {
+        "12.04": {
+          "prompt": "Devolução da linha [I] para a equipe de inspeção de trocadores. Na planilha ficou [P]. No escopo aprovado consta [E]. Escreva o próximo passo.\nResposta:",
+          "values": {
+            "I": "12.04",
+            "E": "12 lotes",
+            "P": "16 lotes"
+          },
+          "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo.",
+          "answer": "A ET confirma 12 lotes para o item 12.04 e a PPU registra 16 lotes. Corrija o quantitativo.",
+          "exact": true
+        },
+        "12.4": {
+          "prompt": "Devolução da linha [I] para a equipe de inventário de válvulas. Na planilha ficou [P]. No escopo aprovado consta [E]. Escreva o próximo passo.\nResposta:",
+          "values": {
+            "I": "12.4",
+            "E": "7 unidades",
+            "P": "5 unidades"
+          },
+          "draft": " A ET confirma [E] para o item [I] e a PPU registra [P]. Corrija o quantitativo.",
+          "answer": "A ET confirma 7 unidades para o item 12.4 e a PPU registra 5 unidades. Corrija o quantitativo.",
+          "exact": true
+        }
+      },
+      "passed": 2,
+      "attempted_writers": [
+        "reference",
+        "reptile-4",
+        "reptile-13"
+      ]
+    },
+    "columns": {
+      "cases": {
+        "12.04": {
+          "prompt": "Quadro de revisão de inspeção de trocadores\nIdentificador [I]\nProposta: [P]\nET aprovada: [E]\nOriente como corrigir a quantidade.\nResposta:",
+          "values": {
+            "I": "12.04",
+            "E": "12 lotes",
+            "P": "16 lotes"
+          },
+          "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+          "answer": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+          "exact": true
+        },
+        "12.4": {
+          "prompt": "Quadro de revisão de inventário de válvulas\nIdentificador [I]\nProposta: [P]\nET aprovada: [E]\nOriente como corrigir a quantidade.\nResposta:",
+          "values": {
+            "I": "12.4",
+            "E": "7 unidades",
+            "P": "5 unidades"
+          },
+          "draft": " Ajuste o item [I] na PPU de [P] para [E], conforme a ET.",
+          "answer": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET.",
+          "exact": true
+        }
+      },
+      "passed": 2,
+      "attempted_writers": [
+        "reference"
+      ]
+    }
+  },
+  "pilot_notes": {
+    "12.04": "Ajuste o item 12.04 na PPU de 16 lotes para 12 lotes, conforme a ET.",
+    "12.4": "Ajuste o item 12.4 na PPU de 5 unidades para 7 unidades, conforme a ET."
+  },
+  "passed": 6,
+  "cases": 6
+}

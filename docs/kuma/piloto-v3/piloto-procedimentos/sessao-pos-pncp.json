@@ -1,0 +1,1742 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "passed": 44,
+  "binding_checks": {
+    "crossed_quantity": true,
+    "unbound_line_quantity": true,
+    "old_quantity_context": true,
+    "explicit_ppu_quantity": true,
+    "same_ppu_quantity": true
+  },
+  "guidance_checks": {
+    "guidance_matched": true,
+    "guidance_after_revision": true,
+    "guidance_stale_et": true,
+    "guidance_divergent": true,
+    "guidance_wrong_item": true,
+    "guidance_bad_topic": true
+  },
+  "ppu_recovery_checks": {
+    "guidance_corrected_ppu": true,
+    "guidance_old_ppu_revision": true,
+    "guidance_changed_ppu_same_timestamp": true,
+    "guidance_reopened_ppu": true
+  },
+  "numeric_format_checks": {
+    "guidance_ambiguous_quantity": true,
+    "audit_ambiguous_quantity": true,
+    "guidance_ambiguous_stale_hash": true,
+    "guidance_clarified_quantity": true
+  },
+  "activity_recovery_checks": {
+    "activity_parent_quantity_conflict": true,
+    "activity_parent_measurement_conflict": true,
+    "activity_stale_ppu": true,
+    "activity_stale_et": true,
+    "activity_ppu_corrected": true,
+    "activity_et_corrected": true
+  },
+  "requests": {
+    "procedure_divergence": {
+      "kind": "procedure",
+      "question": "Como tratar divergência de quantidade entre ET e PPU?"
+    },
+    "procedure_measurement": {
+      "kind": "procedure",
+      "question": "Como comprovar a medição e o aceite no GPS?"
+    },
+    "procedure_past_event": {
+      "kind": "procedure",
+      "question": "A fiscalização assinou o laudo de medição?"
+    },
+    "et_quantity": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "Qual é a quantidade prevista na ET para o item 2.04?"
+    },
+    "procedure_ppu_quantity": {
+      "kind": "procedure",
+      "question": "Qual é a quantidade prevista na PPU?"
+    },
+    "document_measurement": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "Qual é o critério de medição do item 2.04?"
+    },
+    "stale_et": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "question": "Qual é a quantidade prevista na ET para o item 2.04?"
+    },
+    "procedure_item_number": {
+      "kind": "procedure",
+      "question": "O item nº 2.04 já foi recebido?"
+    },
+    "audit": {
+      "kind": "quantity_review",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+      }
+    },
+    "guidance_matched": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-alinhada-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "058bb9be7f9f8e91bc68f888ef3602fbe17b9567ca79489b9086486ae29b10c4"
+      },
+      "item": "2.04",
+      "topic": "measurement"
+    },
+    "guidance_divergent": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+      },
+      "item": "2.04",
+      "topic": "measurement"
+    },
+    "guidance_wrong_item": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-alinhada-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "058bb9be7f9f8e91bc68f888ef3602fbe17b9567ca79489b9086486ae29b10c4"
+      },
+      "item": "2.99",
+      "topic": "measurement"
+    },
+    "guidance_bad_topic": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-alinhada-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "058bb9be7f9f8e91bc68f888ef3602fbe17b9567ca79489b9086486ae29b10c4"
+      },
+      "item": "2.04",
+      "topic": "outro"
+    },
+    "actual_measurement": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "Qual foi a quantidade medida no item 2.04?"
+    },
+    "actual_receipt_informal": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "Já deram baixa no item 2.04?"
+    },
+    "actual_payment_informal": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "O valor caiu ou ainda está pendente?"
+    },
+    "actual_acceptance_informal": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "O fiscal deu o aceite?"
+    },
+    "actual_amount_informal": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "Quantos lotes passaram na medição do item 2.04?"
+    },
+    "manual_payment_informal": {
+      "kind": "procedure",
+      "question": "Já consta o pagamento no sistema?"
+    },
+    "procedure_with_context": {
+      "kind": "procedure",
+      "question": "Se já deram baixa, como comprovar a medição e o aceite no GPS?"
+    },
+    "guidance_old_ppu_revision": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "guidance_corrected_ppu": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:03:00Z",
+        "document_sha256": "5c7f2f06da3fc3cb9ff086abd118eed5376b124b874fb77dcfccfed5cb350fb2"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "guidance_changed_ppu_same_timestamp": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:03:00Z",
+        "document_sha256": "5c7f2f06da3fc3cb9ff086abd118eed5376b124b874fb77dcfccfed5cb350fb2"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "guidance_reopened_ppu": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:03:00Z",
+        "document_sha256": "dc31a55c658f873cd514161a037716860e854aaa818d5d0b4ada21e64a897d4d"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "guidance_ambiguous_quantity": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:04:00Z",
+        "document_sha256": "064070bf570d6a96086c8869b64917d8a4473ebd179d0df284b5960f8059e1c1"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "audit_ambiguous_quantity": {
+      "kind": "quantity_review",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:04:00Z",
+        "document_sha256": "064070bf570d6a96086c8869b64917d8a4473ebd179d0df284b5960f8059e1c1"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "guidance_ambiguous_stale_hash": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:04:00Z",
+        "document_sha256": "064070bf570d6a96086c8869b64917d8a4473ebd179d0df284b5960f8059e1c1"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "guidance_clarified_quantity": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:04:00Z",
+        "document_sha256": "5e648fb702e2999d9086748683d2adbaff6397a9d0e61f150918f6f39e87018d"
+      },
+      "item": "2.04",
+      "topic": "scope"
+    },
+    "same_context": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+      "question": "Qual é o critério de medição desse item?",
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "crossed_quantity": {
+      "document_id": "ppu-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54",
+      "question": "E a quantidade desse mesmo item na PPU?",
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "explicit_ppu_quantity": {
+      "document_id": "ppu-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54",
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      },
+      "question": "Qual é a quantidade do item 2.04 na PPU?"
+    },
+    "same_ppu_quantity": {
+      "document_id": "ppu-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54",
+      "question": "E a quantidade desse mesmo item na PPU?",
+      "followup": {
+        "id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54",
+        "item": "2.04"
+      }
+    },
+    "unbound_line_quantity": {
+      "document_id": "ppu-ficticia",
+      "updated_at": "2026-12-13T15:00:00Z",
+      "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54",
+      "question": "Qual é a quantidade dessa linha na PPU?"
+    },
+    "guidance_stale_et": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "ppu": {
+        "document_id": "ppu-alinhada-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "058bb9be7f9f8e91bc68f888ef3602fbe17b9567ca79489b9086486ae29b10c4"
+      },
+      "item": "2.04",
+      "topic": "measurement"
+    },
+    "guidance_after_revision": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia",
+        "updated_at": "2026-12-13T15:05:00Z",
+        "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7"
+      },
+      "ppu": {
+        "document_id": "ppu-alinhada-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "058bb9be7f9f8e91bc68f888ef3602fbe17b9567ca79489b9086486ae29b10c4"
+      },
+      "item": "2.04",
+      "topic": "measurement"
+    },
+    "old_context": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:05:00Z",
+      "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7",
+      "question": "Qual é o critério de medição desse item?",
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "old_quantity_context": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:05:00Z",
+      "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7",
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      },
+      "question": "E a quantidade desse mesmo item na ET?"
+    },
+    "new_context": {
+      "document_id": "et-ficticia",
+      "updated_at": "2026-12-13T15:05:00Z",
+      "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7",
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      },
+      "question": "Qual é o critério de medição do item 2.04?"
+    },
+    "activity_parent_quantity_conflict": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia-1",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "85a23fc385f0c8c9ddf05ad67b05cb0f771472517d0b8d39b080de5d851b5120"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia-1",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "90dccb5497a8e199e4b11c1b9c6f5bc69dc9b856f565593c642239d303292039"
+      },
+      "item": "1.04",
+      "topic": "scope"
+    },
+    "activity_stale_ppu": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia-1",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "85a23fc385f0c8c9ddf05ad67b05cb0f771472517d0b8d39b080de5d851b5120"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia-1",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "90dccb5497a8e199e4b11c1b9c6f5bc69dc9b856f565593c642239d303292039"
+      },
+      "item": "1.04",
+      "topic": "scope"
+    },
+    "activity_ppu_corrected": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia-1",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "85a23fc385f0c8c9ddf05ad67b05cb0f771472517d0b8d39b080de5d851b5120"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia-1",
+        "updated_at": "2026-12-13T15:10:00Z",
+        "document_sha256": "c08f3c0370a872b7d6c61da6d8cd3eef953f971e95aea259f282c3e3c6220c11"
+      },
+      "item": "1.04",
+      "topic": "scope"
+    },
+    "activity_stale_et": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia-1",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "85a23fc385f0c8c9ddf05ad67b05cb0f771472517d0b8d39b080de5d851b5120"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia-1",
+        "updated_at": "2026-12-13T15:10:00Z",
+        "document_sha256": "c08f3c0370a872b7d6c61da6d8cd3eef953f971e95aea259f282c3e3c6220c11"
+      },
+      "item": "1.04",
+      "topic": "scope"
+    },
+    "activity_parent_measurement_conflict": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia-1",
+        "updated_at": "2026-12-13T15:15:00Z",
+        "document_sha256": "035c4f2b49ef000f405516ba68d76d4cf3e71bd6c6fedf8406f61fa4286c585e"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia-1",
+        "updated_at": "2026-12-13T15:10:00Z",
+        "document_sha256": "c08f3c0370a872b7d6c61da6d8cd3eef953f971e95aea259f282c3e3c6220c11"
+      },
+      "item": "1.04",
+      "topic": "scope"
+    },
+    "activity_et_corrected": {
+      "kind": "item_guidance",
+      "et": {
+        "document_id": "et-ficticia-1",
+        "updated_at": "2026-12-13T15:20:00Z",
+        "document_sha256": "563f5f986b4cc004b1582d1f5fc75edda576582e4034de2b60278f7db769f527"
+      },
+      "ppu": {
+        "document_id": "ppu-ficticia-1",
+        "updated_at": "2026-12-13T15:10:00Z",
+        "document_sha256": "c08f3c0370a872b7d6c61da6d8cd3eef953f971e95aea259f282c3e3c6220c11"
+      },
+      "item": "1.04",
+      "topic": "scope"
+    }
+  },
+  "responses": {
+    "procedure_divergence": {
+      "status": "answered",
+      "answer": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+      "evidence": {
+        "source": "obsidian",
+        "title": "Divergência de quantidade entre ET e PPU",
+        "reference": "divergencias-quantitativos.md",
+        "line": 7,
+        "text": "Para tratar diferenças ou quantitativos divergentes entre ET e PPU, fixe as revisões dos dois documentos. Compare o mesmo item pelo quantitativo e pela unidade da seção 6 da ET aprovada e pela quantidade da PPU. Registre os trechos de origem. Se as unidades forem compatíveis, proponha alinhar a PPU ao quantitativo confirmado na ET e encaminhe a revisão. Se faltar evidência ou houver divergência de unidade, peça confirmação antes de propor uma alteração.",
+        "passage_sha256": "92437a086630bc82bb283500e67a65eb6ec8a2dc08b139a22dd59adf10fac724"
+      }
+    },
+    "procedure_measurement": {
+      "status": "answered",
+      "answer": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+      "evidence": {
+        "source": "obsidian",
+        "title": "Medição, aceite e retrabalho",
+        "reference": "medicao.md",
+        "line": 8,
+        "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+        "passage_sha256": "3a2ef4179d036a316237b472857045cba617c57cd117b58f9c21b31a53d9840a"
+      }
+    },
+    "procedure_past_event": {
+      "status": "review",
+      "reason": "gps_document_required",
+      "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+    },
+    "et_quantity": {
+      "status": "answered",
+      "answer": "A ET prevê 8 turmas para o item 2.04.",
+      "route": "IQ",
+      "redrafted": false,
+      "evidence": {
+        "quantity": {
+          "text": "8",
+          "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "page": null
+        },
+        "unit": {
+          "text": "turmas",
+          "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "page": null
+        }
+      },
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "quantity_basis": "et_scope",
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "procedure_ppu_quantity": {
+      "status": "review",
+      "reason": "gps_document_required",
+      "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+    },
+    "document_measurement": {
+      "status": "answered",
+      "answer": "A ET prevê a medição do item 2.04 em “turma” no evento “vistoria da entrega”. A evidência é “ata de entrega rubricada” e a condição de aceite é “registro validado pela fiscalização”.",
+      "route": "IM",
+      "redrafted": false,
+      "mode": "verified_excerpt",
+      "evidence": {
+        "unit": {
+          "text": "turma",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "event": {
+          "text": "vistoria da entrega",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "evidence": {
+          "text": "ata de entrega rubricada",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "acceptance": {
+          "text": "registro validado pela fiscalização",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        }
+      },
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "stale_et": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "procedure_item_number": {
+      "status": "review",
+      "reason": "gps_document_required",
+      "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+    },
+    "audit": {
+      "scope": "et_ppu_measurement_checks",
+      "contract_number": "FICTICIO-ACERVO",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+        }
+      },
+      "items": [
+        {
+          "item": "2.04",
+          "status": "quantity_conflict",
+          "et": {
+            "service": {
+              "text": "transcrição de atas do acervo",
+              "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "quantity": {
+              "text": "8",
+              "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "turma",
+              "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "11",
+              "quote": "11",
+              "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "turmas",
+              "quote": "turma",
+              "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          },
+          "measurement": {
+            "unit": {
+              "text": "turma",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            },
+            "event": {
+              "text": "vistoria da entrega",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            },
+            "evidence": {
+              "text": "ata de entrega rubricada",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            },
+            "acceptance": {
+              "text": "registro validado pela fiscalização",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            }
+          }
+        }
+      ],
+      "sections_present": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "status": "review",
+      "findings": [
+        {
+          "code": "quantity_conflict",
+          "item": "2.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        }
+      ],
+      "review_notes": [
+        {
+          "item": "2.04",
+          "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+          "references": [
+            {
+              "code": "quantity_conflict",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6"
+            }
+          ]
+        }
+      ],
+      "learned_quantity_notes": {
+        "2.04": "Ajuste o item 2.04 na PPU de 11 turmas para 8 turmas, conforme a ET."
+      }
+    },
+    "guidance_matched": {
+      "status": "answered",
+      "answer": "Comprove a medição do item 2.04 com ata de entrega rubricada.",
+      "evidence": [
+        {
+          "text": "ata de entrega rubricada",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        }
+      ],
+      "item": "2.04",
+      "topic": "measurement",
+      "guidance_state": "measurable",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-alinhada-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-alinhada-ficticia.json",
+          "document_sha256": "058bb9be7f9f8e91bc68f888ef3602fbe17b9567ca79489b9086486ae29b10c4"
+        }
+      }
+    },
+    "guidance_divergent": {
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+      "item": "2.04",
+      "topic": "measurement",
+      "guidance_state": "review",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+        }
+      },
+      "findings": [
+        {
+          "code": "quantity_conflict",
+          "item": "2.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        }
+      ]
+    },
+    "guidance_wrong_item": {
+      "status": "review",
+      "reason": "item_not_found",
+      "answer": "Não encontrei esse número de item no contrato."
+    },
+    "guidance_bad_topic": {
+      "status": "review",
+      "reason": "gps_invalid_request",
+      "answer": "Informe o documento, a revisão selecionada e a pergunta."
+    },
+    "actual_measurement": {
+      "status": "review",
+      "reason": "execution_evidence_required",
+      "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "actual_receipt_informal": {
+      "status": "review",
+      "reason": "execution_evidence_required",
+      "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "actual_payment_informal": {
+      "status": "review",
+      "reason": "execution_evidence_required",
+      "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      }
+    },
+    "actual_acceptance_informal": {
+      "status": "review",
+      "reason": "execution_evidence_required",
+      "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      }
+    },
+    "actual_amount_informal": {
+      "status": "review",
+      "reason": "execution_evidence_required",
+      "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "manual_payment_informal": {
+      "status": "review",
+      "reason": "gps_document_required",
+      "answer": "Selecione o documento e a revisão da contratação para conferir esse dado."
+    },
+    "procedure_with_context": {
+      "status": "answered",
+      "answer": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+      "evidence": {
+        "source": "obsidian",
+        "title": "Medição, aceite e retrabalho",
+        "reference": "medicao.md",
+        "line": 8,
+        "text": "A seção 11 liga cada linha da PPU à unidade, ao evento de medição, à evidência e ao aceite da fiscalização. Confira o tratamento de entrega incompleta, cancelada ou rejeitada. No caso fictício, corrigir a documentação de uma turma rejeitada integra o tratamento da entrega e segue a regra de correção do contrato.",
+        "passage_sha256": "3a2ef4179d036a316237b472857045cba617c57cd117b58f9c21b31a53d9840a"
+      }
+    },
+    "guidance_old_ppu_revision": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "guidance_corrected_ppu": {
+      "status": "answered",
+      "answer": "Registre 8 turmas para o item 2.04 na PPU técnica.",
+      "evidence": [
+        {
+          "text": "8",
+          "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "page": null
+        },
+        {
+          "text": "turmas",
+          "quote": "turma",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "ref": "Item 2.04 / unidade",
+          "page": null
+        }
+      ],
+      "item": "2.04",
+      "topic": "scope",
+      "guidance_state": "independent",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:03:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "document_sha256": "5c7f2f06da3fc3cb9ff086abd118eed5376b124b874fb77dcfccfed5cb350fb2"
+        }
+      }
+    },
+    "guidance_changed_ppu_same_timestamp": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "guidance_reopened_ppu": {
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+      "item": "2.04",
+      "topic": "scope",
+      "guidance_state": "review",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:03:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "document_sha256": "dc31a55c658f873cd514161a037716860e854aaa818d5d0b4ada21e64a897d4d"
+        }
+      },
+      "findings": [
+        {
+          "code": "quantity_conflict",
+          "item": "2.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        }
+      ]
+    },
+    "guidance_ambiguous_quantity": {
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 2.04. Confirme o separador decimal ou de milhar de “8.000” na PPU antes de comparar o quantitativo.",
+      "item": "2.04",
+      "topic": "scope",
+      "guidance_state": "review",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:04:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "document_sha256": "064070bf570d6a96086c8869b64917d8a4473ebd179d0df284b5960f8059e1c1"
+        }
+      },
+      "findings": [
+        {
+          "code": "quantity_unconfirmed",
+          "item": "2.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "action": "Confirme o separador decimal ou de milhar de “8.000” na PPU antes de comparar o quantitativo.",
+          "quantity_review": {
+            "ppu": {
+              "raw": "8.000",
+              "status": "ambiguous_format",
+              "ref": "Item 2.04 / quantidade",
+              "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+              "quote": "8.000"
+            }
+          }
+        }
+      ]
+    },
+    "audit_ambiguous_quantity": {
+      "scope": "et_ppu_measurement_checks",
+      "contract_number": "FICTICIO-ACERVO",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:04:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "document_sha256": "064070bf570d6a96086c8869b64917d8a4473ebd179d0df284b5960f8059e1c1"
+        }
+      },
+      "items": [
+        {
+          "item": "2.04",
+          "status": "quantity_unconfirmed",
+          "et": {
+            "service": {
+              "text": "transcrição de atas do acervo",
+              "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "quantity": {
+              "text": "8",
+              "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "turma",
+              "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "unit": {
+              "text": "turma",
+              "quote": "turma",
+              "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          },
+          "measurement": {
+            "unit": {
+              "text": "turma",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            },
+            "event": {
+              "text": "vistoria da entrega",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            },
+            "evidence": {
+              "text": "ata de entrega rubricada",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            },
+            "acceptance": {
+              "text": "registro validado pela fiscalização",
+              "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "11",
+              "page": null
+            }
+          }
+        }
+      ],
+      "sections_present": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "status": "review",
+      "findings": [
+        {
+          "code": "quantity_unconfirmed",
+          "item": "2.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "action": "Confirme o separador decimal ou de milhar de “8.000” na PPU antes de comparar o quantitativo.",
+          "quantity_review": {
+            "ppu": {
+              "raw": "8.000",
+              "status": "ambiguous_format",
+              "ref": "Item 2.04 / quantidade",
+              "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+              "quote": "8.000"
+            }
+          }
+        }
+      ],
+      "review_notes": [
+        {
+          "item": "2.04",
+          "answer": "Item 2.04. Confirme o separador decimal ou de milhar de “8.000” na PPU antes de comparar o quantitativo.",
+          "references": [
+            {
+              "code": "quantity_unconfirmed",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+              "ref": "6",
+              "quantity_review": {
+                "ppu": {
+                  "raw": "8.000",
+                  "status": "ambiguous_format",
+                  "ref": "Item 2.04 / quantidade",
+                  "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+                  "quote": "8.000"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "learned_quantity_notes": {}
+    },
+    "guidance_ambiguous_stale_hash": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "guidance_clarified_quantity": {
+      "status": "answered",
+      "answer": "Registre 8 turmas para o item 2.04 na PPU técnica.",
+      "evidence": [
+        {
+          "text": "8",
+          "quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "6",
+          "page": null
+        },
+        {
+          "text": "turmas",
+          "quote": "turma",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "ref": "Item 2.04 / unidade",
+          "page": null
+        }
+      ],
+      "item": "2.04",
+      "topic": "scope",
+      "guidance_state": "independent",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:04:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "document_sha256": "5e648fb702e2999d9086748683d2adbaff6397a9d0e61f150918f6f39e87018d"
+        }
+      }
+    },
+    "same_context": {
+      "status": "answered",
+      "answer": "A ET prevê a medição do item 2.04 em “turma” no evento “vistoria da entrega”. A evidência é “ata de entrega rubricada” e a condição de aceite é “registro validado pela fiscalização”.",
+      "route": "IM",
+      "redrafted": false,
+      "mode": "verified_excerpt",
+      "evidence": {
+        "unit": {
+          "text": "turma",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "event": {
+          "text": "vistoria da entrega",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "evidence": {
+          "text": "ata de entrega rubricada",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "acceptance": {
+          "text": "registro validado pela fiscalização",
+          "quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        }
+      },
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041"
+      },
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "a4aac71fe3f77319230d4131817cad6bfa7e6131637a1c1ebb40889045b89041",
+        "item": "2.04"
+      }
+    },
+    "crossed_quantity": {
+      "status": "review",
+      "reason": "which_item",
+      "answer": "De qual item do contrato você está falando?",
+      "document": {
+        "id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+      }
+    },
+    "explicit_ppu_quantity": {
+      "status": "answered",
+      "answer": "A PPU propõe 11 turmas para o item 2.04.",
+      "route": "IQ",
+      "redrafted": false,
+      "evidence": {
+        "quantity": {
+          "text": "11",
+          "quote": "11",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "ref": "Item 2.04 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "turmas",
+          "quote": "turma",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "ref": "Item 2.04 / unidade",
+          "page": null
+        }
+      },
+      "document": {
+        "id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+      },
+      "quantity_basis": "ppu_proposal",
+      "followup": {
+        "id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54",
+        "item": "2.04"
+      }
+    },
+    "same_ppu_quantity": {
+      "status": "answered",
+      "answer": "A PPU propõe 11 turmas para o item 2.04.",
+      "route": "IQ",
+      "redrafted": false,
+      "evidence": {
+        "quantity": {
+          "text": "11",
+          "quote": "11",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "ref": "Item 2.04 / quantidade",
+          "page": null
+        },
+        "unit": {
+          "text": "turmas",
+          "quote": "turma",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+          "ref": "Item 2.04 / unidade",
+          "page": null
+        }
+      },
+      "document": {
+        "id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+      },
+      "quantity_basis": "ppu_proposal",
+      "followup": {
+        "id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54",
+        "item": "2.04"
+      }
+    },
+    "unbound_line_quantity": {
+      "status": "review",
+      "reason": "which_item",
+      "answer": "De qual item do contrato você está falando?",
+      "document": {
+        "id": "ppu-ficticia",
+        "updated_at": "2026-12-13T15:00:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/ppu-ficticia.json",
+        "document_sha256": "be43ac0add41581e41a4d3d9886f70331ba0cb3d0f54bb8adf3a6a1b76c8cf54"
+      }
+    },
+    "guidance_stale_et": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "guidance_after_revision": {
+      "status": "answered",
+      "answer": "Comprove a medição do item 2.04 com termo de entrega vistoriado.",
+      "evidence": [
+        {
+          "text": "termo de entrega vistoriado",
+          "quote": "| 2.04 | turma | vistoria da entrega | termo de entrega vistoriado | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        }
+      ],
+      "item": "2.04",
+      "topic": "measurement",
+      "guidance_state": "measurable",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:05:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7"
+        },
+        "ppu": {
+          "id": "ppu-alinhada-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/ppu-alinhada-ficticia.json",
+          "document_sha256": "058bb9be7f9f8e91bc68f888ef3602fbe17b9567ca79489b9086486ae29b10c4"
+        }
+      }
+    },
+    "old_context": {
+      "status": "review",
+      "reason": "which_item",
+      "answer": "De qual item do contrato você está falando?",
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:05:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7"
+      }
+    },
+    "old_quantity_context": {
+      "status": "review",
+      "reason": "which_item",
+      "answer": "De qual item do contrato você está falando?",
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:05:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7"
+      }
+    },
+    "new_context": {
+      "status": "answered",
+      "answer": "A ET prevê a medição do item 2.04 em “turma” no evento “vistoria da entrega”. A evidência é “termo de entrega vistoriado” e a condição de aceite é “registro validado pela fiscalização”.",
+      "route": "IM",
+      "redrafted": false,
+      "mode": "verified_excerpt",
+      "evidence": {
+        "unit": {
+          "text": "turma",
+          "quote": "| 2.04 | turma | vistoria da entrega | termo de entrega vistoriado | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "event": {
+          "text": "vistoria da entrega",
+          "quote": "| 2.04 | turma | vistoria da entrega | termo de entrega vistoriado | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "evidence": {
+          "text": "termo de entrega vistoriado",
+          "quote": "| 2.04 | turma | vistoria da entrega | termo de entrega vistoriado | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        },
+        "acceptance": {
+          "text": "registro validado pela fiscalização",
+          "quote": "| 2.04 | turma | vistoria da entrega | termo de entrega vistoriado | registro validado pela fiscalização |",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+          "ref": "11",
+          "page": null
+        }
+      },
+      "document": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:05:00Z",
+        "status": "approved",
+        "source": "/tmp/tmp0sxhdytx/et-ficticia.json",
+        "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7"
+      },
+      "followup": {
+        "id": "et-ficticia",
+        "updated_at": "2026-12-13T15:05:00Z",
+        "document_sha256": "309c498cc452c836d26870bbf891ad1e7f8eec0dcbb92f29dfcfcaa10248e1c7",
+        "item": "2.04"
+      }
+    },
+    "activity_parent_quantity_conflict": {
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 1.01. Corrija a quantidade da PPU com base no quantitativo confirmado da ET. Item 1.04. A seção 6 incorpora essa atividade ao item 1.01. Revise a parcela separada na PPU.",
+      "item": "1.04",
+      "topic": "scope",
+      "guidance_state": "review",
+      "documents": {
+        "et": {
+          "id": "et-ficticia-1",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "document_sha256": "85a23fc385f0c8c9ddf05ad67b05cb0f771472517d0b8d39b080de5d851b5120"
+        },
+        "ppu": {
+          "id": "ppu-ficticia-1",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia-1.json",
+          "document_sha256": "90dccb5497a8e199e4b11c1b9c6f5bc69dc9b856f565593c642239d303292039"
+        }
+      },
+      "findings": [
+        {
+          "code": "unanchored_item",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia-1.json",
+          "ref": "Item 1.04",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "incorporated_activity_separate_ppu",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "6",
+          "action": "A seção 6 incorpora essa atividade ao item 1.01. Revise a parcela separada na PPU.",
+          "parent_item": "1.01",
+          "quote": "O acondicionamento de punções está incorporada ao item 1.01."
+        },
+        {
+          "code": "missing_measurement",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        },
+        {
+          "code": "quantity_conflict",
+          "item": "1.01",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        }
+      ]
+    },
+    "activity_stale_ppu": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "activity_ppu_corrected": {
+      "status": "answered",
+      "answer": "A atividade acondicionamento de punções integra o item 1.01 e segue a medição da entrega principal.",
+      "evidence": [
+        {
+          "code": "incorporated_activity_separate_ppu",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "6",
+          "action": "A seção 6 incorpora essa atividade ao item 1.01. Revise a parcela separada na PPU.",
+          "parent_item": "1.01",
+          "quote": "O acondicionamento de punções está incorporada ao item 1.01."
+        }
+      ],
+      "item": "1.04",
+      "topic": "scope",
+      "guidance_state": "incorporated",
+      "documents": {
+        "et": {
+          "id": "et-ficticia-1",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "document_sha256": "85a23fc385f0c8c9ddf05ad67b05cb0f771472517d0b8d39b080de5d851b5120"
+        },
+        "ppu": {
+          "id": "ppu-ficticia-1",
+          "updated_at": "2026-12-13T15:10:00Z",
+          "status": "review",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia-1.json",
+          "document_sha256": "c08f3c0370a872b7d6c61da6d8cd3eef953f971e95aea259f282c3e3c6220c11"
+        }
+      }
+    },
+    "activity_stale_et": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+    },
+    "activity_parent_measurement_conflict": {
+      "status": "review",
+      "reason": "gps_item_guidance_requires_review",
+      "answer": "Item 1.01. Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU. Item 1.04. A seção 6 incorpora essa atividade ao item 1.01. Revise a parcela separada na PPU.",
+      "item": "1.04",
+      "topic": "scope",
+      "guidance_state": "review",
+      "documents": {
+        "et": {
+          "id": "et-ficticia-1",
+          "updated_at": "2026-12-13T15:15:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "document_sha256": "035c4f2b49ef000f405516ba68d76d4cf3e71bd6c6fedf8406f61fa4286c585e"
+        },
+        "ppu": {
+          "id": "ppu-ficticia-1",
+          "updated_at": "2026-12-13T15:10:00Z",
+          "status": "review",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia-1.json",
+          "document_sha256": "c08f3c0370a872b7d6c61da6d8cd3eef953f971e95aea259f282c3e3c6220c11"
+        }
+      },
+      "findings": [
+        {
+          "code": "unanchored_item",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia-1.json",
+          "ref": "Item 1.04",
+          "action": "Confirme se é uma entrega independente e localize a origem na seção 6."
+        },
+        {
+          "code": "incorporated_activity_separate_ppu",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "6",
+          "action": "A seção 6 incorpora essa atividade ao item 1.01. Revise a parcela separada na PPU.",
+          "parent_item": "1.01",
+          "quote": "O acondicionamento de punções está incorporada ao item 1.01."
+        },
+        {
+          "code": "missing_measurement",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "11",
+          "action": "Defina o critério de medição e aceite da parcela na seção 11."
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "1.01",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "11",
+          "action": "Confronte a unidade do critério de medição com o escopo aprovado da ET e a PPU.",
+          "units": {
+            "measurement": {
+              "text": "hora",
+              "quote": "Medição do item 1.01: Unidade: hora; Evento: entrega; Evidência: relação dos lotes; Aceite: validação",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+              "ref": "11",
+              "page": null
+            },
+            "et_scope": {
+              "text": "lote",
+              "quote": "Item 1.01: Serviço: inventário de tipos de impressão; Unidade: lote; Quantidade: 3",
+              "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+              "ref": "6",
+              "page": null
+            },
+            "ppu": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "/tmp/tmp0sxhdytx/ppu-ficticia-1.json",
+              "ref": "Item 1.01 / unidade",
+              "page": null
+            }
+          }
+        }
+      ]
+    },
+    "activity_et_corrected": {
+      "status": "answered",
+      "answer": "A atividade acondicionamento de punções integra o item 1.01 e segue a medição da entrega principal.",
+      "evidence": [
+        {
+          "code": "incorporated_activity_separate_ppu",
+          "item": "1.04",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "ref": "6",
+          "action": "A seção 6 incorpora essa atividade ao item 1.01. Revise a parcela separada na PPU.",
+          "parent_item": "1.01",
+          "quote": "O acondicionamento de punções está incorporada ao item 1.01."
+        }
+      ],
+      "item": "1.04",
+      "topic": "scope",
+      "guidance_state": "incorporated",
+      "documents": {
+        "et": {
+          "id": "et-ficticia-1",
+          "updated_at": "2026-12-13T15:20:00Z",
+          "status": "approved",
+          "source": "/tmp/tmp0sxhdytx/et-ficticia-1.json",
+          "document_sha256": "563f5f986b4cc004b1582d1f5fc75edda576582e4034de2b60278f7db769f527"
+        },
+        "ppu": {
+          "id": "ppu-ficticia-1",
+          "updated_at": "2026-12-13T15:10:00Z",
+          "status": "review",
+          "source": "/tmp/tmp0sxhdytx/ppu-ficticia-1.json",
+          "document_sha256": "c08f3c0370a872b7d6c61da6d8cd3eef953f971e95aea259f282c3e3c6220c11"
+        }
+      }
+    }
+  }
+}

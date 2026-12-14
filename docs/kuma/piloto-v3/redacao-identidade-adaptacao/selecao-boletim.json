@@ -1,0 +1,218 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "837c950140ce34d524b828b8e1f6fad12a1753f62a8f21c74c9de8195aa8c60f",
+  "cases": [
+    {
+      "name": "first",
+      "question": "Quanto foi medido no item 2.04 no boletim BM-FICTICIO-51?",
+      "expected": "BM-FICTICIO-51",
+      "response": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-51 informa 2 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "609f6eb874e2951ae02c20c7968f8afc1ee700feb38b600df6121c9a10e7a43d"
+          },
+          "measurement": {
+            "id": "medicao-bm-ficticio-51",
+            "updated_at": "2026-12-13T20:29:00Z",
+            "document_sha256": "29df038773b444f7c829f0d95953fef96ba0732e289189c2418d6ecbb5026a58",
+            "reference": "BM-FICTICIO-51",
+            "item": "2.04",
+            "quantity": 2,
+            "unit": "lote"
+          }
+        }
+      },
+      "exact": true
+    },
+    {
+      "name": "second",
+      "question": "Quanto mediram no item 2.04 segundo o boletim bm-ficticio-52?",
+      "expected": "BM-FICTICIO-52",
+      "response": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-52 informa 3 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "609f6eb874e2951ae02c20c7968f8afc1ee700feb38b600df6121c9a10e7a43d"
+          },
+          "measurement": {
+            "id": "medicao-bm-ficticio-52",
+            "updated_at": "2026-12-13T20:29:00Z",
+            "document_sha256": "21d6460435736a29e2748ada6060e2d08c392d80c4d81c6e77a1fddf6d7de1f4",
+            "reference": "BM-FICTICIO-52",
+            "item": "2.04",
+            "quantity": 3,
+            "unit": "lote"
+          }
+        }
+      },
+      "exact": true
+    },
+    {
+      "name": "unspecified",
+      "question": "Quanto foi medido no item 2.04?",
+      "expected": "measurement_reference_required",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_required",
+        "answer": "Qual boletim de medição devo consultar para esse item?"
+      },
+      "exact": true
+    },
+    {
+      "name": "unknown",
+      "question": "Quanto foi medido no item 2.04 no boletim BM-FICTICIO-99?",
+      "expected": "measurement_reference_unknown",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_unknown",
+        "answer": "Não encontrei esse boletim para a revisão selecionada da ET. Confira a referência."
+      },
+      "exact": true
+    },
+    {
+      "name": "other_revision",
+      "question": "Quanto foi medido no item 2.04 no boletim BM-FICTICIO-53?",
+      "expected": "measurement_reference_unknown",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_unknown",
+        "answer": "Não encontrei esse boletim para a revisão selecionada da ET. Confira a referência."
+      },
+      "exact": true
+    },
+    {
+      "name": "ambiguous",
+      "question": "Quanto foi medido no item 2.04 no boletim BM-FICTICIO-51?",
+      "expected": "measurement_reference_ambiguous",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_ambiguous",
+        "answer": "Há mais de uma versão para essa referência. Indique a revisão do boletim."
+      },
+      "exact": true
+    },
+    {
+      "name": "tampered",
+      "question": "Quanto foi medido no item 2.04 no boletim BM-FICTICIO-51?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true
+    },
+    {
+      "name": "pending",
+      "question": "Quanto foi medido no item 2.04 no boletim BM-FICTICIO-54?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true
+    },
+    {
+      "name": "neighbor",
+      "question": "Quanto foi medido no item 2.04 no boletim BM-FICTICIO-55?",
+      "expected": "execution_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "exact": true
+    },
+    {
+      "name": "commercial",
+      "question": "Qual o valor da fatura do item 2.04 no boletim BM-FICTICIO-51?",
+      "expected": "gps_commercial_evidence_required",
+      "response": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      },
+      "exact": true
+    },
+    {
+      "name": "planned",
+      "question": "Qual quantidade a ET prevê para o item 2.04?",
+      "expected": "planned",
+      "response": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "609f6eb874e2951ae02c20c7968f8afc1ee700feb38b600df6121c9a10e7a43d"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "23c89210db1b9cd4c99966c05b34667f3985aec2ad86a46812b89d8c61bb5bb7"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "Item 2.04: Serviço: restauração de suportes de exposição; Unidade: lote; Quantidade: 5",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "Item 2.04: Serviço: restauração de suportes de exposição; Unidade: lote; Quantidade: 5",
+              "source": "et-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "exact": true
+    }
+  ],
+  "passed": 11
+}

@@ -1,0 +1,570 @@
+{
+  "complete": true,
+  "public_sources": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "c7e5f18cabd2ffd8352c0241713dcd3ddb88981f62f03f5e1c1f8ce0f45a0381",
+  "prior_sha256": "a3697e1e7c5277ee65d242dae21dbd5911b76ff982cc1dd316ab67c0b45e866d",
+  "candidate_sha256": "8374c584112b623b74de8fec6b0dcae4648c83e60665d99d4147a81b1d838b0b",
+  "cases": [
+    {
+      "case": "ufsm-equipment",
+      "question": "O portal informa preço e quantidade previstos para o item 7?",
+      "expected": "partial",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "result": {
+          "status": "partial",
+          "answer": "O item 7 prevê 4 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          },
+          "reason": "commercial_evidence_required"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "No portal, qual é o preço unitário e a quantidade prevista para o item 6?",
+      "expected": "partial",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 6 prevê 2 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "2",
+              "quote": "2,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 6 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "result": {
+          "status": "partial",
+          "answer": "O item 6 prevê 2 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "2",
+              "quote": "2,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 6 / coluna Quantidade",
+              "page": 1
+            }
+          },
+          "reason": "commercial_evidence_required"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Quero conferir a quantidade e o valor total publicados do item 7.",
+      "expected": "partial",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "result": {
+          "status": "partial",
+          "answer": "O item 7 prevê 4 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          },
+          "reason": "commercial_evidence_required"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-laundry",
+      "question": "No cadastro de lavanderia, qual quantidade e qual preço constam para o item 1?",
+      "expected": "partial",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 24 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "24",
+              "quote": "24.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "UNIDADE",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "result": {
+          "status": "partial",
+          "answer": "O item 1 prevê 24 unidades. Para confirmar o preço, preciso da fonte comercial desse item.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "24",
+              "quote": "24.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "UNIDADE",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/445/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          },
+          "reason": "commercial_evidence_required"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "jfrj-maintenance",
+      "question": "Quanto é a quantidade prevista e o preço publicado do item 1 da manutenção?",
+      "expected": "partial",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "  UN",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "result": {
+          "status": "partial",
+          "answer": "O item 1 prevê 1 unidade. Para confirmar o preço, preciso da fonte comercial desse item.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "  UN",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/00508903000188/compras/2025/56/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          },
+          "reason": "commercial_evidence_required"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "school-food",
+      "question": "Pode informar quantidade e preço publicados do item 1 da alimentação?",
+      "expected": "partial",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "result": {
+          "status": "partial",
+          "answer": "O item 1 prevê 1 unidade. Para confirmar o preço, preciso da fonte comercial desse item.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          },
+          "reason": "commercial_evidence_required"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Quais são o preço e a quantidade previstos para os itens 6 e 7?",
+      "expected": "which_item",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "which_item",
+          "answer": "De qual item do contrato você está falando?"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "O portal mostra quantidade prevista e valor unitário para esse item?",
+      "expected": "which_item",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "which_item",
+          "answer": "De qual item do contrato você está falando?"
+        },
+        "passed": true
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "which_item",
+          "answer": "De qual item do contrato você está falando?"
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Quantidade e preço publicados do item 9999, por favor.",
+      "expected": "item_not_found",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "item_not_found",
+          "answer": "Não encontrei esse número de item no contrato."
+        },
+        "passed": true
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "item_not_found",
+          "answer": "Não encontrei esse número de item no contrato."
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "school-food",
+      "question": "Qual a quantidade prevista, o preço do item 1 e quanto já entregaram na medição?",
+      "expected": "execution_evidence_required",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Que quantidade prevista aparece no portal para o item 7?",
+      "expected": "answered",
+      "baseline": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "case": "ufsm-equipment",
+      "question": "Qual o preço unitário que está publicado para o item 7?",
+      "expected": "review",
+      "baseline": {
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": true
+      },
+      "candidate": {
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": true
+      }
+    }
+  ],
+  "passed": {
+    "baseline": 5,
+    "candidate": 12
+  },
+  "partial": 6
+}

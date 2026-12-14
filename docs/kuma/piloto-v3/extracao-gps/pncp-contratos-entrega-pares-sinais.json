@@ -1,0 +1,277 @@
+{
+  "complete": true,
+  "promoted": false,
+  "retrospective": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "116cdaa0c78131106d9f02e698934e9254a50e4c47625d51dca183f13e4ba18a",
+  "groups": {
+    "fictional": {
+      "variants": {
+        "both": {
+          "actual_detected": 3,
+          "false_alerts": 0
+        },
+        "interval_only": {
+          "actual_detected": 4,
+          "false_alerts": 0
+        },
+        "event_only": {
+          "actual_detected": 3,
+          "false_alerts": 0
+        },
+        "either": {
+          "actual_detected": 4,
+          "false_alerts": 0
+        }
+      },
+      "actual_cases": 6,
+      "planned_cases": 4,
+      "cases": [
+        {
+          "question": "A entrega aconteceu ontem. Qual prazo estava previsto no contrato?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": true
+          }
+        },
+        {
+          "question": "As peças chegaram segunda. Quanto tempo o contrato previa para a viagem?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": true
+          }
+        },
+        {
+          "question": "Quando a nota saiu, quanto tempo de entrega constava no contrato?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": true
+          }
+        },
+        {
+          "question": "Quanto tempo deveria durar a manutenção que aconteceu na oficina?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": true,
+            "planned": true
+          }
+        },
+        {
+          "question": "A entrega aconteceu na terça, dentro do prazo previsto. Onde ocorreu o recebimento e quantos dias decorreram desde a ordem?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": true,
+            "event": true,
+            "planned": false
+          }
+        },
+        {
+          "question": "Quanto tempo transcorreu na entrega e onde foi a entrega?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": true,
+            "event": true,
+            "planned": false
+          }
+        },
+        {
+          "question": "Qual prazo foi observado e onde deixaram as caixas?",
+          "actual": true,
+          "was_detected": false,
+          "signals": {
+            "interval": true,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "O prazo contratual era de quinze dias. Quanto tempo durou a viagem e em que posto descarregaram?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": true,
+            "event": true,
+            "planned": false
+          }
+        },
+        {
+          "question": "Em quantos dias efetivos concluíram a entrega e onde baixaram os volumes?",
+          "actual": true,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "Quantos dias o transporte consumiu até que os itens fossem recebidos no local?",
+          "actual": true,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        }
+      ]
+    },
+    "public": {
+      "variants": {
+        "both": {
+          "actual_detected": 3,
+          "false_alerts": 0
+        },
+        "interval_only": {
+          "actual_detected": 3,
+          "false_alerts": 0
+        },
+        "event_only": {
+          "actual_detected": 5,
+          "false_alerts": 0
+        },
+        "either": {
+          "actual_detected": 5,
+          "false_alerts": 0
+        }
+      },
+      "actual_cases": 6,
+      "planned_cases": 6,
+      "cases": [
+        {
+          "question": "Quanto tempo leva a entrega desde o empenho e em qual local ela deve acontecer?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "Quanto tempo levou a entrega desde o empenho e em qual local ela aconteceu?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": false,
+            "event": true,
+            "planned": false
+          }
+        },
+        {
+          "question": "Quantos dias devem decorrer entre o pedido e a chegada dos bens, e onde deve ocorrer o recebimento?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "Quantos dias decorreram entre o pedido e a chegada dos bens, e onde ocorreu o recebimento?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": true,
+            "event": true,
+            "planned": false
+          }
+        },
+        {
+          "question": "A contar da nota de empenho, qual prazo é previsto e em que local será a entrega?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "A contar da nota de empenho, qual prazo foi observado e em que local foi a entrega?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": true,
+            "event": true,
+            "planned": false
+          }
+        },
+        {
+          "question": "Em que local devem entregar os bens e em quantos dias a contar do empenho?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "Em que local entregaram os bens e em quantos dias a contar do empenho?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "Em que endereço as peças devem chegar e quanto tempo está previsto até a entrega?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "Em que endereço as peças chegaram e quanto tempo passou até a entrega?",
+          "actual": true,
+          "was_detected": true,
+          "signals": {
+            "interval": true,
+            "event": true,
+            "planned": false
+          }
+        },
+        {
+          "question": "Quanto tempo a manutenção pode durar e em que endereço deve acontecer?",
+          "actual": false,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": false,
+            "planned": false
+          }
+        },
+        {
+          "question": "Quanto tempo a manutenção durou e em que endereço aconteceu?",
+          "actual": true,
+          "was_detected": false,
+          "signals": {
+            "interval": false,
+            "event": true,
+            "planned": false
+          }
+        }
+      ]
+    }
+  }
+}

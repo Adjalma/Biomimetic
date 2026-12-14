@@ -1,0 +1,193 @@
+{
+  "complete": true,
+  "promoted": false,
+  "simulated": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "4f32c8817d844cf55ccabdfedf5cab9b04a8764790f871dfff539a4f02d7125f",
+  "public_sha256": "c7e5f18cabd2ffd8352c0241713dcd3ddb88981f62f03f5e1c1f8ce0f45a0381",
+  "passed": 10,
+  "total": 10,
+  "continuations": [
+    {
+      "question": "Após a emissão do empenho, onde ocorreu a entrega?",
+      "reply": "O que aconteceu de fato.",
+      "expected": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "lookup_calls": [],
+      "pending": false,
+      "pass": true
+    },
+    {
+      "question": "Segundo a ordem de serviço, quanto tempo durou a manutenção?",
+      "reply": "A execução real.",
+      "expected": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "lookup_calls": [],
+      "pending": false,
+      "pass": true
+    },
+    {
+      "question": "Quando recolheram as amostras, quantos dias decorreram até o retorno?",
+      "reply": "O que foi entregue.",
+      "expected": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "lookup_calls": [],
+      "pending": false,
+      "pass": true
+    },
+    {
+      "question": "Onde ocorreu o recebimento dos bens e qual foi o intervalo desde o pedido?",
+      "reply": "Quero o realizado.",
+      "expected": "execution_evidence_required",
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "lookup_calls": [],
+      "pending": false,
+      "pass": true
+    },
+    {
+      "question": "Qual prazo de entrega o termo dava ao fornecedor depois que descarregaram a amostra?",
+      "reply": "O que o contrato prevê.",
+      "expected": "contract_lookup",
+      "result": {
+        "status": "answered",
+        "answer": "O serviço acontece em Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900 e o prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+        "route": "LD",
+        "redrafted": false,
+        "evidence": {
+          "L": {
+            "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+            "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "5.2",
+            "page": 3
+          },
+          "D": {
+            "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+            "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "11.2",
+            "page": 8
+          }
+        }
+      },
+      "lookup_calls": [
+        [
+          "Qual prazo de entrega o termo dava ao fornecedor depois que descarregaram a amostra?",
+          [
+            "ufsm-equipment",
+            "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0"
+          ]
+        ]
+      ],
+      "pending": false,
+      "pass": true
+    },
+    {
+      "question": "Qual é o local de entrega indicado quando ocorreu a primeira carreata de inspeção?",
+      "reply": "O previsto.",
+      "expected": "contract_lookup",
+      "result": {
+        "status": "answered",
+        "answer": "O serviço acontece em Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900 e o prazo é de 30 (trinta) dias, após o recebimento da Nota de Empenho.",
+        "route": "LD",
+        "redrafted": false,
+        "evidence": {
+          "L": {
+            "text": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro Camobi – Santa Maria/RS – Cep: 97.105-900",
+            "quote": "Divisão de Patrimônio – Av. Roraima, nº 1000 – Prédio 64 B – Bairro\n  Camobi – Santa Maria/RS – Cep: 97.105-900",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "5.2",
+            "page": 3
+          },
+          "D": {
+            "text": "30 (trinta) dias, após o recebimento da Nota de Empenho",
+            "quote": "30 (trinta) dias, após o\n  recebimento da Nota de Empenho",
+            "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+            "ref": "11.2",
+            "page": 8
+          }
+        }
+      },
+      "lookup_calls": [
+        [
+          "Qual é o local de entrega indicado quando ocorreu a primeira carreata de inspeção?",
+          [
+            "ufsm-equipment",
+            "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0"
+          ]
+        ]
+      ],
+      "pending": false,
+      "pass": true
+    }
+  ],
+  "controls": [
+    {
+      "question": "Após a emissão do empenho, onde ocorreu a entrega?",
+      "reply": "Sim.",
+      "expected": "need_execution_clarification",
+      "result": {
+        "status": "review",
+        "reason": "need_execution_clarification",
+        "answer": "Você quer saber o que o contrato prevê ou o que aconteceu de fato?"
+      },
+      "lookup_calls": [],
+      "pending": true,
+      "pass": true
+    },
+    {
+      "question": "Após a emissão do empenho, onde ocorreu a entrega?",
+      "reply": "Quero as duas coisas.",
+      "expected": "need_execution_clarification",
+      "result": {
+        "status": "review",
+        "reason": "need_execution_clarification",
+        "answer": "Você quer saber o que o contrato prevê ou o que aconteceu de fato?"
+      },
+      "lookup_calls": [],
+      "pending": true,
+      "pass": true
+    },
+    {
+      "question": "Após a emissão do empenho, onde ocorreu a entrega?",
+      "reply": "O previsto.",
+      "expected": "gps_snapshot_mismatch",
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      },
+      "lookup_calls": [],
+      "pending": false,
+      "pass": true
+    },
+    {
+      "question": "Após a emissão do empenho, onde ocorreu a entrega?",
+      "reply": "O realizado.",
+      "expected": "clarification_not_pending",
+      "result": {
+        "status": "review",
+        "reason": "clarification_not_pending"
+      },
+      "lookup_calls": [],
+      "pending": false,
+      "pass": true
+    }
+  ]
+}

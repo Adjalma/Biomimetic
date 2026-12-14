@@ -103,3 +103,38 @@ def test_reserved_evaluation_does_not_train_or_select(comparison_data, tmp_path)
     assert file_hash(parent) == digest
     with pytest.raises(ValueError, match='somente test'):
         evaluate(parent, path, root, path, root, tmp_path / 'bad-eval', device='cpu')
+
+
+@pytest.mark.parametrize('strategy', ['reptile','sgd'])
+def test_staged_growth_matched_updates_preserve_parent(comparison_data, tmp_path, strategy):
+    from kuma_native.staged_growth import run as growth_run
+    parent, path, root, language, plan, _ = comparison_data
+    before = file_hash(parent)
+    report = growth_run(parent, path, root, language, tmp_path/'growth', strategy=strategy,
+                        extra_hidden=8, max_parameters=100000, plan=plan, rounds=2, device='cpu', max_seconds=60)
+    assert len(report['rounds']) == 2
+    assert all(r['equal_successful_updates'] for r in report['rounds'])
+    assert report['expanded_parameters'] > report['control_parameters']
+    assert not report['automatically_promoted'] and not report['test_used']
+    assert report['selected'] in ('expanded','control','parent')
+    assert all((tmp_path/'growth'/p).is_file() for p in report['last_pair'].values())
+    assert file_hash(parent) == before
+
+
+def test_grounding_training_guard_and_parent_preserved(comparison_data, tmp_path):
+    from kuma_native.grounding_training import GroundingPlan, run, retained, selection_key
+    parent, path, root, language, _, _ = comparison_data
+    rows = [json.loads(line) for line in path.read_text().splitlines()]
+    for r in rows:
+        r['id']='grounding-'+r['id'];r['contract']='grounding-'+r['contract'];r['prompt']+=' '
+    grounding=tmp_path/'grounding.jsonl';grounding.write_text('\n'.join(json.dumps(r) for r in rows))
+    digest=file_hash(parent)
+    report=run(parent,path,root,grounding,root,language,tmp_path/'fine-tune',device='cpu',max_steps=2,max_seconds=60,retention_reference=parent,
+               plan=GroundingPlan(batch_size=1,language_context=8,language_batches=1,validation_per_family=1,generation_per_family=1,eval_every=1,patience=3))
+    assert report['steps']==2 and len(report['records'])==2 and report['updates']['grounding']==2
+    assert report['retention_reference_sha256']==digest and 'retention_reference' in report
+    assert file_hash(parent)==digest and (tmp_path/'fine-tune/best-model.pt').exists()
+    assert not report['test_used'] and not report['production_ready']
+    a={'retention':{'f':1.},'language_loss':1.,'exact_ppu_count':1,'grounding_loss':.5}
+    b={**a,'exact_ppu_count':2,'grounding_loss':.6};assert retained(a,b,.01) and selection_key(b)>selection_key(a)
+    assert not retained(a,{**b,'retention':{'f':1.02}},.01)

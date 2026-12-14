@@ -1,0 +1,168 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "journey_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "mixed_report_sha256": "29d0ef04e4f18cd784acb7f379f1c651d7fa0ac65986720fe5fdfae73c2a4222",
+  "router_sha256": "5a59a293ed1a1cc81f030585a912b360671886ee536167c8ed74583d12db3363",
+  "scope": "Scripted turns over the same fictional interview state. Revision transitions are supplied by the test.",
+  "original_interview_preserved": true,
+  "passed": 9,
+  "turns": [
+    {
+      "question": "Me explique como revisar a ET. Depois gere a PPU.",
+      "expected_status": "review",
+      "status": "review",
+      "reason": "multiple_intents",
+      "answer": "Você quer começar pela orientação ou já quer iniciar uma minuta?",
+      "draft": null,
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Pode seguir?",
+      "expected_status": "review",
+      "status": "review",
+      "reason": "intent_uncertain",
+      "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+      "draft": null,
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Preciso de orientações sobre quais dados da ET vão para a PPU.",
+      "expected_status": "guidance",
+      "status": "guidance",
+      "reason": null,
+      "answer": "Na PPU técnica, copie os itens, as unidades e as quantidades da seção 6 da revisão aprovada da ET. Se algum desses dados estiver pendente, confira a ET antes de preparar a minuta.",
+      "draft": null,
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Certo. Pode seguir com isso?",
+      "expected_status": "review",
+      "status": "review",
+      "reason": "intent_uncertain",
+      "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+      "draft": null,
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Prepare a PPU agora.",
+      "expected_status": "draft",
+      "status": "draft",
+      "reason": null,
+      "answer": "Preparei a minuta da PPU com item 14.02 com 17 lotes, conforme a seção 6 da ET aprovada.",
+      "draft": {
+        "document": {
+          "id": "ppu-chat-ficticia",
+          "updated_at": "2026-12-13T19:00:00Z",
+          "document_type": "PPU",
+          "status": "draft",
+          "content": {
+            "contract_number": "FICTICIO-TRIAGEM-SOLOS",
+            "ppu_items": [
+              {
+                "itemNumber": "14.02",
+                "description": "triagem de amostras de solo",
+                "unit": "lotes",
+                "quantity": "17",
+                "sourceSection6Excerpt": "Item 14.02: Serviço: triagem de amostras de solo; Unidade: lote; Quantidade: 17"
+              }
+            ]
+          }
+        },
+        "source_et": {
+          "id": "et-ficticia-triagem-solos",
+          "updated_at": "2026-12-13T19:00:00Z",
+          "status": "approved",
+          "source": "ET fictícia aprovada",
+          "document_sha256": "b1b7213524a4ccfc3618b720c6ee572f9e6a955cc7ac87e49b637a813ffcada4"
+        },
+        "pending": []
+      },
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Pode seguir?",
+      "expected_status": "review",
+      "status": "review",
+      "reason": "intent_uncertain",
+      "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+      "draft": null,
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Prepare a PPU agora.",
+      "expected_status": "review",
+      "status": "review",
+      "reason": "current_revision_approval_required",
+      "answer": "Preciso da aprovação da revisão atual da ET para montar a PPU.",
+      "draft": null,
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Prepare a PPU agora.",
+      "expected_status": "draft",
+      "status": "draft",
+      "reason": null,
+      "answer": "Preparei a minuta da PPU com item 14.02 com 20 lotes, conforme a seção 6 da ET aprovada.",
+      "draft": {
+        "document": {
+          "id": "ppu-chat-ficticia",
+          "updated_at": "2026-12-13T19:00:00Z",
+          "document_type": "PPU",
+          "status": "draft",
+          "content": {
+            "contract_number": "FICTICIO-TRIAGEM-SOLOS",
+            "ppu_items": [
+              {
+                "itemNumber": "14.02",
+                "description": "triagem de amostras de solo",
+                "unit": "lotes",
+                "quantity": "20",
+                "sourceSection6Excerpt": "Item 14.02: Serviço: triagem de amostras de solo; Unidade: lote; Quantidade: 20"
+              }
+            ]
+          }
+        },
+        "source_et": {
+          "id": "et-ficticia-triagem-solos",
+          "updated_at": "2026-12-13T20:00:00Z",
+          "status": "approved",
+          "source": "ET fictícia aprovada",
+          "document_sha256": "17dbc0bc5c86fd07a9b0d6efad4d05e24382f492f3437d4f61162d0c5c25b31c"
+        },
+        "pending": []
+      },
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Pode seguir?",
+      "expected_status": "review",
+      "status": "review",
+      "reason": "intent_uncertain",
+      "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?",
+      "draft": null,
+      "state_preserved": true,
+      "passed": true
+    },
+    {
+      "question": "Pode explicar como sei se a vistoria da ET aconteceu?",
+      "expected_status": "review",
+      "status": "guidance",
+      "reason": null,
+      "answer": "Para montar a ET, reúna o escopo, o local de execução e o prazo com seu marco inicial. Defina também as atividades da seção 6 e os critérios de medição e aceite da seção 11.",
+      "draft": null,
+      "state_preserved": true,
+      "passed": false
+    }
+  ]
+}

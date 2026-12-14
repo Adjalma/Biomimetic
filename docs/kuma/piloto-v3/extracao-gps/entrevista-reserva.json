@@ -1,0 +1,2172 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "families": 6,
+  "cases": 36,
+  "first": 36,
+  "rendered": 36,
+  "sources_preserved": 36,
+  "recovered": 0,
+  "fixtures": {
+    "1-1": {
+      "case": {
+        "key": "1-1",
+        "family": "triagem de etiquetas de herbário",
+        "group": 2,
+        "prompt": "Preparação de contratação para triagem de etiquetas de herbário. Leia a evidência recebida em sala de conferência Santana.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "número do contrato anterior",
+          "H": "000078314"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "triagem de etiquetas de herbário",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "sapContractNumber": {
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          },
+          "question": "O histórico registra “000078314” para número do contrato anterior. Qual é o número do contrato anterior?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "triagem de etiquetas de herbário",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "1-2": {
+      "case": {
+        "key": "1-2",
+        "family": "triagem de etiquetas de herbário",
+        "group": 2,
+        "prompt": "Preparação de contratação para triagem de etiquetas de herbário. Leia a evidência recebida em sala de conferência Santana.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "prazo de execução",
+          "H": "27 dias úteis após a liberação da oficina"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "triagem de etiquetas de herbário",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceDuration": {
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          },
+          "question": "O histórico registra “27 dias úteis após a liberação da oficina” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "triagem de etiquetas de herbário",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "1-3": {
+      "case": {
+        "key": "1-3",
+        "family": "triagem de etiquetas de herbário",
+        "group": 2,
+        "prompt": "Preparação de contratação para triagem de etiquetas de herbário. Leia a evidência recebida em sala de conferência Santana.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "critério de medição",
+          "H": "3,5 m² vistoriados com laudo fotográfico"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "triagem de etiquetas de herbário",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "measurement": {
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          },
+          "question": "O histórico registra “3,5 m² vistoriados com laudo fotográfico” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "triagem de etiquetas de herbário",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "1-4": {
+      "case": {
+        "key": "1-4",
+        "family": "triagem de etiquetas de herbário",
+        "group": 2,
+        "prompt": "Preparação de contratação para triagem de etiquetas de herbário. Leia a evidência recebida em sala de conferência Santana.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "local de execução",
+          "H": "Galpão Antigo de Mapas"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "triagem de etiquetas de herbário",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceLocation": {
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          },
+          "question": "O histórico registra “Galpão Antigo de Mapas” para local de execução. Em que instalação ou local o serviço será executado?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "triagem de etiquetas de herbário",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "1-5": {
+      "case": {
+        "key": "1-5",
+        "family": "triagem de etiquetas de herbário",
+        "group": 2,
+        "prompt": "Preparação de contratação para triagem de etiquetas de herbário. Leia a evidência recebida em sala de conferência Santana.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "documentos de referência",
+          "H": "IT-FICT-204, revisão 07"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "triagem de etiquetas de herbário",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "references": {
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "references",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          },
+          "question": "O histórico registra “IT-FICT-204, revisão 07” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "triagem de etiquetas de herbário",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "1-6": {
+      "case": {
+        "key": "1-6",
+        "family": "triagem de etiquetas de herbário",
+        "group": 2,
+        "prompt": "Preparação de contratação para triagem de etiquetas de herbário. Leia a evidência recebida em sala de conferência Santana.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "família da contratação",
+          "H": "FICT-0019"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "triagem de etiquetas de herbário",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "familyCode": {
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 01",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          },
+          "question": "O histórico registra “FICT-0019” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "triagem de etiquetas de herbário",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "2-1": {
+      "case": {
+        "key": "2-1",
+        "family": "conservação de discos de goma-laca",
+        "group": 2,
+        "prompt": "Preparação de contratação para conservação de discos de goma-laca. Leia a evidência recebida em oficina de áudio Pireneus.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "número do contrato anterior",
+          "H": "000078314"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "conservação de discos de goma-laca",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "sapContractNumber": {
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          },
+          "question": "O histórico registra “000078314” para número do contrato anterior. Qual é o número do contrato anterior?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "conservação de discos de goma-laca",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "2-2": {
+      "case": {
+        "key": "2-2",
+        "family": "conservação de discos de goma-laca",
+        "group": 2,
+        "prompt": "Preparação de contratação para conservação de discos de goma-laca. Leia a evidência recebida em oficina de áudio Pireneus.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "prazo de execução",
+          "H": "27 dias úteis após a liberação da oficina"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "conservação de discos de goma-laca",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceDuration": {
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          },
+          "question": "O histórico registra “27 dias úteis após a liberação da oficina” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "conservação de discos de goma-laca",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "2-3": {
+      "case": {
+        "key": "2-3",
+        "family": "conservação de discos de goma-laca",
+        "group": 2,
+        "prompt": "Preparação de contratação para conservação de discos de goma-laca. Leia a evidência recebida em oficina de áudio Pireneus.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "critério de medição",
+          "H": "3,5 m² vistoriados com laudo fotográfico"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "conservação de discos de goma-laca",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "measurement": {
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          },
+          "question": "O histórico registra “3,5 m² vistoriados com laudo fotográfico” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "conservação de discos de goma-laca",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "2-4": {
+      "case": {
+        "key": "2-4",
+        "family": "conservação de discos de goma-laca",
+        "group": 2,
+        "prompt": "Preparação de contratação para conservação de discos de goma-laca. Leia a evidência recebida em oficina de áudio Pireneus.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "local de execução",
+          "H": "Galpão Antigo de Mapas"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "conservação de discos de goma-laca",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceLocation": {
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          },
+          "question": "O histórico registra “Galpão Antigo de Mapas” para local de execução. Em que instalação ou local o serviço será executado?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "conservação de discos de goma-laca",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "2-5": {
+      "case": {
+        "key": "2-5",
+        "family": "conservação de discos de goma-laca",
+        "group": 2,
+        "prompt": "Preparação de contratação para conservação de discos de goma-laca. Leia a evidência recebida em oficina de áudio Pireneus.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "documentos de referência",
+          "H": "IT-FICT-204, revisão 07"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "conservação de discos de goma-laca",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "references": {
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "references",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          },
+          "question": "O histórico registra “IT-FICT-204, revisão 07” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "conservação de discos de goma-laca",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "2-6": {
+      "case": {
+        "key": "2-6",
+        "family": "conservação de discos de goma-laca",
+        "group": 2,
+        "prompt": "Preparação de contratação para conservação de discos de goma-laca. Leia a evidência recebida em oficina de áudio Pireneus.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "família da contratação",
+          "H": "FICT-0019"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "conservação de discos de goma-laca",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "familyCode": {
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 02",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          },
+          "question": "O histórico registra “FICT-0019” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "conservação de discos de goma-laca",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "3-1": {
+      "case": {
+        "key": "3-1",
+        "family": "inventário de fichas ferroviárias",
+        "group": 2,
+        "prompt": "Preparação de contratação para inventário de fichas ferroviárias. Leia a evidência recebida em arquivo técnico do Pavilhão Cinza.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "número do contrato anterior",
+          "H": "000078314"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário de fichas ferroviárias",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "sapContractNumber": {
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          },
+          "question": "O histórico registra “000078314” para número do contrato anterior. Qual é o número do contrato anterior?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário de fichas ferroviárias",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "3-2": {
+      "case": {
+        "key": "3-2",
+        "family": "inventário de fichas ferroviárias",
+        "group": 2,
+        "prompt": "Preparação de contratação para inventário de fichas ferroviárias. Leia a evidência recebida em arquivo técnico do Pavilhão Cinza.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "prazo de execução",
+          "H": "27 dias úteis após a liberação da oficina"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário de fichas ferroviárias",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceDuration": {
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          },
+          "question": "O histórico registra “27 dias úteis após a liberação da oficina” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário de fichas ferroviárias",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "3-3": {
+      "case": {
+        "key": "3-3",
+        "family": "inventário de fichas ferroviárias",
+        "group": 2,
+        "prompt": "Preparação de contratação para inventário de fichas ferroviárias. Leia a evidência recebida em arquivo técnico do Pavilhão Cinza.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "critério de medição",
+          "H": "3,5 m² vistoriados com laudo fotográfico"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário de fichas ferroviárias",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "measurement": {
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          },
+          "question": "O histórico registra “3,5 m² vistoriados com laudo fotográfico” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário de fichas ferroviárias",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "3-4": {
+      "case": {
+        "key": "3-4",
+        "family": "inventário de fichas ferroviárias",
+        "group": 2,
+        "prompt": "Preparação de contratação para inventário de fichas ferroviárias. Leia a evidência recebida em arquivo técnico do Pavilhão Cinza.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "local de execução",
+          "H": "Galpão Antigo de Mapas"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário de fichas ferroviárias",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceLocation": {
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          },
+          "question": "O histórico registra “Galpão Antigo de Mapas” para local de execução. Em que instalação ou local o serviço será executado?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário de fichas ferroviárias",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "3-5": {
+      "case": {
+        "key": "3-5",
+        "family": "inventário de fichas ferroviárias",
+        "group": 2,
+        "prompt": "Preparação de contratação para inventário de fichas ferroviárias. Leia a evidência recebida em arquivo técnico do Pavilhão Cinza.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "documentos de referência",
+          "H": "IT-FICT-204, revisão 07"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário de fichas ferroviárias",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "references": {
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "references",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          },
+          "question": "O histórico registra “IT-FICT-204, revisão 07” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário de fichas ferroviárias",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "3-6": {
+      "case": {
+        "key": "3-6",
+        "family": "inventário de fichas ferroviárias",
+        "group": 2,
+        "prompt": "Preparação de contratação para inventário de fichas ferroviárias. Leia a evidência recebida em arquivo técnico do Pavilhão Cinza.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "família da contratação",
+          "H": "FICT-0019"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "inventário de fichas ferroviárias",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "familyCode": {
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 03",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          },
+          "question": "O histórico registra “FICT-0019” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "inventário de fichas ferroviárias",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "4-1": {
+      "case": {
+        "key": "4-1",
+        "family": "guarda de moldes de faiança",
+        "group": 2,
+        "prompt": "Preparação de contratação para guarda de moldes de faiança. Leia a evidência recebida em depósito de material cerâmico Jatobá.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "número do contrato anterior",
+          "H": "000078314"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "guarda de moldes de faiança",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "sapContractNumber": {
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          },
+          "question": "O histórico registra “000078314” para número do contrato anterior. Qual é o número do contrato anterior?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "guarda de moldes de faiança",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "4-2": {
+      "case": {
+        "key": "4-2",
+        "family": "guarda de moldes de faiança",
+        "group": 2,
+        "prompt": "Preparação de contratação para guarda de moldes de faiança. Leia a evidência recebida em depósito de material cerâmico Jatobá.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "prazo de execução",
+          "H": "27 dias úteis após a liberação da oficina"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "guarda de moldes de faiança",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceDuration": {
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          },
+          "question": "O histórico registra “27 dias úteis após a liberação da oficina” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "guarda de moldes de faiança",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "4-3": {
+      "case": {
+        "key": "4-3",
+        "family": "guarda de moldes de faiança",
+        "group": 2,
+        "prompt": "Preparação de contratação para guarda de moldes de faiança. Leia a evidência recebida em depósito de material cerâmico Jatobá.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "critério de medição",
+          "H": "3,5 m² vistoriados com laudo fotográfico"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "guarda de moldes de faiança",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "measurement": {
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          },
+          "question": "O histórico registra “3,5 m² vistoriados com laudo fotográfico” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "guarda de moldes de faiança",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "4-4": {
+      "case": {
+        "key": "4-4",
+        "family": "guarda de moldes de faiança",
+        "group": 2,
+        "prompt": "Preparação de contratação para guarda de moldes de faiança. Leia a evidência recebida em depósito de material cerâmico Jatobá.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "local de execução",
+          "H": "Galpão Antigo de Mapas"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "guarda de moldes de faiança",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceLocation": {
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          },
+          "question": "O histórico registra “Galpão Antigo de Mapas” para local de execução. Em que instalação ou local o serviço será executado?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "guarda de moldes de faiança",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "4-5": {
+      "case": {
+        "key": "4-5",
+        "family": "guarda de moldes de faiança",
+        "group": 2,
+        "prompt": "Preparação de contratação para guarda de moldes de faiança. Leia a evidência recebida em depósito de material cerâmico Jatobá.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "documentos de referência",
+          "H": "IT-FICT-204, revisão 07"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "guarda de moldes de faiança",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "references": {
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "references",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          },
+          "question": "O histórico registra “IT-FICT-204, revisão 07” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "guarda de moldes de faiança",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "4-6": {
+      "case": {
+        "key": "4-6",
+        "family": "guarda de moldes de faiança",
+        "group": 2,
+        "prompt": "Preparação de contratação para guarda de moldes de faiança. Leia a evidência recebida em depósito de material cerâmico Jatobá.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "família da contratação",
+          "H": "FICT-0019"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "guarda de moldes de faiança",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "familyCode": {
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 04",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          },
+          "question": "O histórico registra “FICT-0019” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "guarda de moldes de faiança",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "5-1": {
+      "case": {
+        "key": "5-1",
+        "family": "análise de cadernos de meteorologia",
+        "group": 2,
+        "prompt": "Preparação de contratação para análise de cadernos de meteorologia. Leia a evidência recebida em laboratório de registros Ventania.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "número do contrato anterior",
+          "H": "000078314"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "análise de cadernos de meteorologia",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "sapContractNumber": {
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          },
+          "question": "O histórico registra “000078314” para número do contrato anterior. Qual é o número do contrato anterior?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "análise de cadernos de meteorologia",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "5-2": {
+      "case": {
+        "key": "5-2",
+        "family": "análise de cadernos de meteorologia",
+        "group": 2,
+        "prompt": "Preparação de contratação para análise de cadernos de meteorologia. Leia a evidência recebida em laboratório de registros Ventania.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "prazo de execução",
+          "H": "27 dias úteis após a liberação da oficina"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "análise de cadernos de meteorologia",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceDuration": {
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          },
+          "question": "O histórico registra “27 dias úteis após a liberação da oficina” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "análise de cadernos de meteorologia",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "5-3": {
+      "case": {
+        "key": "5-3",
+        "family": "análise de cadernos de meteorologia",
+        "group": 2,
+        "prompt": "Preparação de contratação para análise de cadernos de meteorologia. Leia a evidência recebida em laboratório de registros Ventania.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "critério de medição",
+          "H": "3,5 m² vistoriados com laudo fotográfico"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "análise de cadernos de meteorologia",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "measurement": {
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          },
+          "question": "O histórico registra “3,5 m² vistoriados com laudo fotográfico” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "análise de cadernos de meteorologia",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "5-4": {
+      "case": {
+        "key": "5-4",
+        "family": "análise de cadernos de meteorologia",
+        "group": 2,
+        "prompt": "Preparação de contratação para análise de cadernos de meteorologia. Leia a evidência recebida em laboratório de registros Ventania.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "local de execução",
+          "H": "Galpão Antigo de Mapas"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "análise de cadernos de meteorologia",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceLocation": {
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          },
+          "question": "O histórico registra “Galpão Antigo de Mapas” para local de execução. Em que instalação ou local o serviço será executado?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "análise de cadernos de meteorologia",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "5-5": {
+      "case": {
+        "key": "5-5",
+        "family": "análise de cadernos de meteorologia",
+        "group": 2,
+        "prompt": "Preparação de contratação para análise de cadernos de meteorologia. Leia a evidência recebida em laboratório de registros Ventania.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "documentos de referência",
+          "H": "IT-FICT-204, revisão 07"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "análise de cadernos de meteorologia",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "references": {
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "references",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          },
+          "question": "O histórico registra “IT-FICT-204, revisão 07” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "análise de cadernos de meteorologia",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "5-6": {
+      "case": {
+        "key": "5-6",
+        "family": "análise de cadernos de meteorologia",
+        "group": 2,
+        "prompt": "Preparação de contratação para análise de cadernos de meteorologia. Leia a evidência recebida em laboratório de registros Ventania.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "família da contratação",
+          "H": "FICT-0019"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "análise de cadernos de meteorologia",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "familyCode": {
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 05",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          },
+          "question": "O histórico registra “FICT-0019” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "análise de cadernos de meteorologia",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "6-1": {
+      "case": {
+        "key": "6-1",
+        "family": "revisão de modelos de cartografia tátil",
+        "group": 2,
+        "prompt": "Preparação de contratação para revisão de modelos de cartografia tátil. Leia a evidência recebida em sala de protótipos Guapuruvu.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "número do contrato anterior",
+          "H": "000078314"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "revisão de modelos de cartografia tátil",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "sapContractNumber": {
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "sapContractNumber",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "000078314",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R01"
+            }
+          },
+          "question": "O histórico registra “000078314” para número do contrato anterior. Qual é o número do contrato anterior?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "revisão de modelos de cartografia tátil",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 000078314 para número do contrato anterior. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "6-2": {
+      "case": {
+        "key": "6-2",
+        "family": "revisão de modelos de cartografia tátil",
+        "group": 2,
+        "prompt": "Preparação de contratação para revisão de modelos de cartografia tátil. Leia a evidência recebida em sala de protótipos Guapuruvu.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "prazo de execução",
+          "H": "27 dias úteis após a liberação da oficina"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "revisão de modelos de cartografia tátil",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceDuration": {
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceDuration",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "27 dias úteis após a liberação da oficina",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R02"
+            }
+          },
+          "question": "O histórico registra “27 dias úteis após a liberação da oficina” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "revisão de modelos de cartografia tátil",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 27 dias úteis após a liberação da oficina para prazo de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "6-3": {
+      "case": {
+        "key": "6-3",
+        "family": "revisão de modelos de cartografia tátil",
+        "group": 2,
+        "prompt": "Preparação de contratação para revisão de modelos de cartografia tátil. Leia a evidência recebida em sala de protótipos Guapuruvu.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "critério de medição",
+          "H": "3,5 m² vistoriados com laudo fotográfico"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "revisão de modelos de cartografia tátil",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "measurement": {
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "measurement",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "3,5 m² vistoriados com laudo fotográfico",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R03"
+            }
+          },
+          "question": "O histórico registra “3,5 m² vistoriados com laudo fotográfico” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "revisão de modelos de cartografia tátil",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra 3,5 m² vistoriados com laudo fotográfico para critério de medição. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "6-4": {
+      "case": {
+        "key": "6-4",
+        "family": "revisão de modelos de cartografia tátil",
+        "group": 2,
+        "prompt": "Preparação de contratação para revisão de modelos de cartografia tátil. Leia a evidência recebida em sala de protótipos Guapuruvu.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "local de execução",
+          "H": "Galpão Antigo de Mapas"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "revisão de modelos de cartografia tátil",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "serviceLocation": {
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "serviceLocation",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "Galpão Antigo de Mapas",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R04"
+            }
+          },
+          "question": "O histórico registra “Galpão Antigo de Mapas” para local de execução. Em que instalação ou local o serviço será executado?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "revisão de modelos de cartografia tátil",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra Galpão Antigo de Mapas para local de execução. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "6-5": {
+      "case": {
+        "key": "6-5",
+        "family": "revisão de modelos de cartografia tátil",
+        "group": 2,
+        "prompt": "Preparação de contratação para revisão de modelos de cartografia tátil. Leia a evidência recebida em sala de protótipos Guapuruvu.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "documentos de referência",
+          "H": "IT-FICT-204, revisão 07"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "revisão de modelos de cartografia tátil",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "references": {
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "references",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "IT-FICT-204, revisão 07",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R05"
+            }
+          },
+          "question": "O histórico registra “IT-FICT-204, revisão 07” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "revisão de modelos de cartografia tátil",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra IT-FICT-204, revisão 07 para documentos de referência. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    },
+    "6-6": {
+      "case": {
+        "key": "6-6",
+        "family": "revisão de modelos de cartografia tátil",
+        "group": 2,
+        "prompt": "Preparação de contratação para revisão de modelos de cartografia tátil. Leia a evidência recebida em sala de protótipos Guapuruvu.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+        "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+        "values": {
+          "F": "família da contratação",
+          "H": "FICT-0019"
+        }
+      },
+      "state": {
+        "objectDescription": {
+          "confirmed": {
+            "value": "revisão de modelos de cartografia tátil",
+            "source": "demanda fictícia atual"
+          }
+        },
+        "familyCode": {
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          }
+        }
+      },
+      "interview": {
+        "action": {
+          "field": "familyCode",
+          "action": "confirm_historical_reference",
+          "historical": {
+            "value": "FICT-0019",
+            "source": "ata fictícia encerrada 06",
+            "reference": {
+              "date": "2024-07-09",
+              "revision": "R06"
+            }
+          },
+          "question": "O histórico registra “FICT-0019” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+        },
+        "confirmed": [
+          {
+            "field": "objectDescription",
+            "action": "preserve_confirmed",
+            "confirmed": {
+              "value": "revisão de modelos de cartografia tátil",
+              "source": "demanda fictícia atual"
+            }
+          }
+        ]
+      },
+      "first": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "retry": null,
+      "final_question": "O histórico registra FICT-0019 para família da contratação. Qual informação vale para a demanda atual?",
+      "writing": "learned"
+    }
+  }
+}

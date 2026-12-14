@@ -1,0 +1,121 @@
+{
+  "complete": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "runs": {
+    "821": {
+      "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/report.json",
+      "sha256": "5998f138be93e65dd69921875aaacddc001e6c78b4a28ddb8dbb7d6a887279af",
+      "arms": {
+        "baseline_sequential": {
+          "new_before": 1,
+          "new_after": 1,
+          "new_wrong": 0,
+          "prior_correct": 1,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 2
+        },
+        "baseline_reptile": {
+          "new_before": 1,
+          "new_after": 0,
+          "new_wrong": 0,
+          "prior_correct": 1,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 1
+        },
+        "ordering_sequential": {
+          "new_before": 0,
+          "new_after": 0,
+          "new_wrong": 0,
+          "prior_correct": 4,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 0
+        },
+        "ordering_reptile": {
+          "new_before": 0,
+          "new_after": 0,
+          "new_wrong": 0,
+          "prior_correct": 4,
+          "prior_wrong_before": 1,
+          "prior_wrong_max": 8
+        }
+      }
+    },
+    "831": {
+      "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/semente-831/report.json",
+      "sha256": "3451a659a0e269a6110d87ddbb2c18aa555e338b4ff414f456c8d97fd5d7fdc6",
+      "arms": {
+        "baseline_sequential": {
+          "new_before": 1,
+          "new_after": 1,
+          "new_wrong": 0,
+          "prior_correct": 1,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 1
+        },
+        "baseline_reptile": {
+          "new_before": 1,
+          "new_after": 1,
+          "new_wrong": 0,
+          "prior_correct": 1,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 1
+        },
+        "ordering_sequential": {
+          "new_before": 0,
+          "new_after": 0,
+          "new_wrong": 0,
+          "prior_correct": 4,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 1
+        },
+        "ordering_reptile": {
+          "new_before": 0,
+          "new_after": 0,
+          "new_wrong": 0,
+          "prior_correct": 4,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 7
+        }
+      }
+    },
+    "839": {
+      "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/semente-839/report.json",
+      "sha256": "824d3d155e7e254a8c3f881b1e1c0363e15ef2ce81fbb8426f8fee86d232c0ea",
+      "arms": {
+        "baseline_sequential": {
+          "new_before": 1,
+          "new_after": 1,
+          "new_wrong": 0,
+          "prior_correct": 3,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 1
+        },
+        "baseline_reptile": {
+          "new_before": 1,
+          "new_after": 1,
+          "new_wrong": 0,
+          "prior_correct": 4,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 1
+        },
+        "ordering_sequential": {
+          "new_before": 0,
+          "new_after": 0,
+          "new_wrong": 0,
+          "prior_correct": 4,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 0
+        },
+        "ordering_reptile": {
+          "new_before": 0,
+          "new_after": 0,
+          "new_wrong": 0,
+          "prior_correct": 4,
+          "prior_wrong_before": 0,
+          "prior_wrong_max": 2
+        }
+      }
+    }
+  }
+}

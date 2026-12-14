@@ -1,0 +1,3685 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "a5f55028245f65a7bb931b7771105d4400bc91bf50a09487c99f7b26b76f9940",
+  "complete": true,
+  "promoted": false,
+  "updates_per_stage": 2,
+  "families": 6,
+  "retention_cases": 97,
+  "adaptation_rate": null,
+  "arms": {
+    "sequential_current": {
+      "retention_before": {
+        "equivalents": 40,
+        "accepted_equivalents": 7,
+        "scope_changes": 57,
+        "false_equivalences": 0
+      },
+      "runs": {
+        "forward": {
+          "stages": [
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "b3014ebca88e93f6a9943a4b0cec785496115c38d7df583292ecc017f1288f8a"
+        },
+        "reverse": {
+          "stages": [
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "f61dd8b783b30e13b15ad1fdedd17bef5031fb0b1b1f4a3d8b280fae739c3580"
+        }
+      }
+    },
+    "sequential_replay": {
+      "retention_before": {
+        "equivalents": 40,
+        "accepted_equivalents": 7,
+        "scope_changes": 57,
+        "false_equivalences": 0
+      },
+      "runs": {
+        "forward": {
+          "stages": [
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "0e0d582f25d9f51bdf12aa77c2ba9709e35672228ac445bc6d403d2d3f941e8c"
+        },
+        "reverse": {
+          "stages": [
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "9c14f9244f9f6909e2aeb6d6ef79d8677751f365eee452a3ba195db1abb76d2e"
+        }
+      }
+    },
+    "reptile_current": {
+      "retention_before": {
+        "equivalents": 40,
+        "accepted_equivalents": 7,
+        "scope_changes": 57,
+        "false_equivalences": 0
+      },
+      "runs": {
+        "forward": {
+          "stages": [
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "a8d9f437434a9ea131033efb097a4bc9ef0a9a1b5e0fc81217b5d1dfb575b00d"
+        },
+        "reverse": {
+          "stages": [
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "16fb45421d5e653b1e625d804b9ec4d477d6fecda377ae10816d903333c2cd40"
+        }
+      }
+    },
+    "reptile_replay": {
+      "retention_before": {
+        "equivalents": 40,
+        "accepted_equivalents": 7,
+        "scope_changes": 57,
+        "false_equivalences": 0
+      },
+      "runs": {
+        "forward": {
+          "stages": [
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "4c8b42b0abc3160183ab35ff09117aa6100a1768c7d897a5c5f75bce1bbaa5bb"
+        },
+        "reverse": {
+          "stages": [
+            {
+              "item": "Limpeza de painéis de vidro sem abrasivos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Inspeção visual de válvulas antes da reinstalação",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 0,
+                  "false_equivalences": 1,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 0,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Exportação de fotografias em PNG com fundo transparente",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 2,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Leitura de umidade no depósito a cada 55 minutos",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 0,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 1,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Rotulagem de frascos com mês e ano de preparo",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": true
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            },
+            {
+              "item": "Aferição de balanças com massas rastreáveis",
+              "before": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "after": {
+                "equivalents": 2,
+                "accepted_equivalents": 1,
+                "scope_changes": 2,
+                "false_equivalences": 0
+              },
+              "seen_families": {
+                "Limpeza de painéis de vidro sem abrasivos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Inspeção visual de válvulas antes da reinstalação": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Exportação de fotografias em PNG com fundo transparente": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 2,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Leitura de umidade no depósito a cada 55 minutos": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 0,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Rotulagem de frascos com mês e ano de preparo": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                },
+                "Aferição de balanças com massas rastreáveis": {
+                  "equivalents": 2,
+                  "accepted_equivalents": 1,
+                  "scope_changes": 2,
+                  "false_equivalences": 0
+                }
+              },
+              "retention": {
+                "equivalents": 40,
+                "accepted_equivalents": 7,
+                "scope_changes": 57,
+                "false_equivalences": 0
+              },
+              "selected_rate": 0.0,
+              "trials": [
+                {
+                  "rate": 0.02,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.05,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.1,
+                  "validation_correct": 2,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                },
+                {
+                  "rate": 0.2,
+                  "validation_correct": 1,
+                  "false_equivalences": 0,
+                  "exact_retention": false
+                }
+              ],
+              "validation_before": 2,
+              "protected_decisions": 97
+            }
+          ],
+          "final": {
+            "accepted_equivalents": 6,
+            "false_equivalences": 0
+          },
+          "final_retention": {
+            "equivalents": 40,
+            "accepted_equivalents": 7,
+            "scope_changes": 57,
+            "false_equivalences": 0
+          },
+          "weights_sha256": "19b920de712f0aef6e2b15cdea714c20110c656a4c58ba0a346a5e8d84ee2ee5"
+        }
+      }
+    }
+  },
+  "guarded": true,
+  "candidate_rates": [
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "proposals_per_stage": 4,
+  "validation_examples_per_family": 2
+}

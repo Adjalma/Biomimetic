@@ -1,0 +1,195 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "7265924505e5f5963e09da87ba59bc151632ded061d93236b4043768eac83a3e",
+  "metrics": {
+    "both": {
+      "correct_actual": 0,
+      "false_alerts": 0
+    },
+    "either": {
+      "correct_actual": 5,
+      "false_alerts": 4
+    }
+  },
+  "cases": [
+    {
+      "question": "Quanto tempo transcorreu entre a autorização e a instalação?",
+      "actual": true,
+      "signals": {
+        "interval": true,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Onde ocorreu a entrega do material?",
+      "actual": true,
+      "signals": {
+        "interval": false,
+        "event": true,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Qual prazo foi observado no transporte?",
+      "actual": true,
+      "signals": {
+        "interval": true,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Onde descarregaram as peças do último lote?",
+      "actual": true,
+      "signals": {
+        "interval": false,
+        "event": true,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Quanto tempo levou a montagem no dia da abertura?",
+      "actual": true,
+      "signals": {
+        "interval": false,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": false
+    },
+    {
+      "question": "Em quantas horas concluíram a retirada do mobiliário?",
+      "actual": true,
+      "signals": {
+        "interval": false,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": false
+    },
+    {
+      "question": "Entre a visita e a assinatura, quantos dias decorreram?",
+      "actual": true,
+      "signals": {
+        "interval": true,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Qual endereço os fiscais registraram no aceite?",
+      "actual": true,
+      "signals": {
+        "interval": false,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": false
+    },
+    {
+      "question": "Quando as peças chegaram, qual era o prazo do termo para devolver o lote?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": true,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Depois que descarregaram os bens, em quantos dias o fornecedor precisa fazer a próxima entrega?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": true,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Se ocorreu uma devolução no interior, o edital permite nova remessa?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": true,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "Em caso de quebra durante o transporte, quanto tempo o fornecedor tem para substituir o bem?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": false
+    },
+    {
+      "question": "Qual prazo contratual valia quando ocorreu o recebimento?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": true,
+        "planned": true
+      },
+      "both": false,
+      "either": false
+    },
+    {
+      "question": "Qual era o prazo para repetir a inspeção que aconteceu na oficina?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": true,
+        "planned": false
+      },
+      "both": false,
+      "either": true
+    },
+    {
+      "question": "A entrega aconteceu ontem. Qual é a regra para a próxima remessa?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": false
+    },
+    {
+      "question": "O edital impunha que a equipe descarregasse as caixas em qual endereço?",
+      "actual": false,
+      "signals": {
+        "interval": false,
+        "event": false,
+        "planned": false
+      },
+      "both": false,
+      "either": false
+    }
+  ]
+}

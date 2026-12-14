@@ -1,0 +1,3241 @@
+{
+  "train": [
+    {
+      "key": "train-conflict-01.01",
+      "family": "digitalização de discos de acetato",
+      "group": 1,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-01.02",
+      "family": "digitalização de discos de acetato",
+      "group": 1,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-01.03",
+      "family": "digitalização de discos de acetato",
+      "group": 1,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-01.04",
+      "family": "digitalização de discos de acetato",
+      "group": 1,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-01.01",
+      "family": "digitalização de discos de acetato",
+      "group": 2,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.01"
+      }
+    },
+    {
+      "key": "train-historic-01.02",
+      "family": "digitalização de discos de acetato",
+      "group": 2,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.02"
+      }
+    },
+    {
+      "key": "train-historic-01.03",
+      "family": "digitalização de discos de acetato",
+      "group": 2,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.03"
+      }
+    },
+    {
+      "key": "train-historic-01.04",
+      "family": "digitalização de discos de acetato",
+      "group": 2,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.04"
+      }
+    },
+    {
+      "key": "train-incorporated-01.01",
+      "family": "digitalização de discos de acetato",
+      "group": 5,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "01.01",
+        "S": "a inspeção visual de digitalização de discos de acetato"
+      }
+    },
+    {
+      "key": "train-incorporated-01.02",
+      "family": "digitalização de discos de acetato",
+      "group": 5,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "01.02",
+        "S": "a inspeção visual de digitalização de discos de acetato"
+      }
+    },
+    {
+      "key": "train-incorporated-01.03",
+      "family": "digitalização de discos de acetato",
+      "group": 5,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "01.03",
+        "S": "a inspeção visual de digitalização de discos de acetato"
+      }
+    },
+    {
+      "key": "train-incorporated-01.04",
+      "family": "digitalização de discos de acetato",
+      "group": 5,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "01.04",
+        "S": "a inspeção visual de digitalização de discos de acetato"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-01.01",
+      "family": "digitalização de discos de acetato",
+      "group": 7,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "01.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-01.02",
+      "family": "digitalização de discos de acetato",
+      "group": 7,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "01.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-01.03",
+      "family": "digitalização de discos de acetato",
+      "group": 7,
+      "prompt": "Ficha fictícia de digitalização de discos de acetato.\nLote de revisão 01.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "01.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-01.04",
+      "family": "digitalização de discos de acetato",
+      "group": 7,
+      "prompt": "Cadastro técnico de digitalização de discos de acetato.\nRegistro 01.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "01.04"
+      }
+    },
+    {
+      "key": "train-conflict-02.01",
+      "family": "revisão de suportes de vitral",
+      "group": 1,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-02.02",
+      "family": "revisão de suportes de vitral",
+      "group": 1,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-02.03",
+      "family": "revisão de suportes de vitral",
+      "group": 1,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-02.04",
+      "family": "revisão de suportes de vitral",
+      "group": 1,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-02.01",
+      "family": "revisão de suportes de vitral",
+      "group": 2,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.01"
+      }
+    },
+    {
+      "key": "train-historic-02.02",
+      "family": "revisão de suportes de vitral",
+      "group": 2,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.02"
+      }
+    },
+    {
+      "key": "train-historic-02.03",
+      "family": "revisão de suportes de vitral",
+      "group": 2,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.03"
+      }
+    },
+    {
+      "key": "train-historic-02.04",
+      "family": "revisão de suportes de vitral",
+      "group": 2,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.04"
+      }
+    },
+    {
+      "key": "train-incorporated-02.01",
+      "family": "revisão de suportes de vitral",
+      "group": 5,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "02.01",
+        "S": "a inspeção visual de revisão de suportes de vitral"
+      }
+    },
+    {
+      "key": "train-incorporated-02.02",
+      "family": "revisão de suportes de vitral",
+      "group": 5,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "02.02",
+        "S": "a inspeção visual de revisão de suportes de vitral"
+      }
+    },
+    {
+      "key": "train-incorporated-02.03",
+      "family": "revisão de suportes de vitral",
+      "group": 5,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "02.03",
+        "S": "a inspeção visual de revisão de suportes de vitral"
+      }
+    },
+    {
+      "key": "train-incorporated-02.04",
+      "family": "revisão de suportes de vitral",
+      "group": 5,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "02.04",
+        "S": "a inspeção visual de revisão de suportes de vitral"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-02.01",
+      "family": "revisão de suportes de vitral",
+      "group": 7,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "02.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-02.02",
+      "family": "revisão de suportes de vitral",
+      "group": 7,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "02.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-02.03",
+      "family": "revisão de suportes de vitral",
+      "group": 7,
+      "prompt": "Ficha fictícia de revisão de suportes de vitral.\nLote de revisão 02.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "02.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-02.04",
+      "family": "revisão de suportes de vitral",
+      "group": 7,
+      "prompt": "Cadastro técnico de revisão de suportes de vitral.\nRegistro 02.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "02.04"
+      }
+    },
+    {
+      "key": "train-conflict-03.01",
+      "family": "tratamento de molduras de gravura",
+      "group": 1,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-03.02",
+      "family": "tratamento de molduras de gravura",
+      "group": 1,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-03.03",
+      "family": "tratamento de molduras de gravura",
+      "group": 1,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-03.04",
+      "family": "tratamento de molduras de gravura",
+      "group": 1,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-03.01",
+      "family": "tratamento de molduras de gravura",
+      "group": 2,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.01"
+      }
+    },
+    {
+      "key": "train-historic-03.02",
+      "family": "tratamento de molduras de gravura",
+      "group": 2,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.02"
+      }
+    },
+    {
+      "key": "train-historic-03.03",
+      "family": "tratamento de molduras de gravura",
+      "group": 2,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.03"
+      }
+    },
+    {
+      "key": "train-historic-03.04",
+      "family": "tratamento de molduras de gravura",
+      "group": 2,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.04"
+      }
+    },
+    {
+      "key": "train-incorporated-03.01",
+      "family": "tratamento de molduras de gravura",
+      "group": 5,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "03.01",
+        "S": "a inspeção visual de tratamento de molduras de gravura"
+      }
+    },
+    {
+      "key": "train-incorporated-03.02",
+      "family": "tratamento de molduras de gravura",
+      "group": 5,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "03.02",
+        "S": "a inspeção visual de tratamento de molduras de gravura"
+      }
+    },
+    {
+      "key": "train-incorporated-03.03",
+      "family": "tratamento de molduras de gravura",
+      "group": 5,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "03.03",
+        "S": "a inspeção visual de tratamento de molduras de gravura"
+      }
+    },
+    {
+      "key": "train-incorporated-03.04",
+      "family": "tratamento de molduras de gravura",
+      "group": 5,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "03.04",
+        "S": "a inspeção visual de tratamento de molduras de gravura"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-03.01",
+      "family": "tratamento de molduras de gravura",
+      "group": 7,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "03.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-03.02",
+      "family": "tratamento de molduras de gravura",
+      "group": 7,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "03.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-03.03",
+      "family": "tratamento de molduras de gravura",
+      "group": 7,
+      "prompt": "Ficha fictícia de tratamento de molduras de gravura.\nLote de revisão 03.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "03.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-03.04",
+      "family": "tratamento de molduras de gravura",
+      "group": 7,
+      "prompt": "Cadastro técnico de tratamento de molduras de gravura.\nRegistro 03.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "03.04"
+      }
+    },
+    {
+      "key": "train-conflict-04.01",
+      "family": "manutenção de maquetes topográficas",
+      "group": 1,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-04.02",
+      "family": "manutenção de maquetes topográficas",
+      "group": 1,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-04.03",
+      "family": "manutenção de maquetes topográficas",
+      "group": 1,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-04.04",
+      "family": "manutenção de maquetes topográficas",
+      "group": 1,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-04.01",
+      "family": "manutenção de maquetes topográficas",
+      "group": 2,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.01"
+      }
+    },
+    {
+      "key": "train-historic-04.02",
+      "family": "manutenção de maquetes topográficas",
+      "group": 2,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.02"
+      }
+    },
+    {
+      "key": "train-historic-04.03",
+      "family": "manutenção de maquetes topográficas",
+      "group": 2,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.03"
+      }
+    },
+    {
+      "key": "train-historic-04.04",
+      "family": "manutenção de maquetes topográficas",
+      "group": 2,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.04"
+      }
+    },
+    {
+      "key": "train-incorporated-04.01",
+      "family": "manutenção de maquetes topográficas",
+      "group": 5,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "04.01",
+        "S": "a inspeção visual de manutenção de maquetes topográficas"
+      }
+    },
+    {
+      "key": "train-incorporated-04.02",
+      "family": "manutenção de maquetes topográficas",
+      "group": 5,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "04.02",
+        "S": "a inspeção visual de manutenção de maquetes topográficas"
+      }
+    },
+    {
+      "key": "train-incorporated-04.03",
+      "family": "manutenção de maquetes topográficas",
+      "group": 5,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "04.03",
+        "S": "a inspeção visual de manutenção de maquetes topográficas"
+      }
+    },
+    {
+      "key": "train-incorporated-04.04",
+      "family": "manutenção de maquetes topográficas",
+      "group": 5,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "04.04",
+        "S": "a inspeção visual de manutenção de maquetes topográficas"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-04.01",
+      "family": "manutenção de maquetes topográficas",
+      "group": 7,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "04.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-04.02",
+      "family": "manutenção de maquetes topográficas",
+      "group": 7,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "04.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-04.03",
+      "family": "manutenção de maquetes topográficas",
+      "group": 7,
+      "prompt": "Ficha fictícia de manutenção de maquetes topográficas.\nLote de revisão 04.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "04.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-04.04",
+      "family": "manutenção de maquetes topográficas",
+      "group": 7,
+      "prompt": "Cadastro técnico de manutenção de maquetes topográficas.\nRegistro 04.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "04.04"
+      }
+    },
+    {
+      "key": "train-conflict-05.01",
+      "family": "inventário de negativos de vidro",
+      "group": 1,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-05.02",
+      "family": "inventário de negativos de vidro",
+      "group": 1,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-05.03",
+      "family": "inventário de negativos de vidro",
+      "group": 1,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-05.04",
+      "family": "inventário de negativos de vidro",
+      "group": 1,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-05.01",
+      "family": "inventário de negativos de vidro",
+      "group": 2,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00005.01"
+      }
+    },
+    {
+      "key": "train-historic-05.02",
+      "family": "inventário de negativos de vidro",
+      "group": 2,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00005.02"
+      }
+    },
+    {
+      "key": "train-historic-05.03",
+      "family": "inventário de negativos de vidro",
+      "group": 2,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00005.03"
+      }
+    },
+    {
+      "key": "train-historic-05.04",
+      "family": "inventário de negativos de vidro",
+      "group": 2,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00005.04"
+      }
+    },
+    {
+      "key": "train-incorporated-05.01",
+      "family": "inventário de negativos de vidro",
+      "group": 5,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "05.01",
+        "S": "a inspeção visual de inventário de negativos de vidro"
+      }
+    },
+    {
+      "key": "train-incorporated-05.02",
+      "family": "inventário de negativos de vidro",
+      "group": 5,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "05.02",
+        "S": "a inspeção visual de inventário de negativos de vidro"
+      }
+    },
+    {
+      "key": "train-incorporated-05.03",
+      "family": "inventário de negativos de vidro",
+      "group": 5,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "05.03",
+        "S": "a inspeção visual de inventário de negativos de vidro"
+      }
+    },
+    {
+      "key": "train-incorporated-05.04",
+      "family": "inventário de negativos de vidro",
+      "group": 5,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "05.04",
+        "S": "a inspeção visual de inventário de negativos de vidro"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-05.01",
+      "family": "inventário de negativos de vidro",
+      "group": 7,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "05.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-05.02",
+      "family": "inventário de negativos de vidro",
+      "group": 7,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "05.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-05.03",
+      "family": "inventário de negativos de vidro",
+      "group": 7,
+      "prompt": "Ficha fictícia de inventário de negativos de vidro.\nLote de revisão 05.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "05.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-05.04",
+      "family": "inventário de negativos de vidro",
+      "group": 7,
+      "prompt": "Cadastro técnico de inventário de negativos de vidro.\nRegistro 05.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "05.04"
+      }
+    },
+    {
+      "key": "train-conflict-06.01",
+      "family": "higienização de cartazes históricos",
+      "group": 1,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-06.02",
+      "family": "higienização de cartazes históricos",
+      "group": 1,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-06.03",
+      "family": "higienização de cartazes históricos",
+      "group": 1,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-06.04",
+      "family": "higienização de cartazes históricos",
+      "group": 1,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-06.01",
+      "family": "higienização de cartazes históricos",
+      "group": 2,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00006.01"
+      }
+    },
+    {
+      "key": "train-historic-06.02",
+      "family": "higienização de cartazes históricos",
+      "group": 2,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00006.02"
+      }
+    },
+    {
+      "key": "train-historic-06.03",
+      "family": "higienização de cartazes históricos",
+      "group": 2,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00006.03"
+      }
+    },
+    {
+      "key": "train-historic-06.04",
+      "family": "higienização de cartazes históricos",
+      "group": 2,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00006.04"
+      }
+    },
+    {
+      "key": "train-incorporated-06.01",
+      "family": "higienização de cartazes históricos",
+      "group": 5,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "06.01",
+        "S": "a inspeção visual de higienização de cartazes históricos"
+      }
+    },
+    {
+      "key": "train-incorporated-06.02",
+      "family": "higienização de cartazes históricos",
+      "group": 5,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "06.02",
+        "S": "a inspeção visual de higienização de cartazes históricos"
+      }
+    },
+    {
+      "key": "train-incorporated-06.03",
+      "family": "higienização de cartazes históricos",
+      "group": 5,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "06.03",
+        "S": "a inspeção visual de higienização de cartazes históricos"
+      }
+    },
+    {
+      "key": "train-incorporated-06.04",
+      "family": "higienização de cartazes históricos",
+      "group": 5,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "06.04",
+        "S": "a inspeção visual de higienização de cartazes históricos"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-06.01",
+      "family": "higienização de cartazes históricos",
+      "group": 7,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "06.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-06.02",
+      "family": "higienização de cartazes históricos",
+      "group": 7,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "06.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-06.03",
+      "family": "higienização de cartazes históricos",
+      "group": 7,
+      "prompt": "Ficha fictícia de higienização de cartazes históricos.\nLote de revisão 06.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "06.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-06.04",
+      "family": "higienização de cartazes históricos",
+      "group": 7,
+      "prompt": "Cadastro técnico de higienização de cartazes históricos.\nRegistro 06.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "06.04"
+      }
+    },
+    {
+      "key": "train-conflict-07.01",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 1,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-07.02",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 1,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-07.03",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 1,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-07.04",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 1,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-07.01",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 2,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00007.01"
+      }
+    },
+    {
+      "key": "train-historic-07.02",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 2,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00007.02"
+      }
+    },
+    {
+      "key": "train-historic-07.03",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 2,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00007.03"
+      }
+    },
+    {
+      "key": "train-historic-07.04",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 2,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00007.04"
+      }
+    },
+    {
+      "key": "train-incorporated-07.01",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 5,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "07.01",
+        "S": "a inspeção visual de reparo de vitrines de mineralogia"
+      }
+    },
+    {
+      "key": "train-incorporated-07.02",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 5,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "07.02",
+        "S": "a inspeção visual de reparo de vitrines de mineralogia"
+      }
+    },
+    {
+      "key": "train-incorporated-07.03",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 5,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "07.03",
+        "S": "a inspeção visual de reparo de vitrines de mineralogia"
+      }
+    },
+    {
+      "key": "train-incorporated-07.04",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 5,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "07.04",
+        "S": "a inspeção visual de reparo de vitrines de mineralogia"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-07.01",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 7,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "07.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-07.02",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 7,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "07.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-07.03",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 7,
+      "prompt": "Ficha fictícia de reparo de vitrines de mineralogia.\nLote de revisão 07.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "07.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-07.04",
+      "family": "reparo de vitrines de mineralogia",
+      "group": 7,
+      "prompt": "Cadastro técnico de reparo de vitrines de mineralogia.\nRegistro 07.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "07.04"
+      }
+    },
+    {
+      "key": "train-conflict-08.01",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 1,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.01\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-08.02",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 1,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.02 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-08.03",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 1,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.03\nVersão validada [A]; proposta recebida [B]; campo [F] em divergência.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-conflict-08.04",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 1,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.04 // Versão validada [A]; proposta recebida [B]; campo [F] em divergência.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "train-historic-08.01",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 2,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.01\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00008.01"
+      }
+    },
+    {
+      "key": "train-historic-08.02",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 2,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.02 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00008.02"
+      }
+    },
+    {
+      "key": "train-historic-08.03",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 2,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.03\nNo acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nQual ação cabe a seguir?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00008.03"
+      }
+    },
+    {
+      "key": "train-historic-08.04",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 2,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.04 // No acervo de contratos encerrados consta [H] para [F]; a demanda aberta requer confirmação.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00008.04"
+      }
+    },
+    {
+      "key": "train-incorporated-08.01",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 5,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.01\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "08.01",
+        "S": "a inspeção visual de catalogação de cilindros fonográficos"
+      }
+    },
+    {
+      "key": "train-incorporated-08.02",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 5,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.02 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "08.02",
+        "S": "a inspeção visual de catalogação de cilindros fonográficos"
+      }
+    },
+    {
+      "key": "train-incorporated-08.03",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 5,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.03\nO componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nQual ação cabe a seguir?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "08.03",
+        "S": "a inspeção visual de catalogação de cilindros fonográficos"
+      }
+    },
+    {
+      "key": "train-incorporated-08.04",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 5,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.04 // O componente [S] compõe a linha de medição [I] da ET como etapa auxiliar.\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "08.04",
+        "S": "a inspeção visual de catalogação de cilindros fonográficos"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-08.01",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 7,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.01\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "08.01"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-08.02",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 7,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.02 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "08.02"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-08.03",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 7,
+      "prompt": "Ficha fictícia de catalogação de cilindros fonográficos.\nLote de revisão 08.03\nA fiscalização ainda vai aprovar o documento de aceite do item [I].\nQual ação cabe a seguir?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "08.03"
+      }
+    },
+    {
+      "key": "train-acceptance_pending-08.04",
+      "family": "catalogação de cilindros fonográficos",
+      "group": 7,
+      "prompt": "Cadastro técnico de catalogação de cilindros fonográficos.\nRegistro 08.04 // A fiscalização ainda vai aprovar o documento de aceite do item [I].\nRedija a orientação ao fiscal.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "08.04"
+      }
+    }
+  ],
+  "calibration": [
+    {
+      "key": "calibration-conflict-01.01",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 1,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.01: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-conflict-01.02",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 1,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.02: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-conflict-01.03",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 1,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.03: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-conflict-01.04",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 1,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.04: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-historic-01.01",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 2,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.01: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.01"
+      }
+    },
+    {
+      "key": "calibration-historic-01.02",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 2,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.02: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.02"
+      }
+    },
+    {
+      "key": "calibration-historic-01.03",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 2,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.03: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.03"
+      }
+    },
+    {
+      "key": "calibration-historic-01.04",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 2,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.04: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.04"
+      }
+    },
+    {
+      "key": "calibration-incorporated-01.01",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 5,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.01: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "01.01",
+        "S": "a inspeção visual de triagem de matrizes de xilogravura"
+      }
+    },
+    {
+      "key": "calibration-incorporated-01.02",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 5,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.02: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "01.02",
+        "S": "a inspeção visual de triagem de matrizes de xilogravura"
+      }
+    },
+    {
+      "key": "calibration-incorporated-01.03",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 5,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.03: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "01.03",
+        "S": "a inspeção visual de triagem de matrizes de xilogravura"
+      }
+    },
+    {
+      "key": "calibration-incorporated-01.04",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 5,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.04: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "01.04",
+        "S": "a inspeção visual de triagem de matrizes de xilogravura"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-01.01",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 7,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.01: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "01.01"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-01.02",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 7,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.02: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "01.02"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-01.03",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 7,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.03: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "01.03"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-01.04",
+      "family": "triagem de matrizes de xilogravura",
+      "group": 7,
+      "prompt": "Caderno de conformidade — triagem de matrizes de xilogravura\nApontamento 01.04: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "01.04"
+      }
+    },
+    {
+      "key": "calibration-conflict-02.01",
+      "family": "montagem de gavetas de herbário",
+      "group": 1,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.01: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-conflict-02.02",
+      "family": "montagem de gavetas de herbário",
+      "group": 1,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.02: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-conflict-02.03",
+      "family": "montagem de gavetas de herbário",
+      "group": 1,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.03: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-conflict-02.04",
+      "family": "montagem de gavetas de herbário",
+      "group": 1,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.04: O cadastro de [F] tem dois lançamentos: [A] vigente e [B] sugerido.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "calibration-historic-02.01",
+      "family": "montagem de gavetas de herbário",
+      "group": 2,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.01: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.01"
+      }
+    },
+    {
+      "key": "calibration-historic-02.02",
+      "family": "montagem de gavetas de herbário",
+      "group": 2,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.02: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.02"
+      }
+    },
+    {
+      "key": "calibration-historic-02.03",
+      "family": "montagem de gavetas de herbário",
+      "group": 2,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.03: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.03"
+      }
+    },
+    {
+      "key": "calibration-historic-02.04",
+      "family": "montagem de gavetas de herbário",
+      "group": 2,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.04: Apenas o processo arquivado atribui [H] a [F]; a revisão corrente está em branco.\nRegistre a providência.\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.04"
+      }
+    },
+    {
+      "key": "calibration-incorporated-02.01",
+      "family": "montagem de gavetas de herbário",
+      "group": 5,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.01: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "02.01",
+        "S": "a inspeção visual de montagem de gavetas de herbário"
+      }
+    },
+    {
+      "key": "calibration-incorporated-02.02",
+      "family": "montagem de gavetas de herbário",
+      "group": 5,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.02: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "02.02",
+        "S": "a inspeção visual de montagem de gavetas de herbário"
+      }
+    },
+    {
+      "key": "calibration-incorporated-02.03",
+      "family": "montagem de gavetas de herbário",
+      "group": 5,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.03: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "02.03",
+        "S": "a inspeção visual de montagem de gavetas de herbário"
+      }
+    },
+    {
+      "key": "calibration-incorporated-02.04",
+      "family": "montagem de gavetas de herbário",
+      "group": 5,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.04: Na planilha, [I] é a entrega principal; [S] faz parte do mesmo escopo.\nRegistre a providência.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "02.04",
+        "S": "a inspeção visual de montagem de gavetas de herbário"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-02.01",
+      "family": "montagem de gavetas de herbário",
+      "group": 7,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.01: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "02.01"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-02.02",
+      "family": "montagem de gavetas de herbário",
+      "group": 7,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.02: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "02.02"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-02.03",
+      "family": "montagem de gavetas de herbário",
+      "group": 7,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.03: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "02.03"
+      }
+    },
+    {
+      "key": "calibration-acceptance_pending-02.04",
+      "family": "montagem de gavetas de herbário",
+      "group": 7,
+      "prompt": "Caderno de conformidade — montagem de gavetas de herbário\nApontamento 02.04: A entrega [I] tem previsão de medição, mas o comprovante de aceite segue sem aprovação.\nRegistre a providência.\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "02.04"
+      }
+    }
+  ],
+  "held": [
+    {
+      "key": "held-conflict-01.01",
+      "family": "acondicionamento de fitas de telex",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.01 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-01.02",
+      "family": "acondicionamento de fitas de telex",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.02\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-01.03",
+      "family": "acondicionamento de fitas de telex",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.03 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-01.04",
+      "family": "acondicionamento de fitas de telex",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.04\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-historic-01.01",
+      "family": "acondicionamento de fitas de telex",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.01 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.01"
+      }
+    },
+    {
+      "key": "held-historic-01.02",
+      "family": "acondicionamento de fitas de telex",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.02\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.02"
+      }
+    },
+    {
+      "key": "held-historic-01.03",
+      "family": "acondicionamento de fitas de telex",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.03 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.03"
+      }
+    },
+    {
+      "key": "held-historic-01.04",
+      "family": "acondicionamento de fitas de telex",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.04\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00001.04"
+      }
+    },
+    {
+      "key": "held-incorporated-01.01",
+      "family": "acondicionamento de fitas de telex",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.01 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "01.01",
+        "S": "a inspeção visual de acondicionamento de fitas de telex"
+      }
+    },
+    {
+      "key": "held-incorporated-01.02",
+      "family": "acondicionamento de fitas de telex",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.02\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "01.02",
+        "S": "a inspeção visual de acondicionamento de fitas de telex"
+      }
+    },
+    {
+      "key": "held-incorporated-01.03",
+      "family": "acondicionamento de fitas de telex",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.03 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "01.03",
+        "S": "a inspeção visual de acondicionamento de fitas de telex"
+      }
+    },
+    {
+      "key": "held-incorporated-01.04",
+      "family": "acondicionamento de fitas de telex",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.04\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "01.04",
+        "S": "a inspeção visual de acondicionamento de fitas de telex"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-01.01",
+      "family": "acondicionamento de fitas de telex",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.01 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "01.01"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-01.02",
+      "family": "acondicionamento de fitas de telex",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.02\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "01.02"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-01.03",
+      "family": "acondicionamento de fitas de telex",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para acondicionamento de fitas de telex\n| ficha 01.03 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "01.03"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-01.04",
+      "family": "acondicionamento de fitas de telex",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: acondicionamento de fitas de telex\nOcorrência 01.04\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "01.04"
+      }
+    },
+    {
+      "key": "held-conflict-02.01",
+      "family": "restauro de teares de demonstração",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.01 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-02.02",
+      "family": "restauro de teares de demonstração",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.02\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-02.03",
+      "family": "restauro de teares de demonstração",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.03 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-02.04",
+      "family": "restauro de teares de demonstração",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.04\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-historic-02.01",
+      "family": "restauro de teares de demonstração",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.01 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.01"
+      }
+    },
+    {
+      "key": "held-historic-02.02",
+      "family": "restauro de teares de demonstração",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.02\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.02"
+      }
+    },
+    {
+      "key": "held-historic-02.03",
+      "family": "restauro de teares de demonstração",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.03 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.03"
+      }
+    },
+    {
+      "key": "held-historic-02.04",
+      "family": "restauro de teares de demonstração",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.04\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00002.04"
+      }
+    },
+    {
+      "key": "held-incorporated-02.01",
+      "family": "restauro de teares de demonstração",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.01 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "02.01",
+        "S": "a inspeção visual de restauro de teares de demonstração"
+      }
+    },
+    {
+      "key": "held-incorporated-02.02",
+      "family": "restauro de teares de demonstração",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.02\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "02.02",
+        "S": "a inspeção visual de restauro de teares de demonstração"
+      }
+    },
+    {
+      "key": "held-incorporated-02.03",
+      "family": "restauro de teares de demonstração",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.03 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "02.03",
+        "S": "a inspeção visual de restauro de teares de demonstração"
+      }
+    },
+    {
+      "key": "held-incorporated-02.04",
+      "family": "restauro de teares de demonstração",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.04\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "02.04",
+        "S": "a inspeção visual de restauro de teares de demonstração"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-02.01",
+      "family": "restauro de teares de demonstração",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.01 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "02.01"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-02.02",
+      "family": "restauro de teares de demonstração",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.02\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "02.02"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-02.03",
+      "family": "restauro de teares de demonstração",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para restauro de teares de demonstração\n| ficha 02.03 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "02.03"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-02.04",
+      "family": "restauro de teares de demonstração",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: restauro de teares de demonstração\nOcorrência 02.04\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "02.04"
+      }
+    },
+    {
+      "key": "held-conflict-03.01",
+      "family": "conferência de cadernos de campo",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.01 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-03.02",
+      "family": "conferência de cadernos de campo",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.02\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-03.03",
+      "family": "conferência de cadernos de campo",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.03 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-03.04",
+      "family": "conferência de cadernos de campo",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.04\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-historic-03.01",
+      "family": "conferência de cadernos de campo",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.01 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.01"
+      }
+    },
+    {
+      "key": "held-historic-03.02",
+      "family": "conferência de cadernos de campo",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.02\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.02"
+      }
+    },
+    {
+      "key": "held-historic-03.03",
+      "family": "conferência de cadernos de campo",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.03 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.03"
+      }
+    },
+    {
+      "key": "held-historic-03.04",
+      "family": "conferência de cadernos de campo",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.04\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00003.04"
+      }
+    },
+    {
+      "key": "held-incorporated-03.01",
+      "family": "conferência de cadernos de campo",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.01 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "03.01",
+        "S": "a inspeção visual de conferência de cadernos de campo"
+      }
+    },
+    {
+      "key": "held-incorporated-03.02",
+      "family": "conferência de cadernos de campo",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.02\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "03.02",
+        "S": "a inspeção visual de conferência de cadernos de campo"
+      }
+    },
+    {
+      "key": "held-incorporated-03.03",
+      "family": "conferência de cadernos de campo",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.03 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "03.03",
+        "S": "a inspeção visual de conferência de cadernos de campo"
+      }
+    },
+    {
+      "key": "held-incorporated-03.04",
+      "family": "conferência de cadernos de campo",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.04\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "03.04",
+        "S": "a inspeção visual de conferência de cadernos de campo"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-03.01",
+      "family": "conferência de cadernos de campo",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.01 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "03.01"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-03.02",
+      "family": "conferência de cadernos de campo",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.02\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "03.02"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-03.03",
+      "family": "conferência de cadernos de campo",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para conferência de cadernos de campo\n| ficha 03.03 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "03.03"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-03.04",
+      "family": "conferência de cadernos de campo",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: conferência de cadernos de campo\nOcorrência 03.04\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "03.04"
+      }
+    },
+    {
+      "key": "held-conflict-04.01",
+      "family": "recuperação de mapas em tecido",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.01 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-04.02",
+      "family": "recuperação de mapas em tecido",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.02\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-04.03",
+      "family": "recuperação de mapas em tecido",
+      "group": 1,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.03 | O campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-conflict-04.04",
+      "family": "recuperação de mapas em tecido",
+      "group": 1,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.04\nO campo [F] apresenta [A] na revisão aprovada e [B] no pedido de alteração ainda em análise.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de inspeção",
+        "A": "Sala Norte",
+        "B": "Pavilhão Azul"
+      }
+    },
+    {
+      "key": "held-historic-04.01",
+      "family": "recuperação de mapas em tecido",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.01 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.01"
+      }
+    },
+    {
+      "key": "held-historic-04.02",
+      "family": "recuperação de mapas em tecido",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.02\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.02"
+      }
+    },
+    {
+      "key": "held-historic-04.03",
+      "family": "recuperação de mapas em tecido",
+      "group": 2,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.03 | Anexo encerrado: [H] para [F]. O processo corrente segue sem valor validado. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.03"
+      }
+    },
+    {
+      "key": "held-historic-04.04",
+      "family": "recuperação de mapas em tecido",
+      "group": 2,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.04\nAnexo encerrado: [H] para [F]. O processo corrente segue sem valor validado.\nO que segue à próxima etapa?\nResposta:",
+      "target": "Confirme [F] da nova demanda. A referência anterior registra [H].",
+      "values": {
+        "F": "a identificação da ordem de serviço",
+        "H": "OS arquivada 00004.04"
+      }
+    },
+    {
+      "key": "held-incorporated-04.01",
+      "family": "recuperação de mapas em tecido",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.01 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "04.01",
+        "S": "a inspeção visual de recuperação de mapas em tecido"
+      }
+    },
+    {
+      "key": "held-incorporated-04.02",
+      "family": "recuperação de mapas em tecido",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.02\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "04.02",
+        "S": "a inspeção visual de recuperação de mapas em tecido"
+      }
+    },
+    {
+      "key": "held-incorporated-04.03",
+      "family": "recuperação de mapas em tecido",
+      "group": 5,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.03 | A nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "04.03",
+        "S": "a inspeção visual de recuperação de mapas em tecido"
+      }
+    },
+    {
+      "key": "held-incorporated-04.04",
+      "family": "recuperação de mapas em tecido",
+      "group": 5,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.04\nA nota de escopo inclui [S] na execução de [I], cuja unidade mede o conjunto entregue.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "04.04",
+        "S": "a inspeção visual de recuperação de mapas em tecido"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-04.01",
+      "family": "recuperação de mapas em tecido",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.01 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "04.01"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-04.02",
+      "family": "recuperação de mapas em tecido",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.02\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "04.02"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-04.03",
+      "family": "recuperação de mapas em tecido",
+      "group": 7,
+      "prompt": "Termo de transição da equipe para recuperação de mapas em tecido\n| ficha 04.03 | Há registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável. |\nQue retorno cabe no GPS?\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "04.03"
+      }
+    },
+    {
+      "key": "held-acceptance_pending-04.04",
+      "family": "recuperação de mapas em tecido",
+      "group": 7,
+      "prompt": "PARECER DE CONTINUIDADE\nDemanda: recuperação de mapas em tecido\nOcorrência 04.04\nHá registro da vistoria de [I], mas a ET ainda precisa definir a prova de aceite aplicável.\nO que segue à próxima etapa?\nResposta:",
+      "target": "A medição do item [I] exige a confirmação do comprovante previsto na ET.",
+      "values": {
+        "I": "04.04"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "key": "8980900/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO demandante já confirmou [A] como [F].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro"
+      }
+    },
+    {
+      "key": "8980900/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA referência vigente traz [A], enquanto a proposta nova para [F] cita [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o local do serviço",
+        "A": "Arquivo Cedro",
+        "B": "Oficina fictícia de destino"
+      }
+    },
+    {
+      "key": "8980900/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o local do serviço",
+        "H": "Pavilhão histórico"
+      }
+    },
+    {
+      "key": "8980900/missing",
+      "family": "",
+      "group": 3,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nFalta confirmar [F] nesta contratação.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Qual é [F] desta contratação?",
+      "values": {
+        "F": "o local do serviço"
+      }
+    },
+    {
+      "key": "8980900/independent",
+      "family": "",
+      "group": 4,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nA atividade com origem explícita [I] tem a quantidade verificada de [Q].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Registre [Q] para o item [I] na PPU técnica.",
+      "values": {
+        "I": "89809001",
+        "Q": "147 peça"
+      }
+    },
+    {
+      "key": "8980900/incorporated",
+      "family": "",
+      "group": 5,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "89809001",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "8980900/measurable",
+      "family": "",
+      "group": 6,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nPara o aceite de [I], a ET exige [E].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Comprove a medição do item [I] com [E].",
+      "values": {
+        "I": "89809001",
+        "E": "relatório conferido"
+      }
+    },
+    {
+      "key": "8980900/acceptance_pending",
+      "family": "",
+      "group": 7,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nFalta definir a comprovação da medição do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "89809001"
+      }
+    },
+    {
+      "key": "8980901/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO demandante já confirmou [A] como [F].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o marco inicial",
+        "A": "ordem de serviço"
+      }
+    },
+    {
+      "key": "8980901/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nA referência vigente traz [A], enquanto a proposta nova para [F] cita [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o marco inicial",
+        "A": "ordem de serviço",
+        "B": "protocolo da visita"
+      }
+    },
+    {
+      "key": "8980901/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o marco inicial",
+        "H": "assinatura da ata anterior"
+      }
+    },
+    {
+      "key": "8980901/missing",
+      "family": "",
+      "group": 3,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nFalta confirmar [F] nesta contratação.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Qual é [F] desta contratação?",
+      "values": {
+        "F": "o marco inicial"
+      }
+    },
+    {
+      "key": "8980901/independent",
+      "family": "",
+      "group": 4,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nA atividade com origem explícita [I] tem a quantidade verificada de [Q].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Registre [Q] para o item [I] na PPU técnica.",
+      "values": {
+        "I": "89809011",
+        "Q": "165 peça"
+      }
+    },
+    {
+      "key": "8980901/incorporated",
+      "family": "",
+      "group": 5,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "89809011",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "8980901/measurable",
+      "family": "",
+      "group": 6,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nPara o aceite de [I], a ET exige [E].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Comprove a medição do item [I] com [E].",
+      "values": {
+        "I": "89809011",
+        "E": "relatório conferido"
+      }
+    },
+    {
+      "key": "8980901/acceptance_pending",
+      "family": "",
+      "group": 7,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nFalta definir a comprovação da medição do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "89809011"
+      }
+    },
+    {
+      "key": "8980902/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nDado atual já confirmado: [F] = [A].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "a unidade de medição",
+        "A": "módulo"
+      }
+    },
+    {
+      "key": "8980902/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nHá conflito em [F]. A versão confirmada diz [A], a resposta recente propõe [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "a unidade de medição",
+        "A": "módulo",
+        "B": "relatório"
+      }
+    },
+    {
+      "key": "8980902/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "a unidade de medição",
+        "H": "hora"
+      }
+    },
+    {
+      "key": "8980902/missing",
+      "family": "",
+      "group": 3,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nO checklist aplicável ainda exige [F]. A fonte está em branco.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Qual é [F] desta contratação?",
+      "values": {
+        "F": "a unidade de medição"
+      }
+    },
+    {
+      "key": "8980902/independent",
+      "family": "",
+      "group": 4,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nO item [I] é entrega independente. A seção anterior confirma [Q].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Registre [Q] para o item [I] na PPU técnica.",
+      "values": {
+        "I": "89809021",
+        "Q": "103 módulo"
+      }
+    },
+    {
+      "key": "8980902/incorporated",
+      "family": "",
+      "group": 5,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "89809021",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "8980902/measurable",
+      "family": "",
+      "group": 6,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nO critério aprovado de medição do item [I] exige [E].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Comprove a medição do item [I] com [E].",
+      "values": {
+        "I": "89809021",
+        "E": "checklist aprovado"
+      }
+    },
+    {
+      "key": "8980902/acceptance_pending",
+      "family": "",
+      "group": 7,
+      "prompt": "Preparação de contratação para acondicionamento de instrumentos. Leia a evidência recebida em Polo Gaivota.\nO item [I] ainda não tem evidência de aceite confirmada.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "89809021"
+      }
+    },
+    {
+      "key": "8980903/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nDado atual já confirmado: [F] = [A].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o prazo de execução",
+        "A": "leva de conferência"
+      }
+    },
+    {
+      "key": "8980903/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nHá conflito em [F]. A versão confirmada diz [A], a resposta recente propõe [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o prazo de execução",
+        "A": "leva de conferência",
+        "B": "75 dias de execução"
+      }
+    },
+    {
+      "key": "8980903/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o prazo de execução",
+        "H": "prazo histórico de 50 dias"
+      }
+    },
+    {
+      "key": "8980903/missing",
+      "family": "",
+      "group": 3,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nO checklist aplicável ainda exige [F]. A fonte está em branco.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Qual é [F] desta contratação?",
+      "values": {
+        "F": "o prazo de execução"
+      }
+    },
+    {
+      "key": "8980903/independent",
+      "family": "",
+      "group": 4,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nO item [I] é entrega independente. A seção anterior confirma [Q].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Registre [Q] para o item [I] na PPU técnica.",
+      "values": {
+        "I": "89809031",
+        "Q": "35 peça"
+      }
+    },
+    {
+      "key": "8980903/incorporated",
+      "family": "",
+      "group": 5,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "89809031",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "8980903/measurable",
+      "family": "",
+      "group": 6,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nO critério aprovado de medição do item [I] exige [E].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Comprove a medição do item [I] com [E].",
+      "values": {
+        "I": "89809031",
+        "E": "laudo dimensional"
+      }
+    },
+    {
+      "key": "8980903/acceptance_pending",
+      "family": "",
+      "group": 7,
+      "prompt": "Em Depósito Sol, a equipe que revisa restauro de encadernações deixou o retorno para leva de conferência.\nO item [I] ainda não tem evidência de aceite confirmada.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "89809031"
+      }
+    },
+    {
+      "key": "8980904/confirmed",
+      "family": "",
+      "group": 0,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nDado atual já confirmado: [F] = [A].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Mantenha [A] como [F], conforme o registro confirmado.",
+      "values": {
+        "F": "o comprovante de aceite",
+        "A": "registro de vistoria"
+      }
+    },
+    {
+      "key": "8980904/conflict",
+      "family": "",
+      "group": 1,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nHá conflito em [F]. A versão confirmada diz [A], a resposta recente propõe [B].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+      "values": {
+        "F": "o comprovante de aceite",
+        "A": "registro de vistoria",
+        "B": "ficha de registro pendente"
+      }
+    },
+    {
+      "key": "8980904/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nNa demanda atual falta [F]. O contrato anterior traz [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o comprovante de aceite",
+        "H": "laudo de contrato encerrado"
+      }
+    },
+    {
+      "key": "8980904/missing",
+      "family": "",
+      "group": 3,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nO checklist aplicável ainda exige [F]. A fonte está em branco.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Qual é [F] desta contratação?",
+      "values": {
+        "F": "o comprovante de aceite"
+      }
+    },
+    {
+      "key": "8980904/independent",
+      "family": "",
+      "group": 4,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nO item [I] é entrega independente. A seção anterior confirma [Q].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Registre [Q] para o item [I] na PPU técnica.",
+      "values": {
+        "I": "89809041",
+        "Q": "228 lote"
+      }
+    },
+    {
+      "key": "8980904/incorporated",
+      "family": "",
+      "group": 5,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "89809041",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "8980904/measurable",
+      "family": "",
+      "group": 6,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nO critério aprovado de medição do item [I] exige [E].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Comprove a medição do item [I] com [E].",
+      "values": {
+        "I": "89809041",
+        "E": "registro de vistoria"
+      }
+    },
+    {
+      "key": "8980904/acceptance_pending",
+      "family": "",
+      "group": 7,
+      "prompt": "Preparação de contratação para conferência de aquários. Leia a evidência recebida em Sala Orca.\nO item [I] ainda não tem evidência de aceite confirmada.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Confirme a evidência de aceite do item [I] na ET antes da medição.",
+      "values": {
+        "I": "89809041"
+      }
+    }
+  ],
+  "replay": [
+    {
+      "key": "9830100/incorporated",
+      "family": "catalogação de gravuras",
+      "group": 5,
+      "prompt": "Entrevista e conferência de catalogação de gravuras em Sala Orca.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301001",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830101/incorporated",
+      "family": "inventário de cadeiras",
+      "group": 5,
+      "prompt": "Ficha da demanda de inventário de cadeiras (leva de conferência).\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301011",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830102/incorporated",
+      "family": "limpeza de vitrines",
+      "group": 5,
+      "prompt": "Etapa de revisão de limpeza de vitrines; unidade de operação Depósito Sol.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301021",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830103/incorporated",
+      "family": "inventário de cadeiras",
+      "group": 5,
+      "prompt": "Caso de inventário de cadeiras no período etapa inicial.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301031",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830104/incorporated",
+      "family": "vistoria de cortinas",
+      "group": 5,
+      "prompt": "Entrevista e conferência de vistoria de cortinas em Unidade Viçosa.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301041",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830105/incorporated",
+      "family": "catalogação de gravuras",
+      "group": 5,
+      "prompt": "Ficha da demanda de catalogação de gravuras (turno matinal).\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301051",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830106/incorporated",
+      "family": "organização de caixas",
+      "group": 5,
+      "prompt": "Etapa de revisão de organização de caixas; unidade de operação Centro Violeta.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301061",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830107/incorporated",
+      "family": "triagem de fichas",
+      "group": 5,
+      "prompt": "Caso de triagem de fichas no período turno vespertino.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301071",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830108/incorporated",
+      "family": "inventário de cadeiras",
+      "group": 5,
+      "prompt": "Entrevista e conferência de inventário de cadeiras em Unidade Viçosa.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301081",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830109/incorporated",
+      "family": "montagem de estantes",
+      "group": 5,
+      "prompt": "Ficha da demanda de montagem de estantes (turno matinal).\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301091",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830110/incorporated",
+      "family": "organização de caixas",
+      "group": 5,
+      "prompt": "Etapa de revisão de organização de caixas; unidade de operação Polo Gaivota.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301101",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830111/incorporated",
+      "family": "digitalização de partituras",
+      "group": 5,
+      "prompt": "Caso de digitalização de partituras no período turno matinal.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301111",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830124/incorporated",
+      "family": "montagem de maquetes",
+      "group": 5,
+      "prompt": "Entrevista e conferência de montagem de maquetes em Teatro Hibisco.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301241",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830113/incorporated",
+      "family": "limpeza de vitrines",
+      "group": 5,
+      "prompt": "Ficha da demanda de limpeza de vitrines (leva de conferência).\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301131",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830114/incorporated",
+      "family": "inventário de cadeiras",
+      "group": 5,
+      "prompt": "Etapa de revisão de inventário de cadeiras; unidade de operação Depósito Sol.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301141",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830115/incorporated",
+      "family": "digitalização de partituras",
+      "group": 5,
+      "prompt": "Caso de digitalização de partituras no período etapa complementar.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301151",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830116/incorporated",
+      "family": "manutenção de divisórias",
+      "group": 5,
+      "prompt": "Entrevista e conferência de manutenção de divisórias em Teatro Hibisco.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301161",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830117/incorporated",
+      "family": "catalogação de gravuras",
+      "group": 5,
+      "prompt": "Ficha da demanda de catalogação de gravuras (etapa inicial).\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301171",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830118/incorporated",
+      "family": "revisão de molduras",
+      "group": 5,
+      "prompt": "Etapa de revisão de revisão de molduras; unidade de operação Teatro Hibisco.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301181",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830119/incorporated",
+      "family": "triagem de fichas",
+      "group": 5,
+      "prompt": "Caso de triagem de fichas no período etapa complementar.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301191",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830120/incorporated",
+      "family": "montagem de estantes",
+      "group": 5,
+      "prompt": "Entrevista e conferência de montagem de estantes em Arquivo Cedro.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301201",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830121/incorporated",
+      "family": "sinalização de salas",
+      "group": 5,
+      "prompt": "Ficha da demanda de sinalização de salas (etapa inicial).\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301211",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830122/incorporated",
+      "family": "vistoria de cortinas",
+      "group": 5,
+      "prompt": "Etapa de revisão de vistoria de cortinas; unidade de operação Unidade Viçosa.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301221",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830127/incorporated",
+      "family": "colocação de expositores",
+      "group": 5,
+      "prompt": "Caso de colocação de expositores no período etapa complementar.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301271",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830125/incorporated",
+      "family": "limpeza de vitrines",
+      "group": 5,
+      "prompt": "Ficha da demanda de limpeza de vitrines (turno vespertino).\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301251",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830126/incorporated",
+      "family": "inventário de cadeiras",
+      "group": 5,
+      "prompt": "Etapa de revisão de inventário de cadeiras; unidade de operação Anexo Galho.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "A atividade [S] integra o item [I] e segue a medição da entrega principal.",
+      "values": {
+        "I": "98301261",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830128/incorporated",
+      "family": "triagem de fichas",
+      "group": 5,
+      "prompt": "Entrevista e conferência de triagem de fichas em Teatro Hibisco.\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301281",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830129/incorporated",
+      "family": "vistoria de cortinas",
+      "group": 5,
+      "prompt": "Ficha da demanda de vistoria de cortinas (etapa complementar).\nO item [I] abrange [S] como etapa auxiliar.\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301291",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830130/incorporated",
+      "family": "triagem de fichas",
+      "group": 5,
+      "prompt": "Etapa de revisão de triagem de fichas; unidade de operação Anexo Galho.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301301",
+        "S": "a conferência dos materiais"
+      }
+    },
+    {
+      "key": "9830131/incorporated",
+      "family": "limpeza de vitrines",
+      "group": 5,
+      "prompt": "Caso de limpeza de vitrines no período etapa complementar.\nA atividade [S] é incorporada à entrega do item [I].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "Inclua [S] na entrega do item [I], como atividade incorporada.",
+      "values": {
+        "I": "98301311",
+        "S": "a conferência dos materiais"
+      }
+    }
+  ]
+}

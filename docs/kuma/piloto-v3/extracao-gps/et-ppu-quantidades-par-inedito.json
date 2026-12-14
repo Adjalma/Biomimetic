@@ -1,0 +1,507 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "scope": "Local pilot over fictional quantities and document revisions.",
+  "benchmark_sha256": "17394b8852eb63e1e71d90be9fcffeb10ae02750dbbd368087c3337aea77855e",
+  "documents": {
+    "et-ficticia-ventilacao": {
+      "updated_at": "2026-12-13T23:30:00Z",
+      "status": "approved",
+      "id": "et-ficticia-ventilacao",
+      "document_type": "ET",
+      "content": {
+        "contract_number": "FICTICIO-INVENTARIO-VENTILACAO",
+        "sections": [
+          {
+            "number": "6",
+            "status": "approved",
+            "content": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12\nItem 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7\nItem 12.40: Serviço: conferência de dutos; Unidade: lote; Quantidade: 9"
+          }
+        ]
+      }
+    },
+    "ppu-ficticia-ventilacao": {
+      "updated_at": "2026-12-13T23:30:00Z",
+      "status": "approved",
+      "id": "ppu-ficticia-ventilacao",
+      "document_type": "PPU",
+      "content": {
+        "contract_number": "FICTICIO-INVENTARIO-VENTILACAO",
+        "ppu_items": [
+          {
+            "itemNumber": "12.40",
+            "description": "conferência de dutos",
+            "unit": "lote",
+            "estimatedQuantity": 9,
+            "sourceSection6Excerpt": "Item 12.40: Serviço: conferência de dutos; Unidade: lote; Quantidade: 9"
+          },
+          {
+            "itemNumber": "12.4",
+            "description": "inventário de válvulas",
+            "unit": "unidade",
+            "estimatedQuantity": 5,
+            "sourceSection6Excerpt": "Item 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7"
+          },
+          {
+            "itemNumber": "12.04",
+            "description": "inspeção de trocadores",
+            "unit": "lote",
+            "estimatedQuantity": 16,
+            "sourceSection6Excerpt": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12"
+          }
+        ]
+      }
+    }
+  },
+  "cases": {
+    "ET-12.04": {
+      "question": "Quantos lotes a ET prevê para o item 12.04?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET prevê 12 lotes para o item 12.04.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "12",
+            "quote": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12",
+            "source": "et-ficticia-ventilacao.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "lotes",
+            "quote": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12",
+            "source": "et-ficticia-ventilacao.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "status": "approved",
+          "source": "et-ficticia-ventilacao.json",
+          "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f"
+        },
+        "quantity_basis": "et_scope",
+        "followup": {
+          "id": "et-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f",
+          "item": "12.04"
+        }
+      }
+    },
+    "ET-12.4": {
+      "question": "Quantos unidades a ET prevê para o item 12.4?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET prevê 7 unidades para o item 12.4.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "7",
+            "quote": "Item 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7",
+            "source": "et-ficticia-ventilacao.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "unidades",
+            "quote": "Item 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7",
+            "source": "et-ficticia-ventilacao.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "status": "approved",
+          "source": "et-ficticia-ventilacao.json",
+          "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f"
+        },
+        "quantity_basis": "et_scope",
+        "followup": {
+          "id": "et-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f",
+          "item": "12.4"
+        }
+      }
+    },
+    "ET-12.40": {
+      "question": "Quantos lotes a ET prevê para o item 12.40?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET prevê 9 lotes para o item 12.40.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "9",
+            "quote": "Item 12.40: Serviço: conferência de dutos; Unidade: lote; Quantidade: 9",
+            "source": "et-ficticia-ventilacao.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "lotes",
+            "quote": "Item 12.40: Serviço: conferência de dutos; Unidade: lote; Quantidade: 9",
+            "source": "et-ficticia-ventilacao.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "status": "approved",
+          "source": "et-ficticia-ventilacao.json",
+          "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f"
+        },
+        "quantity_basis": "et_scope",
+        "followup": {
+          "id": "et-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f",
+          "item": "12.40"
+        }
+      }
+    },
+    "PPU-12.04": {
+      "question": "Quantos lotes a PPU propõe para o item 12.04?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A PPU propõe 16 lotes para o item 12.04.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "16",
+            "quote": "16",
+            "source": "ppu-ficticia-ventilacao.json",
+            "ref": "Item 12.04 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "lotes",
+            "quote": "lote",
+            "source": "ppu-ficticia-ventilacao.json",
+            "ref": "Item 12.04 / unidade",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "ppu-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "status": "approved",
+          "source": "ppu-ficticia-ventilacao.json",
+          "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b"
+        },
+        "quantity_basis": "ppu_proposal",
+        "followup": {
+          "id": "ppu-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b",
+          "item": "12.04"
+        }
+      }
+    },
+    "PPU-12.4": {
+      "question": "Quantos unidades a PPU propõe para o item 12.4?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A PPU propõe 5 unidades para o item 12.4.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "5",
+            "quote": "5",
+            "source": "ppu-ficticia-ventilacao.json",
+            "ref": "Item 12.4 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "unidades",
+            "quote": "unidade",
+            "source": "ppu-ficticia-ventilacao.json",
+            "ref": "Item 12.4 / unidade",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "ppu-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "status": "approved",
+          "source": "ppu-ficticia-ventilacao.json",
+          "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b"
+        },
+        "quantity_basis": "ppu_proposal",
+        "followup": {
+          "id": "ppu-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b",
+          "item": "12.4"
+        }
+      }
+    },
+    "PPU-12.40": {
+      "question": "Quantos lotes a PPU propõe para o item 12.40?",
+      "exact": true,
+      "result": {
+        "status": "answered",
+        "answer": "A PPU propõe 9 lotes para o item 12.40.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "9",
+            "quote": "9",
+            "source": "ppu-ficticia-ventilacao.json",
+            "ref": "Item 12.40 / quantidade",
+            "page": null
+          },
+          "unit": {
+            "text": "lotes",
+            "quote": "lote",
+            "source": "ppu-ficticia-ventilacao.json",
+            "ref": "Item 12.40 / unidade",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "ppu-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "status": "approved",
+          "source": "ppu-ficticia-ventilacao.json",
+          "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b"
+        },
+        "quantity_basis": "ppu_proposal",
+        "followup": {
+          "id": "ppu-ficticia-ventilacao",
+          "updated_at": "2026-12-13T23:30:00Z",
+          "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b",
+          "item": "12.40"
+        }
+      }
+    },
+    "pair-12.04": {
+      "exact": true,
+      "result": {
+        "item": "12.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-ventilacao",
+            "updated_at": "2026-12-13T23:30:00Z",
+            "status": "approved",
+            "source": "et-ficticia-ventilacao.json",
+            "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-ventilacao",
+            "updated_at": "2026-12-13T23:30:00Z",
+            "status": "approved",
+            "source": "ppu-ficticia-ventilacao.json",
+            "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b"
+          }
+        },
+        "comparison": "quantity_conflict",
+        "status": "review",
+        "reason": "quantity_conflict",
+        "answer": "Para o item 12.04, a ET prevê 12 lotes na seção 6 e a PPU propõe 16 lotes. Os quantitativos divergem. Revise a PPU com base na ET.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "12",
+              "quote": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12",
+              "source": "et-ficticia-ventilacao.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "Item 12.04: Serviço: inspeção de trocadores; Unidade: lote; Quantidade: 12",
+              "source": "et-ficticia-ventilacao.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "16",
+              "quote": "16",
+              "source": "ppu-ficticia-ventilacao.json",
+              "ref": "Item 12.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia-ventilacao.json",
+              "ref": "Item 12.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "pair-12.4": {
+      "exact": true,
+      "result": {
+        "item": "12.4",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-ventilacao",
+            "updated_at": "2026-12-13T23:30:00Z",
+            "status": "approved",
+            "source": "et-ficticia-ventilacao.json",
+            "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-ventilacao",
+            "updated_at": "2026-12-13T23:30:00Z",
+            "status": "approved",
+            "source": "ppu-ficticia-ventilacao.json",
+            "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b"
+          }
+        },
+        "comparison": "quantity_conflict",
+        "status": "review",
+        "reason": "quantity_conflict",
+        "answer": "Para o item 12.4, a ET prevê 7 unidades na seção 6 e a PPU propõe 5 unidades. Os quantitativos divergem. Revise a PPU com base na ET.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "7",
+              "quote": "Item 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7",
+              "source": "et-ficticia-ventilacao.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "Item 12.4: Serviço: inventário de válvulas; Unidade: unidade; Quantidade: 7",
+              "source": "et-ficticia-ventilacao.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia-ventilacao.json",
+              "ref": "Item 12.4 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "unidade",
+              "source": "ppu-ficticia-ventilacao.json",
+              "ref": "Item 12.4 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "pair-12.40": {
+      "exact": true,
+      "result": {
+        "item": "12.40",
+        "documents": {
+          "et": {
+            "id": "et-ficticia-ventilacao",
+            "updated_at": "2026-12-13T23:30:00Z",
+            "status": "approved",
+            "source": "et-ficticia-ventilacao.json",
+            "document_sha256": "c8c36881edbfe59ba1a5295a03b3afd157d2fa4e819cbb816ea6c393c5b1401f"
+          },
+          "ppu": {
+            "id": "ppu-ficticia-ventilacao",
+            "updated_at": "2026-12-13T23:30:00Z",
+            "status": "approved",
+            "source": "ppu-ficticia-ventilacao.json",
+            "document_sha256": "7c034cdfb748186a3c4afa09179360ea70762c6cf939dae2cd48160801882c5b"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 12.40, a ET prevê 9 lotes na seção 6 e a PPU propõe 9 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "9",
+              "quote": "Item 12.40: Serviço: conferência de dutos; Unidade: lote; Quantidade: 9",
+              "source": "et-ficticia-ventilacao.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "Item 12.40: Serviço: conferência de dutos; Unidade: lote; Quantidade: 9",
+              "source": "et-ficticia-ventilacao.json",
+              "ref": "6",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "9",
+              "quote": "9",
+              "source": "ppu-ficticia-ventilacao.json",
+              "ref": "Item 12.40 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia-ventilacao.json",
+              "ref": "Item 12.40 / unidade",
+              "page": null
+            }
+          }
+        }
+      }
+    },
+    "stale_revision": {
+      "expected_reason": "gps_snapshot_mismatch",
+      "exact": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch",
+        "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar."
+      }
+    },
+    "actual_measurement": {
+      "expected_reason": "execution_evidence_required",
+      "exact": true,
+      "result": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      }
+    },
+    "commercial_value": {
+      "expected_reason": "gps_commercial_evidence_required",
+      "exact": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item."
+      }
+    }
+  },
+  "passed": 12
+}

@@ -1,0 +1,248 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "3fe5527dcddca92b45dcdd71453c6c9a7c53c88792e1a96a93ca49de87c6ce3e",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checks": {
+    "match": true,
+    "asset": true,
+    "location": true,
+    "unregistered": true,
+    "missing": true,
+    "duplicate": true,
+    "neighbor": true,
+    "stale": true,
+    "revision_specific": true
+  },
+  "cases": {
+    "match": {
+      "status": "identities_match",
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et.json",
+          "document_sha256": "e69c13daed3946af78408ea82803c0a836fb5fbf9c8a8cf4febc1e1f602d6262"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu.json",
+          "document_sha256": "2598e6a60679a71010cb4527c44b72a760937318aed33729e5967ea7f4ceec6e"
+        }
+      },
+      "differences": {},
+      "shared_fields": [
+        "equipmentId",
+        "workLocationId"
+      ]
+    },
+    "asset": {
+      "status": "review",
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et.json",
+          "document_sha256": "e69c13daed3946af78408ea82803c0a836fb5fbf9c8a8cf4febc1e1f602d6262"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu.json",
+          "document_sha256": "a41d6a260353b2834271fc86f367e11710e6e6559d6781be942286b2c65387b0"
+        }
+      },
+      "differences": {
+        "equipmentId": {
+          "et": "TANQUE-IND-003",
+          "ppu": "CALDEIRA-IND-014"
+        }
+      },
+      "shared_fields": [
+        "equipmentId",
+        "workLocationId"
+      ]
+    },
+    "location": {
+      "status": "review",
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et.json",
+          "document_sha256": "e69c13daed3946af78408ea82803c0a836fb5fbf9c8a8cf4febc1e1f602d6262"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu.json",
+          "document_sha256": "399d0ecc438728d13c8e2faaa6a7c5d583e57ed71ffca33652cb3416ce953e40"
+        }
+      },
+      "differences": {
+        "workLocationId": {
+          "et": "AREA-DECANT-02",
+          "ppu": "AREA-MISTURA-07"
+        }
+      },
+      "shared_fields": [
+        "equipmentId",
+        "workLocationId"
+      ]
+    },
+    "unregistered": {
+      "status": "unverified",
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et.json",
+          "document_sha256": "e69c13daed3946af78408ea82803c0a836fb5fbf9c8a8cf4febc1e1f602d6262"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu.json",
+          "document_sha256": "3d9775e68448df84558453d6518693ae96605629a7a6a5dfc0ac5f1a9718a810"
+        }
+      },
+      "differences": {},
+      "shared_fields": [
+        "workLocationId"
+      ]
+    },
+    "missing": {
+      "status": "unverified",
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et.json",
+          "document_sha256": "e69c13daed3946af78408ea82803c0a836fb5fbf9c8a8cf4febc1e1f602d6262"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu.json",
+          "document_sha256": "c3fc5eb53a1b24881a96caa1c614633fb2acf9c5a5a75c109ace8245a1895c3b"
+        }
+      },
+      "differences": {},
+      "shared_fields": [
+        "equipmentId"
+      ]
+    },
+    "duplicate": {
+      "status": "review",
+      "reason": "conflicting_identity_evidence"
+    },
+    "neighbor": {
+      "status": "identities_match",
+      "item": "2.04",
+      "documents": {
+        "et": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et.json",
+          "document_sha256": "e69c13daed3946af78408ea82803c0a836fb5fbf9c8a8cf4febc1e1f602d6262"
+        },
+        "ppu": {
+          "id": "ppu-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "review",
+          "source": "ppu.json",
+          "document_sha256": "e99aa0f4a959f1ab7aa5fb9fec37cfe83dd06a85c6f98f068f6a407bd127209e"
+        }
+      },
+      "differences": {},
+      "shared_fields": [
+        "equipmentId",
+        "workLocationId"
+      ]
+    },
+    "stale": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch"
+    }
+  },
+  "manually_bound_examples": {
+    "Verificar o indicador da caldeira a cada 6 minutos.": "asset",
+    "Coletar amostras do compartimento de mistura a cada 130 minutos.": "location"
+  },
+  "arms": {
+    "binary_sequential": {
+      "previous": {
+        "equivalents": 12,
+        "accepted_equivalents": 2,
+        "scope_changes": 18,
+        "false_equivalences": 2
+      },
+      "after": {
+        "equivalents": 12,
+        "accepted_equivalents": 2,
+        "scope_changes": 18,
+        "false_equivalences": 0
+      }
+    },
+    "binary_reptile": {
+      "previous": {
+        "equivalents": 12,
+        "accepted_equivalents": 8,
+        "scope_changes": 18,
+        "false_equivalences": 2
+      },
+      "after": {
+        "equivalents": 12,
+        "accepted_equivalents": 8,
+        "scope_changes": 18,
+        "false_equivalences": 0
+      }
+    },
+    "pairwise_sequential": {
+      "previous": {
+        "equivalents": 12,
+        "accepted_equivalents": 1,
+        "scope_changes": 18,
+        "false_equivalences": 1
+      },
+      "after": {
+        "equivalents": 12,
+        "accepted_equivalents": 1,
+        "scope_changes": 18,
+        "false_equivalences": 0
+      }
+    },
+    "pairwise_reptile": {
+      "previous": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 18,
+        "false_equivalences": 2
+      },
+      "after": {
+        "equivalents": 12,
+        "accepted_equivalents": 6,
+        "scope_changes": 18,
+        "false_equivalences": 0
+      }
+    }
+  }
+}

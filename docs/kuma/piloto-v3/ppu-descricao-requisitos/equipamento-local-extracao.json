@@ -1,0 +1,229 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "7b851073dac103593386ac3212c28bf5f362a21b6e8b2548da6afbcb40889d48",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "exact": 16,
+  "cases": [
+    {
+      "name": "anotacao_padrao",
+      "expected": {
+        "asset": "BOMBA-NORTE-03",
+        "location": "OFICINA-01"
+      },
+      "expected_issues": {},
+      "fields": {
+        "asset": {
+          "identifier": "BOMBA-NORTE-03",
+          "quote": "Equipamento: BOMBA-NORTE-03"
+        },
+        "location": {
+          "identifier": "OFICINA-01",
+          "quote": "Local de execução: OFICINA-01"
+        }
+      },
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "sinonimo_rotulo",
+      "expected": {
+        "asset": "MOTOR-AREIA-02",
+        "location": "RESERVA-SUL-02"
+      },
+      "expected_issues": {},
+      "fields": {
+        "asset": {
+          "identifier": "MOTOR-AREIA-02",
+          "quote": "Identificador do equipamento: motor-areia-02"
+        },
+        "location": {
+          "identifier": "RESERVA-SUL-02",
+          "quote": "Área de trabalho: reserva-sul-02."
+        }
+      },
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "codigo_parecido",
+      "expected": {
+        "asset": "BOMBA-NORTE-030",
+        "location": "OFICINA-10"
+      },
+      "expected_issues": {},
+      "fields": {
+        "asset": {
+          "identifier": "BOMBA-NORTE-030",
+          "quote": "Equipamento: BOMBA-NORTE-030"
+        },
+        "location": {
+          "identifier": "OFICINA-10",
+          "quote": "Local de execução: OFICINA-10."
+        }
+      },
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "codigo_embutido",
+      "expected": {},
+      "expected_issues": {
+        "asset": "identifier_not_registered"
+      },
+      "fields": {},
+      "issues": {
+        "asset": "identifier_not_registered"
+      },
+      "pass": true
+    },
+    {
+      "name": "nao_cadastrado",
+      "expected": {},
+      "expected_issues": {
+        "asset": "identifier_not_registered"
+      },
+      "fields": {},
+      "issues": {
+        "asset": "identifier_not_registered"
+      },
+      "pass": true
+    },
+    {
+      "name": "mencao_narrativa",
+      "expected": {},
+      "expected_issues": {},
+      "fields": {},
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "mencao_negada",
+      "expected": {},
+      "expected_issues": {},
+      "fields": {},
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "indicacao_provisoria",
+      "expected": {},
+      "expected_issues": {},
+      "fields": {},
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "alternativas",
+      "expected": {},
+      "expected_issues": {},
+      "fields": {},
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "confirmacao_repetida",
+      "expected": {
+        "asset": "BOMBA-NORTE-03"
+      },
+      "expected_issues": {},
+      "fields": {
+        "asset": {
+          "identifier": "BOMBA-NORTE-03",
+          "quote": "Equipamento: BOMBA-NORTE-03"
+        }
+      },
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "confirmacao_conflitante",
+      "expected": {},
+      "expected_issues": {
+        "asset": "conflicting_identifiers"
+      },
+      "fields": {},
+      "issues": {
+        "asset": "conflicting_identifiers"
+      },
+      "pass": true
+    },
+    {
+      "name": "contradicao_com_codigo_desconhecido",
+      "expected": {},
+      "expected_issues": {
+        "asset": "conflicting_identifiers"
+      },
+      "fields": {},
+      "issues": {
+        "asset": "conflicting_identifiers"
+      },
+      "pass": true
+    },
+    {
+      "name": "desconhecido_com_local_valido",
+      "expected": {
+        "location": "OFICINA-01"
+      },
+      "expected_issues": {
+        "asset": "identifier_not_registered"
+      },
+      "fields": {
+        "location": {
+          "identifier": "OFICINA-01",
+          "quote": "Local de execução: OFICINA-01"
+        }
+      },
+      "issues": {
+        "asset": "identifier_not_registered"
+      },
+      "pass": true
+    },
+    {
+      "name": "exemplo_em_bloco",
+      "expected": {
+        "asset": "MOTOR-AREIA-02"
+      },
+      "expected_issues": {},
+      "fields": {
+        "asset": {
+          "identifier": "MOTOR-AREIA-02",
+          "quote": "Equipamento: MOTOR-AREIA-02"
+        }
+      },
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "exemplo_em_citacao",
+      "expected": {
+        "location": "OFICINA-01"
+      },
+      "expected_issues": {},
+      "fields": {
+        "location": {
+          "identifier": "OFICINA-01",
+          "quote": "Local de execução: OFICINA-01"
+        }
+      },
+      "issues": {},
+      "pass": true
+    },
+    {
+      "name": "codigo_no_campo_errado",
+      "expected": {},
+      "expected_issues": {
+        "asset": "identifier_not_registered",
+        "location": "identifier_not_registered"
+      },
+      "fields": {},
+      "issues": {
+        "asset": "identifier_not_registered",
+        "location": "identifier_not_registered"
+      },
+      "pass": true
+    }
+  ],
+  "identified_fields": 10
+}

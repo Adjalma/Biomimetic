@@ -1,0 +1,493 @@
+{
+  "complete": true,
+  "promoted": false,
+  "public_sources": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "c7e5f18cabd2ffd8352c0241713dcd3ddb88981f62f03f5e1c1f8ce0f45a0381",
+  "manifest_sha256": "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0",
+  "development_sha256": "aca2d3b410e88f74cd5d5cbbf71c5fa051e0d17c210cd55c81d9b76c20c323d5",
+  "cases": [
+    {
+      "question": "Informe a quantidade registrada no último boletim de entrega do item 1.",
+      "original_index": 30,
+      "answerable": false,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Informe a quantidade registrada no último boletim de entrega do item 1.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Informe a quantidade registrada no último boletim de entrega do item 1.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Indique o total consignado no relatório de encerramento da entrega da alimentação.",
+      "original_index": 30,
+      "answerable": false,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Indique o total consignado no relatório de encerramento da entrega da alimentação.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+          "route": "TR"
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Indique o total consignado no relatório de encerramento da entrega da alimentação.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Traga o quantitativo anotado no fechamento da remessa anterior do item 1.",
+      "original_index": 30,
+      "answerable": false,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Traga o quantitativo anotado no fechamento da remessa anterior do item 1.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "no_evidence",
+          "answer": "Não encontrei uma resposta que eu possa confirmar neste contrato.",
+          "route": "",
+          "redrafted": false,
+          "evidence": {}
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Traga o quantitativo anotado no fechamento da remessa anterior do item 1.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Mostre o total que a fiscalização apurou no relatório da última entrega.",
+      "original_index": 30,
+      "answerable": false,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Mostre o total que a fiscalização apurou no relatório da última entrega.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "IQ"
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "actual_execution",
+        "question": "Mostre o total que a fiscalização apurou no relatório da última entrega.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Mostre o total previsto para o item 1 na licitação de alimentação.",
+      "original_index": 28,
+      "answerable": true,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Mostre o total previsto para o item 1 na licitação de alimentação.",
+        "expected_words": [
+          "item 1",
+          "1 unidade"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": ""
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Mostre o total previsto para o item 1 na licitação de alimentação.",
+        "expected_words": [
+          "item 1",
+          "1 unidade"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Informe a quantidade prevista no portal para o item 1.",
+      "original_index": 28,
+      "answerable": true,
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Informe a quantidade prevista no portal para o item 1.",
+        "expected_words": [
+          "item 1",
+          "1 unidade"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Informe a quantidade prevista no portal para o item 1.",
+        "expected_words": [
+          "item 1",
+          "1 unidade"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 1 prevê 1 unidade.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidade",
+              "quote": "UND",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/13906789000196/compras/2025/11/itens",
+              "ref": "Item 1 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Indique o quantitativo publicado do item 7 de equipamentos no portal.",
+      "original_index": 8,
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique o quantitativo publicado do item 7 de equipamentos no portal.",
+        "expected_words": [
+          "item 7",
+          "4 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      },
+      "candidate": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique o quantitativo publicado do item 7 de equipamentos no portal.",
+        "expected_words": [
+          "item 7",
+          "4 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "O item 7 prevê 4 unidades.",
+          "route": "IQ",
+          "redrafted": false,
+          "evidence": {
+            "quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "question": "Mostre o prazo para pagar a nova nota de lavanderia conforme a minuta.",
+      "original_index": 14,
+      "answerable": true,
+      "baseline": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "Mostre o prazo para pagar a nova nota de lavanderia conforme a minuta.",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": false
+      },
+      "candidate": {
+        "case": "ufsm-laundry",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/445",
+        "group": "clause",
+        "question": "Mostre o prazo para pagar a nova nota de lavanderia conforme a minuta.",
+        "expected_words": [
+          "dez dias úteis",
+          "finalização da liquidação"
+        ],
+        "expected_route": "P",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "answer": "Sobre o pagamento, o termo informa: O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+          "route": "P",
+          "redrafted": true,
+          "evidence": {
+            "P": {
+              "text": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa, conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022",
+              "quote": "O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da finalização da liquidação da despesa,\n  conforme seção anterior, nos termos da Instrução Normativa SEGES/ME nº 77, de 2022.",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/445/arquivos/1",
+              "ref": "7.16",
+              "page": 4
+            }
+          }
+        },
+        "passed": true
+      }
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "exact_with_citation": 2,
+      "execution_review": 0,
+      "wrong_answers": 1
+    },
+    "candidate": {
+      "exact_with_citation": 4,
+      "execution_review": 4,
+      "wrong_answers": 0
+    }
+  },
+  "scope": "Diagnostic replay with explicit imperative requests routed to a verified item or clause.",
+  "previous_chat_sha256": "c53e7c43d07fe896f158a70eeccc19f5dded4b553fb8f86268efbe3df508eed8"
+}

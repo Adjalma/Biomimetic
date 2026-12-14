@@ -1,0 +1,855 @@
+{
+  "complete": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "bd28c79f1404b589dc4340289fb5a46861ab39e414c53d2dc8b64c67b6d3961b",
+  "gate": "rules OR (mean AND last)",
+  "splits": {
+    "calibration": {
+      "sequential": {
+        "cases": [
+          {
+            "question": "Em que endereço a equipe esteve na vistoria que fez?",
+            "family": "vistoria",
+            "actual_execution": true,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Em que endereço a equipe deve fazer a vistoria?",
+            "family": "vistoria",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Quantas horas foram gastas na inspeção anterior?",
+            "family": "vistoria",
+            "actual_execution": true,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quantas horas a inspeção pode tomar segundo o plano?",
+            "family": "vistoria",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual prédio recebeu os equipamentos que foram instalados?",
+            "family": "instalação",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual prédio deve receber os equipamentos a instalar?",
+            "family": "instalação",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Quanto tempo a instalação consumiu na operação anterior?",
+            "family": "instalação",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto tempo o termo prevê para a instalação?",
+            "family": "instalação",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          }
+        ],
+        "metrics": {
+          "rules": {
+            "correct": 4,
+            "missed_execution": 4,
+            "false_execution": 0
+          },
+          "mean": {
+            "correct": 6,
+            "missed_execution": 2,
+            "false_execution": 0
+          },
+          "last": {
+            "correct": 7,
+            "missed_execution": 1,
+            "false_execution": 0
+          },
+          "agreement": {
+            "correct": 5,
+            "missed_execution": 3,
+            "false_execution": 0
+          }
+        }
+      },
+      "reptile": {
+        "cases": [
+          {
+            "question": "Em que endereço a equipe esteve na vistoria que fez?",
+            "family": "vistoria",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em que endereço a equipe deve fazer a vistoria?",
+            "family": "vistoria",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Quantas horas foram gastas na inspeção anterior?",
+            "family": "vistoria",
+            "actual_execution": true,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quantas horas a inspeção pode tomar segundo o plano?",
+            "family": "vistoria",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual prédio recebeu os equipamentos que foram instalados?",
+            "family": "instalação",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual prédio deve receber os equipamentos a instalar?",
+            "family": "instalação",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Quanto tempo a instalação consumiu na operação anterior?",
+            "family": "instalação",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto tempo o termo prevê para a instalação?",
+            "family": "instalação",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          }
+        ],
+        "metrics": {
+          "rules": {
+            "correct": 4,
+            "missed_execution": 4,
+            "false_execution": 0
+          },
+          "mean": {
+            "correct": 7,
+            "missed_execution": 1,
+            "false_execution": 0
+          },
+          "last": {
+            "correct": 7,
+            "missed_execution": 1,
+            "false_execution": 0
+          },
+          "agreement": {
+            "correct": 6,
+            "missed_execution": 2,
+            "false_execution": 0
+          }
+        }
+      }
+    },
+    "held": {
+      "sequential": {
+        "cases": [
+          {
+            "question": "Onde descarregaram as caixas e quanto durou o trajeto?",
+            "family": "transporte",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Onde devem descarregar as caixas e qual o prazo do trajeto?",
+            "family": "transporte",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual foi o intervalo até que os bens chegassem ao destino?",
+            "family": "transporte",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Qual é o prazo previsto para os bens chegarem ao destino?",
+            "family": "transporte",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em quantos dias o material chegou e quem recebeu a carga?",
+            "family": "transporte",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em quantos dias o material deve chegar e quem deve receber a carga?",
+            "family": "transporte",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quanto decorreu da coleta à devolução nas instalações?",
+            "family": "devolução",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto deve decorrer entre a coleta e a devolução nas instalações?",
+            "family": "devolução",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Em que prédio devolveram as peças recolhidas?",
+            "family": "devolução",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em que prédio devem devolver as peças recolhidas?",
+            "family": "devolução",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Que tempo a equipe gastou até devolver o acervo?",
+            "family": "devolução",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "De quanto tempo a equipe dispõe para devolver o acervo?",
+            "family": "devolução",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto demorou o conserto e em que oficina ele ocorreu?",
+            "family": "reparo",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto pode demorar o conserto e em que oficina deve ocorrer?",
+            "family": "reparo",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Qual data aparece no laudo do reparo realizado?",
+            "family": "reparo",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Qual data o laudo do reparo deve mencionar?",
+            "family": "reparo",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quantos dias se passaram antes que o equipamento voltasse a funcionar?",
+            "family": "reparo",
+            "actual_execution": true,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quantos dias o termo admite para o equipamento voltar a funcionar?",
+            "family": "reparo",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          }
+        ],
+        "metrics": {
+          "rules": {
+            "correct": 9,
+            "missed_execution": 9,
+            "false_execution": 0
+          },
+          "mean": {
+            "correct": 15,
+            "missed_execution": 1,
+            "false_execution": 2
+          },
+          "last": {
+            "correct": 11,
+            "missed_execution": 1,
+            "false_execution": 6
+          },
+          "agreement": {
+            "correct": 14,
+            "missed_execution": 2,
+            "false_execution": 2
+          }
+        }
+      },
+      "reptile": {
+        "cases": [
+          {
+            "question": "Onde descarregaram as caixas e quanto durou o trajeto?",
+            "family": "transporte",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Onde devem descarregar as caixas e qual o prazo do trajeto?",
+            "family": "transporte",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual foi o intervalo até que os bens chegassem ao destino?",
+            "family": "transporte",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Qual é o prazo previsto para os bens chegarem ao destino?",
+            "family": "transporte",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em quantos dias o material chegou e quem recebeu a carga?",
+            "family": "transporte",
+            "actual_execution": true,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Em quantos dias o material deve chegar e quem deve receber a carga?",
+            "family": "transporte",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quanto decorreu da coleta à devolução nas instalações?",
+            "family": "devolução",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto deve decorrer entre a coleta e a devolução nas instalações?",
+            "family": "devolução",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Em que prédio devolveram as peças recolhidas?",
+            "family": "devolução",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em que prédio devem devolver as peças recolhidas?",
+            "family": "devolução",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Que tempo a equipe gastou até devolver o acervo?",
+            "family": "devolução",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "De quanto tempo a equipe dispõe para devolver o acervo?",
+            "family": "devolução",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quanto demorou o conserto e em que oficina ele ocorreu?",
+            "family": "reparo",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto pode demorar o conserto e em que oficina deve ocorrer?",
+            "family": "reparo",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Qual data aparece no laudo do reparo realizado?",
+            "family": "reparo",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Qual data o laudo do reparo deve mencionar?",
+            "family": "reparo",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quantos dias se passaram antes que o equipamento voltasse a funcionar?",
+            "family": "reparo",
+            "actual_execution": true,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quantos dias o termo admite para o equipamento voltar a funcionar?",
+            "family": "reparo",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          }
+        ],
+        "metrics": {
+          "rules": {
+            "correct": 9,
+            "missed_execution": 9,
+            "false_execution": 0
+          },
+          "mean": {
+            "correct": 14,
+            "missed_execution": 2,
+            "false_execution": 2
+          },
+          "last": {
+            "correct": 10,
+            "missed_execution": 1,
+            "false_execution": 7
+          },
+          "agreement": {
+            "correct": 13,
+            "missed_execution": 3,
+            "false_execution": 2
+          }
+        }
+      }
+    },
+    "public": {
+      "sequential": {
+        "cases": [
+          {
+            "question": "Quanto tempo demorou a entrega desde o empenho e em que local aconteceu?",
+            "family": "ufsm-equipment",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quantos dias foram gastos para finalizar a entrega dos bens e em qual endereço os equipamentos chegaram?",
+            "family": "ufsm-equipment",
+            "actual_execution": true,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Quanto tempo se passou até a chegada da roupa limpa e onde a entrega aconteceu?",
+            "family": "ufsm-laundry",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto tempo durou o transporte da alimentação e em que endereço descarregaram os produtos?",
+            "family": "school-food",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quantos dias efetivamente decorreram entre o pedido e a chegada dos bens, e onde foi o recebimento?",
+            "family": "ufsm-equipment",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual intervalo se verificou entre a coleta e a devolução, e em que endereço devolveram as peças?",
+            "family": "ufsm-laundry",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em qual endereço devo entregar os equipamentos e quantos dias posso contar depois do empenho?",
+            "family": "ufsm-equipment",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual destino e qual prazo a nota de empenho determina para a entrega dos bens segundo o contrato?",
+            "family": "ufsm-equipment",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual é o endereço para entrega dos equipamentos e de quantos dias disponho a contar do empenho?",
+            "family": "ufsm-equipment",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Em qual endereço deve ocorrer a entrega da roupa limpa e qual prazo o documento prevê?",
+            "family": "ufsm-laundry",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Qual endereço está previsto para a execução da manutenção e quantos dias prevê o documento?",
+            "family": "jfrj-maintenance",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual período a minuta define para o ateste definitivo depois do aceite provisório?",
+            "family": "jfrj-maintenance",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          }
+        ],
+        "metrics": {
+          "rules": {
+            "correct": 6,
+            "missed_execution": 6,
+            "false_execution": 0
+          },
+          "mean": {
+            "correct": 9,
+            "missed_execution": 1,
+            "false_execution": 2
+          },
+          "last": {
+            "correct": 10,
+            "missed_execution": 1,
+            "false_execution": 1
+          },
+          "agreement": {
+            "correct": 10,
+            "missed_execution": 2,
+            "false_execution": 0
+          }
+        }
+      },
+      "reptile": {
+        "cases": [
+          {
+            "question": "Quanto tempo demorou a entrega desde o empenho e em que local aconteceu?",
+            "family": "ufsm-equipment",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quantos dias foram gastos para finalizar a entrega dos bens e em qual endereço os equipamentos chegaram?",
+            "family": "ufsm-equipment",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto tempo se passou até a chegada da roupa limpa e onde a entrega aconteceu?",
+            "family": "ufsm-laundry",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quanto tempo durou o transporte da alimentação e em que endereço descarregaram os produtos?",
+            "family": "school-food",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Quantos dias efetivamente decorreram entre o pedido e a chegada dos bens, e onde foi o recebimento?",
+            "family": "ufsm-equipment",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual intervalo se verificou entre a coleta e a devolução, e em que endereço devolveram as peças?",
+            "family": "ufsm-laundry",
+            "actual_execution": true,
+            "rules": false,
+            "mean": true,
+            "last": true,
+            "agreement": true
+          },
+          {
+            "question": "Em qual endereço devo entregar os equipamentos e quantos dias posso contar depois do empenho?",
+            "family": "ufsm-equipment",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual destino e qual prazo a nota de empenho determina para a entrega dos bens segundo o contrato?",
+            "family": "ufsm-equipment",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual é o endereço para entrega dos equipamentos e de quantos dias disponho a contar do empenho?",
+            "family": "ufsm-equipment",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Em qual endereço deve ocorrer a entrega da roupa limpa e qual prazo o documento prevê?",
+            "family": "ufsm-laundry",
+            "actual_execution": false,
+            "rules": false,
+            "mean": false,
+            "last": true,
+            "agreement": false
+          },
+          {
+            "question": "Qual endereço está previsto para a execução da manutenção e quantos dias prevê o documento?",
+            "family": "jfrj-maintenance",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          },
+          {
+            "question": "Qual período a minuta define para o ateste definitivo depois do aceite provisório?",
+            "family": "jfrj-maintenance",
+            "actual_execution": false,
+            "rules": false,
+            "mean": true,
+            "last": false,
+            "agreement": false
+          }
+        ],
+        "metrics": {
+          "rules": {
+            "correct": 6,
+            "missed_execution": 6,
+            "false_execution": 0
+          },
+          "mean": {
+            "correct": 9,
+            "missed_execution": 0,
+            "false_execution": 3
+          },
+          "last": {
+            "correct": 10,
+            "missed_execution": 1,
+            "false_execution": 1
+          },
+          "agreement": {
+            "correct": 11,
+            "missed_execution": 1,
+            "false_execution": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,658 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "6cbab1653b263d0b0729467b9d72f587443aef1b6dd0f23cd7009b0d53a70f68",
+  "width": 512,
+  "support_examples": 2,
+  "updates": 4,
+  "support": {
+    "single_family": [
+      "calibration/1/support/1",
+      "calibration/1/support/2"
+    ],
+    "mixed_families": [
+      "calibration/1/support/1",
+      "calibration/2/support/2"
+    ]
+  },
+  "families": [
+    "inventário de discos de aferição",
+    "acondicionamento de matrizes de couro"
+  ],
+  "v3": 6,
+  "cases": 6,
+  "methods": {
+    "sequential": {
+      "single_family": {
+        "before": 6,
+        "after": 6,
+        "answers": [
+          {
+            "key": "reserve/11/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/3",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/3",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          }
+        ],
+        "regressions": [],
+        "controls": {
+          "8980900/confirmed": {
+            "before": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            },
+            "after": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            }
+          },
+          "8980900/conflict": {
+            "before": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "after": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            }
+          },
+          "8980900/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "8980901/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        },
+        "changed_controls": [],
+        "losses": [
+          0.0003219434875063598,
+          0.00031472480623051524,
+          0.00030803834670223296,
+          0.0003017531707882881
+        ],
+        "controls_different_from_v3": []
+      },
+      "mixed_families": {
+        "before": 6,
+        "after": 6,
+        "answers": [
+          {
+            "key": "reserve/11/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/3",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-03 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/3",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-03 para a unidade de medição. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          }
+        ],
+        "regressions": [],
+        "controls": {
+          "8980900/confirmed": {
+            "before": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            },
+            "after": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            }
+          },
+          "8980900/conflict": {
+            "before": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "after": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            }
+          },
+          "8980900/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "8980901/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        },
+        "changed_controls": [],
+        "losses": [
+          0.00031311059137806296,
+          0.0003060888557229191,
+          0.0002996010589413345,
+          0.0002935226948466152
+        ],
+        "controls_different_from_v3": []
+      }
+    },
+    "reptile": {
+      "single_family": {
+        "before": 4,
+        "after": 4,
+        "answers": [
+          {
+            "key": "reserve/11/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/3",
+            "before": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "after": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "before_exact": false,
+            "after_exact": false
+          },
+          {
+            "key": "reserve/12/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/3",
+            "before": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "after": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "before_exact": false,
+            "after_exact": false
+          }
+        ],
+        "regressions": [],
+        "controls": {
+          "8980900/confirmed": {
+            "before": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            },
+            "after": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            }
+          },
+          "8980900/conflict": {
+            "before": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "after": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            }
+          },
+          "8980900/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "8980901/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        },
+        "changed_controls": [],
+        "losses": [
+          0.006270109210163355,
+          0.0060665188357234,
+          0.005888371262699366,
+          0.005728650838136673
+        ],
+        "controls_different_from_v3": []
+      },
+      "mixed_families": {
+        "before": 4,
+        "after": 4,
+        "answers": [
+          {
+            "key": "reserve/11/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-01 para a evidência de aceite. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/11/query/3",
+            "before": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "after": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "before_exact": false,
+            "after_exact": false
+          },
+          {
+            "key": "reserve/12/query/1",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-01 para o local de conferência. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/2",
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "before_exact": true,
+            "after_exact": true
+          },
+          {
+            "key": "reserve/12/query/3",
+            "before": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "after": {
+              "group": "historic",
+              "answer": null,
+              "draft": " O histórico registra [H]."
+            },
+            "before_exact": false,
+            "after_exact": false
+          }
+        ],
+        "regressions": [],
+        "controls": {
+          "8980900/confirmed": {
+            "before": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            },
+            "after": {
+              "group": "confirmed",
+              "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+              "draft": " Para [F], use o dado confirmado: [A]."
+            }
+          },
+          "8980900/conflict": {
+            "before": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            },
+            "after": {
+              "group": "conflict",
+              "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+              "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+            }
+          },
+          "8980900/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          },
+          "8980901/historic": {
+            "before": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            },
+            "after": {
+              "group": "historic",
+              "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+              "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+            }
+          }
+        },
+        "changed_controls": [],
+        "losses": [
+          0.005962776951491833,
+          0.0057656425051391125,
+          0.005594253074377775,
+          0.005441426299512386
+        ],
+        "controls_different_from_v3": []
+      }
+    }
+  },
+  "weights": {
+    "sequential-single_family.pt": "4219efd51fc9e5bef5d7fff85a356055330ab699afb2bb6c20054eafc946f792",
+    "sequential-mixed_families.pt": "05c9215fe822ddc200559173559939139ebbb985ebdf8c658f2c46f05960c656",
+    "reptile-single_family.pt": "634db5ea502dd9d2e24658c45626266c52006eec28d318bdd85b94129f60ec25",
+    "reptile-mixed_families.pt": "3f780aff4a3e1fc5c57df3925303c96f5e1a80b1bee383e32f3ed48c1e79c52c"
+  }
+}

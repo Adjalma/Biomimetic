@@ -1,0 +1,440 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "fictional": true,
+  "passed": 12,
+  "total": 17,
+  "checks": {
+    "table": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |”",
+        "evidence": {
+          "7.1": {
+            "text": "| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+            "quote": "| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "122d46fa68c6512c8262be90a1ca5df3d1b8f559fe9631d7ef557580f51627a3"
+        }
+      }
+    },
+    "table_with_quoted_example": {
+      "pass": false,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “> Exemplo de cláusula 7.1: entregar a pasta em JPEG.\n\n| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |”",
+        "evidence": {
+          "7.1": {
+            "text": "> Exemplo de cláusula 7.1: entregar a pasta em JPEG.\n\n| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+            "quote": "> Exemplo de cláusula 7.1: entregar a pasta em JPEG.\n\n| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "3e9ae31deffe293216e4720af27906c7265188d32c4d779857c633625feb3d12"
+        }
+      }
+    },
+    "quoted_example_after_requirement": {
+      "pass": false,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "Entregar o catálogo em PDF/A com índice pesquisável.",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “Entregar o catálogo em PDF/A com índice pesquisável.\n\n> Exemplo de cláusula 7.1: entregar a pasta em JPEG.”",
+        "evidence": {
+          "7.1": {
+            "text": "Entregar o catálogo em PDF/A com índice pesquisável.\n\n> Exemplo de cláusula 7.1: entregar a pasta em JPEG.",
+            "quote": "Entregar o catálogo em PDF/A com índice pesquisável.\n\n> Exemplo de cláusula 7.1: entregar a pasta em JPEG.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "4816b1a3e374d3d804d99ea462db25fe62c0773af6684f8feac15d07b116e50b"
+        }
+      }
+    },
+    "only_quoted_example": {
+      "pass": false,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": null,
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “> Exemplo de cláusula 7.1: entregar a pasta em JPEG.”",
+        "evidence": {
+          "7.1": {
+            "text": "> Exemplo de cláusula 7.1: entregar a pasta em JPEG.",
+            "quote": "> Exemplo de cláusula 7.1: entregar a pasta em JPEG.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "66581ab9a14d226ffe4fb2778bee9499b5b78c1673a5fba3a283371ac2e3b79a"
+        }
+      }
+    },
+    "nested_quoted_example": {
+      "pass": false,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "Entregar o catálogo em PDF/A com índice pesquisável.",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “Entregar o catálogo em PDF/A com índice pesquisável.\n   > > Exemplo antigo JPEG.”",
+        "evidence": {
+          "7.1": {
+            "text": "Entregar o catálogo em PDF/A com índice pesquisável.\n   > > Exemplo antigo JPEG.",
+            "quote": "Entregar o catálogo em PDF/A com índice pesquisável.\n   > > Exemplo antigo JPEG.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "6ae0468362a21a477e04f7b170a0ecb268b5f48954153ea8bd290fe655817b36"
+        }
+      }
+    },
+    "fenced_example_before": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "Entregar o catálogo em PDF/A com índice pesquisável.",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “Entregar o catálogo em PDF/A com índice pesquisável.”",
+        "evidence": {
+          "7.1": {
+            "text": "Entregar o catálogo em PDF/A com índice pesquisável.",
+            "quote": "Entregar o catálogo em PDF/A com índice pesquisável.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "472aafd86588d40d1044e28cbd3d801bccccb09bf0bd26d18ed419156448ddaa"
+        }
+      }
+    },
+    "fenced_example_after": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "Entregar o catálogo em PDF/A com índice pesquisável.",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “Entregar o catálogo em PDF/A com índice pesquisável.”",
+        "evidence": {
+          "7.1": {
+            "text": "Entregar o catálogo em PDF/A com índice pesquisável.",
+            "quote": "Entregar o catálogo em PDF/A com índice pesquisável.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "7991dcd3cb3c19a12c3beca3522fd44210e6fa459e60b7f78b20b635a65b85da"
+        }
+      }
+    },
+    "fenced_example_between": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": null,
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "9ef7197f2206478f4af09a8534b5961c28311c008ed458d5f2a1cd7255701f00"
+        }
+      }
+    },
+    "only_fenced_example": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": null,
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "659f6afb5319b3e674b236c0f11d583300b30821eb4123ddeeb276f147fa56a5"
+        }
+      }
+    },
+    "preserved_paragraphs": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "Entregar o catálogo em PDF/A com índice pesquisável.\n\nEnviar também um resumo.",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “Entregar o catálogo em PDF/A com índice pesquisável.\n\nEnviar também um resumo.”",
+        "evidence": {
+          "7.1": {
+            "text": "Entregar o catálogo em PDF/A com índice pesquisável.\n\nEnviar também um resumo.",
+            "quote": "Entregar o catálogo em PDF/A com índice pesquisável.\n\nEnviar também um resumo.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "d5cfb24f38b116c0d347b1d5c5186ce13c3d88de85e1a13d31a122ea118c19df"
+        }
+      }
+    },
+    "commercial_table": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": null,
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "5a1b49b3478ac5ce364ed86c7860e9094bbd42aa5caaa7e467d972f46ab7e535"
+        }
+      }
+    },
+    "pending_text": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": null,
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "066663c7fc7d925880a529e81be152da1b3c36c63adf3e8d34e5f8704ce606f1"
+        }
+      }
+    },
+    "pending_after_quoted_example": {
+      "pass": false,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": null,
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “> Exemplo de cláusula 7.1: entregar a pasta em JPEG.\n\nA definir.”",
+        "evidence": {
+          "7.1": {
+            "text": "> Exemplo de cláusula 7.1: entregar a pasta em JPEG.\n\nA definir.",
+            "quote": "> Exemplo de cláusula 7.1: entregar a pasta em JPEG.\n\nA definir.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "dc4033bd1f0fd8f23a4659cf426f5e00587106de57dc8c3ba6fb28015d6af8db"
+        }
+      }
+    },
+    "draft_status": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": null,
+      "expected_reason": "evidence_missing",
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "ET-section",
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "1e251599446d51b8d083934589082ada45d8c933845d6def2fc814ce575e1168"
+        }
+      }
+    },
+    "crlf_table": {
+      "pass": true,
+      "question": "Mostre a seção 7.1 da ET.",
+      "expected_quote": "| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Requisitos técnicos, seção 7.1 da ET. “| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |”",
+        "evidence": {
+          "7.1": {
+            "text": "| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+            "quote": "| Entrega | Formato |\n| --- | --- |\n| Catálogo aprovado | PDF/A |",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "7.1",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "e953d189c41c7a6f188d58ccd3eeff445ddb1550b6199a883f6995d8bf9849b7"
+        }
+      }
+    },
+    "reference_ignores_examples": {
+      "pass": true,
+      "question": "Qual revisão da norma MT-22 está indicada na seção 3.4?",
+      "expected_quote": "Norma MT-22, revisão 8.",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Documentos de referência, seção 3.4 da ET. “Norma MT-22, revisão 8.”",
+        "evidence": {
+          "3.4": {
+            "text": "Norma MT-22, revisão 8.",
+            "quote": "Norma MT-22, revisão 8.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "3.4",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "23a773bcae2c5f0bfa557444acfb718ed98f6f55db5bcd77e41ae94cc27ce282"
+        }
+      }
+    },
+    "term_with_quoted_example": {
+      "pass": true,
+      "question": "O que significa estojo de guarda na seção 4.4?",
+      "expected_quote": "Estojo de guarda é a caixa de retenção aprovada.",
+      "expected_reason": null,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Definições, seção 4.4 da ET. “Estojo de guarda é a caixa de retenção aprovada.”",
+        "evidence": {
+          "4.4": {
+            "text": "Estojo de guarda é a caixa de retenção aprovada.",
+            "quote": "Estojo de guarda é a caixa de retenção aprovada.",
+            "source": "et-ficticia-matrizes-tipograficas.json",
+            "ref": "4.4",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-matrizes-tipograficas.json",
+          "document_sha256": "bb8f2645b123ac8c2b75bdd51f05c10912b9553f399915b24e43f08121e76df9"
+        }
+      }
+    }
+  }
+}

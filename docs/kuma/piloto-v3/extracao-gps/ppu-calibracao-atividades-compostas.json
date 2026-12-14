@@ -1,0 +1,464 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "uses_model_inference": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "6bea3845356fae61b7ecb4aa7699b90d57315cd3c2ae2e0d7c063f1c57c68317",
+  "totals": {
+    "retest": {
+      "cases": 12,
+      "baseline": 9,
+      "candidate": 10,
+      "false_alarms": 0,
+      "missed_changes": 2
+    },
+    "fresh": {
+      "cases": 12,
+      "baseline": 7,
+      "candidate": 9,
+      "false_alarms": 2,
+      "missed_changes": 1
+    }
+  },
+  "results": {
+    "retest": [
+      {
+        "et": "Transcrição da entrevista gravada",
+        "ppu": "Redigir um novo relato da entrevista gravada",
+        "expected_conflict": true,
+        "baseline": [
+          "activity"
+        ],
+        "candidate": [
+          "activity"
+        ],
+        "et_activity": [
+          "transcription"
+        ],
+        "ppu_activity": [
+          "drafting"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Converter gravações de teste para MP4",
+        "ppu": "Catalogar as gravações de teste em MP4",
+        "expected_conflict": true,
+        "baseline": [
+          "activity"
+        ],
+        "candidate": [
+          "activity"
+        ],
+        "et_activity": [
+          "conversion"
+        ],
+        "ppu_activity": [
+          "cataloging"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Indexação das plantas por número de série",
+        "ppu": "Renomear as plantas pelo número de série",
+        "expected_conflict": true,
+        "baseline": [
+          "activity"
+        ],
+        "candidate": [
+          "activity"
+        ],
+        "et_activity": [
+          "indexing"
+        ],
+        "ppu_activity": [
+          "renaming"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Transcrever os depoimentos",
+        "ppu": "Produzir a transcrição dos depoimentos registrados",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "transcription"
+        ],
+        "ppu_activity": [
+          "transcription"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Conversão dos vídeos do acervo em MP4",
+        "ppu": "Converter os vídeos do acervo para MP4",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "conversion"
+        ],
+        "ppu_activity": [
+          "conversion"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Indexar desenhos por assunto",
+        "ppu": "Executar a indexação dos desenhos por assunto",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "indexing"
+        ],
+        "ppu_activity": [
+          "indexing"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Conversão das fitas em MP4 e catalogação por data",
+        "ppu": "Catalogar por data e converter as fitas em MP4",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "cataloging",
+          "conversion"
+        ],
+        "ppu_activity": [
+          "cataloging",
+          "conversion"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Transcrever as sessões e redigir um sumário",
+        "ppu": "Redigir um sumário das sessões",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [
+          "required_activity_missing"
+        ],
+        "et_activity": [
+          "drafting",
+          "transcription"
+        ],
+        "ppu_activity": [
+          "drafting"
+        ],
+        "possible_omissions": [
+          "transcription"
+        ],
+        "baseline_pass": false,
+        "pass": true
+      },
+      {
+        "et": "Indexação dos mapas por código",
+        "ppu": "Organizar os mapas por código no catálogo",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "indexing"
+        ],
+        "ppu_activity": [],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Transcrição do relato em áudio",
+        "ppu": "Produzir a ata da reunião a partir do relato em áudio",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "transcription"
+        ],
+        "ppu_activity": [],
+        "possible_omissions": [],
+        "baseline_pass": false,
+        "pass": false
+      },
+      {
+        "et": "Exportar cada gravação em MP4 mantendo a sequência",
+        "ppu": "Catalogação das gravações em MP4 mantendo a sequência",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "export"
+        ],
+        "ppu_activity": [
+          "cataloging"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": false,
+        "pass": false
+      },
+      {
+        "et": "Digitalizar imagens a 600 dpi",
+        "ppu": "Digitalizar imagens a 300 dpi",
+        "expected_conflict": true,
+        "baseline": [
+          "number"
+        ],
+        "candidate": [
+          "number"
+        ],
+        "et_activity": [],
+        "ppu_activity": [],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      }
+    ],
+    "fresh": [
+      {
+        "et": "Inspecionar as molduras e etiquetar as caixas.",
+        "ppu": "Etiquetagem das caixas.",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [
+          "required_activity_missing"
+        ],
+        "et_activity": [
+          "inspection",
+          "labeling"
+        ],
+        "ppu_activity": [
+          "labeling"
+        ],
+        "possible_omissions": [
+          "inspection"
+        ],
+        "baseline_pass": false,
+        "pass": true
+      },
+      {
+        "et": "Lavar as placas e depois secar as peças.",
+        "ppu": "Lavagem das placas.",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [
+          "required_activity_missing"
+        ],
+        "et_activity": [
+          "drying",
+          "washing"
+        ],
+        "ppu_activity": [
+          "washing"
+        ],
+        "possible_omissions": [
+          "drying"
+        ],
+        "baseline_pass": false,
+        "pass": true
+      },
+      {
+        "et": "Converter os rolos para MP4 e catalogar os vídeos.",
+        "ppu": "Catalogar os vídeos e converter os rolos para MP4.",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "cataloging",
+          "conversion"
+        ],
+        "ppu_activity": [
+          "cataloging",
+          "conversion"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Inspeção dos estojos e rotulagem das bandejas.",
+        "ppu": "Vistoriar os estojos e etiquetar as bandejas.",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "inspection",
+          "labeling"
+        ],
+        "ppu_activity": [
+          "inspection",
+          "labeling"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Catalogação dos frascos e rotulagem das embalagens.",
+        "ppu": "Catalogação dos frascos em embalagens.",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [
+          "required_activity_missing"
+        ],
+        "et_activity": [
+          "cataloging",
+          "labeling"
+        ],
+        "ppu_activity": [
+          "cataloging"
+        ],
+        "possible_omissions": [
+          "labeling"
+        ],
+        "baseline_pass": false,
+        "pass": true
+      },
+      {
+        "et": "Lavar e secar os suportes de exposição.",
+        "ppu": "Secar os suportes de exposição.",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [
+          "required_activity_missing"
+        ],
+        "et_activity": [
+          "drying",
+          "washing"
+        ],
+        "ppu_activity": [
+          "drying"
+        ],
+        "possible_omissions": [
+          "washing"
+        ],
+        "baseline_pass": false,
+        "pass": true
+      },
+      {
+        "et": "Catalogar os rolos e etiquetar quando solicitado.",
+        "ppu": "Catalogar os rolos.",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "cataloging"
+        ],
+        "ppu_activity": [
+          "cataloging"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Catalogar os rolos e etiquetar as bobinas, atividade opcional.",
+        "ppu": "Catalogação dos rolos.",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "cataloging"
+        ],
+        "ppu_activity": [
+          "cataloging"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Lavar as placas, secar as peças e embalar o material.",
+        "ppu": "Lavar as placas, secar as peças e embalar o material.",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "washing"
+        ],
+        "ppu_activity": [
+          "washing"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": true,
+        "pass": true
+      },
+      {
+        "et": "Lavar as placas, secar as peças e embalar o material.",
+        "ppu": "Lavar as placas e secar as peças.",
+        "expected_conflict": true,
+        "baseline": [],
+        "candidate": [],
+        "et_activity": [
+          "washing"
+        ],
+        "ppu_activity": [
+          "drying",
+          "washing"
+        ],
+        "possible_omissions": [],
+        "baseline_pass": false,
+        "pass": false
+      },
+      {
+        "et": "Fazer a transcrição e redigir uma nota técnica.",
+        "ppu": "Registrar por escrito a fala e redigir uma nota técnica.",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [
+          "required_activity_missing"
+        ],
+        "et_activity": [
+          "drafting",
+          "transcription"
+        ],
+        "ppu_activity": [
+          "drafting"
+        ],
+        "possible_omissions": [
+          "transcription"
+        ],
+        "baseline_pass": true,
+        "pass": false
+      },
+      {
+        "et": "Converter os arquivos e exportar uma cópia de preservação.",
+        "ppu": "Converter os arquivos e enviar uma cópia de preservação.",
+        "expected_conflict": false,
+        "baseline": [],
+        "candidate": [
+          "required_activity_missing"
+        ],
+        "et_activity": [
+          "conversion",
+          "export"
+        ],
+        "ppu_activity": [
+          "conversion"
+        ],
+        "possible_omissions": [
+          "export"
+        ],
+        "baseline_pass": true,
+        "pass": false
+      }
+    ]
+  }
+}

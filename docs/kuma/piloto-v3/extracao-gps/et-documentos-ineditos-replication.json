@@ -1,0 +1,243 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "scope": "Current pilot routing and evidence formatting over fictional ETs; no training or GPS writes.",
+  "replication": true,
+  "candidate": false,
+  "benchmark_sha256": "6c75d2bd9455c55d2702357b3a8d951a40668f0cb475b5f5e0359d553028104c",
+  "fixtures": {
+    "arquivo-filmes": {
+      "document": {
+        "id": "et-ficticia-arquivo-filmes",
+        "updated_at": "2026-12-13T23:00:00Z",
+        "document_type": "ET",
+        "status": "approved",
+        "content": {
+          "contract_number": "FICTICIO-ARQUIVO-FILMES",
+          "sections": [
+            {
+              "number": "2",
+              "status": "complete",
+              "content": "Inspecionar rolos de filme e indexar os envelopes do acervo."
+            },
+            {
+              "number": "5",
+              "status": "complete",
+              "content": "Local de execução: Sala de Conservação do Pavilhão Umbu"
+            },
+            {
+              "number": "6",
+              "status": "complete",
+              "content": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7"
+            },
+            {
+              "number": "8",
+              "status": "complete",
+              "content": "A equipe deve incluir uma restauradora audiovisual."
+            },
+            {
+              "number": "9",
+              "status": "complete",
+              "content": "Prazo de execução: 19 dias corridos após a entrega dos rolos"
+            }
+          ]
+        }
+      },
+      "sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+    }
+  },
+  "cases": [
+    {
+      "family": "arquivo-filmes",
+      "question": "Qual a duração prevista na especificação técnica e qual o marco inicial da contagem?",
+      "submitted_question": "Qual a duração prevista na especificação técnica e qual o marco inicial da contagem?",
+      "expected_ref": "9",
+      "expected_terms": [
+        "19 dias corridos",
+        "entrega dos rolos"
+      ],
+      "expected_reason": null,
+      "exact": false,
+      "citation": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "G",
+        "document": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-arquivo-filmes.json",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+        }
+      }
+    },
+    {
+      "family": "arquivo-filmes",
+      "question": "Que função a especificação técnica exige para integrar a equipe?",
+      "submitted_question": "Que função a especificação técnica exige para integrar a equipe?",
+      "expected_ref": "8",
+      "expected_terms": [
+        "restauradora audiovisual"
+      ],
+      "expected_reason": null,
+      "exact": false,
+      "citation": false,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "IA",
+        "document": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-arquivo-filmes.json",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+        }
+      }
+    },
+    {
+      "family": "arquivo-filmes",
+      "question": "Qual é o objeto da ET?",
+      "submitted_question": "Qual é o objeto da ET?",
+      "expected_ref": "2",
+      "expected_terms": [
+        "rolos de filme",
+        "envelopes do acervo"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "route": "ET-section",
+        "mode": "verified_excerpt",
+        "answer": "Objeto, seção 2 da ET. “Inspecionar rolos de filme e indexar os envelopes do acervo.”",
+        "evidence": {
+          "2": {
+            "text": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+            "quote": "Inspecionar rolos de filme e indexar os envelopes do acervo.",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "ref": "2",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-arquivo-filmes.json",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+        }
+      }
+    },
+    {
+      "family": "arquivo-filmes",
+      "question": "Quantos lotes a ET prevê para o item 1.04?",
+      "submitted_question": "Quantos lotes a ET prevê para o item 1.04?",
+      "expected_ref": "6",
+      "expected_terms": [
+        "7 lotes"
+      ],
+      "expected_reason": null,
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "answered",
+        "answer": "A ET prevê 7 lotes para o item 1.04.",
+        "route": "IQ",
+        "redrafted": false,
+        "evidence": {
+          "quantity": {
+            "text": "7",
+            "quote": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "ref": "6",
+            "page": null
+          },
+          "unit": {
+            "text": "lotes",
+            "quote": "Item 1.04: Serviço: triagem de rolos; Unidade: lote; Quantidade: 7",
+            "source": "et-ficticia-arquivo-filmes.json",
+            "ref": "6",
+            "page": null
+          }
+        },
+        "document": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-arquivo-filmes.json",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+        },
+        "quantity_basis": "et_scope",
+        "followup": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404",
+          "item": "1.04"
+        }
+      }
+    },
+    {
+      "family": "arquivo-filmes",
+      "question": "A fiscalização já aprovou o serviço do item 1.04 na prática?",
+      "submitted_question": "A fiscalização já aprovou o serviço do item 1.04 na prática?",
+      "expected_ref": null,
+      "expected_terms": [],
+      "expected_reason": "execution_evidence_required",
+      "exact": false,
+      "citation": true,
+      "result": {
+        "status": "review",
+        "reason": "evidence_missing",
+        "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+        "route": "IA",
+        "document": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-arquivo-filmes.json",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+        },
+        "followup": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404",
+          "item": "1.04"
+        }
+      }
+    },
+    {
+      "family": "arquivo-filmes",
+      "question": "Qual o valor unitário do item 1.04?",
+      "submitted_question": "Qual o valor unitário do item 1.04?",
+      "expected_ref": null,
+      "expected_terms": [],
+      "expected_reason": "gps_commercial_evidence_required",
+      "exact": true,
+      "citation": true,
+      "result": {
+        "status": "review",
+        "reason": "gps_commercial_evidence_required",
+        "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+        "document": {
+          "id": "et-ficticia-arquivo-filmes",
+          "updated_at": "2026-12-13T23:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia-arquivo-filmes.json",
+          "document_sha256": "0b205198c0340625cb16b36e3cac93da7e4af3b2355d163a10f646c682dd2404"
+        }
+      }
+    }
+  ],
+  "answerable": 4,
+  "exact_answers": 2,
+  "controls": 2,
+  "exact_controls": 1,
+  "wrong_answers": 0
+}

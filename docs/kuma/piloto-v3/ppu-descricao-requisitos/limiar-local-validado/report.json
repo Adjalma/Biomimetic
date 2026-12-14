@@ -1,0 +1,445 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "a5f55028245f65a7bb931b7771105d4400bc91bf50a09487c99f7b26b76f9940",
+  "complete": true,
+  "promoted": false,
+  "families": 6,
+  "retention_cases": 97,
+  "updates_per_proposal": 0,
+  "arms": {
+    "sequential": {
+      "total": {
+        "before": {
+          "accepted_equivalents": 6,
+          "false_equivalences": 0
+        },
+        "after": {
+          "accepted_equivalents": 7,
+          "false_equivalences": 0
+        }
+      },
+      "accepted": 1,
+      "earlier_identical": true,
+      "observations": [
+        {
+          "reference": "Inspeção de telhas por imagem térmica",
+          "threshold": 0.6976617574691772,
+          "validation": {
+            "support_positive": 0.673822283744812,
+            "support_negative": 0.8285791277885437,
+            "before": [
+              true,
+              false
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 2,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 2,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Organização de cartões pelo código do laboratório",
+          "threshold": 0.6976617574691772,
+          "validation": {
+            "support_positive": 0.20902042090892792,
+            "support_negative": 0.6698997616767883,
+            "before": [
+              false,
+              false
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Secagem de amostras em estufa a 42 graus Celsius",
+          "threshold": 0.6976617574691772,
+          "validation": {
+            "support_positive": 0.5139577984809875,
+            "support_negative": 0.5016931891441345,
+            "before": [
+              false,
+              false
+            ],
+            "trials": [
+              {
+                "fraction": 0.75,
+                "threshold": 0.5108916461467743,
+                "decisions": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "fraction": 0.5,
+                "threshold": 0.507825493812561,
+                "decisions": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "fraction": 0.25,
+                "threshold": 0.5047593414783478,
+                "decisions": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "fraction": 0.0,
+                "threshold": 0.5016931891441345,
+                "decisions": [
+                  false,
+                  false
+                ]
+              }
+            ]
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 0,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 0,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Entrega de trilhas sonoras em WAV sem edição",
+          "threshold": 0.6976617574691772,
+          "validation": {
+            "support_positive": 0.7850929498672485,
+            "support_negative": 0.8417848944664001,
+            "before": [
+              false,
+              true
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 2,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 2,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Selagem de embalagens após a contagem dos lacres",
+          "threshold": 0.6976617574691772,
+          "validation": {
+            "support_positive": 0.5027949213981628,
+            "support_negative": 0.6406832337379456,
+            "before": [
+              false,
+              false
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Medição da vazão na entrada do reservatório a cada 75 minutos",
+          "threshold": 0.5555620044469833,
+          "validation": {
+            "support_positive": 0.5939815640449524,
+            "support_negative": 0.5427554845809937,
+            "before": [
+              false,
+              false
+            ],
+            "trials": [
+              {
+                "fraction": 0.75,
+                "threshold": 0.5811750441789627,
+                "decisions": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "fraction": 0.5,
+                "threshold": 0.568368524312973,
+                "decisions": [
+                  false,
+                  false
+                ]
+              },
+              {
+                "fraction": 0.25,
+                "threshold": 0.5555620044469833,
+                "decisions": [
+                  true,
+                  false
+                ]
+              },
+              {
+                "fraction": 0.0,
+                "threshold": 0.5427554845809937,
+                "decisions": [
+                  true,
+                  false
+                ]
+              }
+            ]
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 0,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        }
+      ],
+      "weights_sha256": "0e8f3563291de5823b14f3d0aac6408196d3a420879878cc15b56f016443870e"
+    },
+    "reptile": {
+      "total": {
+        "before": {
+          "accepted_equivalents": 5,
+          "false_equivalences": 0
+        },
+        "after": {
+          "accepted_equivalents": 5,
+          "false_equivalences": 0
+        }
+      },
+      "accepted": 0,
+      "earlier_identical": true,
+      "observations": [
+        {
+          "reference": "Inspeção de telhas por imagem térmica",
+          "threshold": 0.5580769777297974,
+          "validation": {
+            "support_positive": 0.5522266030311584,
+            "support_negative": 0.6120078563690186,
+            "before": [
+              true,
+              false
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 2,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 2,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Organização de cartões pelo código do laboratório",
+          "threshold": 0.5580769777297974,
+          "validation": {
+            "support_positive": 0.3353743851184845,
+            "support_negative": 0.5490989089012146,
+            "before": [
+              false,
+              false
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Secagem de amostras em estufa a 42 graus Celsius",
+          "threshold": 0.5580769777297974,
+          "validation": {
+            "support_positive": 0.49422141909599304,
+            "support_negative": 0.5217460989952087,
+            "before": [
+              false,
+              false
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 0,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 0,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Entrega de trilhas sonoras em WAV sem edição",
+          "threshold": 0.5580769777297974,
+          "validation": {
+            "support_positive": 0.5952938199043274,
+            "support_negative": 0.6222484111785889,
+            "before": [
+              false,
+              true
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Selagem de embalagens após a contagem dos lacres",
+          "threshold": 0.5580769777297974,
+          "validation": {
+            "support_positive": 0.4968339502811432,
+            "support_negative": 0.5413163304328918,
+            "before": [
+              false,
+              false
+            ],
+            "trials": []
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 1,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        },
+        {
+          "reference": "Medição da vazão na entrada do reservatório a cada 75 minutos",
+          "threshold": 0.5580769777297974,
+          "validation": {
+            "support_positive": 0.5275225639343262,
+            "support_negative": 0.5117970705032349,
+            "before": [
+              false,
+              false
+            ],
+            "trials": [
+              {
+                "fraction": 0.75,
+                "threshold": 0.5235911905765533,
+                "decisions": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "fraction": 0.5,
+                "threshold": 0.5196598172187805,
+                "decisions": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "fraction": 0.25,
+                "threshold": 0.5157284438610077,
+                "decisions": [
+                  false,
+                  true
+                ]
+              },
+              {
+                "fraction": 0.0,
+                "threshold": 0.5117970705032349,
+                "decisions": [
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          "before": {
+            "equivalents": 2,
+            "accepted_equivalents": 0,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          },
+          "after": {
+            "equivalents": 2,
+            "accepted_equivalents": 0,
+            "scope_changes": 2,
+            "false_equivalences": 0
+          }
+        }
+      ],
+      "weights_sha256": "6c5b2aec39da14ac0f4bfca2087b37b079ce1f8fbd9eaea640d86db1e550eb07"
+    }
+  },
+  "threshold_only": true
+}

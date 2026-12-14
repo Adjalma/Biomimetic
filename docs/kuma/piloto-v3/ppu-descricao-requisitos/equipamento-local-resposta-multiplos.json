@@ -1,0 +1,1451 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "516869c2b1c9d0f113ab97feea71028100db2ac8f7f56218987dbf80c9d4c55b",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "passed": 11,
+  "checks": {
+    "request_order": true,
+    "group_status": true,
+    "asset_only": true,
+    "location_only": true,
+    "quantity_review": true,
+    "matched_item_preserved": true,
+    "unknown_item_preserved": true,
+    "aligned_preserved": true,
+    "stale_conflict_removed": true,
+    "neighbor_conflict_removed": true,
+    "duplicate_request_preserved": true
+  },
+  "cases": {
+    "mixed": {
+      "before": {
+        "status": "review",
+        "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Não encontrei o item 2.07 nas revisões selecionadas.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+          }
+        },
+        "items": [
+          {
+            "item": "2.06",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.05",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          },
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "findings": [
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.04",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              }
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 2.07 nas revisões selecionadas.",
+            "item": "2.07"
+          }
+        ]
+      },
+      "after": {
+        "status": "review",
+        "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Local de execução diverge. A ET (seção 6.3) registra “Local de execução: RESERVA-SUL-02”. A PPU (item 2.05) registra “Local de execução: OFICINA-01”. Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Equipamento diverge. A ET (seção 6.3) registra “Equipamento: BOMBA-NORTE-03”. A PPU (item 2.04) registra “Equipamento: BOMBA-NORTE-030”. Não encontrei o item 2.07 nas revisões selecionadas.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+          }
+        },
+        "items": [
+          {
+            "item": "2.06",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Local de execução diverge. A ET (seção 6.3) registra “Local de execução: RESERVA-SUL-02”. A PPU (item 2.05) registra “Local de execução: OFICINA-01”.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.05",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ],
+            "identity_evidence": {
+              "et": {
+                "location": {
+                  "identifier": "RESERVA-SUL-02",
+                  "quote": "Local de execução: RESERVA-SUL-02",
+                  "ref": "6.3",
+                  "source": "et.json"
+                }
+              },
+              "ppu": {
+                "location": {
+                  "identifier": "OFICINA-01",
+                  "quote": "Local de execução: OFICINA-01",
+                  "ref": "Item 2.05 / descrição",
+                  "source": "ppu.json"
+                }
+              }
+            },
+            "identity_conflicts": [
+              "location"
+            ]
+          },
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Equipamento diverge. A ET (seção 6.3) registra “Equipamento: BOMBA-NORTE-03”. A PPU (item 2.04) registra “Equipamento: BOMBA-NORTE-030”.",
+            "findings": [
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.04",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              }
+            ],
+            "identity_evidence": {
+              "et": {
+                "asset": {
+                  "identifier": "BOMBA-NORTE-03",
+                  "quote": "Equipamento: BOMBA-NORTE-03",
+                  "ref": "6.3",
+                  "source": "et.json"
+                }
+              },
+              "ppu": {
+                "asset": {
+                  "identifier": "BOMBA-NORTE-030",
+                  "quote": "Equipamento: BOMBA-NORTE-030",
+                  "ref": "Item 2.04 / descrição",
+                  "source": "ppu.json"
+                }
+              }
+            },
+            "identity_conflicts": [
+              "asset"
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 2.07 nas revisões selecionadas.",
+            "item": "2.07"
+          }
+        ]
+      }
+    },
+    "aligned": {
+      "before": {
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Para o item 2.05, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "219d07c9bab5d5d3813e61af72d4d3ada0131897c737f4f554ec0e6b708f2e70"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "219d07c9bab5d5d3813e61af72d4d3ada0131897c737f4f554ec0e6b708f2e70"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.04, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.04 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.04 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "219d07c9bab5d5d3813e61af72d4d3ada0131897c737f4f554ec0e6b708f2e70"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.05, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.05 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.05 / unidade",
+                  "page": null
+                }
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Para o item 2.05, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "219d07c9bab5d5d3813e61af72d4d3ada0131897c737f4f554ec0e6b708f2e70"
+          }
+        },
+        "items": [
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "219d07c9bab5d5d3813e61af72d4d3ada0131897c737f4f554ec0e6b708f2e70"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.04, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.04 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.04 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "219d07c9bab5d5d3813e61af72d4d3ada0131897c737f4f554ec0e6b708f2e70"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.05, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.05 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.05 / unidade",
+                  "page": null
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "stale": {
+      "before": {
+        "status": "review",
+        "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Não encontrei o item 2.07 nas revisões selecionadas.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+          }
+        },
+        "items": [
+          {
+            "item": "2.06",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.05",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          },
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "findings": [
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.04",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              }
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 2.07 nas revisões selecionadas.",
+            "item": "2.07"
+          }
+        ]
+      },
+      "after": {
+        "status": "review",
+        "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Local de execução diverge. A ET (seção 6.3) registra “Local de execução: RESERVA-SUL-02”. A PPU (item 2.05) registra “Local de execução: OFICINA-01”. Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Não encontrei o item 2.07 nas revisões selecionadas.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+          }
+        },
+        "items": [
+          {
+            "item": "2.06",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Local de execução diverge. A ET (seção 6.3) registra “Local de execução: RESERVA-SUL-02”. A PPU (item 2.05) registra “Local de execução: OFICINA-01”.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.05",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ],
+            "identity_evidence": {
+              "et": {
+                "location": {
+                  "identifier": "RESERVA-SUL-02",
+                  "quote": "Local de execução: RESERVA-SUL-02",
+                  "ref": "6.3",
+                  "source": "et.json"
+                }
+              },
+              "ppu": {
+                "location": {
+                  "identifier": "OFICINA-01",
+                  "quote": "Local de execução: OFICINA-01",
+                  "ref": "Item 2.05 / descrição",
+                  "source": "ppu.json"
+                }
+              }
+            },
+            "identity_conflicts": [
+              "location"
+            ]
+          },
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "findings": [
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.04",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              }
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 2.07 nas revisões selecionadas.",
+            "item": "2.07"
+          }
+        ]
+      }
+    },
+    "neighbor": {
+      "before": {
+        "status": "review",
+        "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Não encontrei o item 2.07 nas revisões selecionadas.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+          }
+        },
+        "items": [
+          {
+            "item": "2.06",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.05",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ]
+          },
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "findings": [
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.04",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              }
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 2.07 nas revisões selecionadas.",
+            "item": "2.07"
+          }
+        ]
+      },
+      "after": {
+        "status": "review",
+        "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem. Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Local de execução diverge. A ET (seção 6.3) registra “Local de execução: RESERVA-SUL-02”. A PPU (item 2.05) registra “Local de execução: OFICINA-01”. Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Não encontrei o item 2.07 nas revisões selecionadas.",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+          }
+        },
+        "items": [
+          {
+            "item": "2.06",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "answered",
+            "answer": "Para o item 2.06, a ET prevê 8 turmas na seção 6.3 e a PPU propõe 8 turmas. Os quantitativos coincidem.",
+            "evidence": {
+              "et": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turma",
+                  "quote": "Item 2.06: Serviço: Conferir etiquetas | Equipamento: BOMBA-NORTE-030 | Local de execução: OFICINA-10; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              "ppu": {
+                "quantity": {
+                  "text": "8",
+                  "quote": "8",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / quantidade",
+                  "page": null
+                },
+                "unit": {
+                  "text": "turmas",
+                  "quote": "turma",
+                  "source": "ppu-ficticia.json",
+                  "ref": "Item 2.06 / unidade",
+                  "page": null
+                }
+              }
+            }
+          },
+          {
+            "item": "2.05",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "quantity_conflict",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.05. Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela. Defina o critério de medição e aceite da parcela na seção 11. Local de execução diverge. A ET (seção 6.3) registra “Local de execução: RESERVA-SUL-02”. A PPU (item 2.05) registra “Local de execução: OFICINA-01”.",
+            "findings": [
+              {
+                "code": "quantity_conflict",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "6.3",
+                "action": "Confirme o vínculo da PPU com a revisão da ET antes de corrigir o quantitativo."
+              },
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.05",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.05 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02",
+                  "quote": "Item 2.05: Serviço: Conferir embalagens | Equipamento: MOTOR-AREIA-02 | Local de execução: RESERVA-SUL-02; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              },
+              {
+                "code": "missing_measurement",
+                "item": "2.05",
+                "source": "et-ficticia.json",
+                "ref": "11",
+                "action": "Defina o critério de medição e aceite da parcela na seção 11."
+              }
+            ],
+            "identity_evidence": {
+              "et": {
+                "location": {
+                  "identifier": "RESERVA-SUL-02",
+                  "quote": "Local de execução: RESERVA-SUL-02",
+                  "ref": "6.3",
+                  "source": "et.json"
+                }
+              },
+              "ppu": {
+                "location": {
+                  "identifier": "OFICINA-01",
+                  "quote": "Local de execução: OFICINA-01",
+                  "ref": "Item 2.05 / descrição",
+                  "source": "ppu.json"
+                }
+              }
+            },
+            "identity_conflicts": [
+              "location"
+            ]
+          },
+          {
+            "item": "2.04",
+            "documents": {
+              "et": {
+                "id": "et-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "approved",
+                "source": "et-ficticia.json",
+                "document_sha256": "d2aa7ce3f2dcda63d60e7b1ddd355a66b284498185df01415e2fd38ec5b358d4"
+              },
+              "ppu": {
+                "id": "ppu-ficticia",
+                "updated_at": "2026-12-13T15:00:00Z",
+                "status": "review",
+                "source": "ppu-ficticia.json",
+                "document_sha256": "14b6e8a66ee4cdf396be119542d224b61f79285f1030225767cd188357000dfb"
+              }
+            },
+            "comparison": "matched_quantity",
+            "status": "review",
+            "reason": "gps_item_guidance_requires_review",
+            "answer": "Item 2.04. Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+            "findings": [
+              {
+                "code": "ppu_description_mismatch",
+                "item": "2.04",
+                "source": "ppu-ficticia.json",
+                "ref": "Item 2.04 / descrição",
+                "action": "Confira a descrição da PPU com o serviço indicado na seção 6 da ET antes de validar esta parcela.",
+                "et_service": {
+                  "text": "Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01",
+                  "quote": "Item 2.04: Serviço: Conferir arquivos | Equipamento: BOMBA-NORTE-03 | Local de execução: OFICINA-01; Unidade: turma; Quantidade: 8",
+                  "source": "et-ficticia.json",
+                  "ref": "6.3",
+                  "page": null
+                }
+              }
+            ]
+          },
+          {
+            "status": "review",
+            "reason": "item_not_found",
+            "answer": "Não encontrei o item 2.07 nas revisões selecionadas.",
+            "item": "2.07"
+          }
+        ]
+      }
+    },
+    "duplicate": {
+      "before": {
+        "status": "review",
+        "reason": "gps_invalid_request",
+        "answer": "Informe o documento, a revisão selecionada e a pergunta."
+      },
+      "after": {
+        "status": "review",
+        "reason": "gps_invalid_request",
+        "answer": "Informe o documento, a revisão selecionada e a pergunta."
+      }
+    }
+  }
+}

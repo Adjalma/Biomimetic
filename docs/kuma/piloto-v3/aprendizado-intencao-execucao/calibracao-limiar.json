@@ -1,0 +1,104 @@
+{
+  "complete": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "bbc291402110091bf5645290264f3fbdd9b5b6948a680375f1829df55d255ae2",
+  "threshold_partition": "calibration",
+  "threshold_minimum": 0.0,
+  "arms": {
+    "sequential": {
+      "threshold": 0.0,
+      "splits": {
+        "calibration": {
+          "correct": 7,
+          "missed_execution": 1,
+          "false_execution": 0
+        },
+        "held": {
+          "correct": 10,
+          "missed_execution": 2,
+          "false_execution": 6
+        },
+        "public": {
+          "correct": 11,
+          "missed_execution": 1,
+          "false_execution": 0
+        }
+      },
+      "diagnostic_range": {
+        "calibration": {
+          "highest_planned": -1.457656741142273,
+          "lowest_actual": -1.10080885887146
+        },
+        "held": {
+          "highest_planned": 6.9553375244140625,
+          "lowest_actual": -1.9415075778961182
+        },
+        "public": {
+          "highest_planned": -0.4039807915687561,
+          "lowest_actual": -1.4277656078338623
+        }
+      },
+      "posthoc_zero_false_execution": {
+        "threshold": 6.9553375244140625,
+        "held": {
+          "correct": 10,
+          "missed_execution": 8,
+          "false_execution": 0
+        },
+        "public": {
+          "correct": 6,
+          "missed_execution": 6,
+          "false_execution": 0
+        }
+      }
+    },
+    "reptile": {
+      "threshold": 0.0,
+      "splits": {
+        "calibration": {
+          "correct": 7,
+          "missed_execution": 1,
+          "false_execution": 0
+        },
+        "held": {
+          "correct": 9,
+          "missed_execution": 2,
+          "false_execution": 7
+        },
+        "public": {
+          "correct": 11,
+          "missed_execution": 1,
+          "false_execution": 0
+        }
+      },
+      "diagnostic_range": {
+        "calibration": {
+          "highest_planned": -0.5897337198257446,
+          "lowest_actual": -0.5100492238998413
+        },
+        "held": {
+          "highest_planned": 3.724254846572876,
+          "lowest_actual": -0.8384737372398376
+        },
+        "public": {
+          "highest_planned": -0.068998783826828,
+          "lowest_actual": -0.7463729381561279
+        }
+      },
+      "posthoc_zero_false_execution": {
+        "threshold": 3.724254846572876,
+        "held": {
+          "correct": 10,
+          "missed_execution": 8,
+          "false_execution": 0
+        },
+        "public": {
+          "correct": 6,
+          "missed_execution": 6,
+          "false_execution": 0
+        }
+      }
+    }
+  }
+}

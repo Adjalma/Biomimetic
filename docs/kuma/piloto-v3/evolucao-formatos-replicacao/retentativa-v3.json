@@ -1,0 +1,106 @@
+{
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": {
+    "first": "b7460694ee4502db5d3c13ec34cfa443098da89d41ba34334629398b9fb82fe1",
+    "replication": "3a8d3bf8e45b9321186feea37578d68c5e1928fc6234a93c6e8fa17efc38fadb"
+  },
+  "geometry_sha256": "6cbab1653b263d0b0729467b9d72f587443aef1b6dd0f23cd7009b0d53a70f68",
+  "v3": 10,
+  "cases": 12,
+  "controls": 4,
+  "pending": 2,
+  "methods": {
+    "sequential": {
+      "original_formats": {
+        "correct": 12,
+        "recovered": [
+          "replication/11/query/2",
+          "replication/12/query/2"
+        ],
+        "changed_controls": [],
+        "weights_sha256": "7afd63cbc0c11bf48c6faa64080cdf17fb2fdab735657079b2fc1fb42220fb60",
+        "outputs": {
+          "replication/11/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "replication/12/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "mixed_formats": {
+        "correct": 12,
+        "recovered": [
+          "replication/11/query/2",
+          "replication/12/query/2"
+        ],
+        "changed_controls": [],
+        "weights_sha256": "154f83bf998377cad13c167244391f38610d78619078654b8e7b919d54c6723e",
+        "outputs": {
+          "replication/11/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "replication/12/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      }
+    },
+    "reptile": {
+      "original_formats": {
+        "correct": 12,
+        "recovered": [
+          "replication/11/query/2",
+          "replication/12/query/2"
+        ],
+        "changed_controls": [],
+        "weights_sha256": "4dc087e58c46a13d68947a276ab79e172376b88016cf007c02bb490247a1303a",
+        "outputs": {
+          "replication/11/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "replication/12/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "mixed_formats": {
+        "correct": 12,
+        "recovered": [
+          "replication/11/query/2",
+          "replication/12/query/2"
+        ],
+        "changed_controls": [],
+        "weights_sha256": "481dd454d296da225e16f198f17b238b1120457e765624eace8dcbef825623d8",
+        "outputs": {
+          "replication/11/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 11-02 para o local de conferência. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "replication/12/query/2": {
+            "group": "historic",
+            "answer": "O histórico registra Registro anterior 12-02 para o prazo de levantamento. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      }
+    }
+  },
+  "v3_reformulated": 12
+}

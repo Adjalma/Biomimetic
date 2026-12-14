@@ -1,0 +1,444 @@
+{
+  "cases": 4,
+  "exact": 4,
+  "items": 20,
+  "exact_items": 20,
+  "records": [
+    {
+      "layout": "negrito",
+      "exact": true,
+      "exact_item_count": 5,
+      "expected": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "actual": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "findings": [
+        {
+          "code": "quantity_conflict",
+          "item": "2.4",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        },
+        {
+          "code": "quantity_unconfirmed",
+          "item": "2.40",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Confirme a quantidade e a unidade nas fontes antes de continuar."
+        },
+        {
+          "code": "unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+        },
+        {
+          "code": "incomplete_measurement",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Alinhe a unidade de medição à unidade confirmada da PPU."
+        }
+      ]
+    },
+    {
+      "layout": "abreviada",
+      "exact": true,
+      "exact_item_count": 5,
+      "expected": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "actual": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "findings": [
+        {
+          "code": "quantity_conflict",
+          "item": "2.4",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        },
+        {
+          "code": "quantity_unconfirmed",
+          "item": "2.40",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Confirme a quantidade e a unidade nas fontes antes de continuar."
+        },
+        {
+          "code": "unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+        },
+        {
+          "code": "incomplete_measurement",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Alinhe a unidade de medição à unidade confirmada da PPU."
+        }
+      ]
+    },
+    {
+      "layout": "rotulos_estendidos",
+      "exact": true,
+      "exact_item_count": 5,
+      "expected": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "actual": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "findings": [
+        {
+          "code": "quantity_conflict",
+          "item": "2.4",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        },
+        {
+          "code": "quantity_unconfirmed",
+          "item": "2.40",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Confirme a quantidade e a unidade nas fontes antes de continuar."
+        },
+        {
+          "code": "unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+        },
+        {
+          "code": "incomplete_measurement",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Alinhe a unidade de medição à unidade confirmada da PPU."
+        }
+      ]
+    },
+    {
+      "layout": "sublinhado",
+      "exact": true,
+      "exact_item_count": 5,
+      "expected": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "actual": {
+        "2.04": {
+          "status": "matched_quantity",
+          "unit": "lote",
+          "scope_quote": "| 2.04 | cartografia de campo | lote | 7 |",
+          "measurement_quote": "| 2.04 | lote | entrega | relatório de campo | vistoria validada |"
+        },
+        "2.4": {
+          "status": "quantity_conflict",
+          "unit": "turma",
+          "scope_quote": "| 2.4 | inventário de suprimentos | turma | 8 |",
+          "measurement_quote": "| 2.4 | turma | entrega | registro de execução | vistoria validada |"
+        },
+        "2.40": {
+          "status": "quantity_unconfirmed",
+          "unit": "unidade",
+          "scope_quote": "| 2.40 | restauro de peças | unidade | 1.250 |",
+          "measurement_quote": "| 2.40 | unidade | entrega | ata de vistoria | vistoria validada |"
+        },
+        "20.4": {
+          "status": "matched_quantity",
+          "unit": "m²",
+          "scope_quote": "| 20.4 | inspeção de estruturas | m² | 2,5 |",
+          "measurement_quote": "| 20.4 | m² | entrega | registro fotográfico | vistoria validada |"
+        },
+        "20.04": {
+          "status": "unit_conflict",
+          "unit": "hora",
+          "scope_quote": "| 20.04 | conferência de instrumentos | hora | 4 |",
+          "measurement_quote": "| 20.04 | hora | entrega | a confirmar | vistoria validada |"
+        }
+      },
+      "findings": [
+        {
+          "code": "quantity_conflict",
+          "item": "2.4",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+        },
+        {
+          "code": "quantity_unconfirmed",
+          "item": "2.40",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Confirme a quantidade e a unidade nas fontes antes de continuar."
+        },
+        {
+          "code": "unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "6",
+          "action": "Verifique a unidade de medição nas duas fontes antes de confrontar quantidades."
+        },
+        {
+          "code": "incomplete_measurement",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Confirme unidade, evento, evidência e condição de aceite.",
+          "pending_fields": [
+            "evidence"
+          ]
+        },
+        {
+          "code": "measurement_unit_conflict",
+          "item": "20.04",
+          "source": "et-ficticia.json",
+          "ref": "11",
+          "action": "Alinhe a unidade de medição à unidade confirmada da PPU."
+        }
+      ]
+    }
+  ]
+}

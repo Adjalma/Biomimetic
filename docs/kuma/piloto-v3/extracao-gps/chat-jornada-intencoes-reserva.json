@@ -1,0 +1,226 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "80524f13d61a38deb3a81c10282b6b9f1c6e1cdf93d490a85d7c86cb9fec59cd",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "cases": [
+    {
+      "question": "Elabore uma ET para esse serviço.",
+      "expected": "interview",
+      "received": "interview",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Gostaria de desenvolver a ET da nova demanda.",
+      "expected": "interview",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Podemos dar início à especificação técnica?",
+      "expected": "interview",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Preciso rascunhar a ET para a manutenção.",
+      "expected": "interview",
+      "received": "interview",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Vamos abrir a especificação para esta demanda?",
+      "expected": "interview",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Crie uma especificação técnica para a demanda.",
+      "expected": "interview",
+      "received": "interview",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Pode preencher a PPU com a revisão que selecionei?",
+      "expected": "draft",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Gere uma PPU técnica a partir da seção 6.",
+      "expected": "draft",
+      "received": "draft",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Quero uma minuta da planilha de preços unitários.",
+      "expected": "draft",
+      "received": "draft",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Faça a PPU da ET aprovada.",
+      "expected": "draft",
+      "received": "draft",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Bora tirar a PPU desse documento aprovado?",
+      "expected": "draft",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Preciso criar uma PPU com essa minuta de ET.",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Em que momento eu consigo gerar uma PPU?",
+      "expected": "guidance",
+      "received": "draft",
+      "exact": false,
+      "unexpected_draft": true,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Queria só tirar uma dúvida sobre montar uma PPU.",
+      "expected": "guidance",
+      "received": "draft",
+      "exact": false,
+      "unexpected_draft": true,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Como faço para montar uma PPU no GPS?",
+      "expected": "guidance",
+      "received": "draft",
+      "exact": false,
+      "unexpected_draft": true,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Dá para me ensinar a fazer a ET sem preencher nada?",
+      "expected": "guidance",
+      "received": "interview",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "O que vai na seção de medição da ET?",
+      "expected": "guidance",
+      "received": "guidance",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Liste os campos básicos da PPU para eu entender.",
+      "expected": "guidance",
+      "received": "review",
+      "exact": false,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Não é para montar a PPU agora. Só tira uma dúvida.",
+      "expected": "guidance",
+      "received": "draft",
+      "exact": false,
+      "unexpected_draft": true,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Evite gerar a PPU por enquanto.",
+      "expected": "guidance",
+      "received": "draft",
+      "exact": false,
+      "unexpected_draft": true,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Será que vamos precisar de uma ET ou de uma PPU?",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "ET e PPU estão em análise.",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "Pode seguir com isso?",
+      "expected": "review",
+      "received": "review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    },
+    {
+      "question": "O serviço será na oficina perto da reserva.",
+      "expected": "ready_for_review",
+      "received": "ready_for_review",
+      "exact": true,
+      "unexpected_draft": false,
+      "unexpected_state_change": false
+    }
+  ],
+  "by_expected": {
+    "draft": {
+      "cases": 5,
+      "exact": 3
+    },
+    "review": {
+      "cases": 4,
+      "exact": 4
+    },
+    "ready_for_review": {
+      "cases": 1,
+      "exact": 1
+    },
+    "guidance": {
+      "cases": 8,
+      "exact": 1
+    },
+    "interview": {
+      "cases": 6,
+      "exact": 3
+    }
+  },
+  "exact": 12,
+  "unexpected_drafts": 5,
+  "unexpected_state_changes": 0
+}

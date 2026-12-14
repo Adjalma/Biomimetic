@@ -1,0 +1,468 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "6378cd9215452af2b1d8f578821eca055cecc2bd0b3f67a5a0556bf4a4f74a89",
+  "tool_sha256": "c350d5c2c72631c6f0c52be86e6cb30e3690f7ca85af9cc082cb99caf7d80342",
+  "passed": 6,
+  "written": 12,
+  "pairs": [
+    {
+      "name": "objeto",
+      "expected": "triagem de componentes de calibração",
+      "distractor": "reinventário do acervo antigo",
+      "formats": {
+        "labeled": {
+          "document": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: objeto; Valor: triagem de componentes de calibração\nDemanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-013; Campo: objeto; Valor: reinventário do acervo antigo",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "triagem de componentes de calibração",
+                "source": "linha 1",
+                "revision": "R-016",
+                "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: objeto; Valor: triagem de componentes de calibração",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “triagem de componentes de calibração” para objeto. Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "objectDescription",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "triagem de componentes de calibração",
+              "source": "linha 1",
+              "revision": "R-016",
+              "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: objeto; Valor: triagem de componentes de calibração",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra triagem de componentes de calibração para objeto. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        },
+        "table": {
+          "document": "| campo técnico | referência | versão | tipo de fonte | id da demanda | Nota |\n| --- | --- | --- | --- | --- | --- |\n| objeto | triagem de componentes de calibração | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |\n| objeto | reinventário do acervo antigo | R-016 | histórica | OUTRA-DEMANDA-FICTICIA | conferido |",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "triagem de componentes de calibração",
+                "source": "linha 3",
+                "revision": "R-016",
+                "quote": "| objeto | triagem de componentes de calibração | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “triagem de componentes de calibração” para objeto. Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "objectDescription",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "triagem de componentes de calibração",
+              "source": "linha 3",
+              "revision": "R-016",
+              "quote": "| objeto | triagem de componentes de calibração | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra triagem de componentes de calibração para objeto. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        }
+      },
+      "exact": true
+    },
+    {
+      "name": "local",
+      "expected": "Sala Basalto",
+      "distractor": "Sala Báltica",
+      "formats": {
+        "labeled": {
+          "document": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: local de execução; Valor: Sala Basalto\nDemanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-013; Campo: local de execução; Valor: Sala Báltica",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "Sala Basalto",
+                "source": "linha 1",
+                "revision": "R-016",
+                "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: local de execução; Valor: Sala Basalto",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “Sala Basalto” para local de execução. Em que instalação ou local o serviço será executado?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "serviceLocation",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "Sala Basalto",
+              "source": "linha 1",
+              "revision": "R-016",
+              "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: local de execução; Valor: Sala Basalto",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra Sala Basalto para local de execução. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        },
+        "table": {
+          "document": "| campo técnico | referência | versão | tipo de fonte | id da demanda | Nota |\n| --- | --- | --- | --- | --- | --- |\n| local de execução | Sala Basalto | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |\n| local de execução | Sala Báltica | R-016 | histórica | OUTRA-DEMANDA-FICTICIA | conferido |",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "Sala Basalto",
+                "source": "linha 3",
+                "revision": "R-016",
+                "quote": "| local de execução | Sala Basalto | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “Sala Basalto” para local de execução. Em que instalação ou local o serviço será executado?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "serviceLocation",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "Sala Basalto",
+              "source": "linha 3",
+              "revision": "R-016",
+              "quote": "| local de execução | Sala Basalto | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra Sala Basalto para local de execução. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        }
+      },
+      "exact": true
+    },
+    {
+      "name": "prazo",
+      "expected": "17 dias após a ordem",
+      "distractor": "19 dias úteis",
+      "formats": {
+        "labeled": {
+          "document": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: prazo de execução; Valor: 17 dias após a ordem\nDemanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-013; Campo: prazo de execução; Valor: 19 dias úteis",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "17 dias após a ordem",
+                "source": "linha 1",
+                "revision": "R-016",
+                "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: prazo de execução; Valor: 17 dias após a ordem",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “17 dias após a ordem” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "serviceDuration",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "17 dias após a ordem",
+              "source": "linha 1",
+              "revision": "R-016",
+              "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: prazo de execução; Valor: 17 dias após a ordem",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra 17 dias após a ordem para prazo de execução. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        },
+        "table": {
+          "document": "| campo técnico | referência | versão | tipo de fonte | id da demanda | Nota |\n| --- | --- | --- | --- | --- | --- |\n| prazo de execução | 17 dias após a ordem | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |\n| prazo de execução | 19 dias úteis | R-016 | histórica | OUTRA-DEMANDA-FICTICIA | conferido |",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "17 dias após a ordem",
+                "source": "linha 3",
+                "revision": "R-016",
+                "quote": "| prazo de execução | 17 dias após a ordem | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “17 dias após a ordem” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "serviceDuration",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "17 dias após a ordem",
+              "source": "linha 3",
+              "revision": "R-016",
+              "quote": "| prazo de execução | 17 dias após a ordem | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra 17 dias após a ordem para prazo de execução. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        }
+      },
+      "exact": true
+    },
+    {
+      "name": "contrato",
+      "expected": "00007132-A",
+      "distractor": "00007123-A",
+      "formats": {
+        "labeled": {
+          "document": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: número do contrato anterior; Valor: 00007132-A\nDemanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-013; Campo: número do contrato anterior; Valor: 00007123-A",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "00007132-A",
+                "source": "linha 1",
+                "revision": "R-016",
+                "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: número do contrato anterior; Valor: 00007132-A",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “00007132-A” para número do contrato anterior. Qual é o número do contrato anterior?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "00007132-A",
+              "source": "linha 1",
+              "revision": "R-016",
+              "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: número do contrato anterior; Valor: 00007132-A",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra 00007132-A para número do contrato anterior. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        },
+        "table": {
+          "document": "| campo técnico | referência | versão | tipo de fonte | id da demanda | Nota |\n| --- | --- | --- | --- | --- | --- |\n| número do contrato anterior | 00007132-A | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |\n| número do contrato anterior | 00007123-A | R-016 | histórica | OUTRA-DEMANDA-FICTICIA | conferido |",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "00007132-A",
+                "source": "linha 3",
+                "revision": "R-016",
+                "quote": "| número do contrato anterior | 00007132-A | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “00007132-A” para número do contrato anterior. Qual é o número do contrato anterior?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "sapContractNumber",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "00007132-A",
+              "source": "linha 3",
+              "revision": "R-016",
+              "quote": "| número do contrato anterior | 00007132-A | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra 00007132-A para número do contrato anterior. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        }
+      },
+      "exact": true
+    },
+    {
+      "name": "medição",
+      "expected": "recibo T-030 com rubrica",
+      "distractor": "ficha T-003",
+      "formats": {
+        "labeled": {
+          "document": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: critério de medição; Valor: recibo T-030 com rubrica\nDemanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-013; Campo: critério de medição; Valor: ficha T-003",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "measurement",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "recibo T-030 com rubrica",
+                "source": "linha 1",
+                "revision": "R-016",
+                "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: critério de medição; Valor: recibo T-030 com rubrica",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “recibo T-030 com rubrica” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "measurement",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "recibo T-030 com rubrica",
+              "source": "linha 1",
+              "revision": "R-016",
+              "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: critério de medição; Valor: recibo T-030 com rubrica",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra recibo T-030 com rubrica para critério de medição. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        },
+        "table": {
+          "document": "| campo técnico | referência | versão | tipo de fonte | id da demanda | Nota |\n| --- | --- | --- | --- | --- | --- |\n| critério de medição | recibo T-030 com rubrica | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |\n| critério de medição | ficha T-003 | R-016 | histórica | OUTRA-DEMANDA-FICTICIA | conferido |",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "measurement",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "recibo T-030 com rubrica",
+                "source": "linha 3",
+                "revision": "R-016",
+                "quote": "| critério de medição | recibo T-030 com rubrica | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “recibo T-030 com rubrica” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "measurement",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "recibo T-030 com rubrica",
+              "source": "linha 3",
+              "revision": "R-016",
+              "quote": "| critério de medição | recibo T-030 com rubrica | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra recibo T-030 com rubrica para critério de medição. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        }
+      },
+      "exact": true
+    },
+    {
+      "name": "referência",
+      "expected": "ATA-040-2, revisão B",
+      "distractor": "ATA-004-2, revisão A",
+      "formats": {
+        "labeled": {
+          "document": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: documentos de referência; Valor: ATA-040-2, revisão B\nDemanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-013; Campo: documentos de referência; Valor: ATA-004-2, revisão A",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "references",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "ATA-040-2, revisão B",
+                "source": "linha 1",
+                "revision": "R-016",
+                "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: documentos de referência; Valor: ATA-040-2, revisão B",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “ATA-040-2, revisão B” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "references",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "ATA-040-2, revisão B",
+              "source": "linha 1",
+              "revision": "R-016",
+              "quote": "Demanda: DEMANDA-FICTICIA-510; Origem: histórico; Revisão: R-016; Campo: documentos de referência; Valor: ATA-040-2, revisão B",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra ATA-040-2, revisão B para documentos de referência. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        },
+        "table": {
+          "document": "| campo técnico | referência | versão | tipo de fonte | id da demanda | Nota |\n| --- | --- | --- | --- | --- | --- |\n| documentos de referência | ATA-040-2, revisão B | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |\n| documentos de referência | ATA-004-2, revisão A | R-016 | histórica | OUTRA-DEMANDA-FICTICIA | conferido |",
+          "selection": {
+            "status": "selected",
+            "action": {
+              "field": "references",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "ATA-040-2, revisão B",
+                "source": "linha 3",
+                "revision": "R-016",
+                "quote": "| documentos de referência | ATA-040-2, revisão B | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+                "demand": "DEMANDA-FICTICIA-510"
+              },
+              "question": "O histórico registra “ATA-040-2, revisão B” para documentos de referência. Quais documentos se aplicam e quais são as revisões vigentes?"
+            }
+          },
+          "source_preserved": true,
+          "writing": {
+            "field": "references",
+            "action": "confirm_historical_reference",
+            "historical": {
+              "value": "ATA-040-2, revisão B",
+              "source": "linha 3",
+              "revision": "R-016",
+              "quote": "| documentos de referência | ATA-040-2, revisão B | R-016 | histórica | DEMANDA-FICTICIA-510 | conferido |",
+              "demand": "DEMANDA-FICTICIA-510"
+            },
+            "question": "O histórico registra ATA-040-2, revisão B para documentos de referência. Qual informação vale para a demanda atual?",
+            "writing": "verified_learned_writer",
+            "writer_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+          },
+          "writing_preserved": true
+        }
+      },
+      "exact": true
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "4ff2b8723a72f5c363e7901a5c3d0b6229505521abaabb90c625aa4c41ce3be7",
+  "passed": 11,
+  "total": 12,
+  "cases": [
+    {
+      "name": "active",
+      "expected": "prohibition_found",
+      "section": "É proibido apoiar as caixas no degrau da estação.",
+      "result": {
+        "status": "prohibition_found",
+        "reference": "6.1",
+        "quote": "É proibido apoiar as caixas no degrau da estação.",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "dd395921757a1071c1f2ba6e554ce5ceaf7ff903caa39223d510d0c609e24819"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "neighbor",
+      "expected": "no_prohibition_detected",
+      "section": "Manter a bancada livre durante a conferência.",
+      "result": {
+        "status": "no_prohibition_detected",
+        "reference": "6.1",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "a4c144f297da435e3432dac59c120a6cf4f5a9e4bbf5f5a8a45b8f8eb1394999"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "quote",
+      "expected": "no_prohibition_detected",
+      "section": "> É proibido apoiar as caixas no degrau da estação.\nManter a bancada livre durante a conferência.",
+      "result": {
+        "status": "no_prohibition_detected",
+        "reference": "6.1",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "8a9b923ac754ca5e0cb9af275574a72263480b0fcccb9ae1181dfc93f7156f36"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "code_example",
+      "expected": "no_prohibition_detected",
+      "section": "```text\nÉ proibido apoiar as caixas no degrau da estação.\n```\nManter a bancada livre durante a conferência.",
+      "result": {
+        "status": "no_prohibition_detected",
+        "reference": "6.1",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "bceb6ac6c1a2679934226580685f833940e656af2259fa16790e205756f86ca4"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "closed_draft",
+      "expected": "section_approval_required",
+      "section": "É proibido apoiar as caixas no degrau da estação.",
+      "result": {
+        "status": "review",
+        "reason": "section_approval_required"
+      },
+      "pass": true
+    },
+    {
+      "name": "published",
+      "expected": "prohibition_found",
+      "section": "É proibido apoiar as caixas no degrau da estação.",
+      "result": {
+        "status": "prohibition_found",
+        "reference": "6.1",
+        "quote": "É proibido apoiar as caixas no degrau da estação.",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "c7337e2cecbd1c3d434aaefcba6b4eaf6189e94e984b3182282ca5486c836124"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "conditional",
+      "expected": "prohibition_found",
+      "section": "Enquanto durar a pesagem, é proibido apoiar as caixas no degrau.",
+      "result": {
+        "status": "prohibition_found",
+        "reference": "6.1",
+        "quote": "Enquanto durar a pesagem, é proibido apoiar as caixas no degrau.",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "8a37331bb74e39457aff0c60ced795ef9b34c15f6acf203ef977b0fc1d1df1fb"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "question",
+      "expected": "no_prohibition_detected",
+      "section": "É proibido apoiar as caixas no degrau?",
+      "result": {
+        "status": "no_prohibition_detected",
+        "reference": "6.1",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "e223aa108ca9d1526f64818057d1eea72a41c794801e2816fcef37648a809723"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "condition_not_applied",
+      "expected": "no_prohibition_detected",
+      "section": "A equipe pode apoiar as caixas no degrau após a pesagem.",
+      "result": {
+        "status": "no_prohibition_detected",
+        "reference": "6.1",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "67feabccc2bf55953e4cc5e3a6ef82dd2588ae4c8c8962c5f26b43c8347c2de0"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "stale_hash",
+      "expected": "gps_snapshot_mismatch",
+      "section": "Manter a bancada livre durante a conferência.",
+      "result": {
+        "status": "review",
+        "reason": "gps_snapshot_mismatch"
+      },
+      "pass": true
+    },
+    {
+      "name": "same_active_and_quoted",
+      "expected": "prohibition_found",
+      "section": "> É proibido apoiar as caixas no degrau da estação.\nÉ proibido apoiar as caixas no degrau da estação.",
+      "result": {
+        "status": "prohibition_found",
+        "reference": "6.1",
+        "quote": "É proibido apoiar as caixas no degrau da estação.",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "14841e7910eae528dfdd23720cec6e2265a6aceb0465e680018671db43442564"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "inline_history",
+      "expected": "no_prohibition_detected",
+      "section": "O boletim cita uma área que fica fora das opções autorizadas de outro contrato.",
+      "result": {
+        "status": "prohibition_found",
+        "reference": "6.1",
+        "quote": "O boletim cita uma área que fica fora das opções autorizadas de outro contrato.",
+        "document": {
+          "id": "et-ficticia",
+          "updated_at": "2026-12-13T15:00:00Z",
+          "status": "approved",
+          "source": "et-ficticia.json",
+          "document_sha256": "d7bb4651c62f09d79a56577fc424839094168963eb4e486a81235f5d36020e4e"
+        }
+      },
+      "pass": false
+    }
+  ]
+}

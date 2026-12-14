@@ -1,0 +1,185 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "benchmark_sha256": "315b93fa16e43795f8ecc94944034a0ca8dfea257b9fec302548fbeb683ef254",
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "runs": {
+    "1": {
+      "complete": true,
+      "fictional": true,
+      "promoted": false,
+      "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+      "device": "cpu",
+      "processor": "AMD EPYC 9V74 80-Core Processor",
+      "cpu_quota": "400000 100000",
+      "torch_threads": 1,
+      "torch_version": "2.15.0+cpu",
+      "source_access": "In-memory fictional ET and PPU, no HTTP or disk access during questions.",
+      "init_seconds": 17.7052,
+      "peak_rss_mib": 4156.2,
+      "timings": {
+        "cited_quantity": {
+          "first": {
+            "seconds": [
+              2.2326
+            ],
+            "median_seconds": 2.2326,
+            "min_seconds": 2.2326,
+            "max_seconds": 2.2326
+          },
+          "warm": {
+            "seconds": [
+              2.35,
+              2.2164,
+              2.1907,
+              2.5017,
+              2.3748,
+              2.1805,
+              2.3188,
+              2.2315
+            ],
+            "median_seconds": 2.2751,
+            "min_seconds": 2.1805,
+            "max_seconds": 2.5017
+          }
+        },
+        "proof_of_execution": {
+          "first": {
+            "seconds": [
+              0.0009
+            ],
+            "median_seconds": 0.0009,
+            "min_seconds": 0.0009,
+            "max_seconds": 0.0009
+          },
+          "warm": {
+            "seconds": [
+              0.0002,
+              0.0002,
+              0.0001,
+              0.0002,
+              0.0001,
+              0.0001,
+              0.0001,
+              0.0002
+            ],
+            "median_seconds": 0.0002,
+            "min_seconds": 0.0001,
+            "max_seconds": 0.0002
+          }
+        },
+        "neural_quantity_correction": {
+          "first": {
+            "seconds": [
+              4.2122
+            ],
+            "median_seconds": 4.2122,
+            "min_seconds": 4.2122,
+            "max_seconds": 4.2122
+          },
+          "warm": {
+            "seconds": [
+              4.2207,
+              4.1137,
+              4.0404,
+              4.081,
+              4.1218
+            ],
+            "median_seconds": 4.1137,
+            "min_seconds": 4.0404,
+            "max_seconds": 4.2207
+          }
+        }
+      }
+    },
+    "2": {
+      "complete": true,
+      "fictional": true,
+      "promoted": false,
+      "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+      "device": "cpu",
+      "processor": "AMD EPYC 9V74 80-Core Processor",
+      "cpu_quota": "400000 100000",
+      "torch_threads": 2,
+      "torch_version": "2.15.0+cpu",
+      "source_access": "In-memory fictional ET and PPU, no HTTP or disk access during questions.",
+      "init_seconds": 16.0391,
+      "peak_rss_mib": 4156.5,
+      "timings": {
+        "cited_quantity": {
+          "first": {
+            "seconds": [
+              2.0217
+            ],
+            "median_seconds": 2.0217,
+            "min_seconds": 2.0217,
+            "max_seconds": 2.0217
+          },
+          "warm": {
+            "seconds": [
+              1.8737,
+              1.8448,
+              1.9786,
+              2.0038,
+              2.0121,
+              2.0036,
+              1.8984,
+              1.8519
+            ],
+            "median_seconds": 1.9385,
+            "min_seconds": 1.8448,
+            "max_seconds": 2.0121
+          }
+        },
+        "proof_of_execution": {
+          "first": {
+            "seconds": [
+              0.0004
+            ],
+            "median_seconds": 0.0004,
+            "min_seconds": 0.0004,
+            "max_seconds": 0.0004
+          },
+          "warm": {
+            "seconds": [
+              0.0002,
+              0.0001,
+              0.0002,
+              0.0001,
+              0.0001,
+              0.0001,
+              0.0001,
+              0.0001
+            ],
+            "median_seconds": 0.0001,
+            "min_seconds": 0.0001,
+            "max_seconds": 0.0002
+          }
+        },
+        "neural_quantity_correction": {
+          "first": {
+            "seconds": [
+              3.9221
+            ],
+            "median_seconds": 3.9221,
+            "min_seconds": 3.9221,
+            "max_seconds": 3.9221
+          },
+          "warm": {
+            "seconds": [
+              4.016,
+              3.9832,
+              3.9042,
+              3.8872,
+              3.8396
+            ],
+            "median_seconds": 3.9042,
+            "min_seconds": 3.8396,
+            "max_seconds": 4.016
+          }
+        }
+      }
+    }
+  }
+}

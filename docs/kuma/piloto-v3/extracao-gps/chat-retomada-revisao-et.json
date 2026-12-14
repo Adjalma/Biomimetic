@@ -1,0 +1,207 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "scope": "Local research workflow with serialized interview revisions and simulated ET approvals; no model inference.",
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "journey_sha256": "f09e529873cad6da649489fb33096465656d9d983bb5057794181285be3ddc27",
+  "previous_sha256": "2d1829282bdec58c221dd69cb8f80368e22dbe7aab23cc582894f501548f09c6",
+  "handler_sha256": "e5234269bf5925e3fd354be5f326fe7a480aa489f2c9f0c04e566060a4fdc85c",
+  "checks": {
+    "proposal_requires_confirmation": true,
+    "proposal_recovered_without_overwriting_confirmed": true,
+    "resumed_pending_blocks_ppu": true,
+    "explicit_confirmation": true,
+    "earlier_snapshots_preserved": true,
+    "old_et_blocked_after_reopen": true,
+    "same_timestamp_prior_approval_blocked": true,
+    "clarifies_mixed_prompt_without_draft": true,
+    "vague_followup_without_draft": true,
+    "only_confirmed_quantity_and_citation_change": true,
+    "ppu_cites_exact_approval": true,
+    "retry_is_identical": true,
+    "chat_preserves_interview_and_draft_boundaries": true
+  },
+  "passed": 13,
+  "turns": {
+    "first_ppu": {
+      "question": "Prepare a PPU agora.",
+      "response": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 8.10 com 24 caixas, item 8.11 com 3 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-INVENTARIO-MATRIZES",
+              "ppu_items": [
+                {
+                  "itemNumber": "8.10",
+                  "description": "inventário de matrizes",
+                  "unit": "caixas",
+                  "quantity": "24",
+                  "sourceSection6Excerpt": "Item 8.10: Serviço: inventário de matrizes; Unidade: caixa; Quantidade: 24"
+                },
+                {
+                  "itemNumber": "8.11",
+                  "description": "inspeção de bandejas",
+                  "unit": "lotes",
+                  "quantity": "3",
+                  "sourceSection6Excerpt": "Item 8.11: Serviço: inspeção de bandejas; Unidade: lote; Quantidade: 3"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-ficticia-inventario-matrizes",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "796d1e7b37c39b6a7203ec2c00e3a7b9afbabe50ada461ff63b1a27166c5ed58"
+          },
+          "pending": []
+        }
+      },
+      "state_preserved": true
+    },
+    "pending_after_reopen": {
+      "question": "Prepare a PPU agora.",
+      "response": {
+        "status": "review",
+        "reason": "pending_correction",
+        "answer": "A ET tem uma correção em revisão. Confirme o dado antes de montar a PPU."
+      },
+      "state_preserved": true
+    },
+    "old_et_after_reopen": {
+      "question": "Prepare a PPU agora.",
+      "response": {
+        "status": "review",
+        "reason": "current_revision_approval_required",
+        "answer": "Preciso da aprovação da revisão atual da ET para montar a PPU."
+      },
+      "state_preserved": true
+    },
+    "stale_approval_same_timestamp": {
+      "question": "Prepare a PPU agora.",
+      "response": {
+        "status": "review",
+        "reason": "current_revision_approval_required",
+        "answer": "Preciso da aprovação da revisão atual da ET para montar a PPU."
+      },
+      "state_preserved": true
+    },
+    "combined_request": {
+      "question": "Pode explicar o escopo e montar a PPU com esta revisão?",
+      "response": {
+        "status": "review",
+        "reason": "multiple_intents",
+        "answer": "Você quer começar pela orientação ou já quer iniciar uma minuta?"
+      },
+      "state_preserved": true
+    },
+    "ambiguous_followup": {
+      "question": "Pode dar andamento?",
+      "response": {
+        "status": "review",
+        "reason": "intent_uncertain",
+        "answer": "Você quer orientação sobre o processo ou quer iniciar uma minuta?"
+      },
+      "state_preserved": true
+    },
+    "reapproved_ppu": {
+      "question": "Prepare a PPU agora.",
+      "response": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 8.10 com 28 caixas, item 8.11 com 3 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-INVENTARIO-MATRIZES",
+              "ppu_items": [
+                {
+                  "itemNumber": "8.10",
+                  "description": "inventário de matrizes",
+                  "unit": "caixas",
+                  "quantity": "28",
+                  "sourceSection6Excerpt": "Item 8.10: Serviço: inventário de matrizes; Unidade: caixa; Quantidade: 28"
+                },
+                {
+                  "itemNumber": "8.11",
+                  "description": "inspeção de bandejas",
+                  "unit": "lotes",
+                  "quantity": "3",
+                  "sourceSection6Excerpt": "Item 8.11: Serviço: inspeção de bandejas; Unidade: lote; Quantidade: 3"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-ficticia-inventario-matrizes",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "fd180370ea5966cb3d5cbbb381fd6f5950703586ad7774859e73354a808580dc"
+          },
+          "pending": []
+        }
+      },
+      "state_preserved": true
+    },
+    "reapproved_ppu_retry": {
+      "question": "Prepare a PPU agora.",
+      "response": {
+        "status": "draft",
+        "answer": "Preparei a minuta da PPU com item 8.10 com 28 caixas, item 8.11 com 3 lotes, conforme a seção 6 da ET aprovada.",
+        "draft": {
+          "document": {
+            "id": "ppu-chat-ficticia",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "document_type": "PPU",
+            "status": "draft",
+            "content": {
+              "contract_number": "FICTICIO-INVENTARIO-MATRIZES",
+              "ppu_items": [
+                {
+                  "itemNumber": "8.10",
+                  "description": "inventário de matrizes",
+                  "unit": "caixas",
+                  "quantity": "28",
+                  "sourceSection6Excerpt": "Item 8.10: Serviço: inventário de matrizes; Unidade: caixa; Quantidade: 28"
+                },
+                {
+                  "itemNumber": "8.11",
+                  "description": "inspeção de bandejas",
+                  "unit": "lotes",
+                  "quantity": "3",
+                  "sourceSection6Excerpt": "Item 8.11: Serviço: inspeção de bandejas; Unidade: lote; Quantidade: 3"
+                }
+              ]
+            }
+          },
+          "source_et": {
+            "id": "et-ficticia-inventario-matrizes",
+            "updated_at": "2026-12-13T19:00:00Z",
+            "status": "approved",
+            "source": "ET fictícia aprovada",
+            "document_sha256": "fd180370ea5966cb3d5cbbb381fd6f5950703586ad7774859e73354a808580dc"
+          },
+          "pending": []
+        }
+      },
+      "state_preserved": true
+    }
+  },
+  "interview_revision_sha256": [
+    "e241c797285896bd62b845e7783d52a66ee121075bde24f3d87093cc058100ec",
+    "4827c8069780cf09bfdbb55b6c0ab2fae55fe125bdbc6318b2b702779ef187a7",
+    "279ce54ae17dad0d022727e78f1828b7662de05480d8330a6233b976bea24534"
+  ]
+}

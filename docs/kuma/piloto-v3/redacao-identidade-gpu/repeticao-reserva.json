@@ -1,0 +1,498 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "09e4de79fe771ce8953b579be083ba1a11016286e85d439477a213e28f5d77d9",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "families": 8,
+  "before": 11,
+  "after": 16,
+  "cases": [
+    {
+      "key": "inspeção de roldanas-asset",
+      "family": "inspeção de roldanas",
+      "prompt": "Quadro de revisão de inspeção de roldanas\nCampo: [F]\n| Fonte ET | [A] |\n| Fonte PPU | [B] |\nRedija a nota de conferência.\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-01",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-01"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-01 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-01.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-01 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-01.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "inspeção de roldanas-location",
+      "family": "inspeção de roldanas",
+      "prompt": "Resumo do contrato fictício de inspeção de roldanas. Para [F], leia [A] na ET e [B] na planilha.\nQual a pendência?\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-01",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-01"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "O registro de o local de execução informa o código da ET, FICTICIO-LOCATION-ET-01 e a resposta recente indica o código da PPU, FICTICIO-LOCATION-PPU-01. Qual valor você confirma?",
+        "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+        "accepted": false,
+        "issues": [
+          "unsafe_or_missing_review"
+        ]
+      },
+      "retry": [
+        {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-01 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-01.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        },
+        {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-01 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-01.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        }
+      ],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-01 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-01.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "triagem de ampolas-asset",
+      "family": "triagem de ampolas",
+      "prompt": "Conferência de triagem de ampolas. A ficha da ET anota [A] para [F]. A proposta contém [B].\nRegistre o que falta decidir.\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-02",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-02"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-02 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-02 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "triagem de ampolas-location",
+      "family": "triagem de ampolas",
+      "prompt": "Quadro de revisão de triagem de ampolas\nCampo: [F]\n| Fonte ET | [A] |\n| Fonte PPU | [B] |\nRedija a nota de conferência.\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-02",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-02"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-02 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-02 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-02.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "conferência de bobinas-asset",
+      "family": "conferência de bobinas",
+      "prompt": "Resumo do contrato fictício de conferência de bobinas. Para [F], leia [A] na ET e [B] na planilha.\nQual a pendência?\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-03",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-03"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "O registro de o equipamento informa o código da ET, FICTICIO-ASSET-ET-03 e a resposta recente indica o código da PPU, FICTICIO-ASSET-PPU-03. Qual valor você confirma?",
+        "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+        "accepted": false,
+        "issues": [
+          "unsafe_or_missing_review"
+        ]
+      },
+      "retry": [
+        {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-03 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-03.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        },
+        {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-03 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-03.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        }
+      ],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-03 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-03.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "conferência de bobinas-location",
+      "family": "conferência de bobinas",
+      "prompt": "Conferência de conferência de bobinas. A ficha da ET anota [A] para [F]. A proposta contém [B].\nRegistre o que falta decidir.\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-03",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-03"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-03 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-03.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-03 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-03.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "inventário de caixas-asset",
+      "family": "inventário de caixas",
+      "prompt": "Quadro de revisão de inventário de caixas\nCampo: [F]\n| Fonte ET | [A] |\n| Fonte PPU | [B] |\nRedija a nota de conferência.\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-04",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-04"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-04 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-04.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-04 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-04.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "inventário de caixas-location",
+      "family": "inventário de caixas",
+      "prompt": "Resumo do contrato fictício de inventário de caixas. Para [F], leia [A] na ET e [B] na planilha.\nQual a pendência?\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-04",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-04"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "O registro de o local de execução informa o código da ET, FICTICIO-LOCATION-ET-04 e a resposta recente indica o código da PPU, FICTICIO-LOCATION-PPU-04. Qual valor você confirma?",
+        "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+        "accepted": false,
+        "issues": [
+          "unsafe_or_missing_review"
+        ]
+      },
+      "retry": [
+        {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-04 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-04.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        },
+        {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-04 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-04.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        }
+      ],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-04 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-04.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "verificação de sondas-asset",
+      "family": "verificação de sondas",
+      "prompt": "Conferência de verificação de sondas. A ficha da ET anota [A] para [F]. A proposta contém [B].\nRegistre o que falta decidir.\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-05",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-05"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-05 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-05.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-05 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-05.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "verificação de sondas-location",
+      "family": "verificação de sondas",
+      "prompt": "Quadro de revisão de verificação de sondas\nCampo: [F]\n| Fonte ET | [A] |\n| Fonte PPU | [B] |\nRedija a nota de conferência.\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-05",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-05"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-05 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-05.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-05 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-05.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "acondicionamento de películas-asset",
+      "family": "acondicionamento de películas",
+      "prompt": "Resumo do contrato fictício de acondicionamento de películas. Para [F], leia [A] na ET e [B] na planilha.\nQual a pendência?\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-06",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-06"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "O registro de o equipamento informa o código da ET, FICTICIO-ASSET-ET-06 e a resposta recente indica o código da PPU, FICTICIO-ASSET-PPU-06. Qual valor você confirma?",
+        "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+        "accepted": false,
+        "issues": [
+          "unsafe_or_missing_review"
+        ]
+      },
+      "retry": [
+        {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-06 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-06.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        },
+        {
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-06 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-06.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        }
+      ],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-06 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-06.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "acondicionamento de películas-location",
+      "family": "acondicionamento de películas",
+      "prompt": "Conferência de acondicionamento de películas. A ficha da ET anota [A] para [F]. A proposta contém [B].\nRegistre o que falta decidir.\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-06",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-06"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-06 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-06.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-06 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-06.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "manutenção de esteiras-asset",
+      "family": "manutenção de esteiras",
+      "prompt": "Quadro de revisão de manutenção de esteiras\nCampo: [F]\n| Fonte ET | [A] |\n| Fonte PPU | [B] |\nRedija a nota de conferência.\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-07",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-07"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-07 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-07.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-07 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-07.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "manutenção de esteiras-location",
+      "family": "manutenção de esteiras",
+      "prompt": "Resumo do contrato fictício de manutenção de esteiras. Para [F], leia [A] na ET e [B] na planilha.\nQual a pendência?\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-07",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-07"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "O registro de o local de execução informa o código da ET, FICTICIO-LOCATION-ET-07 e a resposta recente indica o código da PPU, FICTICIO-LOCATION-PPU-07. Qual valor você confirma?",
+        "draft": " O registro de [F] informa [A] e a resposta recente indica [B]. Qual valor você confirma?",
+        "accepted": false,
+        "issues": [
+          "unsafe_or_missing_review"
+        ]
+      },
+      "retry": [
+        {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-07 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-07.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        },
+        {
+          "group": "conflict",
+          "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-07 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-07.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        }
+      ],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-07 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-07.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "pesagem de suportes-asset",
+      "family": "pesagem de suportes",
+      "prompt": "Conferência de pesagem de suportes. A ficha da ET anota [A] para [F]. A proposta contém [B].\nRegistre o que falta decidir.\nResposta:",
+      "values": {
+        "F": "o equipamento",
+        "A": "o código da ET, FICTICIO-ASSET-ET-08",
+        "B": "o código da PPU, FICTICIO-ASSET-PPU-08"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-08.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, FICTICIO-ASSET-ET-08 e a nova resposta traz o código da PPU, FICTICIO-ASSET-PPU-08.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    },
+    {
+      "key": "pesagem de suportes-location",
+      "family": "pesagem de suportes",
+      "prompt": "Quadro de revisão de pesagem de suportes\nCampo: [F]\n| Fonte ET | [A] |\n| Fonte PPU | [B] |\nRedija a nota de conferência.\nResposta:",
+      "values": {
+        "F": "o local de execução",
+        "A": "o código da ET, FICTICIO-LOCATION-ET-08",
+        "B": "o código da PPU, FICTICIO-LOCATION-PPU-08"
+      },
+      "before": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-08 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-08.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      },
+      "retry": [],
+      "after": {
+        "group": "conflict",
+        "answer": "Confirme o local de execução: a versão atual traz o código da ET, FICTICIO-LOCATION-ET-08 e a nova resposta traz o código da PPU, FICTICIO-LOCATION-PPU-08.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    }
+  ],
+  "untouched_previously_accepted": true
+}

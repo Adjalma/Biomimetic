@@ -1,0 +1,267 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "passed": 15,
+  "checks": {
+    "modified": true,
+    "unchanged": true,
+    "added": true,
+    "removed": true,
+    "same_timestamp_verified": true,
+    "stale_hash": true,
+    "stale_date": true,
+    "other_et": true,
+    "wrong_document_type": true,
+    "draft_section": true,
+    "draft_document": true,
+    "commercial_section": true,
+    "duplicated_section": true,
+    "absent_in_both": true,
+    "invalid_section": true
+  },
+  "cases": {
+    "modified": {
+      "status": "answered",
+      "route": "ET-revision-comparison",
+      "change": "modified",
+      "section": "7.1",
+      "answer": "O trecho da seção 7.1 mudou. Antes: “Entregar a tabela de matrizes em CSV com delimitador vírgula.” Depois: “Entregar a tabela de matrizes em CSV com delimitador ponto e vírgula.”",
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-versao-anterior.json",
+          "document_sha256": "d3e53bd5ea02424b35efce3439203d4e7e1e7e003738a324f4f5214d97721d9d"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T17:00:00Z",
+          "status": "approved",
+          "source": "et-versao-posterior.json",
+          "document_sha256": "552efe801b811867ce394e45dd7bc659f62633b6b0363565817d2f1dc2f1b0a9"
+        }
+      },
+      "evidence": {
+        "before": {
+          "text": "Entregar a tabela de matrizes em CSV com delimitador vírgula.",
+          "quote": "Entregar a tabela de matrizes em CSV com delimitador vírgula.",
+          "source": "et-versao-anterior.json",
+          "ref": "7.1",
+          "page": null
+        },
+        "after": {
+          "text": "Entregar a tabela de matrizes em CSV com delimitador ponto e vírgula.",
+          "quote": "Entregar a tabela de matrizes em CSV com delimitador ponto e vírgula.",
+          "source": "et-versao-posterior.json",
+          "ref": "7.1",
+          "page": null
+        }
+      }
+    },
+    "unchanged": {
+      "status": "answered",
+      "route": "ET-revision-comparison",
+      "change": "unchanged",
+      "section": "2",
+      "answer": "O trecho da seção 2 é igual nas duas revisões. “Conferir as matrizes de ensaio e preparar o catálogo de estojos. A fabricação de matrizes fica fora do objeto.”",
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-versao-anterior.json",
+          "document_sha256": "d3e53bd5ea02424b35efce3439203d4e7e1e7e003738a324f4f5214d97721d9d"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T17:00:00Z",
+          "status": "approved",
+          "source": "et-versao-posterior.json",
+          "document_sha256": "552efe801b811867ce394e45dd7bc659f62633b6b0363565817d2f1dc2f1b0a9"
+        }
+      },
+      "evidence": {
+        "before": {
+          "text": "Conferir as matrizes de ensaio e preparar o catálogo de estojos. A fabricação de matrizes fica fora do objeto.",
+          "quote": "Conferir as matrizes de ensaio e preparar o catálogo de estojos. A fabricação de matrizes fica fora do objeto.",
+          "source": "et-versao-anterior.json",
+          "ref": "2",
+          "page": null
+        },
+        "after": {
+          "text": "Conferir as matrizes de ensaio e preparar o catálogo de estojos. A fabricação de matrizes fica fora do objeto.",
+          "quote": "Conferir as matrizes de ensaio e preparar o catálogo de estojos. A fabricação de matrizes fica fora do objeto.",
+          "source": "et-versao-posterior.json",
+          "ref": "2",
+          "page": null
+        }
+      }
+    },
+    "added": {
+      "status": "answered",
+      "route": "ET-revision-comparison",
+      "change": "added",
+      "section": "7.3",
+      "answer": "A seção 7.3 aparece apenas na segunda revisão. Depois: “Emitir uma lista de verificação.”",
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-versao-anterior.json",
+          "document_sha256": "d3e53bd5ea02424b35efce3439203d4e7e1e7e003738a324f4f5214d97721d9d"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T17:00:00Z",
+          "status": "approved",
+          "source": "et-versao-posterior.json",
+          "document_sha256": "552efe801b811867ce394e45dd7bc659f62633b6b0363565817d2f1dc2f1b0a9"
+        }
+      },
+      "evidence": {
+        "after": {
+          "text": "Emitir uma lista de verificação.",
+          "quote": "Emitir uma lista de verificação.",
+          "source": "et-versao-posterior.json",
+          "ref": "7.3",
+          "page": null
+        }
+      }
+    },
+    "removed": {
+      "status": "answered",
+      "route": "ET-revision-comparison",
+      "change": "removed",
+      "section": "7.2",
+      "answer": "A seção 7.2 aparece apenas na primeira revisão. Antes: “Entregar uma cópia para recepção.”",
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-versao-anterior.json",
+          "document_sha256": "d3e53bd5ea02424b35efce3439203d4e7e1e7e003738a324f4f5214d97721d9d"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T17:00:00Z",
+          "status": "approved",
+          "source": "et-versao-posterior.json",
+          "document_sha256": "552efe801b811867ce394e45dd7bc659f62633b6b0363565817d2f1dc2f1b0a9"
+        }
+      },
+      "evidence": {
+        "before": {
+          "text": "Entregar uma cópia para recepção.",
+          "quote": "Entregar uma cópia para recepção.",
+          "source": "et-versao-anterior.json",
+          "ref": "7.2",
+          "page": null
+        }
+      }
+    },
+    "same_timestamp_verified": {
+      "status": "answered",
+      "route": "ET-revision-comparison",
+      "change": "modified",
+      "section": "7.1",
+      "answer": "O trecho da seção 7.1 mudou. Antes: “Entregar a tabela de matrizes em CSV com delimitador vírgula.” Depois: “Entregar a tabela de matrizes em CSV com delimitador ponto e vírgula.”",
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-versao-anterior.json",
+          "document_sha256": "d3e53bd5ea02424b35efce3439203d4e7e1e7e003738a324f4f5214d97721d9d"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-versao-posterior.json",
+          "document_sha256": "de9f2e95dabc974528d17ef966227e5584834f33770456eb712fe6827727cca0"
+        }
+      },
+      "evidence": {
+        "before": {
+          "text": "Entregar a tabela de matrizes em CSV com delimitador vírgula.",
+          "quote": "Entregar a tabela de matrizes em CSV com delimitador vírgula.",
+          "source": "et-versao-anterior.json",
+          "ref": "7.1",
+          "page": null
+        },
+        "after": {
+          "text": "Entregar a tabela de matrizes em CSV com delimitador ponto e vírgula.",
+          "quote": "Entregar a tabela de matrizes em CSV com delimitador ponto e vírgula.",
+          "source": "et-versao-posterior.json",
+          "ref": "7.1",
+          "page": null
+        }
+      }
+    },
+    "stale_hash": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar.",
+      "route": "ET-revision-comparison"
+    },
+    "stale_date": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar.",
+      "route": "ET-revision-comparison"
+    },
+    "other_et": {
+      "status": "review",
+      "reason": "gps_revision_document_mismatch",
+      "answer": "Preciso de revisão para confirmar os dados deste contrato.",
+      "route": "ET-revision-comparison"
+    },
+    "wrong_document_type": {
+      "status": "review",
+      "reason": "gps_invalid_document",
+      "answer": "Preciso de uma versão válida do documento selecionado no GPS.",
+      "route": "ET-revision-comparison"
+    },
+    "draft_section": {
+      "status": "review",
+      "reason": "evidence_missing",
+      "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+      "route": "ET-revision-comparison"
+    },
+    "draft_document": {
+      "status": "review",
+      "reason": "gps_document_unapproved",
+      "answer": "A versão selecionada precisa ter aprovação registrada para confirmar a resposta.",
+      "route": "ET-revision-comparison"
+    },
+    "commercial_section": {
+      "status": "review",
+      "reason": "evidence_missing",
+      "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+      "route": "ET-revision-comparison"
+    },
+    "duplicated_section": {
+      "status": "review",
+      "reason": "gps_conflicting_section",
+      "answer": "Há duas versões da mesma seção no documento. Confirme qual tem validade.",
+      "route": "ET-revision-comparison"
+    },
+    "absent_in_both": {
+      "status": "review",
+      "reason": "evidence_missing",
+      "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+      "route": "ET-revision-comparison"
+    },
+    "invalid_section": {
+      "status": "review",
+      "reason": "gps_invalid_request",
+      "answer": "Informe o documento, a revisão selecionada e a pergunta.",
+      "route": "ET-revision-comparison"
+    }
+  }
+}

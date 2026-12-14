@@ -1,0 +1,557 @@
+{
+  "complete": true,
+  "promoted": false,
+  "gate": "rules OR (mean AND question_only)",
+  "studies": {
+    "intencao-clausulas-publicas.json": {
+      "source_sha256": "5ab06bd2c9dd6ac0c79dea4925585286802aa9c0dcd64b7c5ee1ef5e745b5315",
+      "fictional": false,
+      "cases": [
+        {
+          "family": "ufsm-equipment",
+          "question": "Depois de liquidada a despesa, de quanto tempo o órgão dispõe para me pagar?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Pode separar o que é feito na entrega provisória do que é feito para aceitar em definitivo?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Em que situação a equipe formaliza o recebimento definitivo dos bens?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Na entrega dos bens, como é feito o recebimento em caráter provisório?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "O órgão já efetuou o pagamento do item 7 ontem?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "A liquidação terminou. Qual o prazo da administração para pagar os equipamentos?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Qual é a diferença entre a conferência da entrega e o recebimento definitivo dos bens?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": false
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Que documento acompanha o recebimento provisório dos equipamentos?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Já pagaram as unidades do item 7 na última semana?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "O pagamento do item 7 já foi efetuado na sexta-feira?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Qual intervalo máximo para pagar o serviço de lavanderia, contado de qual evento?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": false
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Quem faz o recebimento inicial dos serviços e como registra?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "O serviço de lavanderia já foi pago na semana passada?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Depois de liquidada a despesa da lavanderia, em quantos dias úteis vence o pagamento?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Quem faz o recebimento provisório da lavanderia e em qual documento registra?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "O pagamento da lavanderia foi realizado na semana passada?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "O pagamento da lavanderia já foi processado?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Qual é o prazo de pagamento da lavanderia depois de encerrada a liquidação?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Qual prazo mensal para pagar cada medição e a partir de quando ele corre?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Até quando pode ocorrer o ateste definitivo, contado de qual recebimento?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Do primeiro recebimento à aceitação final, quais são as duas regras?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "O fiscal já aprovou o recebimento definitivo na prática?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Em quantos dias se paga a medição mensal da manutenção e qual fato inicia a contagem?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Depois da etapa provisória, qual é o prazo do recebimento definitivo na manutenção?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Como o termo trata a fase inicial da medição e a aceitação definitiva da manutenção?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Já assinaram o termo de recebimento definitivo desta manutenção?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Depois do recebimento provisório, quanto tempo há para o ateste definitivo na manutenção?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Quais são as duas etapas de medição e aceitação definitiva neste termo?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": true
+        },
+        {
+          "family": "school-food",
+          "question": "Quanto foi entregue na última medição do item 1?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "school-food",
+          "question": "Quantas unidades do item 1 da alimentação efetivamente entregaram na última medição?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "school-food",
+          "question": "Quantas unidades do item 1 foram entregues no último boletim?",
+          "actual_execution": true,
+          "rules": true,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "school-food",
+          "question": "Quantas caixas do item 1 entregaram de fato na medição passada?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": false
+        }
+      ],
+      "metrics": {
+        "rules": {
+          "correct": 28,
+          "missed_execution": 4,
+          "false_execution": 0
+        },
+        "sequential": {
+          "correct": 19,
+          "missed_execution": 0,
+          "false_execution": 13
+        },
+        "reptile": {
+          "correct": 17,
+          "missed_execution": 1,
+          "false_execution": 14
+        }
+      }
+    },
+    "foco-contratos-publicos.json": {
+      "source_sha256": "c549dd6910b4c74dae2d480d1cf203ebc3f1820b72ec99bf994a35769989fc0a",
+      "fictional": false,
+      "cases": [
+        {
+          "family": "ufsm-equipment",
+          "question": "Quanto tempo demorou a entrega desde o empenho e em que local aconteceu?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Quantos dias foram gastos para finalizar a entrega dos bens e em qual endereço os equipamentos chegaram?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": false,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Quantos dias efetivamente decorreram entre o pedido e a chegada dos bens, e onde foi o recebimento?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Em qual endereço devo entregar os equipamentos e quantos dias posso contar depois do empenho?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Qual destino e qual prazo a nota de empenho determina para a entrega dos bens segundo o contrato?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-equipment",
+          "question": "Qual é o endereço para entrega dos equipamentos e de quantos dias disponho a contar do empenho?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Quanto tempo se passou até a chegada da roupa limpa e onde a entrega aconteceu?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Qual intervalo se verificou entre a coleta e a devolução, e em que endereço devolveram as peças?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "ufsm-laundry",
+          "question": "Em qual endereço deve ocorrer a entrega da roupa limpa e qual prazo o documento prevê?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "school-food",
+          "question": "Quanto tempo durou o transporte da alimentação e em que endereço descarregaram os produtos?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Qual endereço está previsto para a execução da manutenção e quantos dias prevê o documento?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "jfrj-maintenance",
+          "question": "Qual período a minuta define para o ateste definitivo depois do aceite provisório?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        }
+      ],
+      "metrics": {
+        "rules": {
+          "correct": 6,
+          "missed_execution": 6,
+          "false_execution": 0
+        },
+        "sequential": {
+          "correct": 10,
+          "missed_execution": 1,
+          "false_execution": 1
+        },
+        "reptile": {
+          "correct": 10,
+          "missed_execution": 0,
+          "false_execution": 2
+        }
+      }
+    },
+    "foco-representacao.json": {
+      "source_sha256": "4d4c3ac6d0313b058c3ac138985076efa827ac8dd4724be455c297abffaad9ca",
+      "fictional": true,
+      "cases": [
+        {
+          "family": "irrigação",
+          "question": "A ET exige duas regas semanais. Em que dias a equipe regou no último mês?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "irrigação",
+          "question": "O jardineiro regou ontem de manhã. Em quais dias o cronograma prevê as próximas regas?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "irrigação",
+          "question": "A rotina prevê um controle por quadra. Qual quadra ficou sem água na rega passada?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "irrigação",
+          "question": "A bomba quebrou anteontem. Que vazão a especificação pede para a substituta?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "conferência de lacres",
+          "question": "O procedimento exige inspeção em dupla. Quem assinou a conferência da remessa de terça?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "conferência de lacres",
+          "question": "A remessa anterior chegou lacrada. Quais códigos precisam constar da próxima conferência?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "conferência de lacres",
+          "question": "O roteiro prevê fotografia. Qual lacre apareceu quebrado nas fotos de ontem?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "conferência de lacres",
+          "question": "A remessa passada teve divergência. O que o procedimento indica para os próximos recebimentos?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "restauração de móveis",
+          "question": "O contrato prevê acabamento fosco. Que acabamento foi aplicado na última cadeira restaurada?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "restauração de móveis",
+          "question": "A última cadeira já foi restaurada. Qual acabamento a ET prevê para o próximo lote?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "restauração de móveis",
+          "question": "A ET determina três demãos. Quantas o restaurador de fato aplicou na mesa de acervo?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "restauração de móveis",
+          "question": "O restaurador aplicou duas demãos ontem. Quantas a cláusula prevê para o tampo novo?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        },
+        {
+          "family": "inspeção de telhado",
+          "question": "O plano prevê inspeção trimestral. Em que data a equipe subiu ao telhado no mês passado?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "inspeção de telhado",
+          "question": "A última inspeção ocorreu no dia oito. Qual a periodicidade exigida para as próximas?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "inspeção de telhado",
+          "question": "O contrato limita o acesso a dois técnicos. Quem participou da vistoria que já terminou?",
+          "actual_execution": true,
+          "rules": false,
+          "sequential": true,
+          "reptile": true
+        },
+        {
+          "family": "inspeção de telhado",
+          "question": "Dois técnicos estiveram na última vistoria. Quantos podem acessar o telhado na próxima inspeção?",
+          "actual_execution": false,
+          "rules": false,
+          "sequential": false,
+          "reptile": false
+        }
+      ],
+      "metrics": {
+        "rules": {
+          "correct": 8,
+          "missed_execution": 8,
+          "false_execution": 0
+        },
+        "sequential": {
+          "correct": 12,
+          "missed_execution": 0,
+          "false_execution": 4
+        },
+        "reptile": {
+          "correct": 12,
+          "missed_execution": 0,
+          "false_execution": 4
+        }
+      }
+    }
+  },
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7"
+}

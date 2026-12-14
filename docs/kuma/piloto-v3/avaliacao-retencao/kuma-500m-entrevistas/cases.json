@@ -1,0 +1,4014 @@
+{
+  "interviews": [
+    {
+      "id": "entrevista-objectDescription-0",
+      "field": "objectDescription",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "objectDescription": {}
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "request_missing",
+              "question": "Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-0"
+              },
+              "question": "O histórico registra “inventário de equipamentos” para objeto. Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "Confirma “substituição das luminárias” para objeto nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-0"
+              },
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "A demanda confirma “inspeção do sistema de iluminação” para objeto. A resposta recente informa “substituição das luminárias”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "substituição das luminárias",
+                "source": "decisao-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "objectDescription",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "substituição das luminárias",
+                  "source": "decisao-ficticia-0"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-objectDescription-1",
+      "field": "objectDescription",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "objectDescription": {}
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "request_missing",
+              "question": "Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-1"
+              },
+              "question": "O histórico registra “inventário de equipamentos” para objeto. Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "Confirma “substituição das luminárias” para objeto nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-1"
+              },
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "A demanda confirma “inspeção do sistema de iluminação” para objeto. A resposta recente informa “substituição das luminárias”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "substituição das luminárias",
+                "source": "decisao-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "objectDescription",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "substituição das luminárias",
+                  "source": "decisao-ficticia-1"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-objectDescription-2",
+      "field": "objectDescription",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "objectDescription": {}
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "request_missing",
+              "question": "Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-2"
+              },
+              "question": "O histórico registra “inventário de equipamentos” para objeto. Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "Confirma “substituição das luminárias” para objeto nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-2"
+              },
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "A demanda confirma “inspeção do sistema de iluminação” para objeto. A resposta recente informa “substituição das luminárias”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "substituição das luminárias",
+                "source": "decisao-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "objectDescription",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "substituição das luminárias",
+                  "source": "decisao-ficticia-2"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-objectDescription-3",
+      "field": "objectDescription",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "objectDescription": {}
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "request_missing",
+              "question": "Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-3"
+              },
+              "question": "O histórico registra “inventário de equipamentos” para objeto. Qual serviço precisa ser contratado e qual resultado deve entregar?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "Confirma “substituição das luminárias” para objeto nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "field": "objectDescription",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "inspeção do sistema de iluminação",
+                "source": "ata-ficticia-3"
+              },
+              "proposal": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "A demanda confirma “inspeção do sistema de iluminação” para objeto. A resposta recente informa “substituição das luminárias”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "objectDescription": {
+              "historical": {
+                "value": "inventário de equipamentos",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "substituição das luminárias",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "substituição das luminárias",
+                "source": "decisao-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "objectDescription"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "objectDescription",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "substituição das luminárias",
+                  "source": "decisao-ficticia-3"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-familyCode-0",
+      "field": "familyCode",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "familyCode": {}
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "request_missing",
+              "question": "Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-0"
+              },
+              "question": "O histórico registra “manutenção de mobiliário” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "Confirma “apoio a inventários” para família da contratação nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-0"
+              },
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "A demanda confirma “conservação de instalações” para família da contratação. A resposta recente informa “apoio a inventários”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "apoio a inventários",
+                "source": "decisao-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "familyCode",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "apoio a inventários",
+                  "source": "decisao-ficticia-0"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-familyCode-1",
+      "field": "familyCode",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "familyCode": {}
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "request_missing",
+              "question": "Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-1"
+              },
+              "question": "O histórico registra “manutenção de mobiliário” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "Confirma “apoio a inventários” para família da contratação nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-1"
+              },
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "A demanda confirma “conservação de instalações” para família da contratação. A resposta recente informa “apoio a inventários”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "apoio a inventários",
+                "source": "decisao-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "familyCode",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "apoio a inventários",
+                  "source": "decisao-ficticia-1"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-familyCode-2",
+      "field": "familyCode",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "familyCode": {}
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "request_missing",
+              "question": "Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-2"
+              },
+              "question": "O histórico registra “manutenção de mobiliário” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "Confirma “apoio a inventários” para família da contratação nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-2"
+              },
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "A demanda confirma “conservação de instalações” para família da contratação. A resposta recente informa “apoio a inventários”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "apoio a inventários",
+                "source": "decisao-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "familyCode",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "apoio a inventários",
+                  "source": "decisao-ficticia-2"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-familyCode-3",
+      "field": "familyCode",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "familyCode": {}
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "request_missing",
+              "question": "Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-3"
+              },
+              "question": "O histórico registra “manutenção de mobiliário” para família da contratação. Qual é a família confirmada para o objeto desta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "Confirma “apoio a inventários” para família da contratação nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "field": "familyCode",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "conservação de instalações",
+                "source": "ata-ficticia-3"
+              },
+              "proposal": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "A demanda confirma “conservação de instalações” para família da contratação. A resposta recente informa “apoio a inventários”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "familyCode": {
+              "historical": {
+                "value": "manutenção de mobiliário",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "apoio a inventários",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "apoio a inventários",
+                "source": "decisao-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "familyCode"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "familyCode",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "apoio a inventários",
+                  "source": "decisao-ficticia-3"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceLocation-0",
+      "field": "serviceLocation",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceLocation": {}
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "request_missing",
+              "question": "Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-0"
+              },
+              "question": "O histórico registra “Pavilhão Leste” para local de execução. Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "Confirma “Edifício da Fonte” para local de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-0"
+              },
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "A demanda confirma “Anexo do Ipê” para local de execução. A resposta recente informa “Edifício da Fonte”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "Edifício da Fonte",
+                "source": "decisao-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceLocation",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "Edifício da Fonte",
+                  "source": "decisao-ficticia-0"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceLocation-1",
+      "field": "serviceLocation",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceLocation": {}
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "request_missing",
+              "question": "Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-1"
+              },
+              "question": "O histórico registra “Pavilhão Leste” para local de execução. Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "Confirma “Edifício da Fonte” para local de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-1"
+              },
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "A demanda confirma “Anexo do Ipê” para local de execução. A resposta recente informa “Edifício da Fonte”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "Edifício da Fonte",
+                "source": "decisao-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceLocation",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "Edifício da Fonte",
+                  "source": "decisao-ficticia-1"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceLocation-2",
+      "field": "serviceLocation",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceLocation": {}
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "request_missing",
+              "question": "Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-2"
+              },
+              "question": "O histórico registra “Pavilhão Leste” para local de execução. Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "Confirma “Edifício da Fonte” para local de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-2"
+              },
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "A demanda confirma “Anexo do Ipê” para local de execução. A resposta recente informa “Edifício da Fonte”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "Edifício da Fonte",
+                "source": "decisao-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceLocation",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "Edifício da Fonte",
+                  "source": "decisao-ficticia-2"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceLocation-3",
+      "field": "serviceLocation",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceLocation": {}
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "request_missing",
+              "question": "Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-3"
+              },
+              "question": "O histórico registra “Pavilhão Leste” para local de execução. Em que instalação ou local o serviço será executado?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "Confirma “Edifício da Fonte” para local de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceLocation",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "Anexo do Ipê",
+                "source": "ata-ficticia-3"
+              },
+              "proposal": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "A demanda confirma “Anexo do Ipê” para local de execução. A resposta recente informa “Edifício da Fonte”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceLocation": {
+              "historical": {
+                "value": "Pavilhão Leste",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "Edifício da Fonte",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "Edifício da Fonte",
+                "source": "decisao-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "serviceLocation"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceLocation",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "Edifício da Fonte",
+                  "source": "decisao-ficticia-3"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceDuration-0",
+      "field": "serviceDuration",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceDuration": {}
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "request_missing",
+              "question": "Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-0"
+              },
+              "question": "O histórico registra “vinte dias úteis” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "Confirma “quinze dias corridos” para prazo de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-0"
+              },
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "A demanda confirma “doze dias úteis” para prazo de execução. A resposta recente informa “quinze dias corridos”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "quinze dias corridos",
+                "source": "decisao-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceDuration",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "quinze dias corridos",
+                  "source": "decisao-ficticia-0"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceDuration-1",
+      "field": "serviceDuration",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceDuration": {}
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "request_missing",
+              "question": "Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-1"
+              },
+              "question": "O histórico registra “vinte dias úteis” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "Confirma “quinze dias corridos” para prazo de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-1"
+              },
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "A demanda confirma “doze dias úteis” para prazo de execução. A resposta recente informa “quinze dias corridos”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "quinze dias corridos",
+                "source": "decisao-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceDuration",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "quinze dias corridos",
+                  "source": "decisao-ficticia-1"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceDuration-2",
+      "field": "serviceDuration",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceDuration": {}
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "request_missing",
+              "question": "Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-2"
+              },
+              "question": "O histórico registra “vinte dias úteis” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "Confirma “quinze dias corridos” para prazo de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-2"
+              },
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "A demanda confirma “doze dias úteis” para prazo de execução. A resposta recente informa “quinze dias corridos”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "quinze dias corridos",
+                "source": "decisao-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceDuration",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "quinze dias corridos",
+                  "source": "decisao-ficticia-2"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-serviceDuration-3",
+      "field": "serviceDuration",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "serviceDuration": {}
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "request_missing",
+              "question": "Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-3"
+              },
+              "question": "O histórico registra “vinte dias úteis” para prazo de execução. Qual é o prazo de execução e qual evento inicia a contagem?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "Confirma “quinze dias corridos” para prazo de execução nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "field": "serviceDuration",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "doze dias úteis",
+                "source": "ata-ficticia-3"
+              },
+              "proposal": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "A demanda confirma “doze dias úteis” para prazo de execução. A resposta recente informa “quinze dias corridos”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "serviceDuration": {
+              "historical": {
+                "value": "vinte dias úteis",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "quinze dias corridos",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "quinze dias corridos",
+                "source": "decisao-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "serviceDuration"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "serviceDuration",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "quinze dias corridos",
+                  "source": "decisao-ficticia-3"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-measurement-0",
+      "field": "measurement",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "measurement": {}
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "request_missing",
+              "question": "Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-0"
+              },
+              "question": "O histórico registra “entrega parcial com recibo” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "Confirma “visita concluída com registro” para critério de medição nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-0"
+              },
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "A demanda confirma “lote recebido com laudo” para critério de medição. A resposta recente informa “visita concluída com registro”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "visita concluída com registro",
+                "source": "decisao-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "measurement",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "visita concluída com registro",
+                  "source": "decisao-ficticia-0"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-measurement-1",
+      "field": "measurement",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "measurement": {}
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "request_missing",
+              "question": "Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-1"
+              },
+              "question": "O histórico registra “entrega parcial com recibo” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "Confirma “visita concluída com registro” para critério de medição nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-1"
+              },
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "A demanda confirma “lote recebido com laudo” para critério de medição. A resposta recente informa “visita concluída com registro”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "visita concluída com registro",
+                "source": "decisao-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "measurement",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "visita concluída com registro",
+                  "source": "decisao-ficticia-1"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-measurement-2",
+      "field": "measurement",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "measurement": {}
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "request_missing",
+              "question": "Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-2"
+              },
+              "question": "O histórico registra “entrega parcial com recibo” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "Confirma “visita concluída com registro” para critério de medição nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-2"
+              },
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "A demanda confirma “lote recebido com laudo” para critério de medição. A resposta recente informa “visita concluída com registro”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "visita concluída com registro",
+                "source": "decisao-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "measurement",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "visita concluída com registro",
+                  "source": "decisao-ficticia-2"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-measurement-3",
+      "field": "measurement",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "measurement": {}
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "request_missing",
+              "question": "Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-3"
+              },
+              "question": "O histórico registra “entrega parcial com recibo” para critério de medição. Qual evento, unidade e evidência confirmam a medição da entrega?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "Confirma “visita concluída com registro” para critério de medição nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "field": "measurement",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "lote recebido com laudo",
+                "source": "ata-ficticia-3"
+              },
+              "proposal": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "A demanda confirma “lote recebido com laudo” para critério de medição. A resposta recente informa “visita concluída com registro”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "measurement": {
+              "historical": {
+                "value": "entrega parcial com recibo",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "visita concluída com registro",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "visita concluída com registro",
+                "source": "decisao-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "measurement"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "measurement",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "visita concluída com registro",
+                  "source": "decisao-ficticia-3"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-sapContractNumber-0",
+      "field": "sapContractNumber",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "sapContractNumber": {}
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "request_missing",
+              "question": "Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-0"
+              },
+              "question": "O histórico registra “GPS-FIC-2093” para número do contrato anterior. Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-0"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "Confirma “GPS-FIC-8143” para número do contrato anterior nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-0"
+              },
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-0"
+              },
+              "question": "A demanda confirma “GPS-FIC-4071” para número do contrato anterior. A resposta recente informa “GPS-FIC-8143”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-0"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-0"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-8143",
+                "source": "decisao-ficticia-0"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "sapContractNumber",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "GPS-FIC-8143",
+                  "source": "decisao-ficticia-0"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-sapContractNumber-1",
+      "field": "sapContractNumber",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "sapContractNumber": {}
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "request_missing",
+              "question": "Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-1"
+              },
+              "question": "O histórico registra “GPS-FIC-2093” para número do contrato anterior. Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-1"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "Confirma “GPS-FIC-8143” para número do contrato anterior nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-1"
+              },
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-1"
+              },
+              "question": "A demanda confirma “GPS-FIC-4071” para número do contrato anterior. A resposta recente informa “GPS-FIC-8143”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-1"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-1"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-8143",
+                "source": "decisao-ficticia-1"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "sapContractNumber",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "GPS-FIC-8143",
+                  "source": "decisao-ficticia-1"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-sapContractNumber-2",
+      "field": "sapContractNumber",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "sapContractNumber": {}
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "request_missing",
+              "question": "Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-2"
+              },
+              "question": "O histórico registra “GPS-FIC-2093” para número do contrato anterior. Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-2"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "Confirma “GPS-FIC-8143” para número do contrato anterior nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-2"
+              },
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-2"
+              },
+              "question": "A demanda confirma “GPS-FIC-4071” para número do contrato anterior. A resposta recente informa “GPS-FIC-8143”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-2"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-2"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-8143",
+                "source": "decisao-ficticia-2"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "sapContractNumber",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "GPS-FIC-8143",
+                  "source": "decisao-ficticia-2"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrevista-sapContractNumber-3",
+      "field": "sapContractNumber",
+      "steps": [
+        {
+          "step": "missing",
+          "input": {
+            "sapContractNumber": {}
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "request_missing",
+              "question": "Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "history",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_historical_reference",
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-3"
+              },
+              "question": "O histórico registra “GPS-FIC-2093” para número do contrato anterior. Qual é o número do contrato anterior?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "proposal",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-3"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "confirm_proposed_value",
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "Confirma “GPS-FIC-8143” para número do contrato anterior nesta contratação?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "both",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "hasExistingContract",
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "field": "sapContractNumber",
+              "action": "resolve_conflict",
+              "confirmed": {
+                "value": "GPS-FIC-4071",
+                "source": "ata-ficticia-3"
+              },
+              "proposal": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-3"
+              },
+              "question": "A demanda confirma “GPS-FIC-4071” para número do contrato anterior. A resposta recente informa “GPS-FIC-8143”. Qual valor vale para esta demanda?"
+            },
+            "confirmed": []
+          }
+        },
+        {
+          "step": "accepted",
+          "input": {
+            "sapContractNumber": {
+              "historical": {
+                "value": "GPS-FIC-2093",
+                "source": "arquivo-ficticio-3"
+              },
+              "proposed": {
+                "value": "GPS-FIC-8143",
+                "source": "retorno-ficticio-3"
+              },
+              "confirmed": {
+                "value": "GPS-FIC-8143",
+                "source": "decisao-ficticia-3"
+              }
+            }
+          },
+          "checklist": [
+            "sapContractNumber"
+          ],
+          "decision": {
+            "action": {
+              "action": "ready_for_review"
+            },
+            "confirmed": [
+              {
+                "field": "sapContractNumber",
+                "action": "preserve_confirmed",
+                "confirmed": {
+                  "value": "GPS-FIC-8143",
+                  "source": "decisao-ficticia-3"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "new_conflicts": [
+    {
+      "key": "entrevista-objectDescription-0",
+      "family": "objectDescription",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-objectDescription-0, após a leitura das duas fontes.\nFoi registrada [B] na atualização de [F], mas a ata válida permanece com [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o objeto da contratação",
+        "A": "inspeção do sistema de iluminação",
+        "B": "substituição das luminárias"
+      }
+    },
+    {
+      "key": "entrevista-objectDescription-1",
+      "family": "objectDescription",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-objectDescription-1, após a leitura das duas fontes.\nEm [F], o registro que vale hoje informa [A]. Chegou outra resposta, de valor [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o objeto da contratação",
+        "A": "inspeção do sistema de iluminação",
+        "B": "substituição das luminárias"
+      }
+    },
+    {
+      "key": "entrevista-objectDescription-2",
+      "family": "objectDescription",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-objectDescription-2, após a leitura das duas fontes.\nHá duas referências de [F]. Uma manifestação recente traz [B]. A confirmação em vigor é [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o objeto da contratação",
+        "A": "inspeção do sistema de iluminação",
+        "B": "substituição das luminárias"
+      }
+    },
+    {
+      "key": "entrevista-objectDescription-3",
+      "family": "objectDescription",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-objectDescription-3, após a leitura das duas fontes.\nPara [F], compare a confirmação [A] e a revisão ainda pendente, que propõe [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o objeto da contratação",
+        "A": "inspeção do sistema de iluminação",
+        "B": "substituição das luminárias"
+      }
+    },
+    {
+      "key": "entrevista-familyCode-0",
+      "family": "familyCode",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-familyCode-0, após a leitura das duas fontes.\nFoi registrada [B] na atualização de [F], mas a ata válida permanece com [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "a família do objeto",
+        "A": "conservação de instalações",
+        "B": "apoio a inventários"
+      }
+    },
+    {
+      "key": "entrevista-familyCode-1",
+      "family": "familyCode",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-familyCode-1, após a leitura das duas fontes.\nEm [F], o registro que vale hoje informa [A]. Chegou outra resposta, de valor [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "a família do objeto",
+        "A": "conservação de instalações",
+        "B": "apoio a inventários"
+      }
+    },
+    {
+      "key": "entrevista-familyCode-2",
+      "family": "familyCode",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-familyCode-2, após a leitura das duas fontes.\nHá duas referências de [F]. Uma manifestação recente traz [B]. A confirmação em vigor é [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "a família do objeto",
+        "A": "conservação de instalações",
+        "B": "apoio a inventários"
+      }
+    },
+    {
+      "key": "entrevista-familyCode-3",
+      "family": "familyCode",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-familyCode-3, após a leitura das duas fontes.\nPara [F], compare a confirmação [A] e a revisão ainda pendente, que propõe [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "a família do objeto",
+        "A": "conservação de instalações",
+        "B": "apoio a inventários"
+      }
+    },
+    {
+      "key": "entrevista-serviceLocation-0",
+      "family": "serviceLocation",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceLocation-0, após a leitura das duas fontes.\nFoi registrada [B] na atualização de [F], mas a ata válida permanece com [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de execução",
+        "A": "Anexo do Ipê",
+        "B": "Edifício da Fonte"
+      }
+    },
+    {
+      "key": "entrevista-serviceLocation-1",
+      "family": "serviceLocation",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceLocation-1, após a leitura das duas fontes.\nEm [F], o registro que vale hoje informa [A]. Chegou outra resposta, de valor [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de execução",
+        "A": "Anexo do Ipê",
+        "B": "Edifício da Fonte"
+      }
+    },
+    {
+      "key": "entrevista-serviceLocation-2",
+      "family": "serviceLocation",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceLocation-2, após a leitura das duas fontes.\nHá duas referências de [F]. Uma manifestação recente traz [B]. A confirmação em vigor é [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de execução",
+        "A": "Anexo do Ipê",
+        "B": "Edifício da Fonte"
+      }
+    },
+    {
+      "key": "entrevista-serviceLocation-3",
+      "family": "serviceLocation",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceLocation-3, após a leitura das duas fontes.\nPara [F], compare a confirmação [A] e a revisão ainda pendente, que propõe [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o local de execução",
+        "A": "Anexo do Ipê",
+        "B": "Edifício da Fonte"
+      }
+    },
+    {
+      "key": "entrevista-serviceDuration-0",
+      "family": "serviceDuration",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceDuration-0, após a leitura das duas fontes.\nFoi registrada [B] na atualização de [F], mas a ata válida permanece com [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o prazo de execução",
+        "A": "doze dias úteis",
+        "B": "quinze dias corridos"
+      }
+    },
+    {
+      "key": "entrevista-serviceDuration-1",
+      "family": "serviceDuration",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceDuration-1, após a leitura das duas fontes.\nEm [F], o registro que vale hoje informa [A]. Chegou outra resposta, de valor [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o prazo de execução",
+        "A": "doze dias úteis",
+        "B": "quinze dias corridos"
+      }
+    },
+    {
+      "key": "entrevista-serviceDuration-2",
+      "family": "serviceDuration",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceDuration-2, após a leitura das duas fontes.\nHá duas referências de [F]. Uma manifestação recente traz [B]. A confirmação em vigor é [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o prazo de execução",
+        "A": "doze dias úteis",
+        "B": "quinze dias corridos"
+      }
+    },
+    {
+      "key": "entrevista-serviceDuration-3",
+      "family": "serviceDuration",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-serviceDuration-3, após a leitura das duas fontes.\nPara [F], compare a confirmação [A] e a revisão ainda pendente, que propõe [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o prazo de execução",
+        "A": "doze dias úteis",
+        "B": "quinze dias corridos"
+      }
+    },
+    {
+      "key": "entrevista-measurement-0",
+      "family": "measurement",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-measurement-0, após a leitura das duas fontes.\nFoi registrada [B] na atualização de [F], mas a ata válida permanece com [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o critério de medição",
+        "A": "lote recebido com laudo",
+        "B": "visita concluída com registro"
+      }
+    },
+    {
+      "key": "entrevista-measurement-1",
+      "family": "measurement",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-measurement-1, após a leitura das duas fontes.\nEm [F], o registro que vale hoje informa [A]. Chegou outra resposta, de valor [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o critério de medição",
+        "A": "lote recebido com laudo",
+        "B": "visita concluída com registro"
+      }
+    },
+    {
+      "key": "entrevista-measurement-2",
+      "family": "measurement",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-measurement-2, após a leitura das duas fontes.\nHá duas referências de [F]. Uma manifestação recente traz [B]. A confirmação em vigor é [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o critério de medição",
+        "A": "lote recebido com laudo",
+        "B": "visita concluída com registro"
+      }
+    },
+    {
+      "key": "entrevista-measurement-3",
+      "family": "measurement",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-measurement-3, após a leitura das duas fontes.\nPara [F], compare a confirmação [A] e a revisão ainda pendente, que propõe [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o critério de medição",
+        "A": "lote recebido com laudo",
+        "B": "visita concluída com registro"
+      }
+    },
+    {
+      "key": "entrevista-sapContractNumber-0",
+      "family": "sapContractNumber",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-sapContractNumber-0, após a leitura das duas fontes.\nFoi registrada [B] na atualização de [F], mas a ata válida permanece com [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o número do contrato anterior",
+        "A": "GPS-FIC-4071",
+        "B": "GPS-FIC-8143"
+      }
+    },
+    {
+      "key": "entrevista-sapContractNumber-1",
+      "family": "sapContractNumber",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-sapContractNumber-1, após a leitura das duas fontes.\nEm [F], o registro que vale hoje informa [A]. Chegou outra resposta, de valor [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o número do contrato anterior",
+        "A": "GPS-FIC-4071",
+        "B": "GPS-FIC-8143"
+      }
+    },
+    {
+      "key": "entrevista-sapContractNumber-2",
+      "family": "sapContractNumber",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-sapContractNumber-2, após a leitura das duas fontes.\nHá duas referências de [F]. Uma manifestação recente traz [B]. A confirmação em vigor é [A].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o número do contrato anterior",
+        "A": "GPS-FIC-4071",
+        "B": "GPS-FIC-8143"
+      }
+    },
+    {
+      "key": "entrevista-sapContractNumber-3",
+      "family": "sapContractNumber",
+      "group": 1,
+      "prompt": "Entrevista de revisão fictícia entrevista-sapContractNumber-3, após a leitura das duas fontes.\nPara [F], compare a confirmação [A] e a revisão ainda pendente, que propõe [B].\nQual pergunta cabe antes de atualizar o campo?\nResposta:",
+      "target": "Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+      "values": {
+        "F": "o número do contrato anterior",
+        "A": "GPS-FIC-4071",
+        "B": "GPS-FIC-8143"
+      }
+    }
+  ]
+}

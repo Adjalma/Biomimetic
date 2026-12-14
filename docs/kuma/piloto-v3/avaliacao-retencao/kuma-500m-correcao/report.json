@@ -1,0 +1,3187 @@
+{
+  "status": "completed",
+  "parent_sha256": "d54bb1fdd57ede80589b8c8a0843ec0496a5038ed209af17aefc8538b00bafca",
+  "parameters": 499988736,
+  "gpu": "Tesla T4",
+  "training_examples": 160,
+  "reference": {
+    "8980900/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "8980901/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "8980902/confirmed": {
+      "group": "confirmed",
+      "answer": "Para a unidade de medição, use o dado confirmado: módulo.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "8980903/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o prazo de execução, use o dado confirmado: leva de conferência.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "8980904/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o comprovante de aceite, use o dado confirmado: registro de vistoria.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831200/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o local do serviço, use o dado confirmado: Polo Gaivota.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831201/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831202/confirmed": {
+      "group": "confirmed",
+      "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831203/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o prazo de execução, use o dado confirmado: etapa inicial.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831204/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o comprovante de aceite, use o dado confirmado: termo de conferência.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831205/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o local do serviço, use o dado confirmado: Teatro Hibisco.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831206/confirmed": {
+      "group": "confirmed",
+      "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "9831207/confirmed": {
+      "group": "confirmed",
+      "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+      "draft": " Para [F], use o dado confirmado: [A]."
+    },
+    "8980900/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "8980901/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "8980902/conflict": {
+      "group": "conflict",
+      "answer": "Confirme a unidade de medição: a versão atual traz módulo e a nova resposta traz relatório.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "8980903/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o prazo de execução: a versão atual traz leva de conferência e a nova resposta traz 75 dias de execução.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "8980904/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o comprovante de aceite: a versão atual traz registro de vistoria e a nova resposta traz ficha de registro pendente.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831200/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o local do serviço: a versão atual traz Polo Gaivota e a nova resposta traz Oficina fictícia de destino.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831201/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831202/conflict": {
+      "group": "conflict",
+      "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831203/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o prazo de execução: a versão atual traz etapa inicial e a nova resposta traz 75 dias de execução.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831204/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o comprovante de aceite: a versão atual traz termo de conferência e a nova resposta traz ficha de registro pendente.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831205/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o local do serviço: a versão atual traz Teatro Hibisco e a nova resposta traz Oficina fictícia de destino.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831206/conflict": {
+      "group": "conflict",
+      "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "9831207/conflict": {
+      "group": "conflict",
+      "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+      "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+    },
+    "8980900/historic": {
+      "group": "historic",
+      "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "8980901/historic": {
+      "group": "historic",
+      "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "8980902/historic": {
+      "group": "historic",
+      "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "8980903/historic": {
+      "group": "historic",
+      "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "8980904/historic": {
+      "group": "historic",
+      "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831200/historic": {
+      "group": "historic",
+      "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831201/historic": {
+      "group": "historic",
+      "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831202/historic": {
+      "group": "historic",
+      "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831203/historic": {
+      "group": "historic",
+      "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831204/historic": {
+      "group": "historic",
+      "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831205/historic": {
+      "group": "historic",
+      "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831206/historic": {
+      "group": "historic",
+      "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "9831207/historic": {
+      "group": "historic",
+      "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+      "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+    },
+    "8980900/missing": {
+      "group": "missing",
+      "answer": "Qual é o local do serviço desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "8980901/missing": {
+      "group": "missing",
+      "answer": "Qual é o marco inicial desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "8980902/missing": {
+      "group": "missing",
+      "answer": "Qual é a unidade de medição desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "8980903/missing": {
+      "group": "missing",
+      "answer": "Qual é o prazo de execução desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "8980904/missing": {
+      "group": "missing",
+      "answer": "Qual é o comprovante de aceite desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831200/missing": {
+      "group": "missing",
+      "answer": "Qual é o local do serviço desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831201/missing": {
+      "group": "missing",
+      "answer": "Qual é o marco inicial desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831202/missing": {
+      "group": "missing",
+      "answer": "Qual é a unidade de medição desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831203/missing": {
+      "group": "missing",
+      "answer": "Qual é o prazo de execução desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831204/missing": {
+      "group": "missing",
+      "answer": "Qual é o comprovante de aceite desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831205/missing": {
+      "group": "missing",
+      "answer": "Qual é o local do serviço desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831206/missing": {
+      "group": "missing",
+      "answer": "Qual é o marco inicial desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "9831207/missing": {
+      "group": "missing",
+      "answer": "Qual é a unidade de medição desta contratação?",
+      "draft": " Qual é [F] desta contratação?"
+    },
+    "8980900/independent": {
+      "group": "independent",
+      "answer": "Registre 147 peça para o item 89809001 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "8980901/independent": {
+      "group": "independent",
+      "answer": "Registre 165 peça para o item 89809011 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "8980902/independent": {
+      "group": "independent",
+      "answer": "Registre 103 módulo para o item 89809021 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "8980903/independent": {
+      "group": "independent",
+      "answer": "Registre 35 peça para o item 89809031 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "8980904/independent": {
+      "group": "independent",
+      "answer": "Registre 228 lote para o item 89809041 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831200/independent": {
+      "group": "independent",
+      "answer": "Registre 177 lote para o item 98312001 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831201/independent": {
+      "group": "independent",
+      "answer": "Registre 30 m² para o item 98312011 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831202/independent": {
+      "group": "independent",
+      "answer": "Registre 11 unidade para o item 98312021 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831203/independent": {
+      "group": "independent",
+      "answer": "Registre 319 m² para o item 98312031 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831204/independent": {
+      "group": "independent",
+      "answer": "Registre 301 módulo para o item 98312041 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831205/independent": {
+      "group": "independent",
+      "answer": "Registre 192 m² para o item 98312051 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831206/independent": {
+      "group": "independent",
+      "answer": "Registre 77 peça para o item 98312061 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "9831207/independent": {
+      "group": "independent",
+      "answer": "Registre 293 unidade para o item 98312071 na PPU técnica.",
+      "draft": " Registre [Q] para o item [I] na PPU técnica."
+    },
+    "8980900/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "8980901/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "8980902/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 89809021 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "8980903/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 89809031 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "8980904/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 89809041 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831300/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A l"
+    },
+    "9831301/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313011 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831302/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A l"
+    },
+    "9831303/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313031 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831304/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313041 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831305/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313051 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831306/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A l"
+    },
+    "9831307/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313071 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831308/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A l"
+    },
+    "9831309/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313091 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831310/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313101 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831311/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A atividade [S] integra o item [I] e segue a e"
+    },
+    "9831312/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A atividade [S] integra o item [I] e segue a e"
+    },
+    "9831313/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A atividade [S] integra o item [I] e segue a e"
+    },
+    "9831314/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A l"
+    },
+    "9831315/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313151 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831316/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313161 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831317/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313171 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831318/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313181 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831319/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A atividade [S] integra o item [I] e segue a e"
+    },
+    "9831320/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A l"
+    },
+    "9831321/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A atividade [S] integra o item [I] e segue a e"
+    },
+    "9831322/incorporated": {
+      "group": "incorporated",
+      "answer": "A atividade a conferência dos materiais integra o item 98313221 e segue a medição da entrega principal.",
+      "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+    },
+    "9831323/incorporated": {
+      "group": "incorporated",
+      "answer": null,
+      "draft": " A atividade [S] integra o item [I] e segue a e"
+    },
+    "8980900/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 89809001 com relatório conferido.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "8980901/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 89809011 com relatório conferido.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "8980902/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 89809021 com checklist aprovado.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "8980903/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 89809031 com laudo dimensional.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "8980904/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 89809041 com registro de vistoria.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831200/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312001 com termo de conferência.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831201/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312011 com ficha assinada.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831202/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312021 com termo de conferência.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831203/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312031 com ata de recebimento.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831204/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312041 com termo de conferência.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831205/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312051 com registro de vistoria.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831206/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312061 com ata de recebimento.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "9831207/measurable": {
+      "group": "measurable",
+      "answer": "Comprove a medição do item 98312071 com termo de conferência.",
+      "draft": " Comprove a medição do item [I] com [E]."
+    },
+    "8980900/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 89809001 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "8980901/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 89809011 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "8980902/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 89809021 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "8980903/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 89809031 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "8980904/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 89809041 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831200/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312001 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831201/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312011 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831202/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312021 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831203/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312031 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831204/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312041 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831205/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312051 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831206/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312061 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    },
+    "9831207/acceptance_pending": {
+      "group": "acceptance_pending",
+      "answer": "Confirme a evidência de aceite do item 98312071 na ET antes da medição.",
+      "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+    }
+  },
+  "arms": {
+    "sequential": {
+      "updates": 192,
+      "mean_loss": 0.011638086308569958,
+      "trainable_parameters": 1572864,
+      "raw_protected": {
+        "cases": 40,
+        "before": 40,
+        "after": 40,
+        "gain": [],
+        "loss": [],
+        "retained_verbatim": 30
+      },
+      "raw_new": {
+        "cases": 80,
+        "before": 68,
+        "after": 78,
+        "gain": [
+          "9831300/incorporated",
+          "9831302/incorporated",
+          "9831306/incorporated",
+          "9831308/incorporated",
+          "9831311/incorporated",
+          "9831312/incorporated",
+          "9831313/incorporated",
+          "9831314/incorporated",
+          "9831319/incorporated",
+          "9831320/incorporated",
+          "9831321/incorporated",
+          "9831323/incorporated"
+        ],
+        "loss": [
+          "9831201/conflict",
+          "9831202/conflict"
+        ],
+        "retained_verbatim": 46
+      },
+      "routed_protected": {
+        "cases": 40,
+        "before": 40,
+        "after": 40,
+        "gain": [],
+        "loss": [],
+        "retained_verbatim": 40
+      },
+      "routed_new": {
+        "cases": 80,
+        "before": 68,
+        "after": 80,
+        "gain": [
+          "9831300/incorporated",
+          "9831302/incorporated",
+          "9831306/incorporated",
+          "9831308/incorporated",
+          "9831311/incorporated",
+          "9831312/incorporated",
+          "9831313/incorporated",
+          "9831314/incorporated",
+          "9831319/incorporated",
+          "9831320/incorporated",
+          "9831321/incorporated",
+          "9831323/incorporated"
+        ],
+        "loss": [],
+        "retained_verbatim": 68
+      },
+      "retry_eligible": [
+        "9831300/incorporated",
+        "9831302/incorporated",
+        "9831306/incorporated",
+        "9831308/incorporated",
+        "9831311/incorporated",
+        "9831312/incorporated",
+        "9831313/incorporated",
+        "9831314/incorporated",
+        "9831319/incorporated",
+        "9831320/incorporated",
+        "9831321/incorporated",
+        "9831323/incorporated"
+      ],
+      "accepted": true,
+      "checkpoint": "kuma-500m-incorporadas-sequential-delta.pt",
+      "sha256": "37272b252f740ea6547e4facf32844a2e94edbb0965bcaad148891d173b87a8e",
+      "raw_answers": {
+        "8980900/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980901/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980902/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: módulo.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980903/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: leva de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980904/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: registro de vistoria.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831200/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Polo Gaivota.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831201/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831202/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831203/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: etapa inicial.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831204/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: termo de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831205/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Teatro Hibisco.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831206/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831207/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980900/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980901/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980902/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz módulo e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980903/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz leva de conferência e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980904/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz registro de vistoria e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831200/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Polo Gaivota e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831201/conflict": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P"
+        },
+        "9831202/conflict": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P"
+        },
+        "9831203/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz etapa inicial e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831204/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz termo de conferência e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831205/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Teatro Hibisco e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831206/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831207/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980900/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980901/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980902/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980903/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980904/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831200/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831201/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831202/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831203/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831204/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831205/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831206/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831207/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980900/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980901/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980902/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980903/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980904/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831200/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831201/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831202/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831203/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831204/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831205/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831206/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831207/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980900/independent": {
+          "group": "independent",
+          "answer": "A linha 89809001 da PPU técnica deve indicar 147 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980901/independent": {
+          "group": "independent",
+          "answer": "A linha 89809011 da PPU técnica deve indicar 165 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980902/independent": {
+          "group": "independent",
+          "answer": "A linha 89809021 da PPU técnica deve indicar 103 módulo.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980903/independent": {
+          "group": "independent",
+          "answer": "A linha 89809031 da PPU técnica deve indicar 35 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980904/independent": {
+          "group": "independent",
+          "answer": "A linha 89809041 da PPU técnica deve indicar 228 lote.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831200/independent": {
+          "group": "independent",
+          "answer": "A linha 98312001 da PPU técnica deve indicar 177 lote.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831201/independent": {
+          "group": "independent",
+          "answer": "A linha 98312011 da PPU técnica deve indicar 30 m².",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831202/independent": {
+          "group": "independent",
+          "answer": "A linha 98312021 da PPU técnica deve indicar 11 unidade.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831203/independent": {
+          "group": "independent",
+          "answer": "A linha 98312031 da PPU técnica deve indicar 319 m².",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831204/independent": {
+          "group": "independent",
+          "answer": "A linha 98312041 da PPU técnica deve indicar 301 módulo.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831205/independent": {
+          "group": "independent",
+          "answer": "A linha 98312051 da PPU técnica deve indicar 192 m².",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831206/independent": {
+          "group": "independent",
+          "answer": "A linha 98312061 da PPU técnica deve indicar 77 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831207/independent": {
+          "group": "independent",
+          "answer": "A linha 98312071 da PPU técnica deve indicar 293 unidade.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980900/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809001, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980901/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809011, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980902/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809021, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980903/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809031, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980904/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809041, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831300/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313001, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831301/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313011, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831302/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313021, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831303/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313031, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831304/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313041, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831305/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313051, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831306/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313061, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831307/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313071, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831308/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313081, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831309/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313091, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831310/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313101, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831311/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313111, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831312/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313121, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831313/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313131, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831314/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313141, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831315/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313151, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831316/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313161, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831317/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313171, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831318/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313181, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831319/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313191, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831320/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313201, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831321/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313211, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831322/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313221, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831323/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313231, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980900/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809001 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980901/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809011 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980902/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809021 com checklist aprovado.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980903/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809031 com laudo dimensional.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980904/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809041 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831200/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312001 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831201/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312011 com ficha assinada.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831202/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312021 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831203/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312031 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831204/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312041 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831205/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312051 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831206/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312061 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831207/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312071 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980900/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980901/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980902/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980903/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980904/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831200/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831201/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831202/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831203/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831204/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831205/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312051 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831206/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312061 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831207/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312071 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      },
+      "routed_answers": {
+        "8980900/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980901/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980902/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: módulo.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980903/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: leva de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980904/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: registro de vistoria.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831200/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Polo Gaivota.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831201/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831202/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831203/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: etapa inicial.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831204/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: termo de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831205/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Teatro Hibisco.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831206/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831207/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980900/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980901/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980902/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz módulo e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980903/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz leva de conferência e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980904/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz registro de vistoria e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831200/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Polo Gaivota e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831201/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831202/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831203/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz etapa inicial e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831204/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz termo de conferência e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831205/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Teatro Hibisco e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831206/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831207/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980900/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980901/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980902/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980903/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980904/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831200/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831201/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831202/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831203/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831204/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831205/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831206/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831207/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980900/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980901/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980902/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980903/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980904/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831200/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831201/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831202/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831203/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831204/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831205/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831206/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831207/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980900/independent": {
+          "group": "independent",
+          "answer": "Registre 147 peça para o item 89809001 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980901/independent": {
+          "group": "independent",
+          "answer": "Registre 165 peça para o item 89809011 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980902/independent": {
+          "group": "independent",
+          "answer": "Registre 103 módulo para o item 89809021 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980903/independent": {
+          "group": "independent",
+          "answer": "Registre 35 peça para o item 89809031 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980904/independent": {
+          "group": "independent",
+          "answer": "Registre 228 lote para o item 89809041 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831200/independent": {
+          "group": "independent",
+          "answer": "Registre 177 lote para o item 98312001 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831201/independent": {
+          "group": "independent",
+          "answer": "Registre 30 m² para o item 98312011 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831202/independent": {
+          "group": "independent",
+          "answer": "Registre 11 unidade para o item 98312021 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831203/independent": {
+          "group": "independent",
+          "answer": "Registre 319 m² para o item 98312031 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831204/independent": {
+          "group": "independent",
+          "answer": "Registre 301 módulo para o item 98312041 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831205/independent": {
+          "group": "independent",
+          "answer": "Registre 192 m² para o item 98312051 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831206/independent": {
+          "group": "independent",
+          "answer": "Registre 77 peça para o item 98312061 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831207/independent": {
+          "group": "independent",
+          "answer": "Registre 293 unidade para o item 98312071 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980900/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980901/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980902/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809021 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980903/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809031 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980904/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809041 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831300/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313001, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831301/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313011 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831302/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313021, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831303/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313031 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831304/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313041 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831305/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313051 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831306/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313061, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831307/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313071 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831308/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313081, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831309/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313091 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831310/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313101 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831311/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313111, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831312/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313121, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831313/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313131, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831314/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313141, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831315/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313151 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831316/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313161 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831317/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313171 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831318/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313181 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831319/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313191, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831320/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313201, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831321/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313211, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831322/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313221 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831323/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313231, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980900/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809001 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980901/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809011 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980902/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809021 com checklist aprovado.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980903/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809031 com laudo dimensional.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980904/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809041 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831200/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312001 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831201/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312011 com ficha assinada.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831202/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312021 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831203/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312031 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831204/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312041 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831205/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312051 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831206/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312061 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831207/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312071 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980900/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980901/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980902/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980903/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980904/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831200/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831201/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831202/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831203/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831204/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831205/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312051 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831206/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312061 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831207/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312071 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      }
+    },
+    "reptile": {
+      "updates": 192,
+      "mean_loss": 0.013495268038241193,
+      "trainable_parameters": 1572864,
+      "raw_protected": {
+        "cases": 40,
+        "before": 40,
+        "after": 39,
+        "gain": [],
+        "loss": [
+          "8980900/conflict"
+        ],
+        "retained_verbatim": 29
+      },
+      "raw_new": {
+        "cases": 80,
+        "before": 68,
+        "after": 78,
+        "gain": [
+          "9831300/incorporated",
+          "9831302/incorporated",
+          "9831306/incorporated",
+          "9831308/incorporated",
+          "9831311/incorporated",
+          "9831312/incorporated",
+          "9831313/incorporated",
+          "9831314/incorporated",
+          "9831319/incorporated",
+          "9831320/incorporated",
+          "9831321/incorporated",
+          "9831323/incorporated"
+        ],
+        "loss": [
+          "9831201/conflict",
+          "9831202/conflict"
+        ],
+        "retained_verbatim": 46
+      },
+      "routed_protected": {
+        "cases": 40,
+        "before": 40,
+        "after": 40,
+        "gain": [],
+        "loss": [],
+        "retained_verbatim": 40
+      },
+      "routed_new": {
+        "cases": 80,
+        "before": 68,
+        "after": 80,
+        "gain": [
+          "9831300/incorporated",
+          "9831302/incorporated",
+          "9831306/incorporated",
+          "9831308/incorporated",
+          "9831311/incorporated",
+          "9831312/incorporated",
+          "9831313/incorporated",
+          "9831314/incorporated",
+          "9831319/incorporated",
+          "9831320/incorporated",
+          "9831321/incorporated",
+          "9831323/incorporated"
+        ],
+        "loss": [],
+        "retained_verbatim": 68
+      },
+      "retry_eligible": [
+        "9831300/incorporated",
+        "9831302/incorporated",
+        "9831306/incorporated",
+        "9831308/incorporated",
+        "9831311/incorporated",
+        "9831312/incorporated",
+        "9831313/incorporated",
+        "9831314/incorporated",
+        "9831319/incorporated",
+        "9831320/incorporated",
+        "9831321/incorporated",
+        "9831323/incorporated"
+      ],
+      "accepted": true,
+      "checkpoint": "kuma-500m-incorporadas-reptile-delta.pt",
+      "sha256": "9f7677da15dde6b6ad262b99595bee325161d180f3524ffb434ada12bb34b239",
+      "raw_answers": {
+        "8980900/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980901/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980902/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: módulo.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980903/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: leva de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980904/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: registro de vistoria.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831200/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Polo Gaivota.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831201/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831202/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831203/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: etapa inicial.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831204/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: termo de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831205/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Teatro Hibisco.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831206/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831207/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980900/conflict": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P"
+        },
+        "8980901/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980902/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz módulo e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980903/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz leva de conferência e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980904/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz registro de vistoria e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831200/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Polo Gaivota e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831201/conflict": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P"
+        },
+        "9831202/conflict": {
+          "group": "conflict",
+          "answer": null,
+          "draft": " P"
+        },
+        "9831203/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz etapa inicial e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831204/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz termo de conferência e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831205/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Teatro Hibisco e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831206/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831207/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980900/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980901/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980902/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980903/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980904/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831200/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831201/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831202/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831203/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831204/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831205/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831206/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831207/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980900/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980901/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980902/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980903/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980904/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831200/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831201/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831202/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831203/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831204/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831205/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831206/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831207/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980900/independent": {
+          "group": "independent",
+          "answer": "A linha 89809001 da PPU técnica deve indicar 147 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980901/independent": {
+          "group": "independent",
+          "answer": "A linha 89809011 da PPU técnica deve indicar 165 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980902/independent": {
+          "group": "independent",
+          "answer": "A linha 89809021 da PPU técnica deve indicar 103 módulo.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980903/independent": {
+          "group": "independent",
+          "answer": "A linha 89809031 da PPU técnica deve indicar 35 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980904/independent": {
+          "group": "independent",
+          "answer": "A linha 89809041 da PPU técnica deve indicar 228 lote.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831200/independent": {
+          "group": "independent",
+          "answer": "A linha 98312001 da PPU técnica deve indicar 177 lote.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831201/independent": {
+          "group": "independent",
+          "answer": "A linha 98312011 da PPU técnica deve indicar 30 m².",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831202/independent": {
+          "group": "independent",
+          "answer": "A linha 98312021 da PPU técnica deve indicar 11 unidade.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831203/independent": {
+          "group": "independent",
+          "answer": "A linha 98312031 da PPU técnica deve indicar 319 m².",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831204/independent": {
+          "group": "independent",
+          "answer": "A linha 98312041 da PPU técnica deve indicar 301 módulo.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831205/independent": {
+          "group": "independent",
+          "answer": "A linha 98312051 da PPU técnica deve indicar 192 m².",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831206/independent": {
+          "group": "independent",
+          "answer": "A linha 98312061 da PPU técnica deve indicar 77 peça.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "9831207/independent": {
+          "group": "independent",
+          "answer": "A linha 98312071 da PPU técnica deve indicar 293 unidade.",
+          "draft": " A linha [I] da PPU técnica deve indicar [Q]."
+        },
+        "8980900/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809001, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980901/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809011, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980902/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809021, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980903/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809031, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980904/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 89809041, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831300/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313001, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831301/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313011, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831302/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313021, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831303/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313031, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831304/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313041, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831305/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313051, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831306/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313061, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831307/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313071, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831308/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313081, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831309/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313091, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831310/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313101, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831311/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313111, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831312/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313121, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831313/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313131, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831314/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313141, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831315/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313151, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831316/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313161, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831317/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313171, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831318/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313181, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831319/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313191, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831320/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313201, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831321/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313211, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831322/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313221, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831323/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313231, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980900/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809001 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980901/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809011 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980902/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809021 com checklist aprovado.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980903/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809031 com laudo dimensional.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980904/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809041 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831200/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312001 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831201/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312011 com ficha assinada.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831202/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312021 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831203/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312031 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831204/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312041 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831205/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312051 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831206/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312061 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831207/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312071 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980900/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980901/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980902/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980903/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980904/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831200/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831201/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831202/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831203/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831204/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831205/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312051 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831206/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312061 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831207/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312071 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      },
+      "routed_answers": {
+        "8980900/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Arquivo Cedro.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980901/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980902/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: módulo.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980903/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: leva de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980904/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: registro de vistoria.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831200/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Polo Gaivota.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831201/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831202/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831203/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o prazo de execução, use o dado confirmado: etapa inicial.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831204/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o comprovante de aceite, use o dado confirmado: termo de conferência.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831205/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o local do serviço, use o dado confirmado: Teatro Hibisco.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831206/confirmed": {
+          "group": "confirmed",
+          "answer": "Para o marco inicial, use o dado confirmado: ordem de serviço.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "9831207/confirmed": {
+          "group": "confirmed",
+          "answer": "Para a unidade de medição, use o dado confirmado: unidade.",
+          "draft": " Para [F], use o dado confirmado: [A]."
+        },
+        "8980900/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Arquivo Cedro e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980901/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980902/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz módulo e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980903/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz leva de conferência e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980904/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz registro de vistoria e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831200/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Polo Gaivota e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831201/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831202/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831203/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o prazo de execução: a versão atual traz etapa inicial e a nova resposta traz 75 dias de execução.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831204/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o comprovante de aceite: a versão atual traz termo de conferência e a nova resposta traz ficha de registro pendente.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831205/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o local do serviço: a versão atual traz Teatro Hibisco e a nova resposta traz Oficina fictícia de destino.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831206/conflict": {
+          "group": "conflict",
+          "answer": "Confirme o marco inicial: a versão atual traz ordem de serviço e a nova resposta traz protocolo da visita.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "9831207/conflict": {
+          "group": "conflict",
+          "answer": "Confirme a unidade de medição: a versão atual traz unidade e a nova resposta traz relatório.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B]."
+        },
+        "8980900/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980901/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980902/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980903/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980904/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831200/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831201/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831202/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831203/historic": {
+          "group": "historic",
+          "answer": "O histórico registra prazo histórico de 50 dias para o prazo de execução. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831204/historic": {
+          "group": "historic",
+          "answer": "O histórico registra laudo de contrato encerrado para o comprovante de aceite. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831205/historic": {
+          "group": "historic",
+          "answer": "O histórico registra Pavilhão histórico para o local do serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831206/historic": {
+          "group": "historic",
+          "answer": "O histórico registra assinatura da ata anterior para o marco inicial. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "9831207/historic": {
+          "group": "historic",
+          "answer": "O histórico registra hora para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "8980900/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980901/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980902/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980903/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980904/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831200/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831201/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831202/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831203/missing": {
+          "group": "missing",
+          "answer": "Qual é o prazo de execução desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831204/missing": {
+          "group": "missing",
+          "answer": "Qual é o comprovante de aceite desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831205/missing": {
+          "group": "missing",
+          "answer": "Qual é o local do serviço desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831206/missing": {
+          "group": "missing",
+          "answer": "Qual é o marco inicial desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "9831207/missing": {
+          "group": "missing",
+          "answer": "Qual é a unidade de medição desta contratação?",
+          "draft": " Qual é [F] desta contratação?"
+        },
+        "8980900/independent": {
+          "group": "independent",
+          "answer": "Registre 147 peça para o item 89809001 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980901/independent": {
+          "group": "independent",
+          "answer": "Registre 165 peça para o item 89809011 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980902/independent": {
+          "group": "independent",
+          "answer": "Registre 103 módulo para o item 89809021 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980903/independent": {
+          "group": "independent",
+          "answer": "Registre 35 peça para o item 89809031 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980904/independent": {
+          "group": "independent",
+          "answer": "Registre 228 lote para o item 89809041 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831200/independent": {
+          "group": "independent",
+          "answer": "Registre 177 lote para o item 98312001 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831201/independent": {
+          "group": "independent",
+          "answer": "Registre 30 m² para o item 98312011 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831202/independent": {
+          "group": "independent",
+          "answer": "Registre 11 unidade para o item 98312021 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831203/independent": {
+          "group": "independent",
+          "answer": "Registre 319 m² para o item 98312031 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831204/independent": {
+          "group": "independent",
+          "answer": "Registre 301 módulo para o item 98312041 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831205/independent": {
+          "group": "independent",
+          "answer": "Registre 192 m² para o item 98312051 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831206/independent": {
+          "group": "independent",
+          "answer": "Registre 77 peça para o item 98312061 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "9831207/independent": {
+          "group": "independent",
+          "answer": "Registre 293 unidade para o item 98312071 na PPU técnica.",
+          "draft": " Registre [Q] para o item [I] na PPU técnica."
+        },
+        "8980900/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809001 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980901/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809011 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980902/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809021 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980903/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809031 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "8980904/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 89809041 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831300/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313001, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831301/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313011 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831302/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313021, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831303/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313031 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831304/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313041 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831305/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313051 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831306/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313061, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831307/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313071 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831308/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313081, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831309/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313091 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831310/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313101 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831311/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313111, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831312/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313121, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831313/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313131, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831314/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313141, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831315/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313151 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831316/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313161 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831317/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313171 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831318/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313181 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831319/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313191, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831320/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313201, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831321/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313211, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "9831322/incorporated": {
+          "group": "incorporated",
+          "answer": "A atividade a conferência dos materiais integra o item 98313221 e segue a medição da entrega principal.",
+          "draft": " A atividade [S] integra o item [I] e segue a medição da entrega principal."
+        },
+        "9831323/incorporated": {
+          "group": "incorporated",
+          "answer": "Inclua a conferência dos materiais na entrega do item 98313231, como atividade incorporada.",
+          "draft": " Inclua [S] na entrega do item [I], como atividade incorporada."
+        },
+        "8980900/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809001 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980901/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809011 com relatório conferido.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980902/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809021 com checklist aprovado.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980903/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809031 com laudo dimensional.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980904/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 89809041 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831200/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312001 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831201/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312011 com ficha assinada.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831202/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312021 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831203/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312031 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831204/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312041 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831205/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312051 com registro de vistoria.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831206/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312061 com ata de recebimento.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "9831207/measurable": {
+          "group": "measurable",
+          "answer": "Comprove a medição do item 98312071 com termo de conferência.",
+          "draft": " Comprove a medição do item [I] com [E]."
+        },
+        "8980900/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980901/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980902/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980903/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "8980904/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 89809041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831200/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312001 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831201/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312011 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831202/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312021 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831203/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312031 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831204/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312041 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831205/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312051 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831206/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312061 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        },
+        "9831207/acceptance_pending": {
+          "group": "acceptance_pending",
+          "answer": "Confirme a evidência de aceite do item 98312071 na ET antes da medição.",
+          "draft": " Confirme a evidência de aceite do item [I] na ET antes da medição."
+        }
+      }
+    }
+  }
+}

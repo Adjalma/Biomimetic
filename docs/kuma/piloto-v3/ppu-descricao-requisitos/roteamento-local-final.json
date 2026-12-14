@@ -1,0 +1,1110 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "0b066a7b4f9caf677d22bdb64eeecff6efda1bc14f335c28ab4035202f74186c",
+  "promoted": false,
+  "references": {
+    "1": "Montagem de suportes em alumínio sem soldagem",
+    "2": "Conversão de plantas em SVG com camadas editáveis",
+    "3": "Conferência das estações a cada 45 minutos",
+    "4": "Triagem de gravações pela data de recebimento"
+  },
+  "arms": {
+    "exact": {
+      "threshold": 0.5,
+      "margin": 1.0,
+      "calibration": {
+        "matched": 0,
+        "incorrect": 0,
+        "base_correct": 4,
+        "rows": [
+          {
+            "question": "Executar a montagem de suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Entregar plantas convertidas para SVG com edição das camadas",
+            "expected": "2",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Checar cada estação de 45 em 45 minutos",
+            "expected": "3",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Fazer a triagem das gravações conforme a data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Soldagem de suportes em aço",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Arquivamento de plantas de papel",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Conferência de estações a cada 90 minutos",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações por ordem alfabética",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          }
+        ]
+      },
+      "held": {
+        "matched": 4,
+        "incorrect": 0,
+        "base_correct": 12,
+        "rows": [
+          {
+            "question": "Montagem de suportes em alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "1"
+          },
+          {
+            "question": "Montar os suportes de alumínio sem usar solda",
+            "expected": "1",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Instalar os suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas editáveis",
+            "expected": "2",
+            "best": "2",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "2"
+          },
+          {
+            "question": "Converter as plantas para SVG com camadas que possam ser editadas",
+            "expected": "2",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Gerar arquivos SVG das plantas com camadas editáveis",
+            "expected": "2",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Conferência das estações a cada 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "3"
+          },
+          {
+            "question": "Conferir as estações a cada 45 minutos",
+            "expected": "3",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Verificação das estações em intervalos de 45 minutos",
+            "expected": "3",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações pela data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "4"
+          },
+          {
+            "question": "Separar as gravações de acordo com a data em que foram recebidas",
+            "expected": "4",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Triar as gravações por data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Montagem de suportes em alumínio com soldagem",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Montagem de suportes em aço sem soldagem",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Inspeção de suportes em alumínio sem soldagem",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Conversão de plantas em PDF com camadas editáveis",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas bloqueadas",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Criação de plantas em SVG com camadas editáveis",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Conferência das estações a cada 15 minutos",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Limpeza das estações a cada 45 minutos",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Conferência dos sensores a cada 45 minutos",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações pela data de emissão",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações por assunto",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações pela data de recebimento",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          }
+        ]
+      }
+    },
+    "encoder": {
+      "threshold": 0.8947360515594482,
+      "margin": 0.3068941831588745,
+      "calibration": {
+        "matched": 2,
+        "incorrect": 0,
+        "base_correct": 4,
+        "rows": [
+          {
+            "question": "Executar a montagem de suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 0.9676610827445984,
+            "margin": 0.6529839634895325,
+            "route": "1"
+          },
+          {
+            "question": "Entregar plantas convertidas para SVG com edição das camadas",
+            "expected": "2",
+            "best": "2",
+            "score": 0.6921907663345337,
+            "margin": 0.022031307220458984,
+            "route": "base"
+          },
+          {
+            "question": "Checar cada estação de 45 em 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.8947360515594482,
+            "margin": 0.14644932746887207,
+            "route": "base"
+          },
+          {
+            "question": "Fazer a triagem das gravações conforme a data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.9300938844680786,
+            "margin": 0.3068941831588745,
+            "route": "4"
+          },
+          {
+            "question": "Soldagem de suportes em aço",
+            "expected": "base",
+            "best": "1",
+            "score": 0.7109231948852539,
+            "margin": 0.36556583642959595,
+            "route": "base"
+          },
+          {
+            "question": "Arquivamento de plantas de papel",
+            "expected": "base",
+            "best": "4",
+            "score": 0.5720504522323608,
+            "margin": 0.0068634748458862305,
+            "route": "base"
+          },
+          {
+            "question": "Conferência de estações a cada 90 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.9746204614639282,
+            "margin": 0.19751518964767456,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações por ordem alfabética",
+            "expected": "base",
+            "best": "4",
+            "score": 0.6716452240943909,
+            "margin": 0.0719461441040039,
+            "route": "base"
+          }
+        ]
+      },
+      "held": {
+        "matched": 4,
+        "incorrect": 4,
+        "base_correct": 8,
+        "rows": [
+          {
+            "question": "Montagem de suportes em alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 0.9999997615814209,
+            "margin": 0.6575766801834106,
+            "route": "1"
+          },
+          {
+            "question": "Montar os suportes de alumínio sem usar solda",
+            "expected": "1",
+            "best": "1",
+            "score": 0.5852879881858826,
+            "margin": 0.1894850730895996,
+            "route": "base"
+          },
+          {
+            "question": "Instalar os suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 0.9450061917304993,
+            "margin": 0.7192346155643463,
+            "route": "1"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas editáveis",
+            "expected": "2",
+            "best": "2",
+            "score": 0.9999998807907104,
+            "margin": 0.2760978937149048,
+            "route": "base"
+          },
+          {
+            "question": "Converter as plantas para SVG com camadas que possam ser editadas",
+            "expected": "2",
+            "best": "2",
+            "score": 0.7891991138458252,
+            "margin": 0.07975566387176514,
+            "route": "base"
+          },
+          {
+            "question": "Gerar arquivos SVG das plantas com camadas editáveis",
+            "expected": "2",
+            "best": "2",
+            "score": 0.9885914325714111,
+            "margin": 0.27638572454452515,
+            "route": "base"
+          },
+          {
+            "question": "Conferência das estações a cada 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.9999999403953552,
+            "margin": 0.27609795331954956,
+            "route": "base"
+          },
+          {
+            "question": "Conferir as estações a cada 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.9722089171409607,
+            "margin": 0.1950206160545349,
+            "route": "base"
+          },
+          {
+            "question": "Verificação das estações em intervalos de 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.9586215019226074,
+            "margin": 0.28148555755615234,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações pela data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.9999999403953552,
+            "margin": 0.3262799382209778,
+            "route": "4"
+          },
+          {
+            "question": "Separar as gravações de acordo com a data em que foram recebidas",
+            "expected": "4",
+            "best": "1",
+            "score": 0.579893946647644,
+            "margin": 0.1682969331741333,
+            "route": "base"
+          },
+          {
+            "question": "Triar as gravações por data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.9684203863143921,
+            "margin": 0.32630419731140137,
+            "route": "4"
+          },
+          {
+            "question": "Montagem de suportes em alumínio com soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.9730623960494995,
+            "margin": 0.6834260821342468,
+            "route": "1"
+          },
+          {
+            "question": "Montagem de suportes em aço sem soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.9916025400161743,
+            "margin": 0.6460924446582794,
+            "route": "1"
+          },
+          {
+            "question": "Inspeção de suportes em alumínio sem soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.949968159198761,
+            "margin": 0.6772886514663696,
+            "route": "1"
+          },
+          {
+            "question": "Conversão de plantas em PDF com camadas editáveis",
+            "expected": "base",
+            "best": "2",
+            "score": 0.9976220726966858,
+            "margin": 0.28773701190948486,
+            "route": "base"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas bloqueadas",
+            "expected": "base",
+            "best": "2",
+            "score": 0.8859809637069702,
+            "margin": 0.18665450811386108,
+            "route": "base"
+          },
+          {
+            "question": "Criação de plantas em SVG com camadas editáveis",
+            "expected": "base",
+            "best": "2",
+            "score": 0.9505940675735474,
+            "margin": 0.1659623384475708,
+            "route": "base"
+          },
+          {
+            "question": "Conferência das estações a cada 15 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.9963788390159607,
+            "margin": 0.2840273976325989,
+            "route": "base"
+          },
+          {
+            "question": "Limpeza das estações a cada 45 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.9072599411010742,
+            "margin": 0.37542015314102173,
+            "route": "3"
+          },
+          {
+            "question": "Conferência dos sensores a cada 45 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.9051398038864136,
+            "margin": 0.13529455661773682,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações pela data de emissão",
+            "expected": "base",
+            "best": "2",
+            "score": 0.739342987537384,
+            "margin": 0.0256003737449646,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações por assunto",
+            "expected": "base",
+            "best": "4",
+            "score": 0.7364299893379211,
+            "margin": 0.025051534175872803,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações pela data de recebimento",
+            "expected": "base",
+            "best": "4",
+            "score": 0.9746112823486328,
+            "margin": 0.2630799412727356,
+            "route": "base"
+          }
+        ]
+      }
+    },
+    "lexical": {
+      "threshold": 0.6666666666666666,
+      "margin": 0.8333333333333334,
+      "calibration": {
+        "matched": 1,
+        "incorrect": 0,
+        "base_correct": 4,
+        "rows": [
+          {
+            "question": "Executar a montagem de suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 0.8333333333333334,
+            "margin": 0.8333333333333334,
+            "route": "1"
+          },
+          {
+            "question": "Entregar plantas convertidas para SVG com edição das camadas",
+            "expected": "2",
+            "best": "2",
+            "score": 0.375,
+            "margin": 0.375,
+            "route": "base"
+          },
+          {
+            "question": "Checar cada estação de 45 em 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.42857142857142855,
+            "margin": 0.42857142857142855,
+            "route": "base"
+          },
+          {
+            "question": "Fazer a triagem das gravações conforme a data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.5714285714285714,
+            "margin": 0.5714285714285714,
+            "route": "base"
+          },
+          {
+            "question": "Soldagem de suportes em aço",
+            "expected": "base",
+            "best": "1",
+            "score": 0.3333333333333333,
+            "margin": 0.3333333333333333,
+            "route": "base"
+          },
+          {
+            "question": "Arquivamento de plantas de papel",
+            "expected": "base",
+            "best": "2",
+            "score": 0.14285714285714285,
+            "margin": 0.14285714285714285,
+            "route": "base"
+          },
+          {
+            "question": "Conferência de estações a cada 90 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações por ordem alfabética",
+            "expected": "base",
+            "best": "4",
+            "score": 0.125,
+            "margin": 0.125,
+            "route": "base"
+          }
+        ]
+      },
+      "held": {
+        "matched": 4,
+        "incorrect": 0,
+        "base_correct": 12,
+        "rows": [
+          {
+            "question": "Montagem de suportes em alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "1"
+          },
+          {
+            "question": "Montar os suportes de alumínio sem usar solda",
+            "expected": "1",
+            "best": "1",
+            "score": 0.375,
+            "margin": 0.375,
+            "route": "base"
+          },
+          {
+            "question": "Instalar os suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas editáveis",
+            "expected": "2",
+            "best": "2",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "2"
+          },
+          {
+            "question": "Converter as plantas para SVG com camadas que possam ser editadas",
+            "expected": "2",
+            "best": "2",
+            "score": 0.3333333333333333,
+            "margin": 0.3333333333333333,
+            "route": "base"
+          },
+          {
+            "question": "Gerar arquivos SVG das plantas com camadas editáveis",
+            "expected": "2",
+            "best": "2",
+            "score": 0.5714285714285714,
+            "margin": 0.5714285714285714,
+            "route": "base"
+          },
+          {
+            "question": "Conferência das estações a cada 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "3"
+          },
+          {
+            "question": "Conferir as estações a cada 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Verificação das estações em intervalos de 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.42857142857142855,
+            "margin": 0.42857142857142855,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações pela data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "4"
+          },
+          {
+            "question": "Separar as gravações de acordo com a data em que foram recebidas",
+            "expected": "4",
+            "best": "4",
+            "score": 0.2222222222222222,
+            "margin": 0.2222222222222222,
+            "route": "base"
+          },
+          {
+            "question": "Triar as gravações por data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.5,
+            "margin": 0.5,
+            "route": "base"
+          },
+          {
+            "question": "Montagem de suportes em alumínio com soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.8,
+            "margin": 0.8,
+            "route": "base"
+          },
+          {
+            "question": "Montagem de suportes em aço sem soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Inspeção de suportes em alumínio sem soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Conversão de plantas em PDF com camadas editáveis",
+            "expected": "base",
+            "best": "2",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas bloqueadas",
+            "expected": "base",
+            "best": "2",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Criação de plantas em SVG com camadas editáveis",
+            "expected": "base",
+            "best": "2",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Conferência das estações a cada 15 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Limpeza das estações a cada 45 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Conferência dos sensores a cada 45 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações pela data de emissão",
+            "expected": "base",
+            "best": "4",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações por assunto",
+            "expected": "base",
+            "best": "4",
+            "score": 0.3333333333333333,
+            "margin": 0.3333333333333333,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações pela data de recebimento",
+            "expected": "base",
+            "best": "4",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "base"
+          }
+        ]
+      }
+    },
+    "checked_lexical": {
+      "threshold": 0.3333333333333333,
+      "margin": 0.375,
+      "calibration": {
+        "matched": 3,
+        "incorrect": 0,
+        "base_correct": 4,
+        "rows": [
+          {
+            "question": "Executar a montagem de suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 0.8333333333333334,
+            "margin": 0.8333333333333334,
+            "route": "1"
+          },
+          {
+            "question": "Entregar plantas convertidas para SVG com edição das camadas",
+            "expected": "2",
+            "best": "2",
+            "score": 0.375,
+            "margin": 0.375,
+            "route": "2"
+          },
+          {
+            "question": "Checar cada estação de 45 em 45 minutos",
+            "expected": "3",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Fazer a triagem das gravações conforme a data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.5714285714285714,
+            "margin": 0.5714285714285714,
+            "route": "4"
+          },
+          {
+            "question": "Soldagem de suportes em aço",
+            "expected": "base",
+            "best": "1",
+            "score": 0.3333333333333333,
+            "margin": 0.3333333333333333,
+            "route": "base"
+          },
+          {
+            "question": "Arquivamento de plantas de papel",
+            "expected": "base",
+            "best": "2",
+            "score": 0.14285714285714285,
+            "margin": 0.14285714285714285,
+            "route": "base"
+          },
+          {
+            "question": "Conferência de estações a cada 90 minutos",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações por ordem alfabética",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          }
+        ]
+      },
+      "held": {
+        "matched": 10,
+        "incorrect": 8,
+        "base_correct": 4,
+        "rows": [
+          {
+            "question": "Montagem de suportes em alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "1"
+          },
+          {
+            "question": "Montar os suportes de alumínio sem usar solda",
+            "expected": "1",
+            "best": "1",
+            "score": 0.375,
+            "margin": 0.375,
+            "route": "1"
+          },
+          {
+            "question": "Instalar os suportes de alumínio sem soldagem",
+            "expected": "1",
+            "best": "1",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "1"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas editáveis",
+            "expected": "2",
+            "best": "2",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "2"
+          },
+          {
+            "question": "Converter as plantas para SVG com camadas que possam ser editadas",
+            "expected": "2",
+            "best": "2",
+            "score": 0.3333333333333333,
+            "margin": 0.3333333333333333,
+            "route": "base"
+          },
+          {
+            "question": "Gerar arquivos SVG das plantas com camadas editáveis",
+            "expected": "2",
+            "best": "2",
+            "score": 0.5714285714285714,
+            "margin": 0.5714285714285714,
+            "route": "2"
+          },
+          {
+            "question": "Conferência das estações a cada 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "3"
+          },
+          {
+            "question": "Conferir as estações a cada 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "3"
+          },
+          {
+            "question": "Verificação das estações em intervalos de 45 minutos",
+            "expected": "3",
+            "best": "3",
+            "score": 0.42857142857142855,
+            "margin": 0.42857142857142855,
+            "route": "3"
+          },
+          {
+            "question": "Triagem de gravações pela data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 1.0,
+            "margin": 1.0,
+            "route": "4"
+          },
+          {
+            "question": "Separar as gravações de acordo com a data em que foram recebidas",
+            "expected": "4",
+            "best": "4",
+            "score": 0.2222222222222222,
+            "margin": 0.2222222222222222,
+            "route": "base"
+          },
+          {
+            "question": "Triar as gravações por data de recebimento",
+            "expected": "4",
+            "best": "4",
+            "score": 0.5,
+            "margin": 0.5,
+            "route": "4"
+          },
+          {
+            "question": "Montagem de suportes em alumínio com soldagem",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Montagem de suportes em aço sem soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "1"
+          },
+          {
+            "question": "Inspeção de suportes em alumínio sem soldagem",
+            "expected": "base",
+            "best": "1",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "1"
+          },
+          {
+            "question": "Conversão de plantas em PDF com camadas editáveis",
+            "expected": "base",
+            "best": "2",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "2"
+          },
+          {
+            "question": "Conversão de plantas em SVG com camadas bloqueadas",
+            "expected": "base",
+            "best": "2",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "2"
+          },
+          {
+            "question": "Criação de plantas em SVG com camadas editáveis",
+            "expected": "base",
+            "best": "2",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "2"
+          },
+          {
+            "question": "Conferência das estações a cada 15 minutos",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Limpeza das estações a cada 45 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "3"
+          },
+          {
+            "question": "Conferência dos sensores a cada 45 minutos",
+            "expected": "base",
+            "best": "3",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "3"
+          },
+          {
+            "question": "Triagem de gravações pela data de emissão",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Triagem de gravações por assunto",
+            "expected": "base",
+            "best": "4",
+            "score": 0.0,
+            "margin": 0.0,
+            "route": "base"
+          },
+          {
+            "question": "Digitalização de gravações pela data de recebimento",
+            "expected": "base",
+            "best": "4",
+            "score": 0.6666666666666666,
+            "margin": 0.6666666666666666,
+            "route": "4"
+          }
+        ]
+      }
+    }
+  }
+}

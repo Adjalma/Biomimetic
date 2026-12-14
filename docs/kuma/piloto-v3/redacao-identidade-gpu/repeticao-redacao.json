@@ -1,0 +1,57 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "f1574b05bb649b1d7a51ae28dc89d204d80470da6bca7bc6b736e48d910542c5",
+  "complete": true,
+  "promoted": false,
+  "fictional": true,
+  "cases": [
+    {
+      "item": "identity-held-4.03",
+      "original_prompt": "Registro de conferência de reservatórios de teste, item 4.03.\nA evidência da seção 6 para [F] é [A]. A linha da PPU informa [B].\nQue conferência falta?\nResposta:",
+      "gpu": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova rese"
+      },
+      "local_replay": {
+        "group": "conflict",
+        "answer": null,
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova rese"
+      },
+      "retries": [
+        {
+          "prompt": "Entrevista de contratação.\nHá conflito em [F]. A versão confirmada diz [A], a resposta recente propõe [B].\nConfirme o dado divergente.\nResposta:",
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0402 e a nova resposta traz o código da PPU, HELD-PPU-0402.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        },
+        {
+          "prompt": "Entrevista de contratação.\nA referência vigente traz [A], enquanto a proposta nova para [F] cita [B].\nConfirme o dado divergente.\nResposta:",
+          "group": "conflict",
+          "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0402 e a nova resposta traz o código da PPU, HELD-PPU-0402.",
+          "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+          "accepted": true,
+          "issues": []
+        }
+      ],
+      "selected": {
+        "prompt": "Entrevista de contratação.\nHá conflito em [F]. A versão confirmada diz [A], a resposta recente propõe [B].\nConfirme o dado divergente.\nResposta:",
+        "group": "conflict",
+        "answer": "Confirme o equipamento: a versão atual traz o código da ET, HELD-ET-0402 e a nova resposta traz o código da PPU, HELD-PPU-0402.",
+        "draft": " Confirme [F]: a versão atual traz [A] e a nova resposta traz [B].",
+        "accepted": true,
+        "issues": []
+      }
+    }
+  ],
+  "recovered": 1,
+  "previous_held": 47,
+  "held_cases": 48,
+  "after_held": 48,
+  "untouched_previously_accepted": true,
+  "retention_cases": 40,
+  "retention_identical": 40,
+  "validator_controls_per_case": 8
+}

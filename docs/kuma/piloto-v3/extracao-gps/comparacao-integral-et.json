@@ -1,0 +1,250 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "passed": 11,
+  "checks": {
+    "mixed_counts": true,
+    "natural_summary": true,
+    "numeric_order": true,
+    "exact_quote": true,
+    "side_and_reference": true,
+    "pending_not_removed_or_added": true,
+    "same_date_two_snapshots": true,
+    "same_snapshot": true,
+    "stale_snapshot": true,
+    "different_document": true,
+    "explicit_order": true
+  },
+  "cases": {
+    "mixed": {
+      "status": "partial",
+      "route": "ET-revision-comparison",
+      "answer": "Comparei 19 seções. Alteradas: 1. Adicionadas: 1. Removidas: 1. Iguais: 13. Para revisão: 3.",
+      "counts": {
+        "modified": 1,
+        "added": 1,
+        "removed": 1,
+        "unchanged": 13,
+        "review": 3
+      },
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-anterior.json",
+          "document_sha256": "8d68c45d063d40587a8c366a5c16fdf97847ae0c5f8f348601bd3ffe16489a4e"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-posterior.json",
+          "document_sha256": "356817cfb7446d3700ebc2dd8eace9f761639ac0b8592719d469345c8623ae4f"
+        }
+      },
+      "changes": [
+        {
+          "section": "7.2",
+          "change": "modified",
+          "answer": "O trecho da seção 7.2 mudou. Antes: “Entregar planilha com a posição original das matrizes.” Depois: “Entregar planilha com a posição validada das matrizes.”",
+          "evidence": {
+            "before": {
+              "text": "Entregar planilha com a posição original das matrizes.",
+              "quote": "Entregar planilha com a posição original das matrizes.",
+              "source": "et-anterior.json",
+              "ref": "7.2",
+              "page": null
+            },
+            "after": {
+              "text": "Entregar planilha com a posição validada das matrizes.",
+              "quote": "Entregar planilha com a posição validada das matrizes.",
+              "source": "et-posterior.json",
+              "ref": "7.2",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.2.1",
+          "change": "removed",
+          "answer": "A seção 7.2.1 aparece apenas na primeira revisão. Antes: “Anexar lista numerada de caixas.”",
+          "evidence": {
+            "before": {
+              "text": "Anexar lista numerada de caixas.",
+              "quote": "Anexar lista numerada de caixas.",
+              "source": "et-anterior.json",
+              "ref": "7.2.1",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.3",
+          "change": "added",
+          "answer": "A seção 7.3 aparece apenas na segunda revisão. Depois: “Anexar matriz de rastreabilidade.”",
+          "evidence": {
+            "after": {
+              "text": "Anexar matriz de rastreabilidade.",
+              "quote": "Anexar matriz de rastreabilidade.",
+              "source": "et-posterior.json",
+              "ref": "7.3",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pending": [
+        {
+          "section": "7.10",
+          "reason": "evidence_missing"
+        },
+        {
+          "section": "7.11",
+          "reason": "gps_conflicting_section"
+        },
+        {
+          "section": "14",
+          "reason": "unsupported_section_number"
+        }
+      ]
+    },
+    "same": {
+      "status": "answered",
+      "route": "ET-revision-comparison",
+      "answer": "Comparei 17 seções. Alteradas: 0. Adicionadas: 0. Removidas: 0. Iguais: 17. Para revisão: 0.",
+      "counts": {
+        "modified": 0,
+        "added": 0,
+        "removed": 0,
+        "unchanged": 17,
+        "review": 0
+      },
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-anterior.json",
+          "document_sha256": "8d68c45d063d40587a8c366a5c16fdf97847ae0c5f8f348601bd3ffe16489a4e"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-posterior.json",
+          "document_sha256": "8d68c45d063d40587a8c366a5c16fdf97847ae0c5f8f348601bd3ffe16489a4e"
+        }
+      },
+      "changes": [],
+      "pending": []
+    },
+    "stale": {
+      "status": "review",
+      "reason": "gps_snapshot_mismatch",
+      "answer": "O documento do GPS diverge da versão selecionada. Confirme a revisão antes de consultar.",
+      "route": "ET-revision-comparison"
+    },
+    "other": {
+      "status": "review",
+      "reason": "gps_revision_document_mismatch",
+      "answer": "Preciso de revisão para confirmar os dados deste contrato.",
+      "route": "ET-revision-comparison"
+    },
+    "reverse": {
+      "status": "partial",
+      "route": "ET-revision-comparison",
+      "answer": "Comparei 19 seções. Alteradas: 1. Adicionadas: 1. Removidas: 1. Iguais: 13. Para revisão: 3.",
+      "counts": {
+        "modified": 1,
+        "added": 1,
+        "removed": 1,
+        "unchanged": 13,
+        "review": 3
+      },
+      "documents": {
+        "before": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-anterior.json",
+          "document_sha256": "356817cfb7446d3700ebc2dd8eace9f761639ac0b8592719d469345c8623ae4f"
+        },
+        "after": {
+          "id": "et-ficticia-matrizes-tipograficas",
+          "updated_at": "2026-12-13T16:00:00Z",
+          "status": "approved",
+          "source": "et-posterior.json",
+          "document_sha256": "8d68c45d063d40587a8c366a5c16fdf97847ae0c5f8f348601bd3ffe16489a4e"
+        }
+      },
+      "changes": [
+        {
+          "section": "7.2",
+          "change": "modified",
+          "answer": "O trecho da seção 7.2 mudou. Antes: “Entregar planilha com a posição validada das matrizes.” Depois: “Entregar planilha com a posição original das matrizes.”",
+          "evidence": {
+            "before": {
+              "text": "Entregar planilha com a posição validada das matrizes.",
+              "quote": "Entregar planilha com a posição validada das matrizes.",
+              "source": "et-anterior.json",
+              "ref": "7.2",
+              "page": null
+            },
+            "after": {
+              "text": "Entregar planilha com a posição original das matrizes.",
+              "quote": "Entregar planilha com a posição original das matrizes.",
+              "source": "et-posterior.json",
+              "ref": "7.2",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.2.1",
+          "change": "added",
+          "answer": "A seção 7.2.1 aparece apenas na segunda revisão. Depois: “Anexar lista numerada de caixas.”",
+          "evidence": {
+            "after": {
+              "text": "Anexar lista numerada de caixas.",
+              "quote": "Anexar lista numerada de caixas.",
+              "source": "et-posterior.json",
+              "ref": "7.2.1",
+              "page": null
+            }
+          }
+        },
+        {
+          "section": "7.3",
+          "change": "removed",
+          "answer": "A seção 7.3 aparece apenas na primeira revisão. Antes: “Anexar matriz de rastreabilidade.”",
+          "evidence": {
+            "before": {
+              "text": "Anexar matriz de rastreabilidade.",
+              "quote": "Anexar matriz de rastreabilidade.",
+              "source": "et-anterior.json",
+              "ref": "7.3",
+              "page": null
+            }
+          }
+        }
+      ],
+      "pending": [
+        {
+          "section": "7.10",
+          "reason": "evidence_missing"
+        },
+        {
+          "section": "7.11",
+          "reason": "gps_conflicting_section"
+        },
+        {
+          "section": "14",
+          "reason": "unsupported_section_number"
+        }
+      ]
+    }
+  }
+}

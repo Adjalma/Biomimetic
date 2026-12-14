@@ -12,6 +12,7 @@ import pytest
 import torch
 
 from kuma_native.data import batch, episodes, read_examples
+from kuma_native.grounded_reply import exact_reply_prefix
 from kuma_native.learning import adapt, evaluate, loss, reptile_step
 from kuma_native.model import ByteCodec, ModelConfig, NativeLM
 from kuma_native.gguf_export import export_gguf
@@ -102,6 +103,34 @@ def test_no_implicit_generation_readiness() -> None:
     assert isinstance(model.generate("teste", 4), str)
     with pytest.raises(ValueError):
         model.generate("teste", 192)
+
+
+def test_batched_greedy_matches_individual_prompts() -> None:
+    torch.manual_seed(628)
+    model = NativeLM(ModelConfig(context=64))
+    prompts = ['ET', 'Verifique a medição.', '']
+    for utf8 in (False, True):
+        expected = [model.generate(prompt, 9, valid_utf8=utf8) for prompt in prompts]
+        assert model.generate_many(prompts, 9, valid_utf8=utf8) == expected
+
+
+def test_exact_reply_checker_keeps_greedy_utf8_text_and_can_reject_early(monkeypatch):
+    model = tiny().eval()
+    outputs = [' À medição. ', ' À medição falhou.']
+    stream = iter(zip(*([*ByteCodec.encode(value), ByteCodec.eos, *([ByteCodec.eos] * 20)] for value in outputs)))
+
+    def forward(ids, caches, *, valid_tokens):
+        choices = next(stream)
+        scores = torch.full((*ids.shape, model.cfg.vocab), -torch.inf)
+        for row, token in enumerate(choices):
+            scores[row, -1, token] = 0.
+        return scores, ()
+
+    monkeypatch.setattr(model, 'forward_cached', forward)
+    guard = exact_reply_prefix(['à medição.'])
+    checked = model.generate_many(['ET', 'PPU'], 30, valid_utf8=True, prefix_ok=guard)
+    assert checked == [outputs[0], ' À medição ']
+    assert not guard(checked[1])
 
 
 @pytest.mark.parametrize("change", ["hash", "role", "split", "empty", "duplicate_id", "outside", "unreviewed", "family_leak", "source_leak", "content_leak"])
@@ -206,3 +235,14 @@ def test_cli_supervised_baseline(dataset, tmp_path) -> None:
                     "--method", "supervised", "--allow-synthetic-test"], check=True,
                    capture_output=True, timeout=60)
     assert json.loads((output / "report.json").read_text())["method"] == "supervised"
+
+
+def test_kv_cache_equivalent_to_full_decoder():
+    model = tiny().eval()
+    ids = torch.tensor([[1, 34, 89, 45, 12, 9], [1, 5, 43, 9, 91, 20]])
+    logits, caches = model.forward_cached(ids[:, :3])
+    torch.testing.assert_close(logits, model(ids[:, :3]))
+    for i in range(3, ids.shape[1]):
+        logits, caches = model.forward_cached(ids[:, i:i+1], caches)
+        torch.testing.assert_close(logits[:, -1], model(ids[:, :i+1])[:, -1], atol=1e-6, rtol=1e-4)
+    assert model.generate('teste', 16) == model.generate('teste', 16, use_cache=False)

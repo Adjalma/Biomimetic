@@ -1,0 +1,416 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "678525ac50c7543189d71aa57cf8d4e85506a0f94ba95796d60b70ba087be47a",
+  "cases": [
+    {
+      "key": "conservação de moldes de encadernação/query/1",
+      "family": "conservação de moldes de encadernação",
+      "values": {
+        "F": "o número da ordem de serviço",
+        "H": "000731-B"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        }
+      },
+      "exact": {
+        "active_direct": false,
+        "active_normalized": true,
+        "sequential_before": true,
+        "sequential_after": true,
+        "reptile_before": false,
+        "reptile_after": false
+      }
+    },
+    {
+      "key": "conservação de moldes de encadernação/query/2",
+      "family": "conservação de moldes de encadernação",
+      "values": {
+        "F": "a unidade de medição",
+        "H": "caixas de guarda"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": null,
+          "draft": " Confirme [F] da nova demanda. A refi"
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        }
+      },
+      "exact": {
+        "active_direct": false,
+        "active_normalized": true,
+        "sequential_before": true,
+        "sequential_after": true,
+        "reptile_before": false,
+        "reptile_after": false
+      }
+    },
+    {
+      "key": "conservação de moldes de encadernação/query/3",
+      "family": "conservação de moldes de encadernação",
+      "values": {
+        "F": "a instalação de triagem",
+        "H": "Sala Sépia"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": "Confirme a instalação de triagem da nova demanda. A referência anterior registra Sala Sépia.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra Sala Sépia para a instalação de triagem. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": null,
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H] "
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": null,
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H] "
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": "Confirme a instalação de triagem da nova demanda. A referência anterior registra Sala Sépia.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": "Confirme a instalação de triagem da nova demanda. A referência anterior registra Sala Sépia.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        }
+      },
+      "exact": {
+        "active_direct": true,
+        "active_normalized": true,
+        "sequential_before": false,
+        "sequential_after": false,
+        "reptile_before": true,
+        "reptile_after": true
+      }
+    },
+    {
+      "key": "conservação de moldes de encadernação/query/4",
+      "family": "conservação de moldes de encadernação",
+      "values": {
+        "F": "o prazo de inspeção",
+        "H": "14 dias após a ordem"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra 14 dias após a ordem para o prazo de inspeção. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        }
+      },
+      "exact": {
+        "active_direct": true,
+        "active_normalized": true,
+        "sequential_before": true,
+        "sequential_after": true,
+        "reptile_before": true,
+        "reptile_after": true
+      }
+    },
+    {
+      "key": "inventário de pranchas de relevo/query/1",
+      "family": "inventário de pranchas de relevo",
+      "values": {
+        "F": "o número da ordem de serviço",
+        "H": "000731-B"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": "O histórico registra 000731-B para o número da ordem de serviço. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        }
+      },
+      "exact": {
+        "active_direct": true,
+        "active_normalized": true,
+        "sequential_before": true,
+        "sequential_after": true,
+        "reptile_before": false,
+        "reptile_after": false
+      }
+    },
+    {
+      "key": "inventário de pranchas de relevo/query/2",
+      "family": "inventário de pranchas de relevo",
+      "values": {
+        "F": "a unidade de medição",
+        "H": "caixas de guarda"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] d"
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": "O histórico registra caixas de guarda para a unidade de medição. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        }
+      },
+      "exact": {
+        "active_direct": true,
+        "active_normalized": true,
+        "sequential_before": true,
+        "sequential_after": true,
+        "reptile_before": false,
+        "reptile_after": true
+      }
+    },
+    {
+      "key": "inventário de pranchas de relevo/query/3",
+      "family": "inventário de pranchas de relevo",
+      "values": {
+        "F": "a instalação de triagem",
+        "H": "Sala Sépia"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] a"
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra Sala Sépia para a instalação de triagem. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] a"
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] a"
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] a"
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": null,
+          "draft": " O histórico registra [H] a"
+        }
+      },
+      "exact": {
+        "active_direct": false,
+        "active_normalized": true,
+        "sequential_before": false,
+        "sequential_after": false,
+        "reptile_before": false,
+        "reptile_after": false
+      }
+    },
+    {
+      "key": "inventário de pranchas de relevo/query/4",
+      "family": "inventário de pranchas de relevo",
+      "values": {
+        "F": "o prazo de inspeção",
+        "H": "14 dias após a ordem"
+      },
+      "outcomes": {
+        "active_direct": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "active_normalized": {
+          "group": "historic",
+          "answer": "O histórico registra 14 dias após a ordem para o prazo de inspeção. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_before": {
+          "group": "historic",
+          "answer": "O histórico registra 14 dias após a ordem para o prazo de inspeção. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "sequential_after": {
+          "group": "historic",
+          "answer": "O histórico registra 14 dias após a ordem para o prazo de inspeção. Qual informação vale para a demanda atual?",
+          "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+        },
+        "reptile_before": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        },
+        "reptile_after": {
+          "group": "historic",
+          "answer": "Confirme o prazo de inspeção da nova demanda. A referência anterior registra 14 dias após a ordem.",
+          "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+        }
+      },
+      "exact": {
+        "active_direct": true,
+        "active_normalized": true,
+        "sequential_before": true,
+        "sequential_after": true,
+        "reptile_before": true,
+        "reptile_after": true
+      }
+    }
+  ],
+  "counts": {
+    "active_direct": 5,
+    "active_normalized": 8,
+    "sequential_before": 6,
+    "sequential_after": 6,
+    "reptile_before": 3,
+    "reptile_after": 4
+  },
+  "controls": {
+    "sequential": {
+      "evaluations": 8,
+      "different_from_active": 0,
+      "unique_controls_different_from_active": 0,
+      "changed_during_adaptation": 0
+    },
+    "reptile": {
+      "evaluations": 8,
+      "different_from_active": 0,
+      "unique_controls_different_from_active": 0,
+      "changed_during_adaptation": 0
+    }
+  },
+  "reptile_gains_also_normalized": 1
+}

@@ -1,0 +1,460 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "ae97ce4ec9cb227ee127fe33c954e0771b8b2b932f46e707a59a4d0cf567004a",
+  "complete": true,
+  "promoted": false,
+  "held": [
+    {
+      "et": "Medir a pressão a cada 45 minutos no posto de ensaio.",
+      "equivalent": "Aferir a pressão no posto de ensaio em intervalos de 2700 segundos.",
+      "change": "Aferir o volume no posto de ensaio em intervalos de 2700 segundos.",
+      "expected_field": "quantity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "quantity",
+          "et": "pressão",
+          "ppu": "volume"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "et": "Registrar a abertura da gaveta de amostras.",
+      "equivalent": "Anotar o instante de abrir a gaveta de amostras.",
+      "change": "Anotar o instante de fechar a gaveta de amostras.",
+      "expected_field": "activity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "activity",
+          "et": "abertura",
+          "ppu": "fechar"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "et": "Checar a posição do marcador no quadro de ensaio.",
+      "equivalent": "Verificar a posição do marcador no quadro de ensaio.",
+      "change": "Verificar a cor do marcador no quadro de ensaio.",
+      "expected_field": "quantity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "quantity",
+          "et": "posição",
+          "ppu": "cor"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "et": "Inspecionar a moldura do indicador no fim do turno.",
+      "equivalent": "Fazer a vistoria da moldura do indicador no fim do turno.",
+      "change": "Substituir a moldura do indicador no fim do turno.",
+      "expected_field": "activity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "activity",
+          "et": "Inspecionar",
+          "ppu": "Substituir"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "et": "Coletar amostras do filtro durante a conferência.",
+      "equivalent": "Fazer a coleta de amostras do filtro durante a conferência.",
+      "change": "Fazer o descarte de amostras do filtro durante a conferência.",
+      "expected_field": "activity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "activity",
+          "et": "Coletar",
+          "ppu": "descarte"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "et": "Fotografar a chapa após cada ensaio.",
+      "equivalent": "Fazer uma fotografia da chapa ao fim de cada ensaio.",
+      "change": "Fazer a filmagem da chapa ao fim de cada ensaio.",
+      "expected_field": "activity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "activity",
+          "et": "Fotografar",
+          "ppu": "filmagem"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "et": "Aferir a vibração no suporte durante a parada.",
+      "equivalent": "Medir a vibração no suporte durante a parada.",
+      "change": "Medir o ruído no suporte durante a parada.",
+      "expected_field": "quantity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "quantity",
+          "et": "vibração",
+          "ppu": "ruído"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "et": "Medir a vazão no retorno do circuito a cada 6 minutos.",
+      "equivalent": "Mensurar a vazão a cada 360 segundos no retorno do circuito.",
+      "change": "Mensurar a temperatura a cada 360 segundos no retorno do circuito.",
+      "expected_field": "quantity",
+      "equivalent_conflicts": [],
+      "change_conflicts": [
+        {
+          "field": "quantity",
+          "et": "vazão",
+          "ppu": "temperatura"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "passed": 8,
+  "ambiguous": [
+    {
+      "et": "Registrar pressão e volume na entrada.",
+      "ppu": "Registrar pressão e vazão na entrada.",
+      "conflicts": []
+    },
+    {
+      "et": "Inspecionar o medidor.",
+      "ppu": "Registrar o que aconteceu com o medidor.",
+      "conflicts": []
+    },
+    {
+      "et": "Fotografar e filmar a etapa.",
+      "ppu": "Filmar a etapa.",
+      "conflicts": []
+    }
+  ],
+  "arms": {
+    "binary_sequential": {
+      "held": {
+        "newly_blocked": [
+          {
+            "et": "Aferir o volume na saída do tanque a cada 80 minutos.",
+            "ppu": "Medir a pressão na saída do tanque a cada 4800 segundos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "volume",
+                "ppu": "pressão"
+              }
+            ]
+          },
+          {
+            "et": "Registrar a abertura da válvula em intervalos de 1 hora e 45 minutos.",
+            "ppu": "Anotar o fechamento da válvula a cada 105 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "abertura",
+                "ppu": "fechamento"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Checar a posição do indicador a cada 90 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "cor",
+                "ppu": "posição"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Trocar o indicador a cada 1,5 hora.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "Conferir",
+                "ppu": "Trocar"
+              }
+            ]
+          },
+          {
+            "et": "Medir a vibração do motor a cada 180 segundos durante a partida.",
+            "ppu": "Aferir o ruído do motor em intervalos de 3 minutos durante a partida.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "vibração",
+                "ppu": "ruído"
+              }
+            ]
+          }
+        ],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 7,
+        "false_equivalences_after": 2
+      },
+      "retention": {
+        "newly_blocked": [],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 0,
+        "false_equivalences_after": 0
+      }
+    },
+    "binary_reptile": {
+      "held": {
+        "newly_blocked": [
+          {
+            "et": "Aferir o volume na saída do tanque a cada 80 minutos.",
+            "ppu": "Medir a pressão na saída do tanque a cada 4800 segundos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "volume",
+                "ppu": "pressão"
+              }
+            ]
+          },
+          {
+            "et": "Recolher amostras da caixa de inspeção a cada 150 minutos.",
+            "ppu": "Descartar amostras da caixa de inspeção em intervalos de 2,5 horas.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "Recolher",
+                "ppu": "Descartar"
+              }
+            ]
+          },
+          {
+            "et": "Registrar a abertura da válvula em intervalos de 1 hora e 45 minutos.",
+            "ppu": "Anotar o fechamento da válvula a cada 105 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "abertura",
+                "ppu": "fechamento"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Checar a posição do indicador a cada 90 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "cor",
+                "ppu": "posição"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Trocar o indicador a cada 1,5 hora.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "Conferir",
+                "ppu": "Trocar"
+              }
+            ]
+          },
+          {
+            "et": "Medir a vibração do motor a cada 180 segundos durante a partida.",
+            "ppu": "Aferir o ruído do motor em intervalos de 3 minutos durante a partida.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "vibração",
+                "ppu": "ruído"
+              }
+            ]
+          }
+        ],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 10,
+        "false_equivalences_after": 4
+      },
+      "retention": {
+        "newly_blocked": [],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 0,
+        "false_equivalences_after": 0
+      }
+    },
+    "pairwise_sequential": {
+      "held": {
+        "newly_blocked": [
+          {
+            "et": "Aferir o volume na saída do tanque a cada 80 minutos.",
+            "ppu": "Medir a pressão na saída do tanque a cada 4800 segundos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "volume",
+                "ppu": "pressão"
+              }
+            ]
+          },
+          {
+            "et": "Registrar a abertura da válvula em intervalos de 1 hora e 45 minutos.",
+            "ppu": "Anotar o fechamento da válvula a cada 105 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "abertura",
+                "ppu": "fechamento"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Checar a posição do indicador a cada 90 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "cor",
+                "ppu": "posição"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Trocar o indicador a cada 1,5 hora.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "Conferir",
+                "ppu": "Trocar"
+              }
+            ]
+          }
+        ],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 4,
+        "false_equivalences_after": 0
+      },
+      "retention": {
+        "newly_blocked": [],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 0,
+        "false_equivalences_after": 0
+      }
+    },
+    "pairwise_reptile": {
+      "held": {
+        "newly_blocked": [
+          {
+            "et": "Aferir o volume na saída do tanque a cada 80 minutos.",
+            "ppu": "Medir a pressão na saída do tanque a cada 4800 segundos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "volume",
+                "ppu": "pressão"
+              }
+            ]
+          },
+          {
+            "et": "Recolher amostras da caixa de inspeção a cada 150 minutos.",
+            "ppu": "Descartar amostras da caixa de inspeção em intervalos de 2,5 horas.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "Recolher",
+                "ppu": "Descartar"
+              }
+            ]
+          },
+          {
+            "et": "Registrar a abertura da válvula em intervalos de 1 hora e 45 minutos.",
+            "ppu": "Anotar o fechamento da válvula a cada 105 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "abertura",
+                "ppu": "fechamento"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Checar a posição do indicador a cada 90 minutos.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "cor",
+                "ppu": "posição"
+              }
+            ]
+          },
+          {
+            "et": "Conferir a cor do indicador a cada 5400 segundos.",
+            "ppu": "Trocar o indicador a cada 1,5 hora.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "activity",
+                "et": "Conferir",
+                "ppu": "Trocar"
+              }
+            ]
+          },
+          {
+            "et": "Medir a vibração do motor a cada 180 segundos durante a partida.",
+            "ppu": "Aferir o ruído do motor em intervalos de 3 minutos durante a partida.",
+            "equivalent": false,
+            "conflicts": [
+              {
+                "field": "quantity",
+                "et": "vibração",
+                "ppu": "ruído"
+              }
+            ]
+          }
+        ],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 9,
+        "false_equivalences_after": 3
+      },
+      "retention": {
+        "newly_blocked": [],
+        "lost_equivalents": 0,
+        "false_equivalences_before": 0,
+        "false_equivalences_after": 0
+      }
+    }
+  }
+}

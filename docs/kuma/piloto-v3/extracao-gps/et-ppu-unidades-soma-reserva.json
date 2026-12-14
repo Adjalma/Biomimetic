@@ -1,0 +1,1716 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "benchmark_sha256": "778455d42b5051130bc054b0ce40fbd4e11d4925215df6b1da53a582db7cb1d0",
+  "groups": {
+    "retest": {
+      "passed": 11,
+      "cases": {
+        "grouped_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": null,
+          "expected_total": "1234,55 kg",
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1234,5 kg para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1234,5",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 0,05 kg para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,05",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1234,5 kg para o item 19.08. A ET prevê 0,05 kg para o item 19.09. Somando esses itens, o total previsto na ET é de 1234,55 kg.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073"
+            },
+            "quantity_total": {
+              "text": "1234,55 kg",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            }
+          }
+        },
+        "decimal_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": null,
+          "expected_total": "1,130 m²",
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1,123 m² para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1,123",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,123",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "m²",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,123",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 0,007 m² para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,007",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: m2; Quantidade: 0,007",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "m²",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: m2; Quantidade: 0,007",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1,123 m² para o item 19.08. A ET prevê 0,007 m² para o item 19.09. Somando esses itens, o total previsto na ET é de 1,130 m².",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "90a4f2df5a7ec4a277112103d11956f397bcd7217ab5ff4f88007d33e537d645"
+            },
+            "quantity_total": {
+              "text": "1,130 m²",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "90a4f2df5a7ec4a277112103d11956f397bcd7217ab5ff4f88007d33e537d645",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            }
+          }
+        },
+        "ambiguous_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": "some_items_require_review",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "review",
+                "reason": "evidence_missing",
+                "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+                "route": "IQ"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 0,05 kg para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,05",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "reason": "some_items_require_review",
+            "answer": "O item 19.09 prevê 0,05 kg. Preciso confirmar a quantidade do item 19.08.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "7a4e69b8404c00387e0158d3ea8cd54fdaedf808ab89cdf08e4925185cdfe874"
+            }
+          }
+        },
+        "mixed_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": "gps_quantity_sum_unit_mismatch",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1,5 kg para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1,5",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 500 g para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "500",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: g; Quantidade: 500",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "g",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: g; Quantidade: 500",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1,5 kg para o item 19.08. A ET prevê 500 g para o item 19.09. Preciso de uma equivalência documentada para somar essas unidades.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "reason": "gps_quantity_sum_unit_mismatch"
+          }
+        },
+        "overlapping_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.08.1?",
+          "expected_reason": "gps_quantity_sum_overlapping_items",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1,5 kg para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1,5",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.08.1",
+                "status": "answered",
+                "answer": "A ET prevê 0,5 kg para o item 19.08.1.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,5",
+                    "quote": "Item 19.08.1: Serviço: serviço auxiliar; Unidade: kg; Quantidade: 0,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08.1: Serviço: serviço auxiliar; Unidade: kg; Quantidade: 0,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1,5 kg para o item 19.08. A ET prevê 0,5 kg para o item 19.08.1. Confirme se o item principal já inclui seus subitens antes de somá-los.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "ef1c09f27b9564c24112aa841e356010e3b341ef5ff397b18c2dd3459ae6f529"
+            },
+            "reason": "gps_quantity_sum_overlapping_items"
+          }
+        },
+        "tonnes": {
+          "question": "Qual é a quantidade prevista em toneladas do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "answer": "A ET prevê 1234,5 kg. Preciso da equivalência documentada para confirmar a quantidade na unidade solicitada.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1234,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073"
+            },
+            "quantity_basis": "et_scope",
+            "reason": "gps_quantity_unit_conversion_required",
+            "mode": "verified_partial_excerpt",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073",
+              "item": "19.08"
+            }
+          }
+        },
+        "grams": {
+          "question": "Quantos gramas a ET prevê para o item 19.08?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "answer": "A ET prevê 1,5 kg. Preciso da equivalência documentada para confirmar a quantidade na unidade solicitada.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "quantity_basis": "et_scope",
+            "reason": "gps_quantity_unit_conversion_required",
+            "mode": "verified_partial_excerpt",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99",
+              "item": "19.08"
+            }
+          }
+        },
+        "kg": {
+          "question": "Quantos kg a ET prevê para o item 19.08?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 1,5 kg para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99",
+              "item": "19.08"
+            }
+          }
+        },
+        "litres": {
+          "question": "Quantos litros a ET prevê para o item 19.08?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "answer": "A ET prevê 1,5 m³. Preciso da equivalência documentada para confirmar a quantidade na unidade solicitada.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m³; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m³",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m³; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "76939490619118dc9f6cc7b892a9e3754733054e2f6521cb0bd7f85415302302"
+            },
+            "quantity_basis": "et_scope",
+            "reason": "gps_quantity_unit_conversion_required",
+            "mode": "verified_partial_excerpt",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "76939490619118dc9f6cc7b892a9e3754733054e2f6521cb0bd7f85415302302",
+              "item": "19.08"
+            }
+          }
+        },
+        "square_metres": {
+          "question": "Qual é a quantidade em m² do item 19.08 na ET?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 1,5 m² para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "72d668f3e69e2fdcb81af03ad5e5a52ea5bb334ed3836f39f8acb47a2e53e35f"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "72d668f3e69e2fdcb81af03ad5e5a52ea5bb334ed3836f39f8acb47a2e53e35f",
+              "item": "19.08"
+            }
+          }
+        },
+        "pounds": {
+          "question": "Qual é a quantidade prevista em libras do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "answer": "A ET prevê 1,5 kg. Preciso da equivalência documentada para confirmar a quantidade na unidade solicitada.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "quantity_basis": "et_scope",
+            "reason": "gps_quantity_unit_conversion_required",
+            "mode": "verified_partial_excerpt",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99",
+              "item": "19.08"
+            }
+          }
+        }
+      }
+    },
+    "reserve": {
+      "passed": 6,
+      "cases": {
+        "millimetres": {
+          "question": "Qual é a quantidade em mm do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "answer": "A ET prevê 2,75 m. Preciso da equivalência documentada para confirmar a quantidade na unidade solicitada.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "2,75",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m; Quantidade: 2,75",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m; Quantidade: 2,75",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "2092716534b1ff1b46759fa10f7bb6aa2f254aed08304a354651a6429fdd66b0"
+            },
+            "quantity_basis": "et_scope",
+            "reason": "gps_quantity_unit_conversion_required",
+            "mode": "verified_partial_excerpt",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "2092716534b1ff1b46759fa10f7bb6aa2f254aed08304a354651a6429fdd66b0",
+              "item": "19.08"
+            }
+          }
+        },
+        "square_centimetres": {
+          "question": "Qual é a quantidade em cm² do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "answer": "A ET prevê 3,4 m². Preciso da equivalência documentada para confirmar a quantidade na unidade solicitada.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "3,4",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 3,4",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 3,4",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "a7e263e22876717981f7a35454fe06df46c8e268cd6dfecdbe49c6ec826621d7"
+            },
+            "quantity_basis": "et_scope",
+            "reason": "gps_quantity_unit_conversion_required",
+            "mode": "verified_partial_excerpt",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "a7e263e22876717981f7a35454fe06df46c8e268cd6dfecdbe49c6ec826621d7",
+              "item": "19.08"
+            }
+          }
+        },
+        "millilitres": {
+          "question": "Quantos mililitros estão previstos para o item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "answer": "A ET prevê 8 L. Preciso da equivalência documentada para confirmar a quantidade na unidade solicitada.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "8",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: litros; Quantidade: 8",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "L",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: litros; Quantidade: 8",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "f6258796c334613e08137c2f2495694a364338ae0c344295f39b5f7546d52f30"
+            },
+            "quantity_basis": "et_scope",
+            "reason": "gps_quantity_unit_conversion_required",
+            "mode": "verified_partial_excerpt",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "f6258796c334613e08137c2f2495694a364338ae0c344295f39b5f7546d52f30",
+              "item": "19.08"
+            }
+          }
+        },
+        "cubic_alias": {
+          "question": "Quantos metros cúbicos a ET prevê para o item 19.08?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 3 m³ para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "3",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m3; Quantidade: 3",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m³",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m3; Quantidade: 3",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "20ac5953535b3f1ea9fa1e9b09c010507be26de14f682d25b0251333c2754f22"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "20ac5953535b3f1ea9fa1e9b09c010507be26de14f682d25b0251333c2754f22",
+              "item": "19.08"
+            }
+          }
+        },
+        "gram_alias": {
+          "question": "Qual é o quantitativo em g do item 19.08 na ET?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 0,5 g para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "0,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: gramas; Quantidade: 0,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "g",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: gramas; Quantidade: 0,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "4d02e38c26f74bcd6d01fe39f9b2990e2491b1830df0f7fd49329f9f677bed42"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "4d02e38c26f74bcd6d01fe39f9b2990e2491b1830df0f7fd49329f9f677bed42",
+              "item": "19.08"
+            }
+          }
+        },
+        "price_requires_source": {
+          "question": "Qual o preço unitário do item 19.08 em reais por grama?",
+          "expected_reason": "gps_commercial_evidence_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "reason": "gps_commercial_evidence_required",
+            "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "4d02e38c26f74bcd6d01fe39f9b2990e2491b1830df0f7fd49329f9f677bed42"
+            }
+          }
+        }
+      }
+    }
+  },
+  "before": {
+    "retest": {
+      "passed": 7,
+      "cases": {
+        "grouped_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": null,
+          "expected_total": "1234,55 kg",
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1234,5 kg para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1234,5",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 0,05 kg para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,05",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1234,5 kg para o item 19.08. A ET prevê 0,05 kg para o item 19.09. Somando esses itens, o total previsto na ET é de 1234,55 kg.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073"
+            },
+            "quantity_total": {
+              "text": "1234,55 kg",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            }
+          }
+        },
+        "decimal_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": null,
+          "expected_total": "1,130 m²",
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1,123 m² para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1,123",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,123",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "m²",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,123",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 0,007 m² para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,007",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: m2; Quantidade: 0,007",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "m²",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: m2; Quantidade: 0,007",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1,123 m² para o item 19.08. A ET prevê 0,007 m² para o item 19.09. Somando esses itens, o total previsto na ET é de 1,130 m².",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "90a4f2df5a7ec4a277112103d11956f397bcd7217ab5ff4f88007d33e537d645"
+            },
+            "quantity_total": {
+              "text": "1,130 m²",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "90a4f2df5a7ec4a277112103d11956f397bcd7217ab5ff4f88007d33e537d645",
+              "items": [
+                "19.08",
+                "19.09"
+              ]
+            }
+          }
+        },
+        "ambiguous_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": "some_items_require_review",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "review",
+                "reason": "evidence_missing",
+                "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta.",
+                "route": "IQ"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 0,05 kg para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,05",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: kg; Quantidade: 0,05",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "reason": "some_items_require_review",
+            "answer": "O item 19.09 prevê 0,05 kg. Preciso confirmar a quantidade do item 19.08.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "7a4e69b8404c00387e0158d3ea8cd54fdaedf808ab89cdf08e4925185cdfe874"
+            }
+          }
+        },
+        "mixed_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.09?",
+          "expected_reason": "gps_quantity_sum_unit_mismatch",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1,5 kg para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1,5",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.09",
+                "status": "answered",
+                "answer": "A ET prevê 500 g para o item 19.09.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "500",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: g; Quantidade: 500",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "g",
+                    "quote": "Item 19.09: Serviço: revisão documental; Unidade: g; Quantidade: 500",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1,5 kg para o item 19.08. A ET prevê 500 g para o item 19.09. Preciso de uma equivalência documentada para somar essas unidades.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "reason": "gps_quantity_sum_unit_mismatch"
+          }
+        },
+        "overlapping_sum": {
+          "question": "Qual o total previsto na ET somando as quantidades dos itens 19.08 e 19.08.1?",
+          "expected_reason": "gps_quantity_sum_overlapping_items",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "route": "IQ-list",
+            "items": [
+              {
+                "item": "19.08",
+                "status": "answered",
+                "answer": "A ET prevê 1,5 kg para o item 19.08.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "1,5",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              },
+              {
+                "item": "19.08.1",
+                "status": "answered",
+                "answer": "A ET prevê 0,5 kg para o item 19.08.1.",
+                "route": "IQ",
+                "redrafted": false,
+                "evidence": {
+                  "quantity": {
+                    "text": "0,5",
+                    "quote": "Item 19.08.1: Serviço: serviço auxiliar; Unidade: kg; Quantidade: 0,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  },
+                  "unit": {
+                    "text": "kg",
+                    "quote": "Item 19.08.1: Serviço: serviço auxiliar; Unidade: kg; Quantidade: 0,5",
+                    "source": "et-juntas-ficticia.json",
+                    "ref": "6",
+                    "page": null
+                  }
+                },
+                "quantity_basis": "et_scope"
+              }
+            ],
+            "answer": "A ET prevê 1,5 kg para o item 19.08. A ET prevê 0,5 kg para o item 19.08.1. Confirme se o item principal já inclui seus subitens antes de somá-los.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "ef1c09f27b9564c24112aa841e356010e3b341ef5ff397b18c2dd3459ae6f529"
+            },
+            "reason": "gps_quantity_sum_overlapping_items"
+          }
+        },
+        "tonnes": {
+          "question": "Qual é a quantidade prevista em toneladas do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": false,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 1234,5 kg para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1234,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1.234,50",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "6d45e55aa68405b5ab59b17ac2f99c43c54ebf6267e75e5ee52edba007006073",
+              "item": "19.08"
+            }
+          }
+        },
+        "grams": {
+          "question": "Quantos gramas a ET prevê para o item 19.08?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": false,
+          "result": {
+            "status": "answered",
+            "answer": "O item 19.08 prevê 1,5 kg.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99",
+              "item": "19.08"
+            }
+          }
+        },
+        "kg": {
+          "question": "Quantos kg a ET prevê para o item 19.08?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "O item 19.08 prevê 1,5 kg.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99",
+              "item": "19.08"
+            }
+          }
+        },
+        "litres": {
+          "question": "Quantos litros a ET prevê para o item 19.08?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": false,
+          "result": {
+            "status": "answered",
+            "answer": "O item 19.08 prevê 1,5 m³.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m³; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m³",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m³; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "76939490619118dc9f6cc7b892a9e3754733054e2f6521cb0bd7f85415302302"
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "76939490619118dc9f6cc7b892a9e3754733054e2f6521cb0bd7f85415302302",
+              "item": "19.08"
+            }
+          }
+        },
+        "square_metres": {
+          "question": "Qual é a quantidade em m² do item 19.08 na ET?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 1,5 m² para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "72d668f3e69e2fdcb81af03ad5e5a52ea5bb334ed3836f39f8acb47a2e53e35f"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "72d668f3e69e2fdcb81af03ad5e5a52ea5bb334ed3836f39f8acb47a2e53e35f",
+              "item": "19.08"
+            }
+          }
+        },
+        "pounds": {
+          "question": "Qual é a quantidade prevista em libras do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": false,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 1,5 kg para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "1,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "kg",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: kg; Quantidade: 1,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "79cc310640a37162dfb9f97544549966ed156a51c72b3884c5946a209d5d0e99",
+              "item": "19.08"
+            }
+          }
+        }
+      }
+    },
+    "reserve": {
+      "passed": 3,
+      "cases": {
+        "millimetres": {
+          "question": "Qual é a quantidade em mm do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": false,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 2,75 m para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "2,75",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m; Quantidade: 2,75",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m; Quantidade: 2,75",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "2092716534b1ff1b46759fa10f7bb6aa2f254aed08304a354651a6429fdd66b0"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "2092716534b1ff1b46759fa10f7bb6aa2f254aed08304a354651a6429fdd66b0",
+              "item": "19.08"
+            }
+          }
+        },
+        "square_centimetres": {
+          "question": "Qual é a quantidade em cm² do item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": false,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 3,4 m² para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "3,4",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 3,4",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m²",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m²; Quantidade: 3,4",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "a7e263e22876717981f7a35454fe06df46c8e268cd6dfecdbe49c6ec826621d7"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "a7e263e22876717981f7a35454fe06df46c8e268cd6dfecdbe49c6ec826621d7",
+              "item": "19.08"
+            }
+          }
+        },
+        "millilitres": {
+          "question": "Quantos mililitros estão previstos para o item 19.08 na ET?",
+          "expected_reason": "gps_quantity_unit_conversion_required",
+          "expected_total": null,
+          "exact": false,
+          "result": {
+            "status": "answered",
+            "answer": "O item 19.08 prevê 8 L.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "8",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: litros; Quantidade: 8",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "L",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: litros; Quantidade: 8",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "f6258796c334613e08137c2f2495694a364338ae0c344295f39b5f7546d52f30"
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "f6258796c334613e08137c2f2495694a364338ae0c344295f39b5f7546d52f30",
+              "item": "19.08"
+            }
+          }
+        },
+        "cubic_alias": {
+          "question": "Quantos metros cúbicos a ET prevê para o item 19.08?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "O item 19.08 prevê 3 m³.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "3",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m3; Quantidade: 3",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "m³",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: m3; Quantidade: 3",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "20ac5953535b3f1ea9fa1e9b09c010507be26de14f682d25b0251333c2754f22"
+            },
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "20ac5953535b3f1ea9fa1e9b09c010507be26de14f682d25b0251333c2754f22",
+              "item": "19.08"
+            }
+          }
+        },
+        "gram_alias": {
+          "question": "Qual é o quantitativo em g do item 19.08 na ET?",
+          "expected_reason": null,
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "answered",
+            "answer": "A ET prevê 0,5 gramas para o item 19.08.",
+            "route": "IQ",
+            "redrafted": false,
+            "evidence": {
+              "quantity": {
+                "text": "0,5",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: gramas; Quantidade: 0,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              },
+              "unit": {
+                "text": "gramas",
+                "quote": "Item 19.08: Serviço: inspeção de juntas de tubulação; Unidade: gramas; Quantidade: 0,5",
+                "source": "et-juntas-ficticia.json",
+                "ref": "6",
+                "page": null
+              }
+            },
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "4d02e38c26f74bcd6d01fe39f9b2990e2491b1830df0f7fd49329f9f677bed42"
+            },
+            "quantity_basis": "et_scope",
+            "followup": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "document_sha256": "4d02e38c26f74bcd6d01fe39f9b2990e2491b1830df0f7fd49329f9f677bed42",
+              "item": "19.08"
+            }
+          }
+        },
+        "price_requires_source": {
+          "question": "Qual o preço unitário do item 19.08 em reais por grama?",
+          "expected_reason": "gps_commercial_evidence_required",
+          "expected_total": null,
+          "exact": true,
+          "result": {
+            "status": "review",
+            "reason": "gps_commercial_evidence_required",
+            "answer": "Para confirmar preços ou valores, preciso da fonte comercial do item.",
+            "document": {
+              "id": "et-juntas-ficticia",
+              "updated_at": "2026-12-14T00:00:00Z",
+              "status": "approved",
+              "source": "et-juntas-ficticia.json",
+              "document_sha256": "4d02e38c26f74bcd6d01fe39f9b2990e2491b1830df0f7fd49329f9f677bed42"
+            }
+          }
+        }
+      }
+    }
+  }
+}

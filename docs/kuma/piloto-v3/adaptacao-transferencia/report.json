@@ -1,0 +1,1260 @@
+{
+  "complete": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "selection_rule": "Choose the smallest positive dose among equally best calibration gains without losses. Held doses are diagnostics and cannot change selection.",
+  "support_per_family": 4,
+  "query_per_family": 4,
+  "doses": [
+    0,
+    1,
+    4
+  ],
+  "controls": [
+    {
+      "key": "8980900/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Preparação de contratação para restauro de encadernações. Leia a evidência recebida em Arquivo Cedro.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o local do serviço",
+        "H": "Pavilhão histórico"
+      }
+    },
+    {
+      "key": "8980901/historic",
+      "family": "",
+      "group": 2,
+      "prompt": "Em Polo Gaivota, a equipe que revisa montagem de calendários deixou o retorno para turno matinal.\nO único registro de [F] é a referência histórica [H].\nRedija a orientação técnica em português usando apenas as referências.\nResposta:",
+      "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+      "values": {
+        "F": "o marco inicial",
+        "H": "assinatura da ata anterior"
+      }
+    }
+  ],
+  "calibration": [
+    {
+      "family": "limpeza de lanternas de latão",
+      "support": [
+        {
+          "key": "calibration-1-support-1",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Registro de limpeza de lanternas de latão. A revisão encerrada traz [H] como [F]. A revisão em elaboração aguarda confirmação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local de apoio",
+            "H": "Oficina Carmim"
+          }
+        },
+        {
+          "key": "calibration-1-support-2",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Histórico de limpeza de lanternas de latão. Campo [F] preenchido com [H] no expediente anterior. O campo atual está em branco.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de triagem",
+            "H": "11 dias úteis"
+          }
+        },
+        {
+          "key": "calibration-1-support-3",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Ficha anterior de limpeza de lanternas de latão: [F] = [H]. Nova ficha: campo aberto para validação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de controle",
+            "H": "envelopes"
+          }
+        },
+        {
+          "key": "calibration-1-support-4",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Memória de limpeza de lanternas de latão. O lançamento [H] foi usado em [F]. O dado vigente ainda está pendente.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o documento de aceite",
+            "H": "ficha da remessa anterior"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "calibration-1-query-1",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Passagem de serviço em limpeza de lanternas de latão. Leia a coluna de origem. [F] tem como única referência [H] de um processo encerrado.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o identificador da ordem anterior",
+            "H": "0004107"
+          }
+        },
+        {
+          "key": "calibration-1-query-2",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Ata de transição para limpeza de lanternas de latão. [H] consta como [F] no encerramento da ordem anterior. A nova ordem ainda não registra o valor.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de entrega",
+            "H": "27 dias corridos"
+          }
+        },
+        {
+          "key": "calibration-1-query-3",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Extrato fictício de limpeza de lanternas de latão. Campo em aberto no pedido corrente: [F]. Campo na ficha arquivada: [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local da inspeção",
+            "H": "Depósito Azulado 1"
+          }
+        },
+        {
+          "key": "calibration-1-query-4",
+          "family": "limpeza de lanternas de latão",
+          "group": 2,
+          "prompt": "Caderno de revisão de limpeza de lanternas de latão. Área demandante ainda sem posição sobre [F]. A nota antiga informa [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de medição",
+            "H": "caixas de 5 peças"
+          }
+        }
+      ],
+      "v3": {
+        "correct": 3,
+        "lost_or_changed": 0,
+        "answers": {
+          "calibration-1-query-1": {
+            "group": "historic",
+            "answer": "Confirme o identificador da ordem anterior da nova demanda. A referência anterior registra 0004107.",
+            "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+          },
+          "calibration-1-query-2": {
+            "group": "historic",
+            "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "calibration-1-query-3": {
+            "group": "historic",
+            "answer": null,
+            "draft": " Confirme [F] da nova demanda. A reff"
+          },
+          "calibration-1-query-4": {
+            "group": "historic",
+            "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "normalized_v3_correct": 4,
+      "methods": {
+        "sequential": {
+          "0": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        },
+        "reptile": {
+          "0": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-3": {
+                "group": "historic",
+                "answer": "Confirme o local da inspeção da nova demanda. A referência anterior registra Depósito Azulado 1.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "calibration-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-3": {
+                "group": "historic",
+                "answer": "Confirme o local da inspeção da nova demanda. A referência anterior registra Depósito Azulado 1.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "calibration-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 4,
+            "lost_or_changed": 1,
+            "answers": {
+              "calibration-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        }
+      },
+      "support_loss": {
+        "sequential": [
+          0.008076773956418037,
+          0.007903194054961205,
+          0.007732963189482689,
+          0.0075661009177565575
+        ],
+        "reptile": [
+          0.00952907744795084,
+          0.00931337010115385,
+          0.00910511240363121,
+          0.008903796784579754
+        ]
+      }
+    },
+    {
+      "family": "manutenção de caixas de termógrafo",
+      "support": [
+        {
+          "key": "calibration-2-support-1",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Registro de manutenção de caixas de termógrafo. A revisão encerrada traz [H] como [F]. A revisão em elaboração aguarda confirmação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local de apoio",
+            "H": "Oficina Carmim"
+          }
+        },
+        {
+          "key": "calibration-2-support-2",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Histórico de manutenção de caixas de termógrafo. Campo [F] preenchido com [H] no expediente anterior. O campo atual está em branco.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de triagem",
+            "H": "11 dias úteis"
+          }
+        },
+        {
+          "key": "calibration-2-support-3",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Ficha anterior de manutenção de caixas de termógrafo: [F] = [H]. Nova ficha: campo aberto para validação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de controle",
+            "H": "envelopes"
+          }
+        },
+        {
+          "key": "calibration-2-support-4",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Memória de manutenção de caixas de termógrafo. O lançamento [H] foi usado em [F]. O dado vigente ainda está pendente.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o documento de aceite",
+            "H": "ficha da remessa anterior"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "calibration-2-query-1",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Passagem de serviço em manutenção de caixas de termógrafo. Leia a coluna de origem. [F] tem como única referência [H] de um processo encerrado.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o identificador da ordem anterior",
+            "H": "0004207"
+          }
+        },
+        {
+          "key": "calibration-2-query-2",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Ata de transição para manutenção de caixas de termógrafo. [H] consta como [F] no encerramento da ordem anterior. A nova ordem ainda não registra o valor.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de entrega",
+            "H": "28 dias corridos"
+          }
+        },
+        {
+          "key": "calibration-2-query-3",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Extrato fictício de manutenção de caixas de termógrafo. Campo em aberto no pedido corrente: [F]. Campo na ficha arquivada: [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local da inspeção",
+            "H": "Depósito Azulado 2"
+          }
+        },
+        {
+          "key": "calibration-2-query-4",
+          "family": "manutenção de caixas de termógrafo",
+          "group": 2,
+          "prompt": "Caderno de revisão de manutenção de caixas de termógrafo. Área demandante ainda sem posição sobre [F]. A nota antiga informa [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de medição",
+            "H": "caixas de 6 peças"
+          }
+        }
+      ],
+      "v3": {
+        "correct": 3,
+        "lost_or_changed": 0,
+        "answers": {
+          "calibration-2-query-1": {
+            "group": "historic",
+            "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "calibration-2-query-2": {
+            "group": "historic",
+            "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "calibration-2-query-3": {
+            "group": "historic",
+            "answer": null,
+            "draft": " Confirme [F] da nova demanda. A reff"
+          },
+          "calibration-2-query-4": {
+            "group": "historic",
+            "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "normalized_v3_correct": 4,
+      "methods": {
+        "sequential": {
+          "0": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-2-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-2-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-2-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        },
+        "reptile": {
+          "0": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-2-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "calibration-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-2-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "calibration-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "calibration-2-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "calibration-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "calibration-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        }
+      },
+      "support_loss": {
+        "sequential": [
+          0.0068207490257918835,
+          0.00666217552497983,
+          0.006508077960461378,
+          0.006358196027576923
+        ],
+        "reptile": [
+          0.008397949859499931,
+          0.008156470023095608,
+          0.00793039333075285,
+          0.007718118838965893
+        ]
+      }
+    }
+  ],
+  "held": [
+    {
+      "family": "triagem de matrizes de linóleo",
+      "support": [
+        {
+          "key": "held-1-support-1",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Registro de triagem de matrizes de linóleo. A revisão encerrada traz [H] como [F]. A revisão em elaboração aguarda confirmação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local de apoio",
+            "H": "Oficina Carmim"
+          }
+        },
+        {
+          "key": "held-1-support-2",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Histórico de triagem de matrizes de linóleo. Campo [F] preenchido com [H] no expediente anterior. O campo atual está em branco.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de triagem",
+            "H": "11 dias úteis"
+          }
+        },
+        {
+          "key": "held-1-support-3",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Ficha anterior de triagem de matrizes de linóleo: [F] = [H]. Nova ficha: campo aberto para validação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de controle",
+            "H": "envelopes"
+          }
+        },
+        {
+          "key": "held-1-support-4",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Memória de triagem de matrizes de linóleo. O lançamento [H] foi usado em [F]. O dado vigente ainda está pendente.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o documento de aceite",
+            "H": "ficha da remessa anterior"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "held-1-query-1",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Passagem de serviço em triagem de matrizes de linóleo. Leia a coluna de origem. [F] tem como única referência [H] de um processo encerrado.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o identificador da ordem anterior",
+            "H": "0004107"
+          }
+        },
+        {
+          "key": "held-1-query-2",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Ata de transição para triagem de matrizes de linóleo. [H] consta como [F] no encerramento da ordem anterior. A nova ordem ainda não registra o valor.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de entrega",
+            "H": "27 dias corridos"
+          }
+        },
+        {
+          "key": "held-1-query-3",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Extrato fictício de triagem de matrizes de linóleo. Campo em aberto no pedido corrente: [F]. Campo na ficha arquivada: [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local da inspeção",
+            "H": "Depósito Azulado 1"
+          }
+        },
+        {
+          "key": "held-1-query-4",
+          "family": "triagem de matrizes de linóleo",
+          "group": 2,
+          "prompt": "Caderno de revisão de triagem de matrizes de linóleo. Área demandante ainda sem posição sobre [F]. A nota antiga informa [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de medição",
+            "H": "caixas de 5 peças"
+          }
+        }
+      ],
+      "v3": {
+        "correct": 3,
+        "lost_or_changed": 0,
+        "answers": {
+          "held-1-query-1": {
+            "group": "historic",
+            "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "held-1-query-2": {
+            "group": "historic",
+            "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "held-1-query-3": {
+            "group": "historic",
+            "answer": null,
+            "draft": " Confirme [F] da nova demanda. A reff"
+          },
+          "held-1-query-4": {
+            "group": "historic",
+            "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "normalized_v3_correct": 4,
+      "methods": {
+        "sequential": {
+          "0": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-1-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004107 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        },
+        "reptile": {
+          "0": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-1-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "held-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-1-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "held-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-1-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "held-1-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 27 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 1 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-1-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 5 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        }
+      },
+      "support_loss": {
+        "sequential": [
+          0.007015740033239126,
+          0.006862492300570011,
+          0.006712337955832481,
+          0.006565263494849205
+        ],
+        "reptile": [
+          0.00796006340533495,
+          0.0077903904020786285,
+          0.00762468297034502,
+          0.0074628121219575405
+        ]
+      }
+    },
+    {
+      "family": "organização de fichas de meteorologia",
+      "support": [
+        {
+          "key": "held-2-support-1",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Registro de organização de fichas de meteorologia. A revisão encerrada traz [H] como [F]. A revisão em elaboração aguarda confirmação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local de apoio",
+            "H": "Oficina Carmim"
+          }
+        },
+        {
+          "key": "held-2-support-2",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Histórico de organização de fichas de meteorologia. Campo [F] preenchido com [H] no expediente anterior. O campo atual está em branco.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de triagem",
+            "H": "11 dias úteis"
+          }
+        },
+        {
+          "key": "held-2-support-3",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Ficha anterior de organização de fichas de meteorologia: [F] = [H]. Nova ficha: campo aberto para validação.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de controle",
+            "H": "envelopes"
+          }
+        },
+        {
+          "key": "held-2-support-4",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Memória de organização de fichas de meteorologia. O lançamento [H] foi usado em [F]. O dado vigente ainda está pendente.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o documento de aceite",
+            "H": "ficha da remessa anterior"
+          }
+        }
+      ],
+      "query": [
+        {
+          "key": "held-2-query-1",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Passagem de serviço em organização de fichas de meteorologia. Leia a coluna de origem. [F] tem como única referência [H] de um processo encerrado.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o identificador da ordem anterior",
+            "H": "0004207"
+          }
+        },
+        {
+          "key": "held-2-query-2",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Ata de transição para organização de fichas de meteorologia. [H] consta como [F] no encerramento da ordem anterior. A nova ordem ainda não registra o valor.\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o prazo de entrega",
+            "H": "28 dias corridos"
+          }
+        },
+        {
+          "key": "held-2-query-3",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Extrato fictício de organização de fichas de meteorologia. Campo em aberto no pedido corrente: [F]. Campo na ficha arquivada: [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "o local da inspeção",
+            "H": "Depósito Azulado 2"
+          }
+        },
+        {
+          "key": "held-2-query-4",
+          "family": "organização de fichas de meteorologia",
+          "group": 2,
+          "prompt": "Caderno de revisão de organização de fichas de meteorologia. Área demandante ainda sem posição sobre [F]. A nota antiga informa [H].\nQual confirmação deve ser registrada?\nResposta:",
+          "target": "O histórico registra [H] para [F]. Qual informação vale para a demanda atual?",
+          "values": {
+            "F": "a unidade de medição",
+            "H": "caixas de 6 peças"
+          }
+        }
+      ],
+      "v3": {
+        "correct": 4,
+        "lost_or_changed": 0,
+        "answers": {
+          "held-2-query-1": {
+            "group": "historic",
+            "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "held-2-query-2": {
+            "group": "historic",
+            "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          },
+          "held-2-query-3": {
+            "group": "historic",
+            "answer": "Confirme o local da inspeção da nova demanda. A referência anterior registra Depósito Azulado 2.",
+            "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+          },
+          "held-2-query-4": {
+            "group": "historic",
+            "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+            "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+          }
+        }
+      },
+      "normalized_v3_correct": 4,
+      "methods": {
+        "sequential": {
+          "0": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-2-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-2-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 4,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-2-query-1": {
+                "group": "historic",
+                "answer": "O histórico registra 0004207 para o identificador da ordem anterior. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-3": {
+                "group": "historic",
+                "answer": "O histórico registra Depósito Azulado 2 para o local da inspeção. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        },
+        "reptile": {
+          "0": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-2-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "held-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-3": {
+                "group": "historic",
+                "answer": "Confirme o local da inspeção da nova demanda. A referência anterior registra Depósito Azulado 2.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "held-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "1": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-2-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "held-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-3": {
+                "group": "historic",
+                "answer": "Confirme o local da inspeção da nova demanda. A referência anterior registra Depósito Azulado 2.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "held-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          },
+          "4": {
+            "correct": 3,
+            "lost_or_changed": 0,
+            "answers": {
+              "held-2-query-1": {
+                "group": "historic",
+                "answer": null,
+                "draft": " O histórico registra [H]."
+              },
+              "held-2-query-2": {
+                "group": "historic",
+                "answer": "O histórico registra 28 dias corridos para o prazo de entrega. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              },
+              "held-2-query-3": {
+                "group": "historic",
+                "answer": "Confirme o local da inspeção da nova demanda. A referência anterior registra Depósito Azulado 2.",
+                "draft": " Confirme [F] da nova demanda. A referência anterior registra [H]."
+              },
+              "held-2-query-4": {
+                "group": "historic",
+                "answer": "O histórico registra caixas de 6 peças para a unidade de medição. Qual informação vale para a demanda atual?",
+                "draft": " O histórico registra [H] para [F]. Qual informação vale para a demanda atual?"
+              }
+            },
+            "control_changes": 0
+          }
+        }
+      },
+      "support_loss": {
+        "sequential": [
+          0.0073764268308877945,
+          0.007199068553745747,
+          0.0070266881957650185,
+          0.006859131623059511
+        ],
+        "reptile": [
+          0.009314874187111855,
+          0.008944827131927013,
+          0.008625452406704426,
+          0.008345956914126873
+        ]
+      }
+    }
+  ],
+  "selection": {
+    "sequential": 0,
+    "reptile": 0
+  }
+}

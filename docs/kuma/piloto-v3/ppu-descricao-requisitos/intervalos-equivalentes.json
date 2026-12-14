@@ -1,0 +1,181 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "source_sha256": "f8c86cbf9955632e2c4c6cfe03fcca4aa713cf36197e2d10818f54ca58d5a792",
+  "complete": true,
+  "promoted": false,
+  "cases": [
+    {
+      "et": "Medir a vazão a cada 75 minutos.",
+      "ppu": "Medir a vazão a cada 1 hora e 15 minutos.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Inspecionar painéis a cada 90 minutos.",
+      "ppu": "Inspecionar painéis a cada 1,5 horas.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Checar pressão a cada 120 segundos.",
+      "ppu": "Checar pressão a cada 2 minutos.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Registrar a temperatura em intervalos de 30 minutos.",
+      "ppu": "Registrar a temperatura a cada 0,5 hora.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Medir a umidade a cada 90 segundos no depósito.",
+      "ppu": "Medir a umidade a cada 1 minuto e 30 segundos no depósito.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Atualizar o relatório a cada 24 horas.",
+      "ppu": "Atualizar o relatório em intervalos de 1440 minutos.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Verificar o nível do reservatório a cada 45 minutos.",
+      "ppu": "Verificar o nível do reservatório em intervalos de 2700 segundos.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Checar lacres em intervalos de 3 horas e 20 minutos no turno da manhã.",
+      "ppu": "Checar lacres a cada 200 minutos no turno da manhã.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Registrar a tensão a cada 15 minutos durante o ensaio.",
+      "ppu": "Registrar a tensão a cada 900 segundos durante o ensaio.",
+      "expected": true,
+      "baseline": false,
+      "after": true
+    },
+    {
+      "et": "Inspecionar válvulas a cada 10 minutos.",
+      "ppu": "Inspecionar válvulas a cada 10 minutos.",
+      "expected": true,
+      "baseline": true,
+      "after": true
+    },
+    {
+      "et": "Medir a vazão a cada 75 minutos.",
+      "ppu": "Medir a vazão a cada 1 hora e 30 minutos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Inspecionar painéis a cada 90 minutos.",
+      "ppu": "Inspecionar painéis em até 1,5 hora.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Registrar a temperatura a cada 30 minutos.",
+      "ppu": "Registrar a temperatura por 30 minutos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Medir a umidade a cada 90 segundos no depósito.",
+      "ppu": "Medir a umidade a cada 1 minuto e 30 segundos na doca.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Atualizar o relatório a cada 24 horas.",
+      "ppu": "Excluir o relatório a cada 1440 minutos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Verificar o nível do reservatório a cada 45 minutos.",
+      "ppu": "Verificar o nível do reservatório a cada 2700 segundos ou 1 hora.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Checar lacres a cada 200 minutos no turno da manhã.",
+      "ppu": "Checar lacres a cada 3 horas e 20 minutos no turno da noite.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Registrar a tensão a cada 15 minutos.",
+      "ppu": "Não registrar a tensão a cada 900 segundos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Inspecionar válvulas a cada 10 minutos.",
+      "ppu": "Inspecionar válvulas a cada 600 segundos e revisar a cada 20 minutos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Limpar a grelha a cada 25 minutos.",
+      "ppu": "Limpar a grelha a cada 25 minutos a 45 minutos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Inspecionar painéis a cada 90 minutos.",
+      "ppu": "Inspecionar painéis a cada 1,5 horas e 0 minutos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Medir a pressão a cada 120 minutos.",
+      "ppu": "Medir a pressão a cada 1 hora e 60 minutos.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Checar lacres a cada 24 horas.",
+      "ppu": "Checar lacres a cada 1 dia útil.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    },
+    {
+      "et": "Medir a vazão a cada 75 minutos.",
+      "ppu": "Medir a vazão em frequência não confirmada.",
+      "expected": false,
+      "baseline": false,
+      "after": false
+    }
+  ],
+  "retention_cases": 97,
+  "retention_changes": [],
+  "false_equivalences": 0,
+  "equivalents_before": 1,
+  "equivalents_after": 10
+}

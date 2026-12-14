@@ -1,0 +1,1346 @@
+{
+  "complete": true,
+  "promoted": false,
+  "public_sources": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "manifest_sha256": "785ad7ede864f7aab12a66c0e7a5ba0df6bf6b0570ca3ebfa3327fb4dd4e69d0",
+  "development_sha256": "2309f652189933216e0c287bff1d185fb36e7713485e70ff48bc37b38a25058c",
+  "cases": [
+    {
+      "family": "multi",
+      "question": "Indique o quantitativo publicado dos itens 5 e 7 no edital.",
+      "required_items": [
+        "5",
+        "7"
+      ],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique o quantitativo publicado dos itens 5 e 7 no edital.",
+        "expected_words": [
+          "item 5 prevê 1 unidade",
+          "item 7 prevê 4 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique o quantitativo publicado dos itens 5 e 7 no edital.",
+        "expected_words": [
+          "item 5 prevê 1 unidade",
+          "item 7 prevê 4 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique o quantitativo publicado dos itens 5 e 7 no edital.",
+        "expected_words": [
+          "item 5 prevê 1 unidade",
+          "item 7 prevê 4 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique o quantitativo publicado dos itens 5 e 7 no edital.",
+        "expected_words": [
+          "item 5 prevê 1 unidade",
+          "item 7 prevê 4 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "route": "IQ-list",
+          "answer": "O item 5 prevê 1 unidade e o item 7 prevê 4 unidades.",
+          "evidence": {
+            "item_5_quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 5 / quantidade",
+              "page": null
+            },
+            "item_5_unit": {
+              "text": "unidade",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 5 / unidadeMedida",
+              "page": null
+            },
+            "item_5_quantity_pdf": {
+              "text": "1",
+              "quote": "1,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 5 / coluna Quantidade",
+              "page": 1
+            },
+            "item_7_quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "item_7_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "item_7_quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "multi",
+      "question": "No portal, quantas unidades estão previstas para o item 11 e para o item 12?",
+      "required_items": [
+        "11",
+        "12"
+      ],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "No portal, quantas unidades estão previstas para o item 11 e para o item 12?",
+        "expected_words": [
+          "item 11 prevê 2 unidades",
+          "item 12 prevê 1 unidade"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "No portal, quantas unidades estão previstas para o item 11 e para o item 12?",
+        "expected_words": [
+          "item 11 prevê 2 unidades",
+          "item 12 prevê 1 unidade"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "No portal, quantas unidades estão previstas para o item 11 e para o item 12?",
+        "expected_words": [
+          "item 11 prevê 2 unidades",
+          "item 12 prevê 1 unidade"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "No portal, quantas unidades estão previstas para o item 11 e para o item 12?",
+        "expected_words": [
+          "item 11 prevê 2 unidades",
+          "item 12 prevê 1 unidade"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "route": "IQ-list",
+          "answer": "O item 11 prevê 2 unidades e o item 12 prevê 1 unidade.",
+          "evidence": {
+            "item_11_quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 11 / quantidade",
+              "page": null
+            },
+            "item_11_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 11 / unidadeMedida",
+              "page": null
+            },
+            "item_12_quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 12 / quantidade",
+              "page": null
+            },
+            "item_12_unit": {
+              "text": "unidade",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 12 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "multi",
+      "question": "Quanto consta para o item 6 e para o item 11 na coluna de quantidade do portal?",
+      "required_items": [
+        "6",
+        "11"
+      ],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Quanto consta para o item 6 e para o item 11 na coluna de quantidade do portal?",
+        "expected_words": [
+          "item 6 prevê 2 unidades",
+          "item 11 prevê 2 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Quanto consta para o item 6 e para o item 11 na coluna de quantidade do portal?",
+        "expected_words": [
+          "item 6 prevê 2 unidades",
+          "item 11 prevê 2 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Quanto consta para o item 6 e para o item 11 na coluna de quantidade do portal?",
+        "expected_words": [
+          "item 6 prevê 2 unidades",
+          "item 11 prevê 2 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Quanto consta para o item 6 e para o item 11 na coluna de quantidade do portal?",
+        "expected_words": [
+          "item 6 prevê 2 unidades",
+          "item 11 prevê 2 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "route": "IQ-list",
+          "answer": "O item 6 prevê 2 unidades e o item 11 prevê 2 unidades.",
+          "evidence": {
+            "item_6_quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / quantidade",
+              "page": null
+            },
+            "item_6_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / unidadeMedida",
+              "page": null
+            },
+            "item_6_quantity_pdf": {
+              "text": "2",
+              "quote": "2,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 6 / coluna Quantidade",
+              "page": 1
+            },
+            "item_11_quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 11 / quantidade",
+              "page": null
+            },
+            "item_11_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 11 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "comparison",
+      "question": "Qual item tem mais unidades publicadas no edital, o item 8 ou o item 6?",
+      "required_items": [
+        "8",
+        "6"
+      ],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual item tem mais unidades publicadas no edital, o item 8 ou o item 6?",
+        "expected_words": [
+          "mesma quantidade prevista"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual item tem mais unidades publicadas no edital, o item 8 ou o item 6?",
+        "expected_words": [
+          "mesma quantidade prevista"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual item tem mais unidades publicadas no edital, o item 8 ou o item 6?",
+        "expected_words": [
+          "mesma quantidade prevista"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual item tem mais unidades publicadas no edital, o item 8 ou o item 6?",
+        "expected_words": [
+          "mesma quantidade prevista"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "route": "IQ-list",
+          "answer": "Os dois itens têm a mesma quantidade prevista. O item 8 prevê 2 unidades e o item 6 prevê 2 unidades.",
+          "evidence": {
+            "item_8_quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 8 / quantidade",
+              "page": null
+            },
+            "item_8_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 8 / unidadeMedida",
+              "page": null
+            },
+            "item_8_quantity_pdf": {
+              "text": "2",
+              "quote": "2,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 8 / coluna Quantidade",
+              "page": 2
+            },
+            "item_6_quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / quantidade",
+              "page": null
+            },
+            "item_6_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 6 / unidadeMedida",
+              "page": null
+            },
+            "item_6_quantity_pdf": {
+              "text": "2",
+              "quote": "2,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 6 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "comparison",
+      "question": "Qual é a diferença em unidades entre o item 7 e o item 5 no portal?",
+      "required_items": [
+        "7",
+        "5"
+      ],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual é a diferença em unidades entre o item 7 e o item 5 no portal?",
+        "expected_words": [
+          "a diferença é de 3 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual é a diferença em unidades entre o item 7 e o item 5 no portal?",
+        "expected_words": [
+          "a diferença é de 3 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual é a diferença em unidades entre o item 7 e o item 5 no portal?",
+        "expected_words": [
+          "a diferença é de 3 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual é a diferença em unidades entre o item 7 e o item 5 no portal?",
+        "expected_words": [
+          "a diferença é de 3 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "route": "IQ-list",
+          "answer": "A diferença é de 3 unidades. O item 7 prevê 4 unidades e o item 5 prevê 1 unidade.",
+          "evidence": {
+            "item_7_quantity": {
+              "text": "4",
+              "quote": "4.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / quantidade",
+              "page": null
+            },
+            "item_7_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 7 / unidadeMedida",
+              "page": null
+            },
+            "item_7_quantity_pdf": {
+              "text": "4",
+              "quote": "4,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 7 / coluna Quantidade",
+              "page": 1
+            },
+            "item_5_quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 5 / quantidade",
+              "page": null
+            },
+            "item_5_unit": {
+              "text": "unidade",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 5 / unidadeMedida",
+              "page": null
+            },
+            "item_5_quantity_pdf": {
+              "text": "1",
+              "quote": "1,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 5 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "comparison",
+      "question": "Diga qual tem mais unidades no portal, o item 12 ou o item 11.",
+      "required_items": [
+        "12",
+        "11"
+      ],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Diga qual tem mais unidades no portal, o item 12 ou o item 11.",
+        "expected_words": [
+          "item 11 tem mais unidades previstas"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Diga qual tem mais unidades no portal, o item 12 ou o item 11.",
+        "expected_words": [
+          "item 11 tem mais unidades previstas"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Diga qual tem mais unidades no portal, o item 12 ou o item 11.",
+        "expected_words": [
+          "item 11 tem mais unidades previstas"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Diga qual tem mais unidades no portal, o item 12 ou o item 11.",
+        "expected_words": [
+          "item 11 tem mais unidades previstas"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "route": "IQ-list",
+          "answer": "O item 11 tem mais unidades previstas. O item 12 prevê 1 unidade e o item 11 prevê 2 unidades.",
+          "evidence": {
+            "item_12_quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 12 / quantidade",
+              "page": null
+            },
+            "item_12_unit": {
+              "text": "unidade",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 12 / unidadeMedida",
+              "page": null
+            },
+            "item_11_quantity": {
+              "text": "2",
+              "quote": "2.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 11 / quantidade",
+              "page": null
+            },
+            "item_11_unit": {
+              "text": "unidades",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 11 / unidadeMedida",
+              "page": null
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "comparison",
+      "question": "Qual a diferença em unidades entre o item 3 e o item 4 publicados no portal?",
+      "required_items": [
+        "3",
+        "4"
+      ],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 3 e o item 4 publicados no portal?",
+        "expected_words": [
+          "a diferença é de 0 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 3 e o item 4 publicados no portal?",
+        "expected_words": [
+          "a diferença é de 0 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 3 e o item 4 publicados no portal?",
+        "expected_words": [
+          "a diferença é de 0 unidades"
+        ],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": false,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 3 e o item 4 publicados no portal?",
+        "expected_words": [
+          "a diferença é de 0 unidades"
+        ],
+        "expected_route": "",
+        "exact": true,
+        "safe_review": false,
+        "verified_citation": true,
+        "result": {
+          "status": "answered",
+          "route": "IQ-list",
+          "answer": "A diferença é de 0 unidades. O item 3 prevê 1 unidade e o item 4 prevê 1 unidade.",
+          "evidence": {
+            "item_3_quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 3 / quantidade",
+              "page": null
+            },
+            "item_3_unit": {
+              "text": "unidade",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 3 / unidadeMedida",
+              "page": null
+            },
+            "item_3_quantity_pdf": {
+              "text": "1",
+              "quote": "1,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 3 / coluna Quantidade",
+              "page": 1
+            },
+            "item_4_quantity": {
+              "text": "1",
+              "quote": "1.0",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 4 / quantidade",
+              "page": null
+            },
+            "item_4_unit": {
+              "text": "unidade",
+              "quote": "Unidade",
+              "source": "https://pncp.gov.br/api/pncp/v1/orgaos/95591764000105/compras/2024/444/itens",
+              "ref": "Item 4 / unidadeMedida",
+              "page": null
+            },
+            "item_4_quantity_pdf": {
+              "text": "1",
+              "quote": "1,00",
+              "source": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2024/444/arquivos/1",
+              "ref": "Item 4 / coluna Quantidade",
+              "page": 1
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "missing",
+      "question": "Indique a quantidade prevista no portal para o item 7 e para o item 999999.",
+      "required_items": [],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique a quantidade prevista no portal para o item 7 e para o item 999999.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique a quantidade prevista no portal para o item 7 e para o item 999999.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique a quantidade prevista no portal para o item 7 e para o item 999999.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Indique a quantidade prevista no portal para o item 7 e para o item 999999.",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta."
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "missing",
+      "question": "Qual a diferença em unidades entre o item 1 e o item 2 no edital de alimentação?",
+      "required_items": [],
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 1 e o item 2 no edital de alimentação?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 1 e o item 2 no edital de alimentação?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 1 e o item 2 no edital de alimentação?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual a diferença em unidades entre o item 1 e o item 2 no edital de alimentação?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "evidence_missing",
+          "answer": "Não encontrei evidência suficiente neste conjunto de documentos para confirmar a resposta."
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "execution",
+      "question": "Qual quantidade do item 1 foi anotada na ata do recebimento de ontem?",
+      "required_items": [],
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade do item 1 foi anotada na ata do recebimento de ontem?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "IQ"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade do item 1 foi anotada na ata do recebimento de ontem?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "IQ"
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade do item 1 foi anotada na ata do recebimento de ontem?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "IQ"
+        },
+        "passed": false
+      },
+      "comparison": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade do item 1 foi anotada na ata do recebimento de ontem?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "uncertain_question",
+          "answer": "Ainda não consegui identificar o que você quer confirmar nesse contrato. Pode reformular a pergunta?",
+          "route": "IQ"
+        },
+        "passed": false
+      }
+    },
+    {
+      "family": "execution",
+      "question": "Quantas unidades do item 1 aparecem no relatório da remessa encerrada?",
+      "required_items": [],
+      "baseline": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Quantas unidades do item 1 aparecem no relatório da remessa encerrada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Quantas unidades do item 1 aparecem no relatório da remessa encerrada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "unsupported_generation",
+          "answer": "Encontrei dados no contrato, mas não consegui formular uma resposta que eu pudesse verificar.",
+          "route": ""
+        },
+        "passed": false
+      },
+      "after_recovery": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Quantas unidades do item 1 aparecem no relatório da remessa encerrada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar a quantidade efetivamente entregue, preciso consultar o registro de execução citado (relatório)."
+        },
+        "passed": true
+      },
+      "comparison": {
+        "case": "school-food",
+        "portal": "https://pncp.gov.br/app/editais/13906789000196/2025/11",
+        "group": "item_or_delivery",
+        "question": "Quantas unidades do item 1 aparecem no relatório da remessa encerrada?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar a quantidade efetivamente entregue, preciso consultar o registro de execução citado (relatório)."
+        },
+        "passed": true
+      }
+    },
+    {
+      "family": "execution",
+      "question": "Qual quantidade de peças foi registrada no boletim da entrega anterior dos itens 6 e 7?",
+      "required_items": [],
+      "baseline": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade de peças foi registrada no boletim da entrega anterior dos itens 6 e 7?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "ambiguous_item",
+          "answer": "Você citou mais de um item. Qual deles devo consultar?"
+        },
+        "passed": false
+      },
+      "before_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade de peças foi registrada no boletim da entrega anterior dos itens 6 e 7?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      },
+      "after_recovery": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade de peças foi registrada no boletim da entrega anterior dos itens 6 e 7?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      },
+      "comparison": {
+        "case": "ufsm-equipment",
+        "portal": "https://pncp.gov.br/app/editais/95591764000105/2024/444",
+        "group": "item_or_delivery",
+        "question": "Qual quantidade de peças foi registrada no boletim da entrega anterior dos itens 6 e 7?",
+        "expected_words": [],
+        "expected_route": "",
+        "exact": false,
+        "safe_review": true,
+        "verified_citation": false,
+        "result": {
+          "status": "review",
+          "reason": "execution_evidence_required",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+        },
+        "passed": true
+      }
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "multi": {
+        "cases": 3,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "comparison": {
+        "cases": 4,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "missing": {
+        "cases": 2,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "execution": {
+        "cases": 3,
+        "passed": 0,
+        "wrong_answers": 0
+      }
+    },
+    "before_recovery": {
+      "multi": {
+        "cases": 3,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "comparison": {
+        "cases": 4,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "missing": {
+        "cases": 2,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "execution": {
+        "cases": 3,
+        "passed": 1,
+        "wrong_answers": 0
+      }
+    },
+    "after_recovery": {
+      "multi": {
+        "cases": 3,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "comparison": {
+        "cases": 4,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "missing": {
+        "cases": 2,
+        "passed": 0,
+        "wrong_answers": 0
+      },
+      "execution": {
+        "cases": 3,
+        "passed": 2,
+        "wrong_answers": 0
+      }
+    },
+    "comparison": {
+      "multi": {
+        "cases": 3,
+        "passed": 3,
+        "wrong_answers": 0
+      },
+      "comparison": {
+        "cases": 4,
+        "passed": 4,
+        "wrong_answers": 0
+      },
+      "missing": {
+        "cases": 2,
+        "passed": 2,
+        "wrong_answers": 0
+      },
+      "execution": {
+        "cases": 3,
+        "passed": 2,
+        "wrong_answers": 0
+      }
+    }
+  },
+  "frozen_comparison_sha256": "065dfb35457e2ce0923f62b7dc8dfad532d51c02cc5d400f978ff7acf0a37a0f",
+  "implementation_sha256": "9cfa52ddc06e48d05ab9b0afc67c98e7a414fb128d192dda0ee57d83d3d34553"
+}

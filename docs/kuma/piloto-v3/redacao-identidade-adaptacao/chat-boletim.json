@@ -1,0 +1,228 @@
+{
+  "complete": true,
+  "fictional": true,
+  "promoted": false,
+  "source_sha256": "87a166a28fb604f078e75b0f7b1656d47cbf3c60e680c1de1a168d7cfc1fc684",
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "checks": {
+    "ask_for_reference": true,
+    "unknown_can_retry": true,
+    "selected_reference_keeps_original_scope": true,
+    "selection_consumes_context": true,
+    "new_topic_keeps_planned_answer": true,
+    "modified_record_rejected": true,
+    "reference_without_question": true,
+    "consumed": true,
+    "isolated_session": true,
+    "changed_item": true,
+    "changed_revision": true,
+    "after_new_topic": true
+  },
+  "passed": 12,
+  "exchanges": {
+    "reference_without_question": {
+      "question": "BM-FICTICIO-61",
+      "response": {
+        "status": "review",
+        "reason": "measurement_question_required",
+        "answer": "Qual item e qual medição você quer consultar nesse boletim?"
+      },
+      "pending": false
+    },
+    "ask_for_reference": {
+      "question": "Quanto foi medido no item 2.04?",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_required",
+        "answer": "Qual boletim de medição devo consultar para esse item?"
+      },
+      "pending": true
+    },
+    "unknown_reference": {
+      "question": "BM-FICTICIO-99",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_unknown",
+        "answer": "Não encontrei esse boletim para a revisão selecionada da ET. Confira a referência."
+      },
+      "pending": true
+    },
+    "corrected_reference": {
+      "question": "Boletim bm-ficticio-61.",
+      "response": {
+        "status": "answered",
+        "item": "2.04",
+        "answer": "O registro BM-FICTICIO-61 informa 4 lotes medidos no item 2.04.",
+        "evidence": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "e86ba24920a99685c835709bce124fa6181a3b25880611ccc2e5e339b6b80e93"
+          },
+          "measurement": {
+            "id": "medicao-ficticia-61",
+            "updated_at": "2026-12-13T20:31:00Z",
+            "document_sha256": "89a58e5f179b2ed9e417e7dccf8b37775c5a0423e74ad804082728ff9f6f1998",
+            "reference": "BM-FICTICIO-61",
+            "item": "2.04",
+            "quantity": 4,
+            "unit": "lote"
+          }
+        }
+      },
+      "pending": false
+    },
+    "consumed": {
+      "question": "BM-FICTICIO-61",
+      "response": {
+        "status": "review",
+        "reason": "measurement_question_required",
+        "answer": "Qual item e qual medição você quer consultar nesse boletim?"
+      },
+      "pending": false
+    },
+    "open_for_other_session": {
+      "question": "Quanto foi medido no item 2.04?",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_required",
+        "answer": "Qual boletim de medição devo consultar para esse item?"
+      },
+      "pending": true
+    },
+    "isolated_session": {
+      "question": "BM-FICTICIO-61",
+      "response": {
+        "status": "review",
+        "reason": "measurement_question_required",
+        "answer": "Qual item e qual medição você quer consultar nesse boletim?"
+      },
+      "pending": false
+    },
+    "changed_item": {
+      "question": "BM-FICTICIO-61",
+      "response": {
+        "status": "review",
+        "reason": "measurement_question_required",
+        "answer": "Qual item e qual medição você quer consultar nesse boletim?"
+      },
+      "pending": false
+    },
+    "open_for_other_revision": {
+      "question": "Quanto foi medido no item 2.04?",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_required",
+        "answer": "Qual boletim de medição devo consultar para esse item?"
+      },
+      "pending": true
+    },
+    "changed_revision": {
+      "question": "BM-FICTICIO-61",
+      "response": {
+        "status": "review",
+        "reason": "measurement_question_required",
+        "answer": "Qual item e qual medição você quer consultar nesse boletim?"
+      },
+      "pending": false
+    },
+    "open_for_new_topic": {
+      "question": "Quanto foi medido no item 2.04?",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_required",
+        "answer": "Qual boletim de medição devo consultar para esse item?"
+      },
+      "pending": true
+    },
+    "new_topic": {
+      "question": "Qual quantidade a ET prevê para o item 2.04?",
+      "response": {
+        "item": "2.04",
+        "documents": {
+          "et": {
+            "id": "et-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "approved",
+            "source": "et-ficticia.json",
+            "document_sha256": "e86ba24920a99685c835709bce124fa6181a3b25880611ccc2e5e339b6b80e93"
+          },
+          "ppu": {
+            "id": "ppu-ficticia",
+            "updated_at": "2026-12-13T15:00:00Z",
+            "status": "review",
+            "source": "ppu-ficticia.json",
+            "document_sha256": "f1223fb1d52ea9ed2b4cba0a76bbcfc65a5dc3b2bcedddeed24078a32d0bc039"
+          }
+        },
+        "comparison": "matched_quantity",
+        "status": "answered",
+        "answer": "Para o item 2.04, a ET prevê 5 lotes na seção 6.3 e a PPU propõe 5 lotes. Os quantitativos coincidem.",
+        "evidence": {
+          "et": {
+            "quantity": {
+              "text": "5",
+              "quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+              "source": "et-ficticia.json",
+              "ref": "6.3",
+              "page": null
+            },
+            "unit": {
+              "text": "lote",
+              "quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+              "source": "et-ficticia.json",
+              "ref": "6.3",
+              "page": null
+            }
+          },
+          "ppu": {
+            "quantity": {
+              "text": "5",
+              "quote": "5",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / quantidade",
+              "page": null
+            },
+            "unit": {
+              "text": "lotes",
+              "quote": "lote",
+              "source": "ppu-ficticia.json",
+              "ref": "Item 2.04 / unidade",
+              "page": null
+            }
+          }
+        }
+      },
+      "pending": false
+    },
+    "after_new_topic": {
+      "question": "BM-FICTICIO-61",
+      "response": {
+        "status": "review",
+        "reason": "measurement_question_required",
+        "answer": "Qual item e qual medição você quer consultar nesse boletim?"
+      },
+      "pending": false
+    },
+    "open_for_modified_record": {
+      "question": "Quanto foi medido no item 2.04?",
+      "response": {
+        "status": "review",
+        "reason": "measurement_reference_required",
+        "answer": "Qual boletim de medição devo consultar para esse item?"
+      },
+      "pending": true
+    },
+    "modified_record": {
+      "question": "BM-FICTICIO-61",
+      "response": {
+        "status": "review",
+        "reason": "execution_evidence_required",
+        "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente."
+      },
+      "pending": false
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "complete": true,
+  "promoted": false,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "seed": 821,
+  "updates_per_arm": 320,
+  "runs": {
+    "control": {
+      "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/curriculo-controle/report.json",
+      "sha256": "e62b9ad324730181a7c8feb56e1c6577e4c5826723f3b00bf42a9884cc010a69",
+      "training_cases": 24,
+      "arms": {
+        "baseline_sequential": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 3
+        },
+        "baseline_reptile": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 0,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 8
+        },
+        "ordering_sequential": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 0,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 2,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 3
+        },
+        "ordering_reptile": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 2,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 27
+        }
+      }
+    },
+    "expanded": {
+      "report": "/workspace/kuma-research/kuma-unificada/ppu-descricao-requisitos/curriculo-ampliado/report.json",
+      "sha256": "f8c86cbf9955632e2c4c6cfe03fcca4aa713cf36197e2d10818f54ca58d5a792",
+      "training_cases": 40,
+      "arms": {
+        "baseline_sequential": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 2,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 2
+        },
+        "baseline_reptile": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 2,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 7
+        },
+        "ordering_sequential": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 2
+        },
+        "ordering_reptile": {
+          "reserved": {
+            "before": {
+              "equivalents": 8,
+              "accepted_equivalents": 1,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            },
+            "after": {
+              "equivalents": 8,
+              "accepted_equivalents": 3,
+              "scope_changes": 8,
+              "false_equivalences": 0
+            }
+          },
+          "retention_cases": 57,
+          "worst_retention_errors": 14
+        }
+      }
+    }
+  }
+}

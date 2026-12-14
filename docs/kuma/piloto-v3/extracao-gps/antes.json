@@ -1,0 +1,947 @@
+{
+  "scope": "fictional GPS JSON exports and ET text or Markdown tables",
+  "exact": 16,
+  "cases": 32,
+  "controls_passed": 7,
+  "controls": {
+    "exemplo_em_bloco": true,
+    "exemplo_citado": true,
+    "item_duplicado": true,
+    "evidencia_pendente": true,
+    "cabecalho_repetido": true,
+    "preco_como_quantidade": true,
+    "mesma_revisao_conteudo_alterado": true
+  },
+  "by_layout": {
+    "linha": 4,
+    "tabela": 4,
+    "reordenada": 4,
+    "negrito": 0,
+    "abreviada": 0,
+    "rotulos_estendidos": 0,
+    "sublinhado": 0,
+    "subsecao": 4
+  },
+  "results": {
+    "linha-1": {
+      "layout": "linha",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 8",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: turma; Evento: vistoria da entrega; Evidência: ata de entrega rubricada; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: transcrição de atas do acervo; Unidade: turma; Quantidade: 8",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: turma; Evento: vistoria da entrega; Evidência: ata de entrega rubricada; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    "linha-2": {
+      "layout": "linha",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: indexação de mapas históricos; Unidade: unidade; Quantidade: 12",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: unidade; Evento: vistoria da entrega; Evidência: planilha do catálogo validada; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: indexação de mapas históricos; Unidade: unidade; Quantidade: 12",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: unidade; Evento: vistoria da entrega; Evidência: planilha do catálogo validada; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "linha-3": {
+      "layout": "linha",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: restauração de suportes de exposição; Unidade: lote; Quantidade: 5",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: relatório de inspeção completo; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: restauração de suportes de exposição; Unidade: lote; Quantidade: 5",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: lote; Evento: vistoria da entrega; Evidência: relatório de inspeção completo; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "linha-4": {
+      "layout": "linha",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: conservação de mosaicos didáticos; Unidade: m²; Quantidade: 2,5",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: m²; Evento: vistoria da entrega; Evidência: mapa das áreas executadas; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "Item 2.04: Serviço: conservação de mosaicos didáticos; Unidade: m²; Quantidade: 2,5",
+        "measurement_ref": "11",
+        "measurement_quote": "Medição do item 2.04: Unidade: m²; Evento: vistoria da entrega; Evidência: mapa das áreas executadas; Aceite: registro validado pela fiscalização",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "tabela-1": {
+      "layout": "tabela",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    "tabela-2": {
+      "layout": "tabela",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "tabela-3": {
+      "layout": "tabela",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "tabela-4": {
+      "layout": "tabela",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "reordenada-1": {
+      "layout": "reordenada",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 8 | 2.04 | transcrição de atas do acervo | turma |",
+        "measurement_ref": "11",
+        "measurement_quote": "| ata de entrega rubricada | turma | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 8 | 2.04 | transcrição de atas do acervo | turma |",
+        "measurement_ref": "11",
+        "measurement_quote": "| ata de entrega rubricada | turma | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    "reordenada-2": {
+      "layout": "reordenada",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 12 | 2.04 | indexação de mapas históricos | unidade |",
+        "measurement_ref": "11",
+        "measurement_quote": "| planilha do catálogo validada | unidade | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 12 | 2.04 | indexação de mapas históricos | unidade |",
+        "measurement_ref": "11",
+        "measurement_quote": "| planilha do catálogo validada | unidade | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "reordenada-3": {
+      "layout": "reordenada",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+        "measurement_ref": "11",
+        "measurement_quote": "| relatório de inspeção completo | lote | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 5 | 2.04 | restauração de suportes de exposição | lote |",
+        "measurement_ref": "11",
+        "measurement_quote": "| relatório de inspeção completo | lote | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "reordenada-4": {
+      "layout": "reordenada",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2,5 | 2.04 | conservação de mosaicos didáticos | m² |",
+        "measurement_ref": "11",
+        "measurement_quote": "| mapa das áreas executadas | m² | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2,5 | 2.04 | conservação de mosaicos didáticos | m² |",
+        "measurement_ref": "11",
+        "measurement_quote": "| mapa das áreas executadas | m² | vistoria da entrega | registro validado pela fiscalização | 2.04 |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "negrito-1": {
+      "layout": "negrito",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "negrito-2": {
+      "layout": "negrito",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "negrito-3": {
+      "layout": "negrito",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "negrito-4": {
+      "layout": "negrito",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "abreviada-1": {
+      "layout": "abreviada",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "abreviada-2": {
+      "layout": "abreviada",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "abreviada-3": {
+      "layout": "abreviada",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "abreviada-4": {
+      "layout": "abreviada",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "rotulos_estendidos-1": {
+      "layout": "rotulos_estendidos",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "rotulos_estendidos-2": {
+      "layout": "rotulos_estendidos",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "rotulos_estendidos-3": {
+      "layout": "rotulos_estendidos",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "rotulos_estendidos-4": {
+      "layout": "rotulos_estendidos",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "sublinhado-1": {
+      "layout": "sublinhado",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "sublinhado-2": {
+      "layout": "sublinhado",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "sublinhado-3": {
+      "layout": "sublinhado",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "sublinhado-4": {
+      "layout": "sublinhado",
+      "exact": false,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "review_reason": "gps_pair_et_scope_unavailable"
+      }
+    },
+    "subsecao-1": {
+      "layout": "subsecao",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "quantity_conflict",
+        "service": "transcrição de atas do acervo",
+        "et_quantity": "8",
+        "ppu_quantity": "11",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | transcrição de atas do acervo | turma | 8 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | turma | vistoria da entrega | ata de entrega rubricada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "ata de entrega rubricada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": [
+          "quantity_conflict"
+        ]
+      }
+    },
+    "subsecao-2": {
+      "layout": "subsecao",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "indexação de mapas históricos",
+        "et_quantity": "12",
+        "ppu_quantity": "12",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | indexação de mapas históricos | unidade | 12 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | unidade | vistoria da entrega | planilha do catálogo validada | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "planilha do catálogo validada",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "subsecao-3": {
+      "layout": "subsecao",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "restauração de suportes de exposição",
+        "et_quantity": "5",
+        "ppu_quantity": "5",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | restauração de suportes de exposição | lote | 5 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | lote | vistoria da entrega | relatório de inspeção completo | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "relatório de inspeção completo",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    },
+    "subsecao-4": {
+      "layout": "subsecao",
+      "exact": true,
+      "expected": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      },
+      "actual": {
+        "item": "2.04",
+        "status": "matched_quantity",
+        "service": "conservação de mosaicos didáticos",
+        "et_quantity": "2,5",
+        "ppu_quantity": "2,5",
+        "scope_ref": "6.3",
+        "scope_quote": "| 2.04 | conservação de mosaicos didáticos | m² | 2,5 |",
+        "measurement_ref": "11.4",
+        "measurement_quote": "| 2.04 | m² | vistoria da entrega | mapa das áreas executadas | registro validado pela fiscalização |",
+        "event": "vistoria da entrega",
+        "receipt": "mapa das áreas executadas",
+        "acceptance": "registro validado pela fiscalização",
+        "findings": []
+      }
+    }
+  }
+}

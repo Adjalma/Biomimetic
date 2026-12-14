@@ -1,0 +1,241 @@
+{
+  "checkpoint": "/workspace/kuma-research/kuma-unificada/liberacao-v3/kuma-unificada-500m-v3.pt",
+  "sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "checks": {
+    "conversation": {
+      "references": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "Documentos de referência, seção 3 da ET. “Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": {
+            "3": {
+              "text": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+              "quote": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "3",
+              "page": null
+            }
+          }
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "Documentos de referência, seção 3 da ET. “Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": {
+            "3": {
+              "text": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+              "quote": "Aplicar o procedimento fictício PB-07, revisão 3, validado para esta demanda.",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "3",
+              "page": null
+            }
+          }
+        }
+      },
+      "subcontracting": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "Subcontratação, seção 10 da ET. “A subcontratação é vedada durante o manuseio e a digitalização das pranchas.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": {
+            "10": {
+              "text": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+              "quote": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "10",
+              "page": null
+            }
+          }
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "Subcontratação, seção 10 da ET. “A subcontratação é vedada durante o manuseio e a digitalização das pranchas.”",
+          "route": "ET-section",
+          "reason": null,
+          "mode": "verified_excerpt",
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": {
+            "10": {
+              "text": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+              "quote": "A subcontratação é vedada durante o manuseio e a digitalização das pranchas.",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "10",
+              "page": null
+            }
+          }
+        }
+      },
+      "measurement": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "A ET prevê a medição do item 1.1 em “lote” no evento “conclusão do lote”. A evidência é “ficha de inventário” e a condição de aceite é “conferência assinada pela fiscalização”. A ET prevê a medição do item 1.2 em “unidade” no evento “entrega da imagem”. A evidência é “arquivo e registro de verificação” e a condição de aceite é “validação de legibilidade pela fiscalização”.",
+          "route": "IM-list",
+          "reason": null,
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": null
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "A ET prevê a medição do item 1.1 em “lote” no evento “conclusão do lote”. A evidência é “ficha de inventário” e a condição de aceite é “conferência assinada pela fiscalização”. A ET prevê a medição do item 1.2 em “unidade” no evento “entrega da imagem”. A evidência é “arquivo e registro de verificação” e a condição de aceite é “validação de legibilidade pela fiscalização”.",
+          "route": "IM-list",
+          "reason": null,
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": null
+        }
+      },
+      "quantity": {
+        "same": true,
+        "expected": {
+          "status": "answered",
+          "answer": "O item 1.2 prevê 38 unidades.",
+          "route": "IQ",
+          "reason": null,
+          "mode": null,
+          "redrafted": false,
+          "clause_correction": null,
+          "evidence": {
+            "quantity": {
+              "text": "38",
+              "quote": "Item 1.2: Serviço: digitalização de pranchas botânicas; Unidade: unidade; Quantidade: 38",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Item 1.2: Serviço: digitalização de pranchas botânicas; Unidade: unidade; Quantidade: 38",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          }
+        },
+        "measured": {
+          "status": "answered",
+          "answer": "O item 1.2 prevê 38 unidades.",
+          "route": "IQ",
+          "reason": null,
+          "mode": null,
+          "redrafted": false,
+          "clause_correction": null,
+          "evidence": {
+            "quantity": {
+              "text": "38",
+              "quote": "Item 1.2: Serviço: digitalização de pranchas botânicas; Unidade: unidade; Quantidade: 38",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "6",
+              "page": null
+            },
+            "unit": {
+              "text": "unidades",
+              "quote": "Item 1.2: Serviço: digitalização de pranchas botânicas; Unidade: unidade; Quantidade: 38",
+              "source": "et-aprovada-ficticia.json",
+              "ref": "6",
+              "page": null
+            }
+          }
+        }
+      },
+      "execution": {
+        "same": true,
+        "expected": {
+          "status": "review",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "route": null,
+          "reason": "execution_evidence_required",
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": null
+        },
+        "measured": {
+          "status": "review",
+          "answer": "Para confirmar que isso já aconteceu, preciso do registro de execução correspondente.",
+          "route": null,
+          "reason": "execution_evidence_required",
+          "mode": null,
+          "redrafted": null,
+          "clause_correction": null,
+          "evidence": null
+        }
+      }
+    },
+    "quantities": {
+      "same": true,
+      "correct": 32,
+      "cases": 32
+    },
+    "incorporated": {
+      "baseline": {
+        "cases": 64,
+        "archived_correct": 52,
+        "correct": 52,
+        "changes": {}
+      },
+      "protected": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      },
+      "corrected": {
+        "cases": 24,
+        "archived_correct": 24,
+        "correct": 24,
+        "changes": {}
+      }
+    },
+    "conflict": {
+      "baseline": null,
+      "protected": {
+        "cases": 0,
+        "archived_correct": 0,
+        "correct": 0,
+        "changes": {}
+      },
+      "corrected": {
+        "cases": 40,
+        "archived_correct": 40,
+        "correct": 40,
+        "changes": {}
+      }
+    },
+    "interview": {
+      "baseline": null,
+      "protected": {
+        "cases": 0,
+        "archived_correct": 0,
+        "correct": 0,
+        "changes": {}
+      },
+      "corrected": {
+        "cases": 24,
+        "archived_correct": 24,
+        "correct": 24,
+        "changes": {}
+      }
+    }
+  },
+  "retention_gate": true
+}
