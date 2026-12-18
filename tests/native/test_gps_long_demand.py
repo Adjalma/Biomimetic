@@ -163,6 +163,23 @@ def test_continuous_service_keeps_the_quantity_opinion_pending_even_when_numbers
     assert next(row for row in draft_review_packets(result)[3]['criteria'] if row['id'] == 'postos')['result'] == 'pending'
 
 
+def test_coordinated_edits_are_cited_against_the_original_quantities():
+    from kuma_native.provider_api import SourceQuantity, _check_source_quantities, _render_evidence_notes
+
+    result = draft(sample(['Inspeção A | 9 | UN']))
+    packets = draft_review_packets(result)
+    assert packets[1]['checks_passed']
+    items = [SourceQuantity(itemNumber='6.1', unit='UN', quantity='2')]
+    _check_source_quantities(items, result['ppu']['document'], packets, source='entrevista confirmada')
+    _render_evidence_notes(packets)
+    for packet in (packets[1], packets[4]):
+        criterion = packet['criteria'][0]
+        assert criterion['result'] == 'finding'
+        assert {span['quote'] for span in criterion['evidence']} >= {'2', '9'}
+        assert 'entrevista confirmada' in packet['explanation']
+        assert '“2”' in packet['explanation'] and '“9”' in packet['explanation']
+
+
 def test_service_unit_needs_global_tender_evidence_to_settle_the_period_check():
     result = draft(sample(['Estudos e plano de drenagem | 1 | Serviço']))
     assert draft_review_packets(result)[1]['criteria'][1]['result'] == 'pending'

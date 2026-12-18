@@ -29,7 +29,7 @@ from .gps_demand_review import draft_review_packets, review_packets
 from .gps_evidence_prose import prose_prompt, select_style
 from .gps_focused_audit import focused_gps_audit
 from .gps_finding_writer import quantity_explanation
-from .gps_contract import ET_SECTION_CODES, confirmed_gps_unit, gps_ppu_rows
+from .gps_contract import ET_SECTION_CODES, _item_fields, confirmed_gps_unit
 from .gps_interview import FIELDS as INTERVIEW_FIELDS
 from .gps_long_demand import draft_long_demand
 from .gps_public_tender import read_public_tender, render_public_tender_prose
@@ -167,21 +167,32 @@ def audit_version(source: ParcelSource):
 
 
 def _check_source_quantities(items: list[SourceQuantity], ppu, packets, *, source: str):
-    expected = {item.itemNumber: (confirmed_gps_unit(item.unit), read_quantity(item.quantity, 'pt-BR').value)
-                for item in items}
-    rows = gps_ppu_rows(ppu['content'])
-    actual = {str(row.get('itemNumber', '')).strip(): (confirmed_gps_unit(row.get('unit')),
-                                                     read_quantity(row.get('quantity')).value)
-              for row in rows}
-    if (len(expected) == len(items) and len(actual) == len(rows) and expected == actual
+    confirmed = {item.itemNumber: item for item in items}
+    expected = {key: (confirmed_gps_unit(item.unit), read_quantity(item.quantity, 'pt-BR').value)
+                for key, item in confirmed.items()}
+    observed = {str(key): fields for key, fields in _item_fields(ppu['content'], 'PPU').items()}
+    actual = {key: (confirmed_gps_unit(fields['unit'].text), read_quantity(fields['quantity'].text, 'pt-BR').value)
+              if 'quantity' in fields else (None, None) for key, fields in observed.items()}
+    if (len(expected) == len(items) and expected == actual
             and all(unit is not None and amount is not None for unit, amount in expected.values())):
         return
-    affected = sorted(str(key) for key in expected.keys() | actual.keys() if expected.get(key) != actual.get(key))
+    affected = sorted(key for key in expected.keys() | actual.keys() if expected.get(key) != actual.get(key)
+                      or None in expected.get(key, ()))
     detail = f'A PPU diverge {source}: ' + (', '.join(affected[:20]) or 'numeração ou unidade inválida') + '.'
+    evidence = []
+    if affected:
+        key = affected[0]
+        if item := confirmed.get(key):
+            evidence.extend({'source': source, 'ref': f'Item {key} / {field}', 'quote': quote}
+                            for field, quote in (('quantidade', item.quantity), ('unidade', item.unit)))
+        evidence.extend({'source': span.source, 'ref': span.ref, 'quote': span.quote}
+                        for span in observed.get(key, {}).values())
     for index, key in ((1, 'vinculos'), (4, 'coerencia')):
         criterion = next(row for row in packets[index]['criteria'] if row['id'] == key)
         previous = criterion['conclusion'] + ' ' if criterion['result'] == 'finding' else ''
-        criterion.update(result='finding', severity='ALTA', conclusion=previous + detail)
+        previous_evidence = criterion['evidence'] if previous else []
+        criterion.update(result='finding', severity='ALTA', conclusion=previous + detail,
+                         evidence=previous_evidence + evidence)
     packets[1]['checks_passed'] = False
 
 
