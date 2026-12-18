@@ -4,7 +4,7 @@ from .gps_focused_audit import focused_gps_audit
 from .gps_review_criteria import review_criteria
 
 
-def review_packets(et, ppu, *, et_version, ppu_version):
+def review_packets(et, ppu, *, et_version, ppu_version, global_service=False):
     audit = focused_gps_audit(et, ppu, et_version=et_version, ppu_version=ppu_version)
     sections = {ref: row['content'] for ref, row in gps_sections(et['content'])
                 if row.get('status') in (None, 'complete', 'approved', 'published') and isinstance(row.get('content'), str)}
@@ -27,7 +27,7 @@ def review_packets(et, ppu, *, et_version, ppu_version):
         ('p5_especialista', 'Vínculos ET/PPU conferidos' if linked else 'Vínculos ET/PPU requerem revisão', '11',
          ['coerência técnica transversal, riscos de execução e veredito de liberação']),
     ]
-    criteria = review_criteria(et, ppu, audit)
+    criteria = review_criteria(et, ppu, audit, global_service=global_service)
     packets = []
     for key, result, ref, pending in reports:
         rows = criteria[key]
@@ -39,7 +39,7 @@ def review_packets(et, ppu, *, et_version, ppu_version):
     return packets
 
 
-def draft_review_packets(draft):
+def draft_review_packets(draft, *, global_service=False):
     et, ppu = draft['et'], draft['ppu']
     if not et or not ppu:
         return None
@@ -51,4 +51,5 @@ def draft_review_packets(draft):
         return {'expected_id': doc['id'], 'expected_updated_at': doc['updated_at'],
                 'expected_document_sha256': gps_document_sha256(doc), 'source': doc['document_type']}
 
-    return review_packets(working_et, ppu_doc, et_version=version(working_et), ppu_version=version(ppu_doc))
+    return review_packets(working_et, ppu_doc, et_version=version(working_et), ppu_version=version(ppu_doc),
+                          global_service=global_service)

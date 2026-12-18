@@ -31,6 +31,7 @@ from .gps_finding_writer import quantity_explanation
 from .gps_contract import ET_SECTION_CODES
 from .gps_interview import FIELDS as INTERVIEW_FIELDS
 from .gps_long_demand import draft_long_demand
+from .gps_public_tender import read_public_tender
 from .gps_opinion_writer import RANK, ROUTES, checked_opinion, generate_opinions, opinion_prompt
 from .conditioned_procedure import ConditionedProcedure
 from .gps_ppu_preview import preview_gps_ppu
@@ -116,6 +117,24 @@ class LongDemandRequest(BaseModel):
     family: str = Field(min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
     confirmed_sections: dict[Literal['1', '2', '3', '4', '5', '7', '8', '9', '10', '11', '12', '13'], str] = Field(default_factory=dict)
     include_opinions: bool = True
+
+
+class TenderAttachment(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+
+    source: str = Field(min_length=1, max_length=210)
+    text: str = Field(min_length=1, max_length=2_000_000)
+
+
+class PublicTenderRequest(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+
+    family: Literal['calibração', 'drenagem']
+    contract: str = Field(min_length=1, max_length=100)
+    documents: dict[Literal['edital', 'revisao', 'tecnico'], TenderAttachment]
+    records: list[dict[str, Any]] = Field(min_length=1, max_length=1000)
+    items_source: str = Field(min_length=1, max_length=210)
+    write_explanations: bool = True
 
 
 def count_context(instruction, user):
@@ -298,6 +317,23 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             for route, text in zip(routes, raw, strict=True):
                 packet = packets[route]
                 packet['explanation'] = checked_opinion(route, text, packet['evidence']['quote'])
+
+    @app.post('/v1/gps/demand/public-tender')
+    async def public_tender(body: PublicTenderRequest, request: Request):
+        started = time.perf_counter()
+        arguments = body.model_dump(exclude={'write_explanations'})
+        context = request.app.state.runtime.model.cfg.context
+        try:
+            draft = await to_thread.run_sync(lambda: read_public_tender(**arguments, context=context,
+                                                                        count=count_context))
+        except DocumentReview as error:
+            return api_error(422, 'O edital ou um anexo requer conferência antes de gerar a minuta.', str(error))
+        checked = time.perf_counter()
+        if body.write_explanations:
+            await explain_packets(request, draft['opinions'], body.family)
+        draft['timing_ms'] = {'read_draft_and_checks': round((checked - started) * 1000, 2),
+                              'writer': round((time.perf_counter() - checked) * 1000, 2)}
+        return draft
 
     @app.post('/v1/gps/audit/opinions')
     async def evidence_opinions(body: AuditOpinionsRequest, request: Request):

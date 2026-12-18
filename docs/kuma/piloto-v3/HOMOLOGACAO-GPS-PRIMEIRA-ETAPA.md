@@ -773,3 +773,41 @@ demanda, excluindo a leitura dos anexos, a espera pelas respostas e o
 carregamento do modelo. Os resultados referem-se a esses dois editais
 públicos e a uma ET/PPU preparada pelo fluxo assistido.
 [Relatório por parecer e revisões consultadas](extracao-gps/calibracao-drenagem-editais-pncp.json)
+
+### Leitura automatizada dos anexos dos dois editais
+
+A API local da Kuma passa a expor `POST /v1/gps/demand/public-tender`.
+O leitor implementa os layouts publicados da UEPG e de Tremembé. Ele
+localiza cláusulas e tabelas no texto extraído dos PDFs, prepara as
+seções da ET, monta a PPU e vincula cada verificação às fontes. O
+reteste extrai os PDFs com Poppler, abre a resposta oficial no ZIP e
+verifica as somas SHA-256 registradas no ensaio anterior. A operação usa
+as fontes como dados e trabalha com a revisão fornecida pelo cliente.
+
+O roteiro de reteste recebe um diretório com os PDFs e os itens oficiais
+descritos em `tools/audit_public_gps_tenders.py`. Com o provedor 500M v3
+e o adaptador de pareceres em execução, rode
+`python -m tools.audit_public_gps_tenders DIRETORIO resultado.json`. O roteiro mede
+da leitura dos arquivos locais até a resposta da API. A transferência
+dos arquivos do PNCP e o carregamento dos pesos ficam fora da medição.
+
+A rota foi exercitada diretamente na API local. A chamada automática
+pelo cliente do GPS depende da ligação dessa rota ao fluxo de anexos.
+O leitor usa extração e verificações determinísticas para os dois
+formatos e o adaptador treinado para redigir as explicações. A leitura
+de outros editais e a redação livre da ET requerem avaliação própria.
+
+| Edital | ET | PPU | Critérios resolvidos | Pareceres completos | Extração dos PDFs | Total em CPU |
+|---|---:|---:|---:|---:|---:|---:|
+| UEPG, calibração | 13/13 seções | 12 linhas, 13 unidades | 33/43 | 2/5 | 278 ms | 12,07 s |
+| Tremembé, macrodrenagem | 13/13 seções | 1 serviço | 38/43 | 3/5 | 422 ms | 12,30 s |
+
+Os dois casos concluíram estrutura e quantitativos. Tremembé também
+concluiu checklist. Na calibração, o checklist mantém SMS em aberto. Os
+pareceres trabalhistas dos dois casos mantêm critérios pendentes, entre
+eles jornada, treinamentos exclusivos e responsabilidade solidária. A
+consolidação do especialista aguarda esses critérios. Cada uma das dez
+explicações citou um trecho verificado da minuta. Os controles recusaram
+a ausência da revisão e a divergência proposital na quantidade oficial
+em ambos os casos. A redação levou de 11,75 a 11,86 s.
+[Resultados e pendências por parecer](extracao-gps/calibracao-drenagem-leitura-automatica.json)

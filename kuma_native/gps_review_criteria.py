@@ -73,7 +73,7 @@ def candidate_evidence(index, refs, pattern=None):
     return []
 
 
-def review_criteria(et, ppu, audit):
+def review_criteria(et, ppu, audit, *, global_service=False):
     index = defaultdict(list)
     for ref, section in gps_sections(et['content']):
         if section.get('status') not in (None, 'complete', 'approved', 'published'):
@@ -102,7 +102,8 @@ def review_criteria(et, ppu, audit):
     quantities = [f for f in findings if f['code'] not in STRUCTURE_CODES | FINANCIAL_CODES]
     ppu_rows = gps_ppu_rows(ppu['content'])
     units = [normalized(row['unit']).strip() for row in ppu_rows if isinstance(row.get('unit'), str)]
-    continuous_or_unknown = any(unit not in DISCRETE_UNITS for unit in units)
+    whole_service = global_service and units == ['servico']
+    continuous_or_unknown = not whole_service and any(unit not in DISCRETE_UNITS for unit in units)
     coverage_confirmed = (bool(ppu_rows) and not conflicts
                           and len(ppu_rows) == len(units) == audit['items'] == audit['matched_quantities'] == audit['measurement_links'])
     scope = candidate_evidence(index, ('6',))
@@ -115,6 +116,7 @@ def review_criteria(et, ppu, audit):
         criterion('prazo', 'Plausibilidade de unidades contínuas', 'pending' if continuous_or_unknown or not coverage_confirmed else 'not_applicable',
                   'Confirmar o regime das unidades e a memória de cálculo aplicável.' if continuous_or_unknown else (
                       'A correspondência das unidades ainda precisa ser confirmada.' if not coverage_confirmed else
+                      'O edital e o cronograma vinculam o serviço global às entregas do contrato.' if whole_service else
                       'A PPU examinada não contém horas, dias, meses ou postos.')),
     ]
 

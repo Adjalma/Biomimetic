@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-18",
+  "provider": "kuma-500m-v3",
+  "cpu_threads": 4,
+  "external_model": false,
+  "provider_route": "/v1/gps/demand/public-tender",
+  "gps_ui_tested": false,
+  "manual_interview_answers": false,
+  "reports": [
+    {
+      "family": "calibração",
+      "pncp": "80257355000108-1-000498/2026",
+      "pdf_extraction_ms": 277.82,
+      "total_ms": 12073.35,
+      "timing_ms": {
+        "read_draft_and_checks": 22.71,
+        "writer": 11749.33
+      },
+      "sections": 13,
+      "rows": 12,
+      "quantity_total": "13",
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "literal_explanation": true,
+          "resolved": 14,
+          "criteria": 14,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "literal_explanation": true,
+          "resolved": 2,
+          "criteria": 2,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "partial",
+          "literal_explanation": true,
+          "resolved": 9,
+          "criteria": 10,
+          "pending": [
+            "Requisitos SMS/HSE"
+          ],
+          "findings": []
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "literal_explanation": true,
+          "resolved": 6,
+          "criteria": 14,
+          "pending": [
+            "Subordinação",
+            "Habitualidade",
+            "Fornecimento de EPI ou uniforme",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Exigência de nomes",
+            "Integração hierárquica",
+            "Responsabilidade solidária"
+          ],
+          "findings": []
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "literal_explanation": true,
+          "resolved": 2,
+          "criteria": 3,
+          "pending": [
+            "Riscos de execução e liberação"
+          ],
+          "findings": []
+        }
+      ],
+      "controls": {
+        "missing_revision": true,
+        "official_quantity_changed": true
+      },
+      "source_revision": "7ecf53f3e433da8b51dac6655aff300e10a5bd4dc28da897704d2da40929d62f"
+    },
+    {
+      "family": "drenagem",
+      "pncp": "46638714000120-1-000387/2026",
+      "pdf_extraction_ms": 422.01,
+      "total_ms": 12304.04,
+      "timing_ms": {
+        "read_draft_and_checks": 14.6,
+        "writer": 11857.58
+      },
+      "sections": 13,
+      "rows": 1,
+      "quantity_total": "1",
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "literal_explanation": true,
+          "resolved": 14,
+          "criteria": 14,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "literal_explanation": true,
+          "resolved": 2,
+          "criteria": 2,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "complete",
+          "literal_explanation": true,
+          "resolved": 10,
+          "criteria": 10,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "literal_explanation": true,
+          "resolved": 10,
+          "criteria": 14,
+          "pending": [
+            "Habitualidade",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Responsabilidade solidária"
+          ],
+          "findings": []
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "literal_explanation": true,
+          "resolved": 2,
+          "criteria": 3,
+          "pending": [
+            "Riscos de execução e liberação"
+          ],
+          "findings": []
+        }
+      ],
+      "controls": {
+        "missing_revision": true,
+        "official_quantity_changed": true
+      },
+      "source_revision": "ad327e3f23f4f7718bf78bea94543bdb7c7fcdad58093953be8ac892c0b3e199"
+    }
+  ]
+}

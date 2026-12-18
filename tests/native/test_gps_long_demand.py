@@ -87,6 +87,17 @@ def test_continuous_service_keeps_the_quantity_opinion_pending_even_when_numbers
     assert next(row for row in draft_review_packets(result)[3]['criteria'] if row['id'] == 'postos')['result'] == 'pending'
 
 
+def test_service_unit_needs_global_tender_evidence_to_settle_the_period_check():
+    result = draft(sample(['Estudos e plano de drenagem | 1 | Serviço']))
+    assert draft_review_packets(result)[1]['criteria'][1]['result'] == 'pending'
+    confirmed = draft_review_packets(result, global_service=True)[1]
+    assert confirmed['checks_passed']
+    assert confirmed['criteria'][1]['result'] == 'not_applicable'
+
+    continuous = draft(sample(['Estudos e plano de drenagem | 12 | MÊS']))
+    assert draft_review_packets(continuous, global_service=True)[1]['criteria'][1]['result'] == 'pending'
+
+
 def test_parcel_unit_alone_does_not_exclude_an_explicit_post_in_the_et():
     result = draft(sample(['Inspeção A | 2 | KM']))
     opinions = draft_review_packets(result)
