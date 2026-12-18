@@ -1,0 +1,184 @@
+{
+  "gps_commit": "75cdf012b852f1e3cb5a3d2c4a9028fc8a5f26cd",
+  "kuma_commit": "39b6559f2ebf6862481c092791cb9261a31bd97a",
+  "environment": "GPS isolado com PostgreSQL, quatro threads de CPU, Kuma v3 reconstruída e redator local. Nenhum provedor externo.",
+  "catalog_check": {
+    "procedure_count": 56,
+    "protected_without_text": 2,
+    "sms_pattern_for_checklist_reference_found": false,
+    "scope": "Consulta do catálogo ao vivo por título, arquivo e categoria. Checklist rev. 43-B consultado a partir da cópia autorizada. A vigência e a aplicabilidade contratual dos textos complementares não foram confirmadas."
+  },
+  "scope": "Os 13 identificadores canônicos, a denominação da seção 13 da contratante, o vínculo literal entre ET e PPU, a derivação de cada item, o controle de qualidade do editor e a aprovação pendente foram exercitados nos dois editais.",
+  "results": [
+    {
+      "pncp": "80257355000108-1-000498/2026",
+      "sections": 13,
+      "rows": 12,
+      "quantityTotal": 13,
+      "totalMs": 18158.05,
+      "provider": {
+        "read_draft_and_checks": 37.71,
+        "writer": 17232.63,
+        "file_extraction": 286.01
+      },
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "partial",
+          "criteria": 10,
+          "resolved": 9,
+          "pending": [
+            "Requisitos SMS/HSE"
+          ]
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 7,
+          "pending": [
+            "Subordinação",
+            "Habitualidade",
+            "Fornecimento de EPI ou uniforme",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Exigência de nomes",
+            "Integração hierárquica"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "rejectedChangedSource": true,
+      "preservedExistingDraft": true,
+      "resumed": {
+        "auditMs": 80.35,
+        "completed": 2,
+        "persistedAndReopened": true,
+        "detectedCoordinatedChange": true,
+        "rejectedDifferentUser": true,
+        "releaseBlockedWithPendingEvidence": true,
+        "refusedMissingPpu": true,
+        "normalEditorAudit": true,
+        "editorQuality": {
+          "status": "review",
+          "ppuRebuiltFromSection6": 12,
+          "traceCoverage": 100,
+          "measurementCoverage": 100,
+          "issues": [
+            "INITIAL_DEPTH_REVIEW",
+            "NORM_REVIEW",
+            "NORM_SOURCE_UNVERIFIED"
+          ]
+        },
+        "artifacts": {
+          "wordOpened": true,
+          "excelRowsReconciled": 12,
+          "pdfSignature": true,
+          "technicalDraftOnly": true
+        }
+      }
+    },
+    {
+      "pncp": "46638714000120-1-000387/2026",
+      "sections": 13,
+      "rows": 1,
+      "quantityTotal": 1,
+      "totalMs": 11763.54,
+      "provider": {
+        "read_draft_and_checks": 14.41,
+        "writer": 11278.36,
+        "file_extraction": 381.91
+      },
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "complete",
+          "criteria": 10,
+          "resolved": 10,
+          "pending": []
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 11,
+          "pending": [
+            "Habitualidade",
+            "Controle de jornada",
+            "Treinamentos exclusivos"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "rejectedChangedSource": true,
+      "preservedExistingDraft": true,
+      "resumed": {
+        "auditMs": 39.95,
+        "completed": 3,
+        "persistedAndReopened": true,
+        "detectedCoordinatedChange": true,
+        "rejectedDifferentUser": true,
+        "releaseBlockedWithPendingEvidence": true,
+        "refusedMissingPpu": true,
+        "normalEditorAudit": true,
+        "editorQuality": {
+          "status": "ready",
+          "ppuRebuiltFromSection6": 1,
+          "traceCoverage": 100,
+          "measurementCoverage": 100,
+          "issues": []
+        },
+        "artifacts": {
+          "wordOpened": true,
+          "excelRowsReconciled": 1,
+          "pdfSignature": true,
+          "technicalDraftOnly": true
+        }
+      }
+    }
+  ]
+}
