@@ -28,7 +28,9 @@ def test_long_demand_keeps_units_and_every_parcel_even_at_a_block_boundary():
     ppu = result['ppu']['document']['content']['ppu_items']
     assert len(ppu) == 100 and all((item['quantity'], item['unit']) == ('2', 'UN') for item in ppu)
     assert '12' in result['pending'] and result['et']['status'] == 'draft'
-    assert all(p['status'] == 'partial' for p in draft_review_packets(result))
+    packets = draft_review_packets(result)
+    assert all(packet['status'] == 'partial' for packet in packets)
+    assert packets[1]['checks_passed']
 
 
 def test_unresolved_quantity_blocks_ppu_instead_of_dropping_the_parcel():
@@ -44,3 +46,26 @@ def test_conflicting_acceptance_stays_pending():
     assert '11' in result['pending']
     assert result['ppu']['document']['status'] == 'draft'
     assert draft_review_packets(result)[2]['evidence'] is None
+
+
+def test_measures_each_criterion_and_cites_conflicts_without_releasing_the_draft():
+    result = draft(sample(['Inspeção A | 2 | KM', 'Inspeção B | 15 | KM']))
+    sections = result['et']['content']['sections']
+    sections[11]['content'] = 'A contratante controlará o ponto individual dos empregados da contratada.'
+    result['ppu']['document']['content']['ppu_items'][0]['quantity'] = '9'
+    packets = draft_review_packets(result)
+    assert {packet['id']: len(packet['criteria']) for packet in packets} == {
+        'p1_estrutura': 14, 'p2_quantitativos': 2, 'p3_checklist': 10, 'p4_riscos_mo': 14, 'p5_especialista': 3,
+    }
+    labor = packets[3]['criteria'][5]
+    assert labor['result'] == 'finding' and labor['evidence'][0]['quote'] == sections[11]['content']
+    difference = next(finding for finding in packets[1]['findings'] if finding['code'] == 'quantity_conflict')
+    assert difference['calculation']['difference'] == '7 KM'
+    assert packets[1]['status'] == 'partial' and packets[4]['status'] == 'partial'
+
+
+def test_continuous_service_keeps_the_quantity_opinion_pending_even_when_numbers_match():
+    result = draft(sample(['Disponibilidade de posto | 2 | MÊS']))
+    quantitative = draft_review_packets(result)[1]
+    assert quantitative['criteria'][1]['result'] == 'pending'
+    assert not quantitative['checks_passed']

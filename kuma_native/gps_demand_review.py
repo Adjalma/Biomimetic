@@ -1,16 +1,18 @@
 """Build evidence-backed review packets from the same pinned draft pair."""
-from .gps_contract import gps_document_sha256
+from .gps_contract import gps_document_sha256, gps_evidence_lines, gps_sections
 from .gps_focused_audit import focused_gps_audit
+from .gps_review_criteria import review_criteria
 
 
 def review_packets(et, ppu, *, et_version, ppu_version):
     audit = focused_gps_audit(et, ppu, et_version=et_version, ppu_version=ppu_version)
-    sections = {row['number']: row['content'] for row in et['content']['sections'] if row['content']}
+    sections = {ref: row['content'] for ref, row in gps_sections(et['content'])
+                if row.get('status') in (None, 'complete', 'approved', 'published') and isinstance(row.get('content'), str)}
     evidence = []
     for number in ('6', '11', '12'):
-        lines = sections.get(number, '').splitlines()
-        if lines:
-            evidence.append({'source': 'ET', 'ref': number, 'quote': lines[0]})
+        quote = next((line for line in gps_evidence_lines(sections.get(number, '')) if line.strip()), None)
+        if quote:
+            evidence.append({'source': 'ET', 'ref': number, 'quote': quote})
     by_ref = {entry['ref']: entry for entry in evidence}
     linked = audit['matched_quantities'] == audit['items'] == audit['measurement_links'] and not audit['findings']
     reports = [
@@ -25,9 +27,16 @@ def review_packets(et, ppu, *, et_version, ppu_version):
         ('p5_especialista', 'Vínculos ET/PPU conferidos' if linked else 'Vínculos ET/PPU requerem revisão', '11',
          ['coerência técnica transversal, riscos de execução e veredito de liberação']),
     ]
-    return [{'id': key, 'result': result, 'status': 'partial', 'pending': pending,
-             'evidence': by_ref.get(ref), 'findings': audit['findings'] if key in ('p2_quantitativos', 'p5_especialista') else []}
-            for key, result, ref, pending in reports]
+    criteria = review_criteria(et, ppu, audit)
+    packets = []
+    for key, result, ref, pending in reports:
+        rows = criteria[key]
+        checks_passed = key == 'p2_quantitativos' and all(row['result'] in ('verified', 'not_applicable') for row in rows)
+        packets.append({'id': key, 'result': result, 'status': 'partial', 'checks_passed': checks_passed,
+                        'pending': ['validação normativa'] if checks_passed else pending,
+                        'criteria': rows, 'evidence': by_ref.get(ref),
+                        'findings': audit['findings'] if key in ('p2_quantitativos', 'p3_checklist', 'p5_especialista') else []})
+    return packets
 
 
 def draft_review_packets(draft):

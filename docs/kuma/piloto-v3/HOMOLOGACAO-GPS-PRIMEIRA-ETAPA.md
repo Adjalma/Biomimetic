@@ -346,3 +346,27 @@ houve deliberação de liberação. A integração usa o redator sequencial
 experimental e o checkpoint de base da Kuma 500M v3.
 
 [Medições da entrevista e da auditoria](extracao-gps/pig60-entrevista-auditoria-integrada.json)
+
+### Conferência por critério com evidência literal
+
+Os cinco pareceres locais agora apresentam 43 verificações explícitas.
+No PIG-60, a conferência confirmou 13 seções presentes, 60 quantidades e
+60 vínculos de medição. O checklist confirmou a lista de entregáveis e os
+campos de aceite e medição. Critérios que dependem de interpretação ou
+fonte normativa continuam pendentes. Uma menção a um tema é um trecho
+para revisar, sem aprovação automática daquele requisito.
+
+Quatro controles passaram. A troca de 11 por 999 km produziu uma
+divergência de 988 km. O critério de medição removido apareceu como
+pendência na seção 11. Uma cláusula de controle de jornada pela
+contratante foi citada como achado. A negação expressa do mesmo controle
+permaneceu pendente para a análise trabalhista, sem falso achado.
+
+A rodada com procedimento fictício, executada na primeira versão da
+conferência por critério, levou cerca de 125 s em CPU e terminou com
+0/5 pareceres integrais. A conferência quantitativa e os achados com
+evidência continuam disponíveis na própria auditoria do GPS. Os cinco
+pareceres mantêm o estado de revisão pendente. Os pesos de base e o
+adaptador sequencial são os mesmos do ensaio anterior.
+
+[Medições e controles do PIG-60](extracao-gps/pig60-criterios-auditoria.json)

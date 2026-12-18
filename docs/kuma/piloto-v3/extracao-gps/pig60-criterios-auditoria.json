@@ -1,0 +1,722 @@
+{
+  "scenario": "PIG-60 fictício",
+  "provider": "Kuma 500M v3 CPU",
+  "isolated_authentication": true,
+  "sections": 13,
+  "parcels": 60,
+  "measurement_links": 60,
+  "totals": {
+    "UN": 48,
+    "KM": 1074
+  },
+  "interview": {
+    "ms": 370.98,
+    "turns": [
+      {
+        "ms": 44.49,
+        "pending_section": "1",
+        "reply": "Identifiquei 60 parcelas. A minuta precisa dos dados restantes da entrevista.\n\nQual necessidade da demanda deve constar na introdução da ET?"
+      },
+      {
+        "ms": 15.4,
+        "pending_section": "3",
+        "reply": "Quais documentos se aplicam e quais são as revisões vigentes?"
+      },
+      {
+        "ms": 18.56,
+        "pending_section": "4",
+        "reply": "Quais termos precisam ser definidos para executar ou verificar o serviço?"
+      },
+      {
+        "ms": 18.59,
+        "pending_section": "7",
+        "reply": "Quais requisitos técnicos e critérios de aceitação devem ser verificados?"
+      },
+      {
+        "ms": 15.5,
+        "pending_section": "8",
+        "reply": "Quais funções, qualificações e responsabilidades a equipe precisa cobrir?"
+      },
+      {
+        "ms": 21.66,
+        "pending_section": "10",
+        "reply": "A subcontratação é permitida nesta demanda e em quais condições?"
+      },
+      {
+        "ms": 15.76,
+        "pending_section": "12",
+        "reply": "Quais entregas e responsabilidades cabem à contratada?"
+      },
+      {
+        "ms": 17.55,
+        "pending_section": "13",
+        "reply": "Quais acessos, informações e responsabilidades cabem à Petrobras?"
+      },
+      {
+        "ms": 203.4,
+        "reply": "Entrevista concluída. A minuta tem 13 seções e 60 parcelas na PPU. A minuta ainda precisa passar pelas verificações técnicas do GPS."
+      }
+    ]
+  },
+  "audit_without_procedures": {
+    "ms": 8407.27,
+    "opinions": {
+      "p1_estrutura": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**1. intro — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 1: “A inspeção verifica a condição física dos dutos inventariados para subsidiar a próxima campanha.”\n\n**2. scope — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 2: “inspeção instrumentada de dutos”\n\n**3. references — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 3: “Usar o programa fictício de inspeção PIG-60, revisão 1, e o cadastro informado para cada trecho.”\n\n**4. definitions — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 4: “DN identifica o diâmetro nominal. Km representa a extensão inspecionada. Unidade identifica entrega individual.”\n\n**5. location — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 5: “Unidade fictícia PIG”\n\n**6. activities — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**7. requirements — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 7: “O registro da inspeção deve identificar o duto, o trecho, o instrumento e a data. Informar trechos inconclusivos.”\n\n**8. team — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 8: “A contratada comprovará experiência da equipe na modalidade de inspeção correspondente.”\n\n**9. schedule — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 9: “180 dias úteis após a ordem de serviço”\n\n**10. subcontracting — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 10: “A subcontratação da inspeção e da emissão de laudos não está autorizada neste cenário.”\n\n**11. measurement — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**12. contractor_obligations — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\n**13. petrobras_obligations — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 13: “A contratante fornecerá o cadastro dos dutos e agendará os acessos autorizados às áreas.”\n\n**conteudo. Clareza e conteúdo mínimo aplicável — PENDENTE**\nConferir o conteúdo de cada seção contra o procedimento aplicável.\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p2_quantitativos": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**vinculos. Correspondência entre ET, PPU e medição — CONFERIDO**\n60/60 quantidades coincidem. 60 vínculos de medição encontrados.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**prazo. Plausibilidade de unidades contínuas — NÃO APLICÁVEL**\nA PPU examinada não contém horas, dias, meses ou postos.\n\nPendências: validação normativa.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p3_checklist": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**a. Escopo delimitado — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 6: “Pintura e reparo ficam fora do escopo.”\n\n**b. Entregáveis definidos — CONFERIDO**\nA lista da seção 6 identifica os 60 serviços vinculados à PPU.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**c. Indicadores de qualidade e SLA — PENDENTE**\nA fonte disponível não sustenta uma decisão sobre este critério.\n\n**d. Requisitos SMS/HSE — PENDENTE**\nA fonte disponível não sustenta uma decisão sobre este critério.\n\n**e. Qualificação da mão de obra — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 8: “A contratada comprovará experiência da equipe na modalidade de inspeção correspondente.”\n\n**f. Documentos aplicáveis — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 3: “Usar o programa fictício de inspeção PIG-60, revisão 1, e o cadastro informado para cada trecho.”\n\n**g. Critérios de aceitação — CONFERIDO**\nCada um dos 60 itens tem critério de medição com campos de aceite.\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**h. Critérios de medição — CONFERIDO**\nCada um dos 60 itens tem critério de medição com campos de aceite.\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**i. Garantias — PENDENTE**\nA fonte disponível não sustenta uma decisão sobre este critério.\n\n**j. Interfaces com outras disciplinas — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 13: “A contratante fornecerá o cadastro dos dutos e agendará os acessos autorizados às áreas.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p4_riscos_mo": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\n**1. Pessoalidade — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**2. Subordinação — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**3. Habitualidade — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**4. Onerosidade direta — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**5. Fornecimento de EPI ou uniforme — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**6. Controle de jornada — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**7. Treinamentos exclusivos — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**8. Exigência de nomes — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**9. Integração hierárquica — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**10. Responsabilidade solidária — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**11. Atividade-fim e subcontratação — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\nET, seção 10: “A subcontratação da inspeção e da emissão de laudos não está autorizada neste cenário.”\n\n**12. Obrigações trabalhistas — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**qualificacao. Cargos, senioridade, salários, qualificação e preposto — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**postos. Uso excepcional de postos ou humano-hora — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p5_especialista": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**coerencia. Coerência ET e PPU — CONFERIDO**\n60/60 quantidades coincidem. 60 vínculos de medição encontrados.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**precos. Documento técnico sem valores comerciais — CONFERIDO**\nA conferência local não encontrou campos preenchidos ou texto monetário.\n\n**riscos. Riscos de execução e liberação — PENDENTE**\nRevisar a profundidade técnica, a base normativa e os riscos restantes antes de deliberar.\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+    },
+    "provider_calls": [
+      {
+        "path": "/api/v1/chat/kuma-audit-opinions",
+        "status": 200,
+        "ms": 8209.13,
+        "timing_ms": {
+          "checks": 17.28,
+          "writer": 8152.24
+        },
+        "writer_accepts": 5
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 94.3
+      }
+    ],
+    "decisions": []
+  },
+  "criteria": [
+    {
+      "id": "p1_estrutura",
+      "status": "partial",
+      "checks_passed": false,
+      "criteria": [
+        {
+          "id": "1",
+          "title": "intro",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "1",
+              "quote": "A inspeção verifica a condição física dos dutos inventariados para subsidiar a próxima campanha."
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "title": "scope",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "2",
+              "quote": "inspeção instrumentada de dutos"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "title": "references",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "3",
+              "quote": "Usar o programa fictício de inspeção PIG-60, revisão 1, e o cadastro informado para cada trecho."
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "title": "definitions",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "4",
+              "quote": "DN identifica o diâmetro nominal. Km representa a extensão inspecionada. Unidade identifica entrega individual."
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "title": "location",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "5",
+              "quote": "Unidade fictícia PIG"
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "title": "activities",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "6",
+              "quote": "Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2"
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "title": "requirements",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "7",
+              "quote": "O registro da inspeção deve identificar o duto, o trecho, o instrumento e a data. Informar trechos inconclusivos."
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "title": "team",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "8",
+              "quote": "A contratada comprovará experiência da equipe na modalidade de inspeção correspondente."
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "title": "schedule",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "9",
+              "quote": "180 dias úteis após a ordem de serviço"
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "title": "subcontracting",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "10",
+              "quote": "A subcontratação da inspeção e da emissão de laudos não está autorizada neste cenário."
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "title": "measurement",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "11",
+              "quote": "Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado."
+            }
+          ]
+        },
+        {
+          "id": "12",
+          "title": "contractor_obligations",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "12",
+              "quote": "A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega."
+            }
+          ]
+        },
+        {
+          "id": "13",
+          "title": "petrobras_obligations",
+          "result": "verified",
+          "conclusion": "Conteúdo localizado na numeração da ET.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "13",
+              "quote": "A contratante fornecerá o cadastro dos dutos e agendará os acessos autorizados às áreas."
+            }
+          ]
+        },
+        {
+          "id": "conteudo",
+          "title": "Clareza e conteúdo mínimo aplicável",
+          "result": "pending",
+          "conclusion": "Conferir o conteúdo de cada seção contra o procedimento aplicável.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "p2_quantitativos",
+      "status": "partial",
+      "checks_passed": true,
+      "criteria": [
+        {
+          "id": "vinculos",
+          "title": "Correspondência entre ET, PPU e medição",
+          "result": "verified",
+          "conclusion": "60/60 quantidades coincidem. 60 vínculos de medição encontrados.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "6",
+              "quote": "Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2"
+            },
+            {
+              "source": "ET",
+              "ref": "11",
+              "quote": "Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado."
+            }
+          ]
+        },
+        {
+          "id": "prazo",
+          "title": "Plausibilidade de unidades contínuas",
+          "result": "not_applicable",
+          "conclusion": "A PPU examinada não contém horas, dias, meses ou postos.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "p3_checklist",
+      "status": "partial",
+      "checks_passed": false,
+      "criteria": [
+        {
+          "id": "a",
+          "title": "Escopo delimitado",
+          "result": "pending",
+          "conclusion": "Trecho localizado. Aplicabilidade e suficiência aguardam revisão.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "6",
+              "quote": "Pintura e reparo ficam fora do escopo."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Entregáveis definidos",
+          "result": "verified",
+          "conclusion": "A lista da seção 6 identifica os 60 serviços vinculados à PPU.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "6",
+              "quote": "Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Indicadores de qualidade e SLA",
+          "result": "pending",
+          "conclusion": "A fonte disponível não sustenta uma decisão sobre este critério.",
+          "evidence": []
+        },
+        {
+          "id": "d",
+          "title": "Requisitos SMS/HSE",
+          "result": "pending",
+          "conclusion": "A fonte disponível não sustenta uma decisão sobre este critério.",
+          "evidence": []
+        },
+        {
+          "id": "e",
+          "title": "Qualificação da mão de obra",
+          "result": "pending",
+          "conclusion": "Trecho localizado. Aplicabilidade e suficiência aguardam revisão.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "8",
+              "quote": "A contratada comprovará experiência da equipe na modalidade de inspeção correspondente."
+            }
+          ]
+        },
+        {
+          "id": "f",
+          "title": "Documentos aplicáveis",
+          "result": "pending",
+          "conclusion": "Trecho localizado. Aplicabilidade e suficiência aguardam revisão.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "3",
+              "quote": "Usar o programa fictício de inspeção PIG-60, revisão 1, e o cadastro informado para cada trecho."
+            }
+          ]
+        },
+        {
+          "id": "g",
+          "title": "Critérios de aceitação",
+          "result": "verified",
+          "conclusion": "Cada um dos 60 itens tem critério de medição com campos de aceite.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "11",
+              "quote": "Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado."
+            }
+          ]
+        },
+        {
+          "id": "h",
+          "title": "Critérios de medição",
+          "result": "verified",
+          "conclusion": "Cada um dos 60 itens tem critério de medição com campos de aceite.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "11",
+              "quote": "Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado."
+            }
+          ]
+        },
+        {
+          "id": "i",
+          "title": "Garantias",
+          "result": "pending",
+          "conclusion": "A fonte disponível não sustenta uma decisão sobre este critério.",
+          "evidence": []
+        },
+        {
+          "id": "j",
+          "title": "Interfaces com outras disciplinas",
+          "result": "pending",
+          "conclusion": "Trecho localizado. Aplicabilidade e suficiência aguardam revisão.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "13",
+              "quote": "A contratante fornecerá o cadastro dos dutos e agendará os acessos autorizados às áreas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4_riscos_mo",
+      "status": "partial",
+      "checks_passed": false,
+      "criteria": [
+        {
+          "id": "1",
+          "title": "Pessoalidade",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "2",
+          "title": "Subordinação",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "3",
+          "title": "Habitualidade",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "4",
+          "title": "Onerosidade direta",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "5",
+          "title": "Fornecimento de EPI ou uniforme",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "6",
+          "title": "Controle de jornada",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "7",
+          "title": "Treinamentos exclusivos",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "8",
+          "title": "Exigência de nomes",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "9",
+          "title": "Integração hierárquica",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "10",
+          "title": "Responsabilidade solidária",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "11",
+          "title": "Atividade-fim e subcontratação",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "10",
+              "quote": "A subcontratação da inspeção e da emissão de laudos não está autorizada neste cenário."
+            }
+          ]
+        },
+        {
+          "id": "12",
+          "title": "Obrigações trabalhistas",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        },
+        {
+          "id": "qualificacao",
+          "title": "Cargos, senioridade, salários, qualificação e preposto",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "6",
+              "quote": "Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2"
+            }
+          ]
+        },
+        {
+          "id": "postos",
+          "title": "Uso excepcional de postos ou humano-hora",
+          "result": "pending",
+          "conclusion": "A aplicabilidade e as cláusulas precisam de conferência trabalhista.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "p5_especialista",
+      "status": "partial",
+      "checks_passed": false,
+      "criteria": [
+        {
+          "id": "coerencia",
+          "title": "Coerência ET e PPU",
+          "result": "verified",
+          "conclusion": "60/60 quantidades coincidem. 60 vínculos de medição encontrados.",
+          "evidence": [
+            {
+              "source": "ET",
+              "ref": "6",
+              "quote": "Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2"
+            },
+            {
+              "source": "ET",
+              "ref": "11",
+              "quote": "Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado."
+            }
+          ]
+        },
+        {
+          "id": "precos",
+          "title": "Documento técnico sem valores comerciais",
+          "result": "verified",
+          "conclusion": "A conferência local não encontrou campos preenchidos ou texto monetário.",
+          "evidence": []
+        },
+        {
+          "id": "riscos",
+          "title": "Riscos de execução e liberação",
+          "result": "pending",
+          "conclusion": "Revisar a profundidade técnica, a base normativa e os riscos restantes antes de deliberar.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "name": "quantity_conflict",
+      "ms": 8105.93,
+      "passed": true
+    },
+    {
+      "name": "missing_measurement",
+      "ms": 7880.88,
+      "passed": true
+    },
+    {
+      "name": "labor_conflict",
+      "ms": 7668.5,
+      "passed": true
+    },
+    {
+      "name": "negated_labor_clause",
+      "ms": 7862.3,
+      "passed": true
+    }
+  ],
+  "audit_with_fictional_procedure": {
+    "ms": 125156.57,
+    "opinions": {
+      "p1_estrutura": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**1. intro — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 1: “A inspeção verifica a condição física dos dutos inventariados para subsidiar a próxima campanha.”\n\n**2. scope — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 2: “inspeção instrumentada de dutos”\n\n**3. references — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 3: “Usar o programa fictício de inspeção PIG-60, revisão 1, e o cadastro informado para cada trecho.”\n\n**4. definitions — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 4: “DN identifica o diâmetro nominal. Km representa a extensão inspecionada. Unidade identifica entrega individual.”\n\n**5. location — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 5: “Unidade fictícia PIG”\n\n**6. activities — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**7. requirements — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 7: “O registro da inspeção deve identificar o duto, o trecho, o instrumento e a data. Informar trechos inconclusivos.”\n\n**8. team — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 8: “A contratada comprovará experiência da equipe na modalidade de inspeção correspondente.”\n\n**9. schedule — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 9: “180 dias úteis após a ordem de serviço”\n\n**10. subcontracting — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 10: “A subcontratação da inspeção e da emissão de laudos não está autorizada neste cenário.”\n\n**11. measurement — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**12. contractor_obligations — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\n**13. petrobras_obligations — CONFERIDO**\nConteúdo localizado na numeração da ET.\nET, seção 13: “A contratante fornecerá o cadastro dos dutos e agendará os acessos autorizados às áreas.”\n\n**conteudo. Clareza e conteúdo mínimo aplicável — PENDENTE**\nConferir o conteúdo de cada seção contra o procedimento aplicável.\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nO parecer integral ficou pendente. Bloco 1/7 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p2_quantitativos": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**vinculos. Correspondência entre ET, PPU e medição — CONFERIDO**\n60/60 quantidades coincidem. 60 vínculos de medição encontrados.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**prazo. Plausibilidade de unidades contínuas — NÃO APLICÁVEL**\nA PPU examinada não contém horas, dias, meses ou postos.\n\nA conferência local abrange a coerência quantitativa. A validação da base normativa permanece pendente.\n\n### Bloco 1/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\n### Bloco 2/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\n### Bloco 3/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSeveridade: ALTA\nVerificação normativa pendente: procedimento aplicável ausente ou conteúdo não verificado. Nenhuma liberação automática.",
+      "p3_checklist": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**a. Escopo delimitado — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 6: “Pintura e reparo ficam fora do escopo.”\n\n**b. Entregáveis definidos — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**c. Indicadores de qualidade e SLA — PENDENTE**\nA fonte disponível não sustenta uma decisão sobre este critério.\n\n**d. Requisitos SMS/HSE — PENDENTE**\nA fonte disponível não sustenta uma decisão sobre este critério.\n\n**e. Qualificação da mão de obra — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 8: “A contratada comprovará experiência da equipe na modalidade de inspeção correspondente.”\n\n**f. Documentos aplicáveis — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 3: “Usar o programa fictício de inspeção PIG-60, revisão 1, e o cadastro informado para cada trecho.”\n\n**g. Critérios de aceitação — CONFERIDO**\nCada um dos 60 itens tem critério de medição com campos de aceite.\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**h. Critérios de medição — CONFERIDO**\nCada um dos 60 itens tem critério de medição com campos de aceite.\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**i. Garantias — PENDENTE**\nA fonte disponível não sustenta uma decisão sobre este critério.\n\n**j. Interfaces com outras disciplinas — PENDENTE**\nTrecho localizado. Aplicabilidade e suficiência aguardam revisão.\nET, seção 13: “A contratante fornecerá o cadastro dos dutos e agendará os acessos autorizados às áreas.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nO parecer integral ficou pendente. Bloco 1/8 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p4_riscos_mo": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\n**1. Pessoalidade — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**2. Subordinação — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**3. Habitualidade — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**4. Onerosidade direta — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**5. Fornecimento de EPI ou uniforme — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**6. Controle de jornada — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**7. Treinamentos exclusivos — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**8. Exigência de nomes — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**9. Integração hierárquica — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**10. Responsabilidade solidária — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**11. Atividade-fim e subcontratação — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\nET, seção 10: “A subcontratação da inspeção e da emissão de laudos não está autorizada neste cenário.”\n\n**12. Obrigações trabalhistas — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\n**qualificacao. Cargos, senioridade, salários, qualificação e preposto — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\n**postos. Uso excepcional de postos ou humano-hora — PENDENTE**\nA aplicabilidade e as cláusulas precisam de conferência trabalhista.\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nO parecer integral ficou pendente. Bloco 1/9 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p5_especialista": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**coerencia. Coerência ET e PPU — CONFERIDO**\n60/60 quantidades coincidem. 60 vínculos de medição encontrados.\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\n**precos. Documento técnico sem valores comerciais — CONFERIDO**\nA conferência local não encontrou campos preenchidos ou texto monetário.\n\n**riscos. Riscos de execução e liberação — PENDENTE**\nRevisar a profundidade técnica, a base normativa e os riscos restantes antes de deliberar.\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nO parecer integral ficou pendente. Bloco 1/10 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+    },
+    "provider_calls": [
+      {
+        "path": "/api/v1/chat/kuma-audit-opinions",
+        "status": 200,
+        "ms": 7984.7,
+        "timing_ms": {
+          "checks": 8.1,
+          "writer": 7962.01
+        },
+        "writer_accepts": 5
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 3.55
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 11.88
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.78
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 3.61
+      },
+      {
+        "path": "/api/v1/chat/audit-focused",
+        "status": 200,
+        "ms": 13.76
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.72
+      },
+      {
+        "path": "/api/v1/chat/audit-focused",
+        "status": 200,
+        "ms": 13.02
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.25
+      },
+      {
+        "path": "/api/v1/chat/audit-focused",
+        "status": 200,
+        "ms": 13.56
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.69
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 9.63
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.55
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 4
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 22.4
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 2.09
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 4.55
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 11.26
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 2.42
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 3.83
+      }
+    ],
+    "decisions": [],
+    "run": "initial criterion implementation"
+  }
+}
