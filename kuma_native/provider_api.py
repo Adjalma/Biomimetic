@@ -22,21 +22,22 @@ import uvicorn
 from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
 from .evidence_learning import features
-from .gps_audit_policy import apply_audit_policy, load_audit_policies
+from .gps_audit_policy import AuditPolicy, apply_audit_policy, load_audit_policies
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
 from .gps_demand_review import draft_review_packets, review_packets
 from .gps_focused_audit import focused_gps_audit
 from .gps_finding_writer import quantity_explanation
-from .gps_contract import ET_SECTION_CODES
+from .gps_contract import ET_SECTION_CODES, canonical_gps_unit, gps_ppu_rows
 from .gps_interview import FIELDS as INTERVIEW_FIELDS
 from .gps_long_demand import draft_long_demand
 from .gps_public_tender import read_public_tender
 from .gps_tender_files import MAX_TENDER_FILE_BYTES, read_tender_files
-from .gps_opinion_writer import RANK, ROUTES, checked_opinion, generate_opinions, opinion_prompt
+from .gps_opinion_writer import RANK, ROUTES, WORDING, checked_opinion, generate_opinions, opinion_prompt
 from .conditioned_procedure import ConditionedProcedure
 from .gps_ppu_preview import preview_gps_ppu
 from .gps_parcel import extract_gps_parcel
+from .verified_quantities import read_quantity
 
 
 MODEL_ID = "kuma-500m-v3"
@@ -106,8 +107,21 @@ class FocusedAuditRequest(BaseModel):
     family: str = Field(default='revisão técnica', min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
 
 
+class PublishedTenderItem(BaseModel):
+    itemNumber: str
+    unit: str
+    quantity: str
+
+
+class TenderAuditBasis(BaseModel):
+    policy: AuditPolicy
+    global_service: bool
+    items: list[PublishedTenderItem] = Field(min_length=1, max_length=1000)
+
+
 class AuditOpinionsRequest(FocusedAuditRequest):
     procedures_sha256: str | None = Field(default=None, pattern=r'^[a-f0-9]{64}$')
+    tender_basis: TenderAuditBasis | None = None
 
 
 class LongDemandRequest(BaseModel):
@@ -146,6 +160,31 @@ def count_context(instruction, user):
 def audit_version(source: ParcelSource):
     return {"expected_id": source.id, "expected_updated_at": source.updated_at,
             "expected_document_sha256": source.document_sha256, "source": source.id}
+
+
+def _check_published_quantities(basis: TenderAuditBasis, ppu, packets):
+    expected = {item.itemNumber: (canonical_gps_unit(item.unit), read_quantity(item.quantity, 'pt-BR').value)
+                for item in basis.items}
+    rows = gps_ppu_rows(ppu['content'])
+    actual = {str(row.get('itemNumber', '')).strip(): (canonical_gps_unit(row['unit']) if isinstance(row.get('unit'), str) else None,
+                                                     read_quantity(row.get('quantity')).value)
+              for row in rows}
+    if len(actual) == len(rows) and expected == actual and all(amount is not None for _, amount in expected.values()):
+        return
+    affected = sorted(str(key) for key in expected.keys() | actual.keys() if expected.get(key) != actual.get(key))
+    detail = 'A PPU diverge dos itens publicados no PNCP: ' + (', '.join(affected[:20]) or 'numeração duplicada') + '.'
+    for index, key in ((1, 'vinculos'), (4, 'coerencia')):
+        criterion = next(row for row in packets[index]['criteria'] if row['id'] == key)
+        previous = criterion['conclusion'] + ' ' if criterion['result'] == 'finding' else ''
+        criterion.update(result='finding', conclusion=previous + detail)
+    packets[1]['checks_passed'] = False
+
+
+def _render_tender_notes(packets):
+    for route, packet in enumerate(packets):
+        evidence = packet.get('evidence')
+        if evidence:
+            packet['explanation'] = checked_opinion(route, WORDING[route], evidence['quote'])
 
 
 def format_prompt(messages: list[Message]) -> str:
@@ -364,18 +403,28 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
     @app.post('/v1/gps/audit/opinions')
     async def evidence_opinions(body: AuditOpinionsRequest, request: Request):
         started = time.perf_counter()
+        basis = body.tender_basis
+        et_content = body.et.document.get('content')
+        contract = et_content.get('contract_number') if isinstance(et_content, dict) else None
+        if basis and (basis.policy.contract != contract or basis.policy.family != body.family or
+                      basis.policy.digest != body.procedures_sha256):
+            return api_error(409, 'A fonte do edital não corresponde à versão auditada.', 'tender_revision_conflict')
         try:
             packets = await to_thread.run_sync(lambda: review_packets(
                 body.et.document, body.ppu.document, et_version=audit_version(body.et.source),
-                ppu_version=audit_version(body.ppu.source)))
+                ppu_version=audit_version(body.ppu.source), global_service=bool(basis and basis.global_service)))
         except DocumentReview as error:
             return api_error(409, 'Confirme a origem e a revisão da ET e da PPU.', str(error))
-        policy = request.app.state.audit_policies.get((body.procedures_sha256, body.family,
-                                                      body.et.document['content'].get('contract_number')))
+        policy = basis.policy if basis else request.app.state.audit_policies.get((body.procedures_sha256, body.family, contract))
+        if basis:
+            _check_published_quantities(basis, body.ppu.document, packets)
         if policy:
             await to_thread.run_sync(apply_audit_policy, policy, body.et.document, packets)
         checked = time.perf_counter()
-        await explain_packets(request, packets, body.family)
+        if basis:
+            _render_tender_notes(packets)
+        else:
+            await explain_packets(request, packets, body.family)
         return {'opinions': packets, 'policy_sha256': policy.digest if policy else None,
                 'timing_ms': {'checks': round((checked - started) * 1000, 2),
                 'writer': round((time.perf_counter() - checked) * 1000, 2)}}

@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-18",
+  "gps_revision": "f831b2fe498f799999a5379ade3bbd5ff1ecfdda",
+  "model": "kuma-500m-v3",
+  "checkpoint_sha256": "c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986",
+  "initial_opinion_writer_sha256": "6887d396d49d673f748a94e85939e0622f170d6200f350a212f1a8f3a8fde436",
+  "cpu_threads": 4,
+  "external_model": false,
+  "gps_backend": "Rotas reais de autenticação, chat, sincronização e consulta de procedimentos em FastAPI. PostgreSQL de homologação.",
+  "scope": "Importação dos dois pacotes públicos conhecidos, minutas ET e PPU, retomada, auditoria do editor e leitura dos arquivos técnicos gerados. Liberação contratual bloqueada.",
+  "timing_scope": "Uma medição por edital com o provedor carregado. Importação inclui arquivos, minuta e cinco pareceres iniciais. Reauditoria mede o serviço normal do editor sobre a minuta restaurada, sem a exportação.",
+  "reports": [
+    {
+      "pncp": "80257355000108-1-000498/2026",
+      "sections": 13,
+      "rows": 12,
+      "quantityTotal": 13,
+      "totalMs": 16313.8,
+      "provider": {
+        "read_draft_and_checks": 34.76,
+        "writer": 15837.17,
+        "file_extraction": 213.3
+      },
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "partial",
+          "criteria": 10,
+          "resolved": 9,
+          "pending": [
+            "Requisitos SMS/HSE"
+          ]
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 6,
+          "pending": [
+            "Subordinação",
+            "Habitualidade",
+            "Fornecimento de EPI ou uniforme",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Exigência de nomes",
+            "Integração hierárquica",
+            "Responsabilidade solidária"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "rejectedChangedSource": true,
+      "preservedExistingDraft": true,
+      "resumed": {
+        "auditMs": 152.17,
+        "completed": 2,
+        "persistedAndReopened": true,
+        "detectedCoordinatedChange": true,
+        "rejectedDifferentUser": true,
+        "releaseBlockedWithPendingEvidence": true,
+        "refusedMissingPpu": true,
+        "normalEditorAudit": true,
+        "artifacts": {
+          "wordOpened": true,
+          "excelRowsReconciled": 12,
+          "pdfSignature": true,
+          "technicalDraftOnly": true
+        }
+      }
+    },
+    {
+      "pncp": "46638714000120-1-000387/2026",
+      "sections": 13,
+      "rows": 1,
+      "quantityTotal": 1,
+      "totalMs": 15423.02,
+      "provider": {
+        "read_draft_and_checks": 19.96,
+        "writer": 14949.03,
+        "file_extraction": 346.95
+      },
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "complete",
+          "criteria": 10,
+          "resolved": 10,
+          "pending": []
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 10,
+          "pending": [
+            "Habitualidade",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Responsabilidade solidária"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "rejectedChangedSource": true,
+      "preservedExistingDraft": true,
+      "resumed": {
+        "auditMs": 83.15,
+        "completed": 3,
+        "persistedAndReopened": true,
+        "detectedCoordinatedChange": true,
+        "rejectedDifferentUser": true,
+        "releaseBlockedWithPendingEvidence": true,
+        "refusedMissingPpu": true,
+        "normalEditorAudit": true,
+        "artifacts": {
+          "wordOpened": true,
+          "excelRowsReconciled": 1,
+          "pdfSignature": true,
+          "technicalDraftOnly": true
+        }
+      }
+    }
+  ]
+}

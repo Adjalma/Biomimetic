@@ -58,6 +58,16 @@ ambos os repositórios e reconstrua o índice de referências do GPS. A API
 publica `/v1/embeddings` e identifica o encoder utilizado em `/v1/models`.
 O GPS mantém os índices separados por encoder e checkpoint.
 
+## Editais públicos em homologação
+
+Com o `pdftotext` instalado, a Kuma pode ler os dois pacotes oficiais
+verificados de calibração da UEPG e macrodrenagem de Tremembé. O fluxo
+gera as minutas e os cinco pareceres iniciais, guarda o vínculo com a
+fonte na conversa e permite reauditar a revisão atual no editor. O
+reteste registrou 2/5 e 3/5 pareceres concluídos, respectivamente. Os
+critérios pendentes continuam sujeitos à conferência dos procedimentos
+aplicáveis e à evidência de cada contratação. [Medições e pendências](extracao-gps/calibracao-drenagem-retomada-gps.json)
+
 ## Capacidade da versão atual
 
 A API da v3 aceita o formato de geração textual que o GPS já usa. A janela

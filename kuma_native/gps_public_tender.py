@@ -284,5 +284,10 @@ def read_public_tender(*, family, contract, documents, records, items_source, co
                          procedures=revision + '\n' + '\n'.join(rule['rule_quote'] for rule in rules), rules=rules)
     working = {'content': {'sections': [{**row, 'status': 'complete'} for row in draft['et']['content']['sections']]}}
     apply_audit_policy(policy, working, packets)
-    draft.update(opinions=packets, source_revision=policy.digest)
+    draft.update(opinions=packets, source_revision=policy.digest, tender_basis={
+        'policy': policy.model_dump(exclude_none=True),
+        'global_service': global_service,
+        'items': [{'itemNumber': f'6.{key}', 'unit': items[key]['unit'].text,
+                   'quantity': items[key]['quantity'].text} for key in range(1, len(parcels) + 1)],
+    })
     return draft
