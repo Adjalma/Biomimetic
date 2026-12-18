@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-18",
+  "kuma_revision": "23850dd",
+  "gps_revision": "f34082b5",
+  "cpu_threads": 4,
+  "external_model": false,
+  "real_public_tenders": true,
+  "isolated_gps_http_routes": true,
+  "interview_answers_prepared_from_sources": true,
+  "policy_rules_prepared_from_sources": true,
+  "policy_context_sha256": "b37909c98fa86532b3b12c2c87db3be0706c9ff33e0cb584915bfcff4e19aeb4",
+  "reports": [
+    {
+      "pncp": "80257355000108-1-000498/2026",
+      "family": "calibração",
+      "sections": 13,
+      "rows": 12,
+      "quantity_total": "13",
+      "turns": 13,
+      "interview_ms": 293.21,
+      "audit_ms": 15106.31,
+      "total_ms": 15399.52,
+      "matching_measurement_links": 12,
+      "provider_timing_ms": {
+        "checks": 9.82,
+        "writer": 15044.72
+      },
+      "opinions": [
+        {
+          "opinion": "p1_estrutura",
+          "status": "complete",
+          "literal_explanation": true,
+          "with_evidence": 14,
+          "criteria_total": 14,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "opinion": "p2_quantitativos",
+          "status": "complete",
+          "literal_explanation": true,
+          "with_evidence": 2,
+          "criteria_total": 2,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "opinion": "p3_checklist",
+          "status": "partial",
+          "literal_explanation": true,
+          "with_evidence": 9,
+          "criteria_total": 10,
+          "pending": [
+            "d"
+          ],
+          "findings": []
+        },
+        {
+          "opinion": "p4_riscos_mo",
+          "status": "partial",
+          "literal_explanation": true,
+          "with_evidence": 4,
+          "criteria_total": 14,
+          "pending": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "findings": []
+        },
+        {
+          "opinion": "p5_especialista",
+          "status": "partial",
+          "literal_explanation": true,
+          "with_evidence": 2,
+          "criteria_total": 3,
+          "pending": [
+            "riscos"
+          ],
+          "findings": []
+        }
+      ],
+      "controls": {
+        "quantity_change": {
+          "difference": "2 unidades",
+          "literal_sources": 2,
+          "ms": 12083.95
+        },
+        "unknown_revision": {
+          "all_pending": true,
+          "ms": 14622.81
+        },
+        "missing_technical_clause": {
+          "detected": true,
+          "ms": 15080.37
+        }
+      },
+      "published_documents": [
+        {
+          "kind": "Termo de referência original",
+          "published_at": "2026-11-18T10:52:30",
+          "active_in_portal": true,
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80257355000108/compras/2026/498/arquivos/6",
+          "sha256": "b70605b4d351072902fab3cbb7310a86b9278439f7cad3852fe70b53981a52b1"
+        },
+        {
+          "kind": "Errata 01",
+          "published_at": "2026-11-25T21:51:53",
+          "active_in_portal": true,
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80257355000108/compras/2026/498/arquivos/7",
+          "sha256": "347a3e9fac5462bc40ad22b05d6af35d083755b1114a17a5cea6dbdb715a61a5"
+        },
+        {
+          "kind": "Edital final com Anexo I",
+          "published_at": "2026-12-15T14:33:15",
+          "active_in_portal": true,
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80257355000108/compras/2026/498/arquivos/8",
+          "sha256": "7bf63a4af1c49769b53e1ddd5c85efbde4b90dd8bd5ffa5b847424213a6f4c9b"
+        }
+      ],
+      "published_items": {
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/80257355000108/compras/2026/498/itens?pagina=1&tamanhoPagina=50",
+        "sha256_of_retrieved_file": "6009c79910c4e5b1e7fd9f99898024a0f8efc6de5400716e4d820c7609b08720"
+      },
+      "opinions_complete": 2,
+      "criteria_with_evidence": 31
+    },
+    {
+      "pncp": "46638714000120-1-000387/2026",
+      "family": "drenagem",
+      "sections": 13,
+      "rows": 1,
+      "quantity_total": "1",
+      "turns": 13,
+      "interview_ms": 153.14,
+      "audit_ms": 15705.06,
+      "total_ms": 15858.2,
+      "matching_measurement_links": 1,
+      "provider_timing_ms": {
+        "checks": 2.23,
+        "writer": 15682.77
+      },
+      "opinions": [
+        {
+          "opinion": "p1_estrutura",
+          "status": "complete",
+          "literal_explanation": true,
+          "with_evidence": 14,
+          "criteria_total": 14,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "opinion": "p2_quantitativos",
+          "status": "partial",
+          "literal_explanation": true,
+          "with_evidence": 1,
+          "criteria_total": 2,
+          "pending": [
+            "prazo"
+          ],
+          "findings": []
+        },
+        {
+          "opinion": "p3_checklist",
+          "status": "complete",
+          "literal_explanation": true,
+          "with_evidence": 10,
+          "criteria_total": 10,
+          "pending": [],
+          "findings": []
+        },
+        {
+          "opinion": "p4_riscos_mo",
+          "status": "partial",
+          "literal_explanation": true,
+          "with_evidence": 6,
+          "criteria_total": 14,
+          "pending": [
+            "1",
+            "3",
+            "4",
+            "6",
+            "7",
+            "8",
+            "10",
+            "postos"
+          ],
+          "findings": []
+        },
+        {
+          "opinion": "p5_especialista",
+          "status": "partial",
+          "literal_explanation": true,
+          "with_evidence": 2,
+          "criteria_total": 3,
+          "pending": [
+            "riscos"
+          ],
+          "findings": []
+        }
+      ],
+      "controls": {
+        "quantity_change": {
+          "difference": "2 serviços",
+          "literal_sources": 2,
+          "ms": 13018.76
+        },
+        "unknown_revision": {
+          "all_pending": true,
+          "ms": 13683.94
+        },
+        "missing_technical_clause": {
+          "detected": true,
+          "ms": 13272.99
+        }
+      },
+      "published_documents": [
+        {
+          "kind": "Edital republicado",
+          "published_at": "2026-10-13T10:02:56",
+          "active_in_portal": true,
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46638714000120/compras/2026/387/arquivos/1",
+          "sha256": "b2f21bdf69ba2aa770c13ba4b2cb6a1d804f8ab5000e1c5fa22c32ffd1a63245"
+        },
+        {
+          "kind": "Termo de referência",
+          "published_at": "2026-10-13T10:02:57",
+          "active_in_portal": true,
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46638714000120/compras/2026/387/arquivos/2",
+          "sha256": "bf5d9ad89692e26189293750d41ccdb3621984b645af631fb0830bc08e0e4faa"
+        },
+        {
+          "kind": "Estudo técnico preliminar",
+          "published_at": "2026-10-13T10:02:58",
+          "active_in_portal": true,
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46638714000120/compras/2026/387/arquivos/3",
+          "sha256": "05f05a36d67ca728c8e829df1698e36b9ad460abe74b424fbd570e19fb4eaf80"
+        },
+        {
+          "kind": "Esclarecimento 01/2026",
+          "published_at": "2026-11-18T15:32:32",
+          "active_in_portal": true,
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46638714000120/compras/2026/387/arquivos/5",
+          "sha256": "f077df084aff8411bc646e6440167c5df1161e086cb7ebd61c1307b0890d0848"
+        }
+      ],
+      "published_items": {
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/46638714000120/compras/2026/387/itens",
+        "sha256_of_retrieved_file": "dc6fdc4b3ca84bdff36702bf91c957e323f1459e9dd8970ee10b69f1f89c493e"
+      },
+      "opinions_complete": 2,
+      "criteria_with_evidence": 33
+    }
+  ]
+}

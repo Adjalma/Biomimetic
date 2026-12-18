@@ -718,3 +718,58 @@ os resultados de 1/5 da seção anterior pertencem às demandas fictícias
 executadas com as sete fontes autorizadas. Para iniciar a auditoria de
 uma contratação real, usar o vínculo da oportunidade com o edital, a ET,
 a PPU e os anexos aplicáveis, incluindo as revisões que regem o serviço.
+
+### Reteste com dois editais públicos do PNCP
+
+O ensaio isolado de 18/12/2026 usou o edital final 083/2026 da UEPG e a
+Concorrência 008/2026 republicada de Tremembé. Foram conferidos os
+documentos ativos no PNCP e o efeito da errata e do esclarecimento
+sobre o escopo. As rotas HTTP do GPS enviaram o pedido e as respostas
+da entrevista à Kuma 500M v3, com os pesos reconstruídos e o adaptador
+sequencial. As respostas da entrevista e as regras da auditoria foram
+preparadas a partir dos documentos para este ensaio. A extração
+autônoma dos anexos e a redação integral livre precisam de avaliação
+própria. O GPS de homologação permaneceu fora da execução.
+
+- **Calibração.** O recorte é o Grupo 1 do edital da UEPG. As páginas
+  19 a 21 do Anexo I e os itens do PNCP coincidem em 12 linhas e 13
+  unidades. Os itens 8.2.1 e 8.2.3 fundamentam o prazo de 15 dias úteis
+  após o agendamento e o aceite com os laudos e certificados RBC/Cgcre
+  aplicáveis. A errata modifica condições do item 23, fora do Grupo 1.
+  [Edital final e Anexo I](https://pncp.gov.br/pncp-api/v1/orgaos/80257355000108/compras/2026/498/arquivos/8) ·
+  [Errata 01](https://pncp.gov.br/pncp-api/v1/orgaos/80257355000108/compras/2026/498/arquivos/7)
+- **Drenagem.** A seção 8.2 do termo de referência estabelece UTM,
+  meridiano central 45º W e SIRGAS 2000. O Quadro 2 identifica sete
+  produtos do levantamento e da revisão do plano. O PNCP registra uma
+  única parcela de serviço. O esclarecimento 01/2026 exclui a execução
+  de obras civis e o fornecimento de materiais. Os produtos foram
+  mantidos como entregáveis internos à parcela publicada.
+  [Edital republicado](https://pncp.gov.br/pncp-api/v1/orgaos/46638714000120/compras/2026/387/arquivos/1) ·
+  [Termo de referência](https://pncp.gov.br/pncp-api/v1/orgaos/46638714000120/compras/2026/387/arquivos/2) ·
+  [Esclarecimento 01/2026](https://pncp.gov.br/pncp-api/v1/orgaos/46638714000120/compras/2026/387/arquivos/5)
+
+| Demanda | Seções da ET | Vínculos ET–PPU–medição | Critérios resolvidos | Pareceres completos | Entrevista e minutas | Auditoria | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Calibração | 13/13 | 12/12 | 31/43 | 2/5 | 0,29 s | 15,11 s | 15,40 s |
+| Drenagem | 13/13 | 1/1 | 33/43 | 2/5 | 0,15 s | 15,71 s | 15,86 s |
+
+A calibração concluiu estrutura e quantitativos. A drenagem concluiu
+estrutura e checklist. O quantitativo de drenagem conferiu a parcela,
+mas deixou pendente a plausibilidade da unidade `Serviço`. O motor
+classifica a unidade genérica como não confirmada para fins de prazo.
+A regra futura precisa verificar o serviço contra os marcos e a
+memória de medição da contratação antes de concluir esse critério.
+Permanecem pendentes riscos trabalhistas nos dois casos, SMS na
+calibração e a consolidação do especialista.
+
+As dez explicações citaram trechos literais das minutas, conferidos
+contra a revisão enviada. As regras foram vinculadas aos documentos de
+origem. Nos dois casos, mudar a quantidade da PPU gerou divergência
+com duas evidências, remover a condição técnica gerou achado e enviar
+uma revisão desconhecida deixou os cinco pareceres pendentes. A
+redação das explicações levou de 15,04 a 15,68 s. As verificações do
+provedor levaram de 2,23 a 9,82 ms. Os tempos são de uma execução por
+demanda, excluindo a leitura dos anexos, a espera pelas respostas e o
+carregamento do modelo. Os resultados referem-se a esses dois editais
+públicos e a uma ET/PPU preparada pelo fluxo assistido.
+[Relatório por parecer e revisões consultadas](extracao-gps/calibracao-drenagem-editais-pncp.json)
