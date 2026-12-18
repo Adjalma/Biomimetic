@@ -602,3 +602,14 @@ a revisão do procedimento deixou os pareceres sem verificação normativa.
 A homologação com os procedimentos vigentes do GPS continua pendente.
 
 [Relatório do ensaio](extracao-gps/calibracao-drenagem-auditoria-integral-ficticia.json)
+
+### Conferência do catálogo no banco local
+
+A consulta somente leitura ao PostgreSQL da cópia local encontrou um
+registro no catálogo de procedimentos, sem texto integral persistido.
+No repositório de referências havia 32 registros, todos classificados
+como ET. A busca encontrou menções aos códigos PP-1PBR-00230 e
+PE-1PBR-00449 em texto de ET, sem registro identificado como o próprio
+procedimento ou como procedimento técnico de calibração ou drenagem.
+A consulta documenta a cobertura desta cópia. O catálogo de homologação
+remoto continuou direcionando o navegador compartilhado à autenticação.
