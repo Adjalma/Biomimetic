@@ -1,0 +1,77 @@
+{
+  "scope": "Reteste em Chromium pelo fluxo normal do GPS, no ambiente isolado e com provedores externos desativados. Foram utilizados os dois editais públicos já conhecidos da suíte. A correção mostra as evidências de ambos os documentos no achado quantitativo; o adaptador experimental do Kaggle não foi carregado no GPS.",
+  "kuma_commit": "3ebf56b",
+  "gps_commit": "8d7db810",
+  "case_timing_note": "Uma execução por edital, a partir do envio no chat, seguida pelo clique de auditoria. O teste de alteração de quantidade por chamada do navegador é medido separadamente.",
+  "cases": {
+    "calibration": {
+      "contract": "80257355000108-1-000498/2026",
+      "et_sections": 13,
+      "ppu_rows": 12,
+      "matched_quantities": "12/12 quantidades coincidem. 12 vínculos de medição encontrados.",
+      "rendered_opinions": 5,
+      "complete_opinions": 2,
+      "draft_ms": 7347.35,
+      "audit_ms": 2560.62,
+      "draft_and_audit_ms": 9907.97,
+      "intentional_ppu_change": {
+        "evidence_from_et_and_ppu": true,
+        "calculation": {
+          "et": "1 unidade",
+          "ppu": "2 unidades",
+          "difference": "1 unidade"
+        },
+        "audit_api_ms": 703.64
+      },
+      "pending": {
+        "p3_checklist": [
+          "Requisitos SMS/HSE"
+        ],
+        "p4_riscos_mo": [
+          "Subordinação",
+          "Habitualidade",
+          "Fornecimento de EPI ou uniforme",
+          "Controle de jornada",
+          "Treinamentos exclusivos",
+          "Exigência de nomes",
+          "Integração hierárquica"
+        ],
+        "p5_especialista": [
+          "Riscos de execução e liberação"
+        ]
+      },
+      "coordinated_et_and_ppu_edit_detected": true
+    },
+    "drainage": {
+      "contract": "46638714000120-1-000387/2026",
+      "et_sections": 13,
+      "ppu_rows": 1,
+      "matched_quantities": "1/1 quantidades coincidem. 1 vínculos de medição encontrados.",
+      "rendered_opinions": 5,
+      "complete_opinions": 3,
+      "draft_ms": 4945.95,
+      "audit_ms": 1343.14,
+      "draft_and_audit_ms": 6289.09,
+      "intentional_ppu_change": {
+        "evidence_from_et_and_ppu": true,
+        "calculation": {
+          "et": "1 serviço",
+          "ppu": "2 serviços",
+          "difference": "1 serviço"
+        },
+        "audit_api_ms": 128.55
+      },
+      "pending": {
+        "p4_riscos_mo": [
+          "Habitualidade",
+          "Controle de jornada",
+          "Treinamentos exclusivos"
+        ],
+        "p5_especialista": [
+          "Riscos de execução e liberação"
+        ]
+      },
+      "coordinated_et_and_ppu_edit_detected": true
+    }
+  }
+}
