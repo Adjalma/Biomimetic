@@ -182,10 +182,16 @@ class NativeLM(nn.Module):
             updated.append(cache)
         return self.output(self.norm(x)), updated
 
-    @torch.no_grad()
     def generate(self, prompt: str, limit: int = 64, *, use_cache: bool = True,
                  valid_utf8: bool = False) -> str:
         """Geração greedy experimental; falha em excesso de contexto, sem truncar."""
+        text, _ = self.complete(prompt, limit, use_cache=use_cache, valid_utf8=valid_utf8)
+        return text
+
+    @torch.no_grad()
+    def complete(self, prompt: str, limit: int, *, use_cache: bool = True,
+                 valid_utf8: bool = False, temperature: float = 0.0) -> tuple[str, bool]:
+        """Return generated text and whether the model emitted its end token."""
         tokens = [ByteCodec.bos, *ByteCodec.encode(prompt)]
         if not 1 <= limit or len(tokens) + limit > self.cfg.context:
             raise ValueError("Prompt + saída ultrapassam o contexto")
@@ -200,12 +206,20 @@ class NativeLM(nn.Module):
             else:
                 logits = self(batch)
             next_logits = logits[0, -1]
-            value = utf8.choose(next_logits, limit - index) if utf8 else int(next_logits.argmax())
+            if temperature:
+                if utf8:
+                    next_logits = utf8.allowed_logits(next_logits, limit - index)
+                scores = (next_logits - next_logits.max()) / temperature
+                value = int(torch.multinomial(scores.softmax(-1), 1))
+                if utf8 and value != ByteCodec.eos:
+                    utf8.consume(value - 3)
+            else:
+                value = utf8.choose(next_logits, limit - index) if utf8 else int(next_logits.argmax())
             if value == ByteCodec.eos:
-                break
+                return ByteCodec.decode(result), True
             result.append(value)
             tokens.append(value)
-        return ByteCodec.decode(result)
+        return ByteCodec.decode(result), False
 
     @torch.inference_mode()
     def generate_many(self, prompts: list[str], limit: int = 64, *, valid_utf8: bool = False,

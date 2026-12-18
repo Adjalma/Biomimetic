@@ -17,6 +17,7 @@ para revisão humana. O nome Kuma foi adotado em 09/12/2026.
 - [Piloto recuperável no Kaggle](docs/kuma/KAGGLE.md)
 - [Meta de especialização em ET e PPU](docs/kuma/ESPECIALIZACAO_ET_PPU.md)
 - [Instalar e criar ET e PPU com o histórico do GPS local](docs/kuma/piloto-v3/GUIA-CRIAR-ET-PPU-LOCAL.md)
+- [Configurar a API local da Kuma como provedora do GPS](docs/kuma/piloto-v3/USAR-KUMA-COMO-PROVEDOR-GPS.md)
 - [Resultados da Kuma 500M v3](docs/kuma/piloto-v3/RESUMO-PESQUISA.md)
 
 O código e o perfil do piloto estão nesta branch. Para executar a v3, use

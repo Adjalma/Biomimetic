@@ -1,0 +1,62 @@
+# Usar a Kuma como provedora de IA do GPS
+
+O GPS chama a Kuma por HTTP no mesmo PC. O serviço da Kuma carrega os pesos
+uma vez e recebe as instruções, o histórico e os trechos que o GPS envia para
+a geração de texto. A pessoa que usa o GPS entra na sua conta normalmente e
+interage pela tela da aplicação.
+
+## 1. Prepare o clone da Kuma
+
+Faça checkout de `research/kuma-local-from-scratch` e atualize com `git pull`.
+Extraia do instalador o arquivo `kuma-unificada-500m-v3.pt` e copie para a
+raiz do clone, ao lado de `perfil-kuma-local.json`. Os pesos estão no
+instalador que acompanha a entrega.
+
+No PowerShell, na raiz do clone:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+.\.venv\Scripts\python.exe -m pip install -r .\requirements\requirements_kuma_provider.txt
+.\.venv\Scripts\python.exe -m kuma_native.provider_api --profile .\perfil-kuma-local.json
+```
+
+Com Python 3.11, use `py -3.11` no primeiro comando. Mantenha a janela
+aberta. Quando o serviço indicar que está ouvindo na porta 11435, abra
+[lista de modelos da API local](http://127.0.0.1:11435/v1/models). A lista
+deve mostrar `kuma-500m-v3`.
+
+## 2. Configure o GPS de teste
+
+Use a branch [integration/gps-kuma-pilot](https://github.com/Adjalma/gps-data-pilot/tree/integration/gps-kuma-pilot)
+na cópia do GPS que você usa para testes. No arquivo de configuração
+dessa instalação, atualize estas chaves. Na versão instalada pelo
+executável o padrão é `%LOCALAPPDATA%\GPS\config.env`. No desenvolvimento
+via `start_dev.ps1`, o padrão é `backend\.env`. Se a instalação define
+`GPS_CONFIG_FILE`, edite o arquivo indicado por essa variável.
+
+```dotenv
+LOCAL_LLM_ENABLED=true
+LOCAL_LLM_PROVIDER=kuma
+LOCAL_LLM_BASE_URL=http://127.0.0.1:11435/v1
+LOCAL_LLM_MODEL=kuma-500m-v3
+LOCAL_LLM_TIMEOUT_SECONDS=1800
+PETROBRAS_LITELLM_ENABLED=false
+```
+
+Reinicie o GPS e entre com sua conta regular. Em **Configurações de IA**,
+confira se aparece **Kuma local** como conectada. Abra **Nova demanda** para
+testar o fluxo normal. O GPS usa a conexão também nas chamadas de geração e
+auditoria que passam pelo provedor configurado.
+
+## Capacidade da versão atual
+
+A API da v3 aceita o formato de geração textual que o GPS já usa. A janela
+do checkpoint é de 4.096 tokens de byte compartilhados entre instruções,
+histórico, fontes e resposta. Pedidos que ultrapassam esse limite retornam
+um erro explícito. Os prompts normais do GPS incluem um conjunto de
+diretrizes maior que essa janela. Em testes curtos, os pesos v3 também
+falharam em redigir um escopo e em conduzir um turno de entrevista com
+instruções livres. Use a configuração para validar o transporte em uma
+instalação de testes. Usar a Kuma no fluxo completo exige adequar a janela
+e validar o comportamento do modelo nos prompts reais de cada etapa.
