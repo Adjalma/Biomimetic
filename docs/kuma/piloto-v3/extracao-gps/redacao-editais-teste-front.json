@@ -1,0 +1,352 @@
+{
+  "scope": "Solicitação em linguagem natural no front do GPS com os anexos oficiais de dois editais reais do PNCP. Teste isolado em Chromium com API local, PostgreSQL temporário e checkpoint reconstruído da Kuma 500M v3 em CPU com quatro threads. Provedores externos desativados.",
+  "gps_revision": "8d7db810a91bb7a5cc9f2387fb8d9a520d27293c",
+  "kuma_revision": "6a12627f53df9333f225fb101d94b69bb0de665f",
+  "checkpoint_sha256": "c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986",
+  "measurement": "Tempo da submissão do pedido até a minuta no chat e tempo do clique na auditoria até os cinco pareceres exibidos. Tempo humano, login, navegação entre etapas e subida dos serviços ficaram fora da soma.",
+  "writing": "A Kuma seleciona um estilo entre dois usando uma passada do modelo. Os fatos técnicos constam literalmente da minuta preparada a partir dos anexos. O texto chega íntegro à auditoria. Este recurso não cobre a redação livre do endpoint genérico.",
+  "release": "A tramitação contratual exige revisão humana e conferência das evidências ausentes. Um parecer exibido pode continuar parcial.",
+  "cases": {
+    "drainage": {
+      "draft_ms": 2910.32,
+      "audit_ms": 667.79,
+      "provider_draft": {
+        "read_draft_and_checks": 19.79,
+        "writer": 0.05,
+        "evidence_prose": 1992.97,
+        "file_extraction": 382.35
+      },
+      "provider_audit": {
+        "checks": 12.01,
+        "writer": 0.07
+      },
+      "first_review": {
+        "p1_estrutura": {
+          "status": "complete",
+          "counts": {
+            "verified": 14,
+            "not_applicable": 0,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p2_quantitativos": {
+          "status": "complete",
+          "counts": {
+            "verified": 1,
+            "not_applicable": 1,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p3_checklist": {
+          "status": "complete",
+          "counts": {
+            "verified": 10,
+            "not_applicable": 0,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p4_riscos_mo": {
+          "status": "partial",
+          "counts": {
+            "verified": 10,
+            "not_applicable": 1,
+            "pending": 3,
+            "finding": 0
+          },
+          "pending": [
+            "Habitualidade",
+            "Controle de jornada",
+            "Treinamentos exclusivos"
+          ]
+        },
+        "p5_especialista": {
+          "status": "partial",
+          "counts": {
+            "verified": 2,
+            "not_applicable": 0,
+            "pending": 1,
+            "finding": 0
+          },
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      },
+      "editor_review": {
+        "p1_estrutura": {
+          "status": "complete",
+          "counts": {
+            "verified": 14,
+            "not_applicable": 0,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p2_quantitativos": {
+          "status": "complete",
+          "counts": {
+            "verified": 1,
+            "not_applicable": 1,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p3_checklist": {
+          "status": "complete",
+          "counts": {
+            "verified": 10,
+            "not_applicable": 0,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p4_riscos_mo": {
+          "status": "partial",
+          "counts": {
+            "verified": 10,
+            "not_applicable": 1,
+            "pending": 3,
+            "finding": 0
+          },
+          "pending": [
+            "Habitualidade",
+            "Controle de jornada",
+            "Treinamentos exclusivos"
+          ]
+        },
+        "p5_especialista": {
+          "status": "partial",
+          "counts": {
+            "verified": 2,
+            "not_applicable": 0,
+            "pending": 1,
+            "finding": 0
+          },
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      },
+      "sections": 13,
+      "items": 1,
+      "quantitative_check": "1/1 quantidades coincidem. 1 vínculos de medição encontrados.",
+      "rendered": {
+        "mode": "evidence_bound",
+        "sections": 13,
+        "neural_style": "direct"
+      },
+      "source": "46638714000120-1-000387/2026",
+      "editor_preserved_all_sections": true,
+      "coordinated_edit_detected": true,
+      "facts": {
+        "literal_sections_preserved": 13,
+        "published_quantities_and_units_preserved": 1,
+        "quantity_total_by_unit": {
+          "serviço": "1"
+        },
+        "preserved_source_evidence": true,
+        "technical_checks": [
+          "SIRGAS 2000",
+          "5%",
+          "Produto 07"
+        ]
+      },
+      "criteria_with_decision": 39,
+      "opinions_completed": 3,
+      "five_opinions_rendered": true,
+      "total_elapsed_ms": 3578.11,
+      "requests": [
+        "/api/v1/chat/kuma-audit-opinions",
+        "/api/v1/chat/kuma-public-tender"
+      ]
+    },
+    "calibration": {
+      "draft_ms": 2124.24,
+      "audit_ms": 798.39,
+      "provider_draft": {
+        "read_draft_and_checks": 26.59,
+        "writer": 0.11,
+        "evidence_prose": 966.91,
+        "file_extraction": 283.32
+      },
+      "provider_audit": {
+        "checks": 16.64,
+        "writer": 0.11
+      },
+      "first_review": {
+        "p1_estrutura": {
+          "status": "complete",
+          "counts": {
+            "verified": 14,
+            "not_applicable": 0,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p2_quantitativos": {
+          "status": "complete",
+          "counts": {
+            "verified": 1,
+            "not_applicable": 1,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p3_checklist": {
+          "status": "partial",
+          "counts": {
+            "verified": 9,
+            "not_applicable": 0,
+            "pending": 1,
+            "finding": 0
+          },
+          "pending": [
+            "Requisitos SMS/HSE"
+          ]
+        },
+        "p4_riscos_mo": {
+          "status": "partial",
+          "counts": {
+            "verified": 6,
+            "not_applicable": 1,
+            "pending": 7,
+            "finding": 0
+          },
+          "pending": [
+            "Subordinação",
+            "Habitualidade",
+            "Fornecimento de EPI ou uniforme",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Exigência de nomes",
+            "Integração hierárquica"
+          ]
+        },
+        "p5_especialista": {
+          "status": "partial",
+          "counts": {
+            "verified": 2,
+            "not_applicable": 0,
+            "pending": 1,
+            "finding": 0
+          },
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      },
+      "editor_review": {
+        "p1_estrutura": {
+          "status": "complete",
+          "counts": {
+            "verified": 14,
+            "not_applicable": 0,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p2_quantitativos": {
+          "status": "complete",
+          "counts": {
+            "verified": 1,
+            "not_applicable": 1,
+            "pending": 0,
+            "finding": 0
+          },
+          "pending": []
+        },
+        "p3_checklist": {
+          "status": "partial",
+          "counts": {
+            "verified": 9,
+            "not_applicable": 0,
+            "pending": 1,
+            "finding": 0
+          },
+          "pending": [
+            "Requisitos SMS/HSE"
+          ]
+        },
+        "p4_riscos_mo": {
+          "status": "partial",
+          "counts": {
+            "verified": 6,
+            "not_applicable": 1,
+            "pending": 7,
+            "finding": 0
+          },
+          "pending": [
+            "Subordinação",
+            "Habitualidade",
+            "Fornecimento de EPI ou uniforme",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Exigência de nomes",
+            "Integração hierárquica"
+          ]
+        },
+        "p5_especialista": {
+          "status": "partial",
+          "counts": {
+            "verified": 2,
+            "not_applicable": 0,
+            "pending": 1,
+            "finding": 0
+          },
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      },
+      "sections": 13,
+      "items": 12,
+      "quantitative_check": "12/12 quantidades coincidem. 12 vínculos de medição encontrados.",
+      "rendered": {
+        "mode": "evidence_bound",
+        "sections": 13,
+        "neural_style": "direct"
+      },
+      "source": "80257355000108-1-000498/2026",
+      "editor_preserved_all_sections": true,
+      "coordinated_edit_detected": true,
+      "facts": {
+        "literal_sections_preserved": 13,
+        "published_quantities_and_units_preserved": 12,
+        "quantity_total_by_unit": {
+          "unidade": "13"
+        },
+        "preserved_source_evidence": true,
+        "technical_checks": [
+          "15 (quinze) dias úteis",
+          "48 horas",
+          "10 (dez) dias úteis"
+        ]
+      },
+      "criteria_with_decision": 34,
+      "opinions_completed": 2,
+      "five_opinions_rendered": true,
+      "total_elapsed_ms": 2922.63,
+      "requests": [
+        "/api/v1/chat/kuma-audit-opinions",
+        "/api/v1/chat/kuma-public-tender"
+      ]
+    }
+  },
+  "checks": {
+    "gps_front": 1121,
+    "gps_backend": 55,
+    "kuma": 182
+  }
+}

@@ -68,6 +68,14 @@ reteste registrou 2/5 e 3/5 pareceres concluídos, respectivamente. Os
 critérios pendentes continuam sujeitos à conferência dos procedimentos
 aplicáveis e à evidência de cada contratação. [Medições e pendências](extracao-gps/calibracao-drenagem-retomada-gps.json)
 
+Com as versões atuais das duas branches, uma frase em linguagem natural no
+chat pode solicitar a ET e a PPU com os anexos oficiais selecionados. A Kuma
+escolhe o estilo das aberturas e preserva o texto técnico extraído, os dados
+da PPU e as evidências. Use **Abrir editor** e **Abrir auditoria** para
+conferir a versão. A auditoria dos cinco pareceres padrão usa a revisão
+oficial dos anexos vinculada à demanda.
+[Reteste de macrodrenagem e calibração no navegador](extracao-gps/redacao-editais-teste-front.json)
+
 ## Capacidade da versão atual
 
 A entrevista para ET e PPU tem um caminho estruturado no chat. Ela aceita
