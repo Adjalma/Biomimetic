@@ -370,3 +370,29 @@ pareceres mantêm o estado de revisão pendente. Os pesos de base e o
 adaptador sequencial são os mesmos do ensaio anterior.
 
 [Medições e controles do PIG-60](extracao-gps/pig60-criterios-auditoria.json)
+
+### Homologação com procedimento vinculado à demanda
+
+O GPS encaminha a identidade SHA-256 do conjunto de procedimentos usado na
+auditoria. A Kuma só aplica a política instalada pelo operador quando o
+hash, a família e a demanda coincidem. Cada critério concluído traz uma
+regra literal. O GPS verifica a presença da regra e dos trechos da ET
+antes de aceitar o parecer completo. Critérios desconhecidos, evidência
+insuficiente e revisões divergentes mantêm pendências.
+
+O PIG-60, com o protocolo fictício de homologação rev. 2 e oito respostas
+de entrevista fornecidas ao chat, concluiu 13 seções, 60 linhas e 60
+vínculos de medição. O processamento da entrevista levou 231 ms em CPU.
+A auditoria levou 8,68 s, com 5/5 pareceres completos dentro do protocolo
+do ensaio, 36 critérios conferidos e 7 inaplicáveis, sem pendências.
+A conclusão foi encaminhar à decisão humana.
+
+Quatro controles passaram. A troca de 11 para 999 km reabriu o
+quantitativo. A retirada de cláusula de SMS e a inserção de cláusula
+contraditória de jornada foram registradas como achados. O hash de outra
+revisão impediu a aplicação do protocolo. Esse resultado cobre o cenário
+fictício e o formato de regras verificado, com o mesmo checkpoint e o
+mesmo redator sequencial.
+
+[Protocolo fictício e regras](extracao-gps/pig60-politica-ficticia.json) ·
+[Resultados e tempos](extracao-gps/pig60-homologacao-politica.json)

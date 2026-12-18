@@ -22,6 +22,7 @@ import uvicorn
 from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
 from .evidence_learning import features
+from .gps_audit_policy import AuditPolicy, apply_audit_policy
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
 from .gps_demand_review import draft_review_packets, review_packets
@@ -103,6 +104,10 @@ class FocusedAuditRequest(BaseModel):
     family: str = Field(default='revisão técnica', min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
 
 
+class AuditOpinionsRequest(FocusedAuditRequest):
+    procedures_sha256: str | None = Field(default=None, pattern=r'^[a-f0-9]{64}$')
+
+
 class LongDemandRequest(BaseModel):
     model_config = ConfigDict(extra='forbid')
 
@@ -149,7 +154,7 @@ async def run_inference(request: Request, operation, *args):
 
 
 def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experimental_finding_writer: Path | None = None,
-               experimental_opinion_writer: Path | None = None) -> FastAPI:
+               experimental_opinion_writer: Path | None = None, audit_policy: Path | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         settings = json.loads(profile.read_bytes())
@@ -161,6 +166,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
         app.state.inference_slot = CapacityLimiter(1)
         app.state.finding_writer = None
         app.state.opinion_writer = None
+        app.state.audit_policy = AuditPolicy.model_validate_json(audit_policy.read_bytes()) if audit_policy else None
         if experimental_finding_writer:
             model = app.state.runtime.model
             payload = torch.load(experimental_finding_writer, map_location='cpu', weights_only=True)
@@ -291,7 +297,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 packet['explanation'] = checked_opinion(route, text, packet['evidence']['quote'])
 
     @app.post('/v1/gps/audit/opinions')
-    async def evidence_opinions(body: FocusedAuditRequest, request: Request):
+    async def evidence_opinions(body: AuditOpinionsRequest, request: Request):
         started = time.perf_counter()
         try:
             packets = await to_thread.run_sync(lambda: review_packets(
@@ -299,9 +305,15 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 ppu_version=audit_version(body.ppu.source)))
         except DocumentReview as error:
             return api_error(409, 'Confirme a origem e a revisão da ET e da PPU.', str(error))
+        policy = request.app.state.audit_policy
+        policy_applies = (policy and body.procedures_sha256 == policy.digest and body.family == policy.family
+                          and body.et.document['content'].get('contract_number') == policy.contract)
+        if policy_applies:
+            await to_thread.run_sync(apply_audit_policy, policy, body.et.document, packets)
         checked = time.perf_counter()
         await explain_packets(request, packets, body.family)
-        return {'opinions': packets, 'timing_ms': {'checks': round((checked - started) * 1000, 2),
+        return {'opinions': packets, 'policy_sha256': policy.digest if policy_applies else None,
+                'timing_ms': {'checks': round((checked - started) * 1000, 2),
                 'writer': round((time.perf_counter() - checked) * 1000, 2)}}
 
     @app.post("/v1/gps/context/plan")
@@ -385,6 +397,7 @@ def main():
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--experimental-finding-writer", type=Path)
     parser.add_argument('--experimental-opinion-writer', type=Path)
+    parser.add_argument('--audit-policy', type=Path)
     args = parser.parse_args()
     if args.threads < 1:
         parser.error("--threads deve ser maior que zero.")
@@ -394,7 +407,8 @@ def main():
     logger.addHandler(logging.StreamHandler())
     uvicorn.run(create_app(args.profile, threads=args.threads, device=args.device,
                           experimental_finding_writer=args.experimental_finding_writer,
-                          experimental_opinion_writer=args.experimental_opinion_writer), host="127.0.0.1", port=args.port)
+                          experimental_opinion_writer=args.experimental_opinion_writer,
+                          audit_policy=args.audit_policy), host="127.0.0.1", port=args.port)
 
 
 if __name__ == "__main__":

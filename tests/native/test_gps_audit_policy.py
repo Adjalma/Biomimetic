@@ -1,0 +1,51 @@
+from copy import deepcopy
+
+import pytest
+from pydantic import ValidationError
+
+from kuma_native.gps_audit_policy import AuditPolicy, apply_audit_policy
+
+
+def policy(**kwargs):
+    return AuditPolicy(contract='FICT-TESTE', family='dutos', source='Procedimento fictício rev. 1',
+                       procedures='A ET deve indicar o controle de segurança.\n', rules=[{
+                           'opinion': 'p3_checklist', 'criterion': 'd',
+                           'rule_quote': 'A ET deve indicar o controle de segurança.',
+                           'operation': 'required_clause', 'sections': ['7'], 'clauses': ['Controle de segurança confirmado.'],
+                       }], **kwargs)
+
+
+def packet():
+    return {'id': 'p3_checklist', 'status': 'partial', 'findings': [], 'criteria': [
+        {'id': 'd', 'title': 'SMS', 'result': 'pending', 'evidence': []},
+    ]}
+
+
+def test_review_policy_matches_literal_clause_outside_fenced_examples():
+    et = {'content': {'sections': [{'number': '7', 'content': 'Controle de segurança confirmado.'}]}}
+    row = packet()
+    apply_audit_policy(policy(), et, [row])
+    assert row['status'] == 'complete' and row['criteria'][0]['result'] == 'verified'
+    assert row['criteria'][0]['rule']['quote'] == 'A ET deve indicar o controle de segurança.'
+    altered = deepcopy(et)
+    altered['content']['sections'][0]['content'] = '```\nControle de segurança confirmado.\n```'
+    row = packet()
+    apply_audit_policy(policy(), altered, [row])
+    assert row['criteria'][0]['result'] == 'finding' and row['criteria'][0]['severity'] == 'ALTA'
+
+
+def test_partial_policy_does_not_close_unmapped_criteria_or_overwrite_findings():
+    et = {'content': {'sections': [{'number': '7', 'content': 'Controle de segurança confirmado.'}]}}
+    row = packet()
+    row['criteria'][0]['result'] = 'finding'
+    row['criteria'].append({'id': 'a', 'title': 'Escopo', 'result': 'verified'})
+    apply_audit_policy(policy(), et, [row])
+    assert row['criteria'][0]['result'] == 'finding'
+    assert row['status'] == 'partial' and row['pending'] == ['Escopo']
+
+
+def test_policy_rejects_rule_without_literal_normative_evidence():
+    data = policy().model_dump()
+    data['procedures'] = 'Outra revisão do procedimento.'
+    with pytest.raises(ValidationError, match='linha literal'):
+        AuditPolicy.model_validate(data)

@@ -1,0 +1,118 @@
+"""Evaluate an operator-reviewed audit policy bound to an exact procedures snapshot."""
+from hashlib import sha256
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field, model_validator
+
+from .gps_contract import gps_evidence_lines, gps_sections
+from .gps_review_criteria import CHECKLIST, LABOR
+
+
+CRITERIA = {
+    'p1_estrutura': {str(i) for i in range(1, 14)} | {'conteudo'},
+    'p2_quantitativos': {'vinculos', 'prazo'},
+    'p3_checklist': {row[0] for row in CHECKLIST},
+    'p4_riscos_mo': {row[0] for row in LABOR},
+    'p5_especialista': {'coerencia', 'precos', 'riscos'},
+}
+
+
+class AuditRule(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+
+    opinion: Literal['p1_estrutura', 'p2_quantitativos', 'p3_checklist', 'p4_riscos_mo', 'p5_especialista']
+    criterion: str = Field(min_length=1, max_length=80)
+    rule_quote: str = Field(min_length=1)
+    operation: Literal['existing_check', 'required_clause', 'not_applicable', 'rollup']
+    severity: Literal['ALTA', 'MÉDIA', 'BAIXA'] = 'ALTA'
+    sections: list[str] = Field(default_factory=list)
+    clauses: list[str] = Field(default_factory=list)
+
+    @model_validator(mode='after')
+    def validate_evidence(self):
+        if self.operation == 'required_clause':
+            if (not self.sections or not self.clauses or len(set(self.sections)) != len(self.sections)
+                    or len(set(self.clauses)) != len(self.clauses)
+                    or any(not clause.strip() or '\n' in clause or '\r' in clause for clause in self.clauses)):
+                raise ValueError('Uma cláusula exigida precisa de texto literal e números de seção distintos.')
+        elif self.sections or self.clauses:
+            raise ValueError('Apenas cláusulas exigidas recebem seções e cláusulas esperadas.')
+        if self.operation == 'rollup' and (self.opinion, self.criterion) != ('p5_especialista', 'riscos'):
+            raise ValueError('A consolidação pertence ao critério final do especialista.')
+        if self.criterion not in CRITERIA[self.opinion]:
+            raise ValueError('Critério desconhecido para o parecer.')
+        if (self.opinion, self.criterion) == ('p5_especialista', 'riscos') and self.operation != 'rollup':
+            raise ValueError('O critério final do especialista deve consolidar os demais critérios.')
+        if self.opinion == 'p2_quantitativos' and self.operation != 'existing_check':
+            raise ValueError('Os critérios quantitativos usam a conferência por cálculo.')
+        return self
+
+
+class AuditPolicy(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+
+    contract: str = Field(min_length=1, max_length=100)
+    family: str = Field(min_length=1, max_length=80)
+    source: str = Field(min_length=1, max_length=256)
+    procedures: str = Field(min_length=1, max_length=2_000_000)
+    rules: list[AuditRule] = Field(min_length=1, max_length=200)
+
+    @model_validator(mode='after')
+    def validate_rules(self):
+        keys = [(rule.opinion, rule.criterion) for rule in self.rules]
+        if len(keys) != len(set(keys)):
+            raise ValueError('O procedimento tem critérios duplicados.')
+        lines = set(self.procedures.splitlines())
+        if any(rule.rule_quote not in lines for rule in self.rules):
+            raise ValueError('A regra deve citar uma linha literal do procedimento.')
+        if 'CONTEÚDO INTEGRAL NÃO VERIFICADO' in self.procedures:
+            raise ValueError('A política exige o conteúdo integral dos procedimentos.')
+        return self
+
+    @property
+    def digest(self):
+        return sha256(self.procedures.encode('utf-8')).hexdigest()
+
+
+def apply_audit_policy(policy, et, packets):
+    """Apply machine-checkable rules. Preserve every local finding and unresolved check."""
+    sections = {}
+    for number, section in gps_sections(et['content']):
+        content = section.get('content')
+        if (section.get('status') in (None, 'complete', 'approved', 'published') and isinstance(content, str)):
+            sections.setdefault(number, set()).update(gps_evidence_lines(content))
+    rules = {(rule.opinion, rule.criterion): rule for rule in policy.rules}
+    snapshot_has_conflict = any(finding['code'] == 'conflicting_et_section' for packet in packets for finding in packet['findings'])
+    if snapshot_has_conflict:
+        return
+    for packet in packets:
+        for criterion in packet['criteria']:
+            rule = rules.get((packet['id'], criterion['id']))
+            if not rule:
+                continue
+            criterion['rule'] = {'source': policy.source, 'quote': rule.rule_quote}
+            if criterion['result'] == 'finding':
+                criterion['severity'] = rule.severity
+                continue
+            if rule.operation == 'not_applicable':
+                if criterion['result'] == 'pending' and not criterion['evidence']:
+                    criterion.update(result='not_applicable', conclusion='O procedimento da demanda declara este critério inaplicável.')
+            elif rule.operation == 'required_clause':
+                matches = [{'source': 'ET', 'ref': number, 'quote': clause}
+                           for clause in rule.clauses for number in rule.sections if clause in sections.get(number, ())]
+                found = {row['quote'] for row in matches}
+                if len(found) == len(rule.clauses):
+                    criterion.update(result='verified', conclusion='As cláusulas literais exigidas constam da revisão.', evidence=matches)
+                else:
+                    missing = [clause for clause in rule.clauses if clause not in found]
+                    criterion.update(result='finding', severity=rule.severity, conclusion='A regra exige cláusula literal nas seções ' +
+                                     ', '.join(rule.sections) + '. Ausente: ' + ' / '.join(missing), evidence=matches)
+            elif rule.operation == 'rollup':
+                upstream = [row for prior in packets for row in prior['criteria'] if row is not criterion]
+                if all(row.get('rule') and row['result'] != 'pending' for row in upstream):
+                    has_findings = any(row['result'] == 'finding' for row in upstream) or any(row['findings'] for row in packets)
+                    criterion.update(result='finding' if has_findings else 'verified',
+                                     conclusion='Encaminhamento técnico: NÃO LIBERAR enquanto houver achados.' if has_findings else
+                                     'Os critérios da política deste cenário foram conferidos. Encaminhar para decisão humana.')
+        packet['pending'] = [row['title'] for row in packet['criteria'] if row['result'] == 'pending' or not row.get('rule')]
+        packet['status'] = 'partial' if packet['pending'] else 'complete'
