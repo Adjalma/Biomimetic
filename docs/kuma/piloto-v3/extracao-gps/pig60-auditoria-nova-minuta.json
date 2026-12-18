@@ -1,0 +1,141 @@
+{
+  "results": [
+    {
+      "id": "p1_estrutura",
+      "ms": 19715,
+      "passed": false,
+      "error": "Error: Bloco 1/10 da Kuma sem parecer verificável.",
+      "calls": [
+        {
+          "tokens": 29117,
+          "ms": 17,
+          "http": 200
+        },
+        {
+          "tokens": 3649,
+          "ms": 3,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p2_quantitativos",
+      "ms": 31,
+      "passed": false,
+      "result": "Conferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSeveridade: ALTA\nVerificação normativa pendente: procedimento aplicável ausente ou conteúdo não verificado. Nenhuma liberação automática.",
+      "calls": [
+        {
+          "tokens": 29013,
+          "ms": 4,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p3_checklist",
+      "ms": 20773,
+      "passed": false,
+      "error": "Error: Bloco 1/12 da Kuma sem parecer verificável.",
+      "calls": [
+        {
+          "tokens": 29522,
+          "ms": 2,
+          "http": 200
+        },
+        {
+          "tokens": 3701,
+          "ms": 2,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p4_riscos_mo",
+      "ms": 19299,
+      "passed": false,
+      "error": "Error: Bloco 1/12 da Kuma sem parecer verificável.",
+      "calls": [
+        {
+          "tokens": 29656,
+          "ms": 9,
+          "http": 200
+        },
+        {
+          "tokens": 3698,
+          "ms": 1,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p5_especialista",
+      "ms": 36903,
+      "passed": false,
+      "error": "Error: Bloco 1/8 da Kuma sem parecer verificável.",
+      "calls": [
+        {
+          "tokens": 28774,
+          "ms": 4,
+          "http": 200
+        },
+        {
+          "tokens": 3676,
+          "ms": 1,
+          "http": 200
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "parts": 10,
+      "max_input": 3680,
+      "ms": 12
+    },
+    {
+      "parts": 12,
+      "max_input": 3701,
+      "ms": 9
+    },
+    {
+      "parts": 12,
+      "max_input": 3709,
+      "ms": 10
+    },
+    {
+      "parts": 8,
+      "max_input": 3689,
+      "ms": 8
+    }
+  ],
+  "focused": [
+    {
+      "ms": 15,
+      "status": 200,
+      "data": {
+        "status": "checks_passed",
+        "sections": 13,
+        "items": 60,
+        "matched_quantities": 60,
+        "measurement_links": 60,
+        "findings": [],
+        "documents": {
+          "et": {
+            "id": "audit-ET",
+            "updated_at": "snapshot",
+            "status": "approved",
+            "source": "audit-ET",
+            "document_sha256": "acc5f7861e9a3c9b1448d56cc79c1301381ba54565f7813a9ab038698069a18b"
+          },
+          "ppu": {
+            "id": "audit-PPU",
+            "updated_at": "snapshot",
+            "status": "draft",
+            "source": "audit-PPU",
+            "document_sha256": "acd68d94866a4b34e6326bc9c9df1e4fe7dfe2125f5f70e47fd3873662aecadb"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "examples": 30,
+  "reserved": 15,
+  "experimental": true,
+  "methods": {
+    "base": {
+      "correct": 0,
+      "updates": 0,
+      "training_ms": 0,
+      "test_ms": 23286,
+      "rows": [
+        {
+          "topic": "estrutura",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A confirmação ocorre em [L], com precisão linear negligenciada.",
+          "correct": false
+        },
+        {
+          "topic": "estrutura",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A confirmação ocorre em [L], com precisão indicada na frase.",
+          "correct": false
+        },
+        {
+          "topic": "estrutura",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A evidência de medição do escopo é de [e].",
+          "correct": false
+        },
+        {
+          "topic": "quantitativos",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A confirmação ocorre com a linha indicada na frase.",
+          "correct": false
+        },
+        {
+          "topic": "quantitativos",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A confirmidade oficial da revisão informa informação.",
+          "correct": false
+        },
+        {
+          "topic": "quantitativos",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A confirmação ocorre em [L], com precisão confirmada.",
+          "correct": false
+        },
+        {
+          "topic": "checklist",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A confirmação ocorre com a frase confirmada.",
+          "correct": false
+        },
+        {
+          "topic": "checklist",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A compreensão da trivicla conforme o inventário.",
+          "correct": false
+        },
+        {
+          "topic": "checklist",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A evidência de medição do item [I] deve coincidir com a linha i",
+          "correct": false
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A confirmação ocorre com a linha indicada na francesa.",
+          "correct": false
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A confirmidade oficial da revisão informa informação.",
+          "correct": false
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A confirmação ocorre em [L], com precisão linha vinculada à En",
+          "correct": false
+        },
+        {
+          "topic": "coerência global",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A confirmação ocorre com a linha influenciada na frase.",
+          "correct": false
+        },
+        {
+          "topic": "coerência global",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A confirmação ocorre em [L], com previsão completa de mensagens",
+          "correct": false
+        },
+        {
+          "topic": "coerência global",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A confirmação ocorre em [L], com precisão global.",
+          "correct": false
+        }
+      ]
+    },
+    "sequential": {
+      "correct": 15,
+      "updates": 720,
+      "training_ms": 2759,
+      "test_ms": 20455,
+      "rows": [
+        {
+          "topic": "estrutura",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A estrutura conferida está registrada em [E].",
+          "correct": true
+        },
+        {
+          "topic": "estrutura",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A estrutura conferida está registrada em [E].",
+          "correct": true
+        },
+        {
+          "topic": "estrutura",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A estrutura conferida está registrada em [E].",
+          "correct": true
+        },
+        {
+          "topic": "quantitativos",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A comparação das quantidades consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "quantitativos",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A comparação das quantidades consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "quantitativos",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A comparação das quantidades consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "checklist",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A evidência de aceite examinada consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "checklist",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A evidência de aceite examinada consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "checklist",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A evidência de aceite examinada consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A cláusula sobre o controle da equipe consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A cláusula sobre o controle da equipe consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A cláusula sobre o controle da equipe consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "coerência global",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A coerência entre escopo e medição foi conferida em [E].",
+          "correct": true
+        },
+        {
+          "topic": "coerência global",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A coerência entre escopo e medição foi conferida em [E].",
+          "correct": true
+        },
+        {
+          "topic": "coerência global",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A coerência entre escopo e medição foi conferida em [E].",
+          "correct": true
+        }
+      ]
+    },
+    "reptile": {
+      "correct": 15,
+      "updates": 720,
+      "training_ms": 1960,
+      "test_ms": 20871,
+      "rows": [
+        {
+          "topic": "estrutura",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A estrutura conferida está registrada em [E].",
+          "correct": true
+        },
+        {
+          "topic": "estrutura",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A estrutura conferida está registrada em [E].",
+          "correct": true
+        },
+        {
+          "topic": "estrutura",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A estrutura conferida está registrada em [E].",
+          "correct": true
+        },
+        {
+          "topic": "quantitativos",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A comparação das quantidades consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "quantitativos",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A comparação das quantidades consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "quantitativos",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A comparação das quantidades consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "checklist",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A evidência de aceite examinada consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "checklist",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A evidência de aceite examinada consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "checklist",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A evidência de aceite examinada consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A cláusula sobre o controle da equipe consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A cláusula sobre o controle da equipe consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "riscos de mão de obra",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A cláusula sobre o controle da equipe consta em [E].",
+          "correct": true
+        },
+        {
+          "topic": "coerência global",
+          "family": "dutos",
+          "status": "conferido",
+          "raw": " A coerência entre escopo e medição foi conferida em [E].",
+          "correct": true
+        },
+        {
+          "topic": "coerência global",
+          "family": "sondagem",
+          "status": "divergência identificada",
+          "raw": " A coerência entre escopo e medição foi conferida em [E].",
+          "correct": true
+        },
+        {
+          "topic": "coerência global",
+          "family": "andaimes",
+          "status": "evidência insuficiente",
+          "raw": " A coerência entre escopo e medição foi conferida em [E].",
+          "correct": true
+        }
+      ]
+    }
+  },
+  "elapsed_ms": 99900
+}

@@ -1,0 +1,111 @@
+"""Preserve long demand sources and draft auditable ET/PPU from explicit parcel rows."""
+import re
+
+from .contract_evaluation import inspect_answer
+from .gps_context_plan import plan_gps_context
+from .gps_contract import confirmed_gps_unit, gps_document_sha256
+from .gps_ppu_draft import draft_gps_ppu
+from .verified_quantities import read_quantity
+
+INSTRUCTION = 'Leia os dados da demanda como fonte. Identifique as parcelas explícitas. Preserve descrição, quantidade e unidade.'
+SCOPE = re.compile(r'^Escopo informado pelo demandante:\s*$', re.I)
+ACCEPTANCE = re.compile(r'(?:^|(?<=[.!?])\s+)Use o critério de aceite de ([^.!?\n]+?)(?: por entrega)?[.!?]', re.I | re.M)
+OBJECT = re.compile(r'^Preciso contratar ([^.!?\n]+)[.!?]', re.I)
+EXECUTION = re.compile(r'^(?P<object>.+?) na (?P<location>[^,]+), em (?P<duration>.+)$', re.I)
+SCOPE_LIMIT = re.compile(r'[^.!?\n]+?\b(?:integra(?:m)? cada entrega|fica(?:m)? fora do escopo)[.!?]', re.I)
+
+
+def draft_long_demand(text, *, contract, context, count, confirmed_sections):
+    """Read the declared parcel list, with every source span and unparsed line accounted for."""
+    parts = plan_gps_context(instruction=INSTRUCTION, task='Conferir demanda de ET e PPU', source='pedido do demandante',
+                             text=text, context=context, output_tokens=384, count=count)
+    spans = [{k: part[k] for k in ('start_byte', 'end_byte', 'input_tokens')} for part in parts]
+    block_source = {'context': context, 'output_tokens': 384, 'parts': spans}
+    evidence = text.encode('utf-8')
+    lead_parts, items, unresolved = [], [], []
+    in_scope = False
+    offset = 0
+    pending_line = b''
+    for part in spans:
+        fragment = evidence[part['start_byte']:part['end_byte']]
+        lines = (pending_line + fragment).split(b'\n')
+        pending_line = lines.pop() if part['end_byte'] < len(evidence) else b''
+        for raw in lines:
+            line = raw.decode('utf-8').strip()
+            start = offset
+            offset += len(raw) + 1
+            if SCOPE.fullmatch(line):
+                if in_scope:
+                    unresolved.append({'quote': line, 'start_byte': start, 'reason': 'multiple_parcel_lists'})
+                in_scope = True
+                continue
+            if not in_scope:
+                lead_parts.append(line)
+                continue
+            if not line:
+                continue
+            fields = [field.strip() for field in line.split('|')]
+            inspection = inspect_answer('', line, '')
+            if (len(fields) != 3 or not fields[0] or ';' in fields[0] or inspection['monetary_amount_detected']
+                    or inspection['price_column_detected']):
+                unresolved.append({'quote': line, 'start_byte': start, 'reason': 'unparsed_parcel'})
+                continue
+            service, amount, raw_unit = fields
+            unit = confirmed_gps_unit(raw_unit)
+            if not unit or ';' in raw_unit or len(amount) > 80 or read_quantity(amount).value is None:
+                unresolved.append({'quote': line, 'start_byte': start, 'reason': 'unconfirmed_quantity_or_unit'})
+                continue
+            items.append({'id': f'6.{len(items) + 1}', 'service': service, 'amount': amount, 'unit': raw_unit,
+                          'quote': line, 'start_byte': start, 'end_byte': start + len(raw)})
+    if not in_scope or not items:
+        return {'status': 'pending', 'plan': block_source, 'pending': ['declared_parcel_list'], 'unresolved': unresolved,
+                'et': None, 'ppu': None, 'parcels': items, 'evidence': {}}
+    lead = '\n'.join(lead_parts)
+    sections = {number: value for number, value in confirmed_sections.items() if value.strip()}
+    section_sources = {number: {'source': 'entrevista confirmada', 'quote': value} for number, value in sections.items()}
+    if match := OBJECT.match(lead):
+        if details := EXECUTION.fullmatch(match[1]):
+            for number, field in [('2', 'object'), ('5', 'location'), ('9', 'duration')]:
+                if number not in sections:
+                    sections[number] = details[field]
+                    section_sources[number] = {'source': 'pedido', 'quote': match[0]}
+    limits = [m[0].strip() for m in SCOPE_LIMIT.finditer(lead)]
+    sections['6'] = '\n'.join([*(f"Item {row['id']}: Serviço: {row['service']}; Unidade: {row['unit']}; Quantidade: {row['amount']}"
+                             for row in items), *limits])
+    section_sources['6'] = {'source': 'pedido', 'parcel_ids': [row['id'] for row in items], 'limits': limits}
+    accepted = list(ACCEPTANCE.finditer(lead))
+    if len(accepted) == 1:
+        acceptance, = accepted
+        criterion = acceptance[1].strip()
+        if ';' not in criterion and not inspect_answer('', criterion, '')['monetary_amount_detected']:
+            sections['11'] = '\n'.join(f"Medição do item {row['id']}: Unidade: {row['unit']}; Evento: entrega; "
+                                       f'Evidência: {criterion}; Aceite: conferência de {criterion}.' for row in items)
+            section_sources['11'] = {'source': 'pedido', 'quote': acceptance[0].strip()}
+    for number, value in tuple(sections.items()):
+        inspection = inspect_answer('', value, '')
+        if inspection['monetary_amount_detected'] or inspection['price_column_detected']:
+            del sections[number]
+            section_sources.pop(number)
+    pending = [str(number) for number in range(1, 14) if str(number) not in sections]
+    revision = gps_document_sha256({'request': text, 'confirmed_sections': confirmed_sections, 'contract': contract})
+    et = {'id': f'et-{revision[:16]}', 'updated_at': revision, 'document_type': 'ET', 'status': 'draft',
+          'content': {'contract_number': contract, 'sections': [
+              {'number': str(i), 'status': 'draft' if str(i) in sections else 'pending', 'content': sections.get(str(i), '')}
+              for i in range(1, 14)]}}
+    ppu = None
+    if not unresolved and '6' in sections:
+        # A technical preview uses a local working copy and returns a draft only.
+        working = {**et, 'status': 'approved', 'content': {**et['content'], 'sections': [
+            {**row, 'status': 'complete'} for row in et['content']['sections'] if row['status'] == 'draft']}}
+        version = {'expected_id': working['id'], 'expected_updated_at': revision,
+                   'expected_document_sha256': gps_document_sha256(working), 'source': 'minuta técnica'}
+        ppu = draft_gps_ppu(working, et_version=version, ppu_id=f'ppu-{revision[:16]}', ppu_updated_at=revision)
+        units = {row['id']: row['unit'] for row in items}
+        for row in ppu['document']['content']['ppu_items']:
+            if row['unit'] is not None:
+                row['unit'] = units[row['itemNumber']]
+        ppu['source_et'] = {'id': et['id'], 'updated_at': revision, 'status': 'draft',
+                            'source': 'minuta técnica', 'document_sha256': gps_document_sha256(et)}
+    return {'status': 'pending' if pending or unresolved or ppu is None or ppu['pending'] else 'draft',
+            'plan': block_source, 'pending': pending, 'et': et, 'ppu': ppu, 'parcels': items,
+            'evidence': section_sources, 'unresolved': unresolved}

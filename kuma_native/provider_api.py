@@ -24,8 +24,11 @@ from .document_evidence import DocumentReview
 from .evidence_learning import features
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
+from .gps_demand_review import draft_review_packets
 from .gps_focused_audit import focused_gps_audit
 from .gps_finding_writer import quantity_explanation
+from .gps_long_demand import draft_long_demand
+from .gps_opinion_writer import RANK, ROUTES, checked_opinion, generate_opinions, opinion_prompt
 from .conditioned_procedure import ConditionedProcedure
 from .gps_ppu_preview import preview_gps_ppu
 from .gps_parcel import extract_gps_parcel
@@ -98,6 +101,20 @@ class FocusedAuditRequest(BaseModel):
     family: str = Field(default='revisão técnica', min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
 
 
+class LongDemandRequest(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+
+    message: str = Field(min_length=1, max_length=2_000_000)
+    contract: str = Field(min_length=1, max_length=100)
+    family: str = Field(min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
+    confirmed_sections: dict[Literal['1', '2', '3', '4', '5', '7', '8', '9', '10', '12', '13'], str] = Field(default_factory=dict)
+
+
+def count_context(instruction, user):
+    messages = [Message(role='system', content=instruction), Message(role='user', content=user)]
+    return len(format_prompt(messages).encode('utf-8')) + 1
+
+
 def audit_version(source: ParcelSource):
     return {"expected_id": source.id, "expected_updated_at": source.updated_at,
             "expected_document_sha256": source.document_sha256, "source": source.id}
@@ -128,7 +145,8 @@ async def run_inference(request: Request, operation, *args):
     return await to_thread.run_sync(connected_inference, limiter=request.app.state.inference_slot)
 
 
-def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experimental_finding_writer: Path | None = None) -> FastAPI:
+def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experimental_finding_writer: Path | None = None,
+               experimental_opinion_writer: Path | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         settings = json.loads(profile.read_bytes())
@@ -139,6 +157,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
         app.state.checkpoint_sha256 = settings["checkpoint_sha256"]
         app.state.inference_slot = CapacityLimiter(1)
         app.state.finding_writer = None
+        app.state.opinion_writer = None
         if experimental_finding_writer:
             model = app.state.runtime.model
             payload = torch.load(experimental_finding_writer, map_location='cpu', weights_only=True)
@@ -147,6 +166,14 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             writer = ConditionedProcedure(model.norm, model.cfg.width, 48, (0, 1, 2))
             writer.load_state_dict(payload['weights'], strict=True)
             app.state.finding_writer = writer.to(model.embedding.weight).eval().requires_grad_(False)
+        if experimental_opinion_writer:
+            model = app.state.runtime.model
+            payload = torch.load(experimental_opinion_writer, map_location='cpu', weights_only=True)
+            if payload['checkpoint_sha256'] != settings['checkpoint_sha256']:
+                raise ValueError('O redator de pareceres pertence a outro checkpoint.')
+            writer = ConditionedProcedure(model.norm, model.cfg.width, RANK, ROUTES)
+            writer.load_state_dict(payload['weights'], strict=True)
+            app.state.opinion_writer = writer.to(model.embedding.weight).eval().requires_grad_(False)
         yield
 
     app = FastAPI(title="Kuma 500M v3", lifespan=lifespan)
@@ -226,16 +253,37 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                         request.app.state.runtime, writer, finding['calculation'], body.family)
         return result
 
+    @app.post('/v1/gps/demand/draft')
+    async def long_demand(body: LongDemandRequest, request: Request):
+        runtime = request.app.state.runtime
+        started = time.perf_counter()
+        try:
+            draft = await to_thread.run_sync(lambda: draft_long_demand(
+                body.message, contract=body.contract, context=runtime.model.cfg.context,
+                count=count_context, confirmed_sections=body.confirmed_sections))
+            drafted = time.perf_counter()
+            packets = await to_thread.run_sync(draft_review_packets, draft)
+        except (DocumentReview, ValueError) as error:
+            return api_error(400, 'A demanda precisa de revisão antes da minuta local.', str(error))
+        checked = time.perf_counter()
+        writer = request.app.state.opinion_writer
+        if writer is not None and packets:
+            routes = [route for route, packet in enumerate(packets) if packet['evidence']]
+            if routes:
+                prompts = [opinion_prompt(route, body.family, packets[route]['result']) for route in routes]
+                raw = await run_inference(request, generate_opinions, runtime, writer, prompts, routes)
+                for route, text in zip(routes, raw or (), strict=raw is not None):
+                    packet = packets[route]
+                    packet['explanation'] = checked_opinion(route, text, packet['evidence']['quote'])
+        return {**draft, 'opinions': packets or [], 'timing_ms': {
+            'draft': round((drafted - started) * 1000, 2), 'evidence_checks': round((checked - drafted) * 1000, 2),
+            'writer_batch': round((time.perf_counter() - checked) * 1000, 2)}}
+
     @app.post("/v1/gps/context/plan")
     def context_plan(body: ContextPlanRequest, request: Request):
         context = request.app.state.runtime.model.cfg.context
-
-        def count(instruction, user):
-            messages = [Message(role="system", content=instruction), Message(role="user", content=user)]
-            return len(format_prompt(messages).encode("utf-8")) + 1
-
         try:
-            parts = plan_gps_context(**body.model_dump(), context=context, count=count)
+            parts = plan_gps_context(**body.model_dump(), context=context, count=count_context)
         except ContextBudgetError as error:
             return api_error(400, str(error), "context_length_exceeded")
         except ValueError as error:
@@ -311,6 +359,7 @@ def main():
     parser.add_argument("--threads", type=int, default=2)
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--experimental-finding-writer", type=Path)
+    parser.add_argument('--experimental-opinion-writer', type=Path)
     args = parser.parse_args()
     if args.threads < 1:
         parser.error("--threads deve ser maior que zero.")
@@ -319,7 +368,8 @@ def main():
     logger.setLevel(logging.INFO)
     logger.addHandler(logging.StreamHandler())
     uvicorn.run(create_app(args.profile, threads=args.threads, device=args.device,
-                          experimental_finding_writer=args.experimental_finding_writer), host="127.0.0.1", port=args.port)
+                          experimental_finding_writer=args.experimental_finding_writer,
+                          experimental_opinion_writer=args.experimental_opinion_writer), host="127.0.0.1", port=args.port)
 
 
 if __name__ == "__main__":

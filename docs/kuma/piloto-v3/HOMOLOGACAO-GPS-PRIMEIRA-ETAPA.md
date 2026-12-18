@@ -284,3 +284,42 @@ fornecidos para o cenário fictício. Os tempos medem as tentativas registradas.
 [Conferência com e sem divergência](extracao-gps/pig60-conferencia-aplicada.json) ·
 [Cinco pareceres](extracao-gps/pig60-pareceres-com-calculo.json) ·
 [Treino dos redatores](extracao-gps/pig60-treino-explicacoes.json)
+
+### Pedido em blocos e redação de pareceres com evidência
+
+A rota local de homologação do GPS dividiu o PIG-60 em dois blocos de
+3.712 e 1.268 tokens de entrada, reservando 384 tokens em cada bloco.
+O ensaio reconstruiu os 4.540 bytes do pedido a partir dos intervalos.
+A extração usa a lista explícita do demandante. Uma parcela com
+quantidade sem confirmação bloqueou a PPU no caso de controle.
+
+O pedido sozinho forneceu dados para 5 das 13 seções e a prévia de
+60 linhas da PPU. A execução com oito respostas de entrevista já
+confirmadas preencheu 13 seções. As duas execuções mantiveram 60/60
+quantidades, 60/60 vínculos e totais separados de 1.074 KM e 48 UN.
+A minuta permaneceu em rascunho. Os tempos HTTP em CPU foram de 11,64 s
+e 12,69 s, respectivamente. Na execução com entrevista, a montagem e a
+conferência levaram 16,24 ms e a inferência em lote, 12,65 s.
+
+A base acertou 0/15 formulações reservadas. Os adaptadores sequencial e
+Reptile acertaram 15/15 após 720 atualizações cada com 30 exemplos de
+treino. O modelo recebeu o resultado da verificação e uma referência
+curta. Os trechos literais foram vinculados após validar a formulação.
+Com a entrevista preenchida, o adaptador sequencial produziu 5/5 notas
+parciais aceitas. O ensaio mediu redação em tarefas de escopo restrito.
+Validação normativa, análise trabalhista completa e veredito global
+permaneceram pendentes. O redator continua experimental e o checkpoint
+de base foi preservado.
+
+Ao encaminhar a nova minuta aos cinco pareceres padrão do GPS, as cinco
+tentativas somaram 96,72 s e 0/5 pareceres completos. Quantitativos
+confirmou 60/60 em 31 ms e deixou a revisão normativa pendente. Estrutura,
+checklist, riscos de mão de obra e especialista pararam no primeiro
+bloco sem conclusão verificável. O serviço padrão ainda usa o provedor
+de chat para redigir os pareceres integrais. O adaptador experimental
+foi ensaiado pela rota de minuta local para a redação com referências
+previamente conferidas.
+
+[Medições do pedido e da minuta](extracao-gps/pig60-pedido-em-blocos.json) ·
+[Treino dos pareceres](extracao-gps/pig60-treino-pareceres-evidencia.json) ·
+[Reteste dos cinco pareceres padrão](extracao-gps/pig60-auditoria-nova-minuta.json)
