@@ -1,7 +1,7 @@
 """Compare sequential and Reptile adapters on fictional GPS wording choices."""
 from argparse import ArgumentParser
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from random import Random
 from time import perf_counter
@@ -97,8 +97,17 @@ def schedule(rows, encoded, rounds, seed):
         grouped[row.family][row.task].append(features)
     rng = Random(seed)
     keys = sorted(grouped)
-    return [[[(task, rng.choices(items, k=6)) for task, items in grouped[family].items()]
+    return [[[(task, rng.choices(items[::2], k=3) + rng.choices(items[1::2], k=3))
+              for task, items in grouped[family].items()]
              for family in rng.sample(keys, 2)] for _ in range(rounds)]
+
+
+def both_orders(rows):
+    for row in rows:
+        lead, _ = row.prompt.rsplit('\nA: ', 1)
+        yield row
+        yield replace(row, target='B' if row.target == 'A' else 'A', options=row.options[::-1],
+                      prompt=f'{lead}\nA: {row.options[1]}\nB: {row.options[0]}\nResponda só A ou B.\nResposta:')
 
 
 @torch.inference_mode()
@@ -127,7 +136,9 @@ def evaluate(model, rows, writer=None):
                                     'wrong_choice': selected and not accepted, 'passed': rendered is not None})
     finally:
         model.norm = original
+    pairs = list(zip(answers[::2], answers[1::2], strict=True))
     return {'cases': len(answers), 'correct': sum(row['passed'] for row in answers),
+            'pairs': len(pairs), 'correct_in_both_orders': sum(first['passed'] and other['passed'] for first, other in pairs),
             'wrong_choice': sum(row['wrong_choice'] for row in answers), 'answers': answers}
 
 
@@ -136,12 +147,12 @@ def run(checkpoint, output, *, device, repeats, rounds):
     torch.set_num_threads(4)
     runtime = UnifiedKuma(checkpoint, device=device)
     model = runtime.model
-    rows = list(examples('train', repeats))
-    validation = list(examples('validation', 4))
-    held = list(examples('held', 4))
+    rows = list(both_orders(examples('train', repeats)))
+    validation = list(both_orders(examples('validation', 4)))
+    held = list(both_orders(examples('held', 4)))
     report = {'checkpoint_sha256': file_hash(checkpoint), 'device': device,
               'gpu': torch.cuda.get_device_name(0) if device == 'cuda' else None,
-              'training_cases': len(rows), 'arms': {}}
+              'training_cases': len(rows), 'constant_choice_correct_pairs': 0, 'arms': {}}
     start = perf_counter()
     with runtime.lock, model.active('generator'):
         encoded = cache(model, rows, device)
@@ -164,7 +175,9 @@ def run(checkpoint, output, *, device, repeats, rounds):
             report['arms'][name] = metrics
             write_report(output / 'report.json', report)
             print(name, 'validação', metrics['validation']['correct'], '/', len(validation), 'reserva',
-                  metrics['held']['correct'], '/', len(held), 'erros factuais', metrics['held']['wrong_choice'], flush=True)
+                  metrics['held']['correct'], '/', len(held), 'pares corretos nas duas ordens',
+                  metrics['held']['correct_in_both_orders'], '/', metrics['held']['pairs'],
+                  'erros factuais', metrics['held']['wrong_choice'], flush=True)
     return report
 
 

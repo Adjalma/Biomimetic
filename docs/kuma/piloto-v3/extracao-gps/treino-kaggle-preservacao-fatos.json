@@ -1,0 +1,38 @@
+{
+  "version": 384724663,
+  "notebook_version": 6,
+  "status": "successful",
+  "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/log?scriptVersionId=384724663",
+  "source_commit": "1952fe7c5cfeed800f2f730fa394a6a6c35cc2d8",
+  "allocation": "GPU T4 x2",
+  "experiment_device": "cuda:0 (Tesla T4)",
+  "checkpoint": {
+    "active_source_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+    "experiment_sha256": "8f41d005e83065848c9b88d74dad1a44b6ed7ed80dc2e16bf587538f22cc895c",
+    "mode": "Checkpoint reconstruído e verificado no próprio notebook, com pesos de base congelados durante a comparação."
+  },
+  "full_notebook_seconds": 167.0,
+  "experiment_encode_seconds": 4.657,
+  "training_cases": 384,
+  "validation_cases": 24,
+  "held_cases": 36,
+  "updates_per_candidate": 216,
+  "earlier_experiment_controls": {
+    "sequential_preserved": 40,
+    "reptile_preserved": 40,
+    "total": 40,
+    "scope": "Controles da célula anterior, vinculados à comparação anterior do notebook."
+  },
+  "arms": {
+    "base": {"validation_correct": 0, "held_correct": 0, "held_wrong_choice": 0},
+    "sequential_shared": {"validation_correct": 13, "held_correct": 22, "held_wrong_choice": 14},
+    "reptile_shared": {"validation_correct": 13, "held_correct": 22, "held_wrong_choice": 14},
+    "sequential_specialized": {"validation_correct": 13, "held_correct": 22, "held_wrong_choice": 14},
+    "reptile_specialized": {"validation_correct": 9, "held_correct": 13, "held_wrong_choice": 23}
+  },
+  "always_answer_a": {"validation_correct": 13, "held_correct": 22},
+  "scope": "Seleção de redação com campos vinculados a fatos, em famílias e formatos de prompt reservados. As formas de frase se repetem entre treino e avaliação.",
+  "baseline_note": "O modelo base não produziu escolhas válidas no conjunto reservado. A taxa zero de escolhas erradas não equivale a respostas corretas.",
+  "decision": "Nenhum adaptador promovido. A melhor contagem coincide com o classificador constante A e 14 escolhas contrariam os fatos na reserva.",
+  "next_experiment": "Avaliar cada par de redações nas duas ordens. Contar acerto somente se a mesma frase correta for escolhida nas duas apresentações. Comparar com respostas constantes e introduzir distractores e formas de frase inéditos."
+}
