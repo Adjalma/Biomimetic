@@ -70,6 +70,19 @@ aplicáveis e à evidência de cada contratação. [Medições e pendências](ex
 
 ## Capacidade da versão atual
 
+A entrevista para ET e PPU tem um caminho estruturado no chat. Ela aceita
+pedidos em linguagem natural, classifica a família pelo catálogo e divide
+listas extensas em blocos. Quando cada entrega exige um comprovante próprio,
+envie uma linha por parcela, por exemplo `6.1: termo de entrega assinado`.
+O GPS guarda a origem dos quantitativos junto à conversa para verificá-los
+novamente ao editar e auditar a ET e a PPU.
+
+O serviço carrega políticas de auditoria revisadas com `--audit-policy`.
+Uma política com `contract: null` pode atender demandas novas do mesmo código
+de família quando o conteúdo das fontes corresponder à revisão homologada.
+Uma política da demanda tem precedência. Decisões de inaplicabilidade exigem
+uma política vinculada à demanda. Critérios sem comprovação ficam pendentes.
+
 A API da v3 aceita o formato de geração textual que o GPS já usa. A janela
 do checkpoint é de 4.096 tokens de byte compartilhados entre instruções,
 histórico, fontes e resposta. Pedidos que ultrapassam esse limite retornam

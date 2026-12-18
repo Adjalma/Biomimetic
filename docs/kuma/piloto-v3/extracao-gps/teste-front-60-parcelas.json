@@ -1,0 +1,234 @@
+{
+  "gps_revision": "6aba45d5b934732e8c799f1a8427253511eabaac",
+  "kuma_revision": "b34986496996fa358f505e8999ff6ca0971719b9",
+  "environment": "Chromium, frontend React do GPS, rotas FastAPI de autenticação, catálogo, chat e procedimentos, PostgreSQL isolado, Kuma v3 em CPU com quatro threads. Tempo humano e inicialização ficaram fora da medição.",
+  "scenario": "Demanda fictícia de digitalização e conferência de um acervo cartográfico, com 60 parcelas declaradas. O demandante forneceu os dados técnicos e os comprovantes de aceite. Os pareceres usam regras e verificações da aplicação, com explicações baseadas nas evidências.",
+  "without_bound_policy": {
+    "interview_turns": 15,
+    "interview_and_draft_ms": 4926.79,
+    "audit_until_rendered_ms": 515.45,
+    "provider_audit_ms": {
+      "checks": 17.73,
+      "writer": 0.04
+    },
+    "input_bytes": 7108,
+    "measurement_section_bytes": 13250,
+    "et_sections": 13,
+    "quantity_unit_and_evidence_links_checked": 60,
+    "external_model_calls": 0,
+    "opinions_rendered": 5,
+    "opinions_complete": 1,
+    "criteria_by_result": {
+      "verified": 20,
+      "pending": 21,
+      "not_applicable": 2
+    },
+    "opinions": [
+      {
+        "id": "p1_estrutura",
+        "status": "partial",
+        "criteria_by_result": {
+          "verified": 13,
+          "pending": 1
+        },
+        "pending": [
+          "Clareza e conteúdo mínimo aplicável"
+        ],
+        "source": {
+          "source": "ET",
+          "ref": "6",
+          "quote": "Item 6.1: Serviço: Digitalização de mapas em folhas de grande formato no lote técnico 01 do acervo cartográfico da Unidade Jatobá; Unidade: UN; Quantidade: 1"
+        }
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "complete",
+        "criteria_by_result": {
+          "verified": 1,
+          "not_applicable": 1
+        },
+        "pending": [],
+        "source": {
+          "source": "ET",
+          "ref": "6",
+          "quote": "Item 6.1: Serviço: Digitalização de mapas em folhas de grande formato no lote técnico 01 do acervo cartográfico da Unidade Jatobá; Unidade: UN; Quantidade: 1"
+        }
+      },
+      {
+        "id": "p3_checklist",
+        "status": "partial",
+        "criteria_by_result": {
+          "verified": 4,
+          "pending": 6
+        },
+        "pending": [
+          "Indicadores de qualidade e SLA",
+          "Requisitos SMS/HSE",
+          "Qualificação da mão de obra",
+          "Documentos aplicáveis",
+          "Garantias",
+          "Interfaces com outras disciplinas"
+        ],
+        "source": {
+          "source": "ET",
+          "ref": "11",
+          "quote": "Medição do item 6.1 da PPU: Unidade: UN; Evento: entrega; Evidência: Registro assinado do lote 01 com conferência de integridade; Aceite: conferência de Registro assinado do lote 01 com conferência de integridade."
+        }
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "partial",
+        "criteria_by_result": {
+          "pending": 13,
+          "not_applicable": 1
+        },
+        "pending": [
+          "Pessoalidade",
+          "Subordinação",
+          "Habitualidade",
+          "Onerosidade direta",
+          "Fornecimento de EPI ou uniforme",
+          "Controle de jornada",
+          "Treinamentos exclusivos",
+          "Exigência de nomes",
+          "Integração hierárquica",
+          "Responsabilidade solidária",
+          "Atividade-fim e subcontratação",
+          "Obrigações trabalhistas",
+          "Cargos, senioridade, salários, qualificação e preposto"
+        ],
+        "source": {
+          "source": "ET",
+          "ref": "12",
+          "quote": "A contratada responde pela guarda dos mapas durante a digitalização e entrega os arquivos e os relatórios."
+        }
+      },
+      {
+        "id": "p5_especialista",
+        "status": "partial",
+        "criteria_by_result": {
+          "verified": 2,
+          "pending": 1
+        },
+        "pending": [
+          "Riscos de execução e liberação"
+        ],
+        "source": {
+          "source": "ET",
+          "ref": "11",
+          "quote": "Medição do item 6.1 da PPU: Unidade: UN; Evento: entrega; Evidência: Registro assinado do lote 01 com conferência de integridade; Aceite: conferência de Registro assinado do lote 01 com conferência de integridade."
+        }
+      }
+    ]
+  },
+  "with_bound_fictional_family_policy": {
+    "interview_turns": 15,
+    "interview_and_draft_ms": 9444.77,
+    "audit_until_rendered_ms": 1021.14,
+    "provider_audit_ms": {
+      "checks": 33.65,
+      "writer": 0.09
+    },
+    "input_bytes": 7108,
+    "measurement_section_bytes": 13250,
+    "et_sections": 13,
+    "quantity_unit_and_evidence_links_checked": 60,
+    "external_model_calls": 0,
+    "opinions_rendered": 5,
+    "opinions_complete": 5,
+    "criteria_by_result": {
+      "verified": 42,
+      "not_applicable": 1
+    },
+    "opinions": [
+      {
+        "id": "p1_estrutura",
+        "status": "complete",
+        "criteria_by_result": {
+          "verified": 14
+        },
+        "pending": [],
+        "source": {
+          "source": "ET",
+          "ref": "6",
+          "quote": "Item 6.1: Serviço: Digitalização de mapas em folhas de grande formato no lote técnico 01 do acervo cartográfico da Unidade Jatobá; Unidade: UN; Quantidade: 1"
+        }
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "complete",
+        "criteria_by_result": {
+          "verified": 1,
+          "not_applicable": 1
+        },
+        "pending": [],
+        "source": {
+          "source": "ET",
+          "ref": "6",
+          "quote": "Item 6.1: Serviço: Digitalização de mapas em folhas de grande formato no lote técnico 01 do acervo cartográfico da Unidade Jatobá; Unidade: UN; Quantidade: 1"
+        }
+      },
+      {
+        "id": "p3_checklist",
+        "status": "complete",
+        "criteria_by_result": {
+          "verified": 10
+        },
+        "pending": [],
+        "source": {
+          "source": "ET",
+          "ref": "11",
+          "quote": "Medição do item 6.1 da PPU: Unidade: UN; Evento: entrega; Evidência: Registro assinado do lote 01 com conferência de integridade; Aceite: conferência de Registro assinado do lote 01 com conferência de integridade."
+        }
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "complete",
+        "criteria_by_result": {
+          "verified": 14
+        },
+        "pending": [],
+        "source": {
+          "source": "ET",
+          "ref": "12",
+          "quote": "A contratada responde pela guarda dos mapas durante a digitalização e entrega os arquivos e os relatórios."
+        }
+      },
+      {
+        "id": "p5_especialista",
+        "status": "complete",
+        "criteria_by_result": {
+          "verified": 3
+        },
+        "pending": [],
+        "source": {
+          "source": "ET",
+          "ref": "11",
+          "quote": "Medição do item 6.1 da PPU: Unidade: UN; Evento: entrega; Evidência: Registro assinado do lote 01 com conferência de integridade; Aceite: conferência de Registro assinado do lote 01 com conferência de integridade."
+        }
+      }
+    ],
+    "policy_sha256": "0e8632d86498978bc6abe1a72225b225a83992304b83a124e10c80562e236500",
+    "exception_checks": {
+      "missing_sms_clause": "finding",
+      "severity": "ALTA",
+      "specialist_rollup": "finding"
+    },
+    "human_approvals": 0,
+    "contractual_release_blocked": true
+  },
+  "additional_checks": {
+    "one_missing_acceptance_evidence_keeps_interview_open": true,
+    "unknown_family_code_rejected": true,
+    "coordinated_et_and_ppu_quantity_edit": {
+      "wrong_conversation_status": 422,
+      "coordinated_quantity_edit": "finding",
+      "finding": "A PPU diverge dos quantitativos confirmados na entrevista: 6.1."
+    }
+  },
+  "pending_validation": [
+    "Homologação com demanda inédita e política aplicável de uma família real.",
+    "Qualidade da redação técnica livre e profundidade das seções iniciais no GPS.",
+    "Desempenho dos fluxos com histórico, referências e anexos reais no ambiente de destino."
+  ]
+}
