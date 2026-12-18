@@ -348,5 +348,297 @@
       "severity": "ALTA",
       "specialist_rollup": "finding"
     }
+  },
+  "isolated_training_probe": {
+    "dataset": "fictício, duas famílias inéditas de avaliação, avaliação preliminar",
+    "train": 24,
+    "held": 6,
+    "methods": {
+      "base": {
+        "duration_s": 59.35,
+        "training_s": 0.0,
+        "cases": [
+          {
+            "task": 0,
+            "reply": " O serviço acontece em [I] e o prazo é de [[I].",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 0,
+            "reply": " O serviço acontece em Depósitos do prazo.",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 1,
+            "reply": " O aceite do aceite  e do aceite  está fora do escopo.",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 1,
+            "reply": " O aceite do ingrediente exige [A].",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 2,
+            "reply": " O parecer de DNA exclui A e o parecer excluir A e II para o aceondário estado.",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 2,
+            "reply": " O parecer de Cartucho pode ia dizer que ia T = A parte não ia do parecer em que ia diferente do parecer excluir o parecer do parecer e do parecer do parecer e",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          }
+        ],
+        "partial_checks_passed": 0,
+        "full_checks_passed": 0
+      },
+      "sequential": {
+        "duration_s": 72.2,
+        "training_s": 2.66,
+        "cases": [
+          {
+            "task": 0,
+            "reply": "  Qual é o prazo do serviço de indexação em Pavilhão Novo?",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": true,
+            "full_check_passed": false
+          },
+          {
+            "task": 0,
+            "reply": "  Qual é o prazo do serviço de revisão em Brasília de indexação em Andebol Norte?",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": true,
+            "full_check_passed": false
+          },
+          {
+            "task": 1,
+            "reply": "  A contratada executará indicadores em Pavilhão Novo para 8 unidades. A embalagem fica fora do escopo e o aceite exige termo de vida.",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 1,
+            "reply": "  A contratada executará instalação em Brasília para 9 cartuchos. A embalagem fica fora do escopo e o aceite exige terminado a contratada em linha riachoel ",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 2,
+            "reply": "  A PPU prevê 11 susposta a mais que a ET. Corrija a PPU para 6 susposta etapa.",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 2,
+            "reply": "  A PPU prevê 6 cartógraf8s.",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          }
+        ],
+        "partial_checks_passed": 2,
+        "full_checks_passed": 0
+      },
+      "reptile": {
+        "duration_s": 73.82,
+        "training_s": 1.46,
+        "cases": [
+          {
+            "task": 0,
+            "reply": "  Qual é o prazo do serviço de instalação em Pavilhão Novo?",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": true,
+            "full_check_passed": false
+          },
+          {
+            "task": 0,
+            "reply": "  Qual é o prazo do serviço de conferência em Depósito Sul?",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": true,
+            "full_check_passed": false
+          },
+          {
+            "task": 1,
+            "reply": "  A contratada executará organização em Pavilhão para 2 botão para 2 sete pavilhão para 2 sete pavilhão para 2 sete pavilhão para 2 sete pavilhão para ",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 1,
+            "reply": "  A contratada executará contrato em Depósito Leste para 4 cartuchos. A embalagem fica fora do escopo e o aceite exige termo de Etiópio para 2 cartuchos. A e",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 2,
+            "reply": "  A PPU prevê 4 será a mais que a ET. Corrija a PPU para 3 será a ET. Corrija a PPU para 3 será a ET. Corrija a PPU para 3 será informada.",
+            "reserved_facts": {
+              "location": "Pavilhão Nove",
+              "service": "inventário",
+              "unit": "bobinas",
+              "expected": 12,
+              "proposed": 17,
+              "acceptance": "relatório fotográfico"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          },
+          {
+            "task": 2,
+            "reply": "  A PPU prevê 4 cartógrafos a mais que a ET. Corrija a PPU para 2 cartão.",
+            "reserved_facts": {
+              "location": "Depósito Leste",
+              "service": "contagem",
+              "unit": "cartuchos",
+              "expected": 11,
+              "proposed": 13,
+              "acceptance": "ata de verificação"
+            },
+            "partial_check_passed": false,
+            "full_check_passed": false
+          }
+        ],
+        "partial_checks_passed": 2,
+        "full_checks_passed": 0
+      }
+    },
+    "task_order": [
+      "entrevista",
+      "redação ET",
+      "parecer técnico"
+    ],
+    "schedule_updates_per_candidate": 108,
+    "specialization": "Adaptador experimental com três rotas; checkpoint congelado.",
+    "full_check": "A entrevista deve pedir o prazo e preservar fatos se mencionados. A redação deve preservar atividade, local, unidade, quantidade, exclusão e aceite. O parecer deve explicitar a diferença e corrigir a PPU com o número confirmado.",
+    "decision": "Nenhuma candidata aceita. Ambas formularam a pergunta de prazo, mas alteraram fatos da demanda. As tarefas de redação e parecer falharam."
   }
 }
