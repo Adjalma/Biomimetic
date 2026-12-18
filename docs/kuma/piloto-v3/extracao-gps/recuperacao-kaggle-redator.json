@@ -1,0 +1,37 @@
+{
+  "base_sha256": "d54bb1fdd57ede80589b8c8a0843ec0496a5038ed209af17aefc8538b00bafca",
+  "active_source_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "reconstructed_sha256": "c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986",
+  "verified_tensors": 111,
+  "changed_tensors": 12,
+  "rebuild_ms": 6447.94,
+  "adapter_experiment": {
+    "checkpoint_sha256": "c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986",
+    "examples": 30,
+    "reserved": 15,
+    "experimental": true,
+    "methods": {
+      "base": {
+        "correct": 0,
+        "updates": 0,
+        "training_ms": 0,
+        "test_ms": 38703
+      },
+      "sequential": {
+        "correct": 15,
+        "updates": 720,
+        "training_ms": 4876,
+        "test_ms": 33392,
+        "adapter_sha256": "6887d396d49d673f748a94e85939e0622f170d6200f350a212f1a8f3a8fde436"
+      },
+      "reptile": {
+        "correct": 15,
+        "updates": 720,
+        "training_ms": 3655,
+        "test_ms": 32979,
+        "adapter_sha256": "4629ea4c7c519b64e7d2940d22f0151abeb6623f519487699816041b3d8bc56f"
+      }
+    },
+    "elapsed_ms": 151519
+  }
+}
