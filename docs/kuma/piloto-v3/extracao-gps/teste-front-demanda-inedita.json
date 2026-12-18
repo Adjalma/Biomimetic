@@ -1,0 +1,163 @@
+{
+  "gps_revision": "092141cef28e89bb4d4d227090f64d2b4056b37f",
+  "kuma_revision": "aad2f002f5bb3c32dfb765f9efe580c0ebd906bd",
+  "fixture": "Demanda fictícia inédita de digitalização de mapas da Unidade Jatobá.",
+  "initial_request": "Você pode montar uma ET e PPU para digitalizar o acervo de mapas da Unidade Jatobá?",
+  "environment": "Chromium headless, front React do GPS, rotas reais de autenticação, chat e procedimentos, PostgreSQL temporário e Kuma v3 reconstruída em CPU com quatro threads. O tempo de login e o tempo humano de resposta ficaram fora da medição.",
+  "scope": "A entrevista usa perguntas e verificações locais. O demandante confirmou os dados técnicos e as parcelas. O leitor aceita quantidades em algarismos com uma frase por entrega. O ensaio não demonstra redação livre nem revisão normativa integral.",
+  "journey": [
+    "Nova Demanda",
+    "entrevista em linguagem natural",
+    "Abrir editor",
+    "Auditar e corrigir"
+  ],
+  "interview_turns": 14,
+  "interview_turn_ms": [
+    200.67,
+    209.39,
+    172.08,
+    205.5,
+    190.77,
+    458.17,
+    602.49,
+    345.4,
+    504.59,
+    422.26,
+    305.46,
+    351.21,
+    360.43,
+    533.55
+  ],
+  "interview_and_draft_ms": 4883.46,
+  "audit_until_rendered_ms": 350.66,
+  "provider_audit_ms": {
+    "checks": 4.63,
+    "writer": 0.35
+  },
+  "sections": 13,
+  "ppu_items": [
+    {
+      "item": "6.1",
+      "quantity": 4,
+      "unit": "lote",
+      "service": "digitalização de mapas"
+    },
+    {
+      "item": "6.2",
+      "quantity": 2,
+      "unit": "relatório",
+      "service": "controle de qualidade"
+    }
+  ],
+  "quantity_and_measurement_links": "2/2",
+  "opinions_rendered": 5,
+  "opinions_complete": 1,
+  "opinions_approved": 0,
+  "criteria_settled": 22,
+  "criteria_total": 43,
+  "opinions": [
+    {
+      "id": "p1_estrutura",
+      "status": "partial",
+      "evidence": {
+        "source": "ET",
+        "ref": "6",
+        "quote": "Item 6.1: Serviço: digitalização de mapas; Unidade: lote; Quantidade: 4"
+      },
+      "criteria": {
+        "verified": 13,
+        "pending": 1
+      },
+      "pending": [
+        "Clareza e conteúdo mínimo aplicável"
+      ]
+    },
+    {
+      "id": "p2_quantitativos",
+      "status": "complete",
+      "evidence": {
+        "source": "ET",
+        "ref": "6",
+        "quote": "Item 6.1: Serviço: digitalização de mapas; Unidade: lote; Quantidade: 4"
+      },
+      "criteria": {
+        "verified": 1,
+        "not_applicable": 1
+      },
+      "pending": []
+    },
+    {
+      "id": "p3_checklist",
+      "status": "partial",
+      "evidence": {
+        "source": "ET",
+        "ref": "11",
+        "quote": "Medição do item 6.1 da PPU: Unidade: lote; Evento: entrega; Evidência: Termo de entrega assinado pela fiscalização e relatório de conferência de legibilidade; Aceite: conferência de Termo de entrega assinado pela fiscalização e relatório de conferência de legibilidade."
+      },
+      "criteria": {
+        "verified": 4,
+        "pending": 6
+      },
+      "pending": [
+        "Indicadores de qualidade e SLA",
+        "Requisitos SMS/HSE",
+        "Qualificação da mão de obra",
+        "Documentos aplicáveis",
+        "Garantias",
+        "Interfaces com outras disciplinas"
+      ]
+    },
+    {
+      "id": "p4_riscos_mo",
+      "status": "partial",
+      "evidence": {
+        "source": "ET",
+        "ref": "12",
+        "quote": "A contratada responde pela guarda dos mapas durante a digitalização e entrega os arquivos e os relatórios."
+      },
+      "criteria": {
+        "pending": 13,
+        "not_applicable": 1
+      },
+      "pending": [
+        "Pessoalidade",
+        "Subordinação",
+        "Habitualidade",
+        "Onerosidade direta",
+        "Fornecimento de EPI ou uniforme",
+        "Controle de jornada",
+        "Treinamentos exclusivos",
+        "Exigência de nomes",
+        "Integração hierárquica",
+        "Responsabilidade solidária",
+        "Atividade-fim e subcontratação",
+        "Obrigações trabalhistas",
+        "Cargos, senioridade, salários, qualificação e preposto"
+      ]
+    },
+    {
+      "id": "p5_especialista",
+      "status": "partial",
+      "evidence": {
+        "source": "ET",
+        "ref": "11",
+        "quote": "Medição do item 6.1 da PPU: Unidade: lote; Evento: entrega; Evidência: Termo de entrega assinado pela fiscalização e relatório de conferência de legibilidade; Aceite: conferência de Termo de entrega assinado pela fiscalização e relatório de conferência de legibilidade."
+      },
+      "criteria": {
+        "verified": 2,
+        "pending": 1
+      },
+      "pending": [
+        "Riscos de execução e liberação"
+      ]
+    }
+  ],
+  "local_chat_api_calls": {
+    "kuma-demand-enabled": 1,
+    "kuma-demand-draft": 14,
+    "kuma-audit-opinions": 1
+  },
+  "generic_chat_stream_calls": 0,
+  "contractual_release_blocked": true,
+  "overall_score_pending": true
+}
