@@ -207,3 +207,45 @@ incluindo uma ET difícil e comparação de desempenho no mesmo hardware.
 [Cinco pareceres](extracao-gps/jornada-natural-pareceres.json) ·
 [Ensaios curtos](extracao-gps/jornada-natural-prompts-curtos.json) ·
 [Planejamento de contexto longo](extracao-gps/jornada-contexto-longo.json)
+
+## ET difícil de inspeção de dutos
+
+O ensaio PIG-60 começou com pedido em linguagem natural e 60 entregas
+fictícias anexadas no texto. O primeiro turno do GPS enviou 22.520 tokens
+e foi recusado em 53 ms. As 13 tentativas diretas de geração também
+excederam a janela, com 12.099 a 16.316 tokens, e terminaram em 118 ms.
+O fluxo normal encerrou antes de produzir a ET e a PPU.
+
+Na trilha assistida, a transcrição de teste e a aprovação simulada
+permitiram gerar 13 seções, 60 linhas de PPU e 60 critérios vinculados,
+com 1.074 KM e 48 UN em totais separados. A auditoria estrutural localizou
+o erro introduzido no item 6.31 e preservou os outros 59. Essas etapas
+levaram cerca de 11 ms de CPU, excluindo confirmação humana e inferência.
+Os exportadores do GPS completaram Word, PDF e Excel em 445 ms. A
+conferência reabriu o Excel e verificou as 60 linhas. O PDF tem 12 páginas.
+
+Os cinco pareceres do GPS foram testados sobre essa minuta. Após a
+recusa de contexto, o GPS acionou a divisão da Kuma, conferiu a cobertura
+em bytes e enviou blocos com 384 tokens reservados para a resposta. Os
+resultados ficam pendentes quando um bloco não tem conclusão válida ou
+quando falta conferência transversal. A divisão preserva o texto original
+e evita a recusa de entrada nos blocos, mas ainda não homologou a redação
+nem a qualidade dos pareceres. A repetição com as instruções específicas
+de cada parecer planejou de 9 a 13 blocos por parecer e executou o
+primeiro de cada um. Quatro não entregaram conclusão válida e o parecer
+especialista truncou. O total das cinco tentativas foi de 143 s, com
+0/5 pareceres completos.
+
+Com o backbone congelado, treinamos adaptadores para distinguir
+quantidades coerentes, divergentes ou pendentes. Os métodos sequencial
+e Reptile usaram 24 exemplos e 144 atualizações por candidata. Em 12
+casos de famílias reservadas, a base fez 0/12 e cada candidata fez 4/12.
+As duas devolveram COERENTE inclusive em divergências e pendências.
+Fornecer o resultado do cálculo como entrada repetiu os 4/12. Nenhum
+adaptador foi promovido.
+
+[Fluxo normal](extracao-gps/pig60-fluxo-normal.json) ·
+[Vínculos da trilha estruturada](extracao-gps/pig60-estrutural.json) ·
+[Cinco pareceres](extracao-gps/pig60-pareceres.json) ·
+[Treino](extracao-gps/pig60-treino-auditoria.json) ·
+[Treino com conferência quantitativa](extracao-gps/pig60-treino-calculo.json)

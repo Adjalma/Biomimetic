@@ -1,0 +1,204 @@
+{
+  "fictional_request": "Preciso contratar inspeção instrumentada de dutos na Unidade fictícia PIG, em 180 dias úteis após a ordem de serviço. Gere ET e PPU para as 60 entregas listadas. Use o critério de aceite de laudo técnico assinado por entrega. Preparação e mobilização integram cada entrega. Pintura e reparo ficam fora do escopo. Não inclua preços. Confira as cinco análises de auditoria.\n\nEscopo informado pelo demandante:\nQualificação de inspecionabilidade em duto DN 150 | 2 | UN\nQualificação de inspecionabilidade em duto DN 200 | 3 | UN\nQualificação de inspecionabilidade em duto DN 250 | 4 | UN\nQualificação de inspecionabilidade em duto DN 300 | 2 | UN\nQualificação de inspecionabilidade em duto DN 350 | 3 | UN\nQualificação de inspecionabilidade em duto DN 400 | 4 | UN\nQualificação de inspecionabilidade em duto DN 450 | 2 | UN\nQualificação de inspecionabilidade em duto DN 500 | 3 | UN\nQualificação de inspecionabilidade em duto DN 600 | 4 | UN\nQualificação de inspecionabilidade em duto DN 750 | 2 | UN\nInspeção geométrica instrumentada em duto DN 150 | 12 | KM\nInspeção geométrica instrumentada em duto DN 200 | 19 | KM\nInspeção geométrica instrumentada em duto DN 250 | 26 | KM\nInspeção geométrica instrumentada em duto DN 300 | 21 | KM\nInspeção geométrica instrumentada em duto DN 350 | 28 | KM\nInspeção geométrica instrumentada em duto DN 400 | 35 | KM\nInspeção geométrica instrumentada em duto DN 450 | 30 | KM\nInspeção geométrica instrumentada em duto DN 500 | 37 | KM\nInspeção geométrica instrumentada em duto DN 600 | 44 | KM\nInspeção geométrica instrumentada em duto DN 750 | 39 | KM\nMapeamento inercial de traçado em duto DN 150 | 9 | KM\nMapeamento inercial de traçado em duto DN 200 | 16 | KM\nMapeamento inercial de traçado em duto DN 250 | 23 | KM\nMapeamento inercial de traçado em duto DN 300 | 18 | KM\nMapeamento inercial de traçado em duto DN 350 | 25 | KM\nMapeamento inercial de traçado em duto DN 400 | 32 | KM\nMapeamento inercial de traçado em duto DN 450 | 27 | KM\nMapeamento inercial de traçado em duto DN 500 | 34 | KM\nMapeamento inercial de traçado em duto DN 600 | 41 | KM\nMapeamento inercial de traçado em duto DN 750 | 36 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 150 | 11 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 200 | 18 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 250 | 25 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 300 | 20 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 350 | 27 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 400 | 34 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 450 | 29 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 500 | 36 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 600 | 43 | KM\nInspeção de perda metálica por fuga de fluxo magnético em duto DN 750 | 38 | KM\nMedição ultrassônica de espessura de parede em duto DN 150 | 7 | KM\nMedição ultrassônica de espessura de parede em duto DN 200 | 14 | KM\nMedição ultrassônica de espessura de parede em duto DN 250 | 21 | KM\nMedição ultrassônica de espessura de parede em duto DN 300 | 16 | KM\nMedição ultrassônica de espessura de parede em duto DN 350 | 23 | KM\nMedição ultrassônica de espessura de parede em duto DN 400 | 30 | KM\nMedição ultrassônica de espessura de parede em duto DN 450 | 25 | KM\nMedição ultrassônica de espessura de parede em duto DN 500 | 32 | KM\nMedição ultrassônica de espessura de parede em duto DN 600 | 39 | KM\nMedição ultrassônica de espessura de parede em duto DN 750 | 34 | KM\nAnálise de evolução de anomalias entre campanhas em duto DN 150 | 1 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 200 | 2 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 250 | 3 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 300 | 1 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 350 | 2 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 400 | 3 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 450 | 1 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 500 | 2 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 600 | 3 | UN\nAnálise de evolução de anomalias entre campanhas em duto DN 750 | 1 | UN\n",
+  "provider": "kuma-500m-v3",
+  "external_providers_allowed": false,
+  "isolated_session": true,
+  "rag": "empty in this fixture",
+  "start_chat": {
+    "ms": 53.07,
+    "http": 200,
+    "chunks": 0,
+    "error": "context_limit",
+    "calls": [
+      {
+        "http": 400,
+        "tokens_in": 22520,
+        "max_tokens": 4096,
+        "ms": 4.71,
+        "finish": null,
+        "error": "context_length_exceeded"
+      }
+    ]
+  },
+  "direct_section_attempt": {
+    "ms": 117.95,
+    "http": 200,
+    "passed": 0,
+    "total": 13,
+    "sections": [
+      {
+        "section_id": "intro",
+        "success": false,
+        "processing_time": 0.012208
+      },
+      {
+        "section_id": "scope",
+        "success": false,
+        "processing_time": 0.01113
+      },
+      {
+        "section_id": "references",
+        "success": false,
+        "processing_time": 0.018186
+      },
+      {
+        "section_id": "definitions",
+        "success": false,
+        "processing_time": 0.024823
+      },
+      {
+        "section_id": "location",
+        "success": false,
+        "processing_time": 0.024199
+      },
+      {
+        "section_id": "activities",
+        "success": false,
+        "processing_time": 0.02445
+      },
+      {
+        "section_id": "requirements",
+        "success": false,
+        "processing_time": 0.024282
+      },
+      {
+        "section_id": "team",
+        "success": false,
+        "processing_time": 0.031123
+      },
+      {
+        "section_id": "schedule",
+        "success": false,
+        "processing_time": 0.031103
+      },
+      {
+        "section_id": "subcontracting",
+        "success": false,
+        "processing_time": 0.031271
+      },
+      {
+        "section_id": "measurement",
+        "success": false,
+        "processing_time": 0.030022
+      },
+      {
+        "section_id": "contractor_obligations",
+        "success": false,
+        "processing_time": 0.022726
+      },
+      {
+        "section_id": "petrobras_obligations",
+        "success": false,
+        "processing_time": 0.030467
+      }
+    ],
+    "calls": [
+      {
+        "http": 400,
+        "tokens_in": 12246,
+        "max_tokens": 3500,
+        "ms": 3.96,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12200,
+        "max_tokens": 3500,
+        "ms": 2.18,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12560,
+        "max_tokens": 3500,
+        "ms": 2.3,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12453,
+        "max_tokens": 3500,
+        "ms": 2.18,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12866,
+        "max_tokens": 3500,
+        "ms": 2.09,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 16316,
+        "max_tokens": 5200,
+        "ms": 2.31,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12443,
+        "max_tokens": 3500,
+        "ms": 2.08,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12443,
+        "max_tokens": 3500,
+        "ms": 8.42,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12230,
+        "max_tokens": 3500,
+        "ms": 2.39,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12099,
+        "max_tokens": 3500,
+        "ms": 2.35,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12250,
+        "max_tokens": 3500,
+        "ms": 1.58,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12426,
+        "max_tokens": 3500,
+        "ms": 1.7,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12395,
+        "max_tokens": 3500,
+        "ms": 5.18,
+        "finish": null,
+        "error": "context_length_exceeded"
+      }
+    ]
+  },
+  "ppu": "not_reached",
+  "audit": "not_reached"
+}

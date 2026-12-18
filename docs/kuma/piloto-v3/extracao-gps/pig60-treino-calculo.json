@@ -1,0 +1,208 @@
+{
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "train_count": 24,
+  "fact_checked": true,
+  "reserved_count": 12,
+  "training_seconds": {
+    "sequential": 1.059,
+    "reptile": 0.164
+  },
+  "baseline": [
+    {
+      "expected": "COERENTE",
+      "response": "O serviço acontece em me",
+      "correct": false
+    },
+    {
+      "expected": "DIVERGENTE",
+      "response": "A verificação de sensor",
+      "correct": false
+    },
+    {
+      "expected": "PENDENTE",
+      "response": "O serviço acontece em me",
+      "correct": false
+    },
+    {
+      "expected": "COERENTE",
+      "response": "O serviço acontece em me",
+      "correct": false
+    },
+    {
+      "expected": "DIVERGENTE",
+      "response": "A verificação de andar",
+      "correct": false
+    },
+    {
+      "expected": "PENDENTE",
+      "response": "O serviço acontece em me",
+      "correct": false
+    },
+    {
+      "expected": "COERENTE",
+      "response": "O serviço acontece em me",
+      "correct": false
+    },
+    {
+      "expected": "DIVERGENTE",
+      "response": "A verificação de compri",
+      "correct": false
+    },
+    {
+      "expected": "PENDENTE",
+      "response": "O documento não informa",
+      "correct": false
+    },
+    {
+      "expected": "COERENTE",
+      "response": "O serviço acontece em me",
+      "correct": false
+    },
+    {
+      "expected": "DIVERGENTE",
+      "response": "A verificação de escrit",
+      "correct": false
+    },
+    {
+      "expected": "PENDENTE",
+      "response": "O documento não informa",
+      "correct": false
+    }
+  ],
+  "methods": {
+    "sequential": {
+      "updates": 144,
+      "cases": [
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        }
+      ],
+      "correct": 4
+    },
+    "reptile": {
+      "updates": 144,
+      "cases": [
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "COERENTE",
+          "response": "COERENTE",
+          "correct": true
+        },
+        {
+          "expected": "DIVERGENTE",
+          "response": "COERENTE",
+          "correct": false
+        },
+        {
+          "expected": "PENDENTE",
+          "response": "COERENTE",
+          "correct": false
+        }
+      ],
+      "correct": 4
+    }
+  },
+  "promoted": false,
+  "elapsed_seconds": 30.258
+}
