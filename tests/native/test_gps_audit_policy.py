@@ -51,6 +51,18 @@ def test_policy_rejects_rule_without_literal_normative_evidence():
         AuditPolicy.model_validate(data)
 
 
+def test_literal_citation_to_unavailable_reference_keeps_criterion_pending():
+    data = policy().model_dump()
+    data['rules'][0].update(operation='reference_required', required_reference='Manual de segurança, versão vigente',
+                            sections=[], clauses=[])
+    row = packet()
+    row['criteria'][0]['result'] = 'verified'
+    apply_audit_policy(AuditPolicy.model_validate(data), {'content': {}}, [row])
+    assert row['criteria'][0]['required_reference'] == 'Manual de segurança, versão vigente'
+    assert row['criteria'][0]['result'] == 'pending'
+    assert row['status'] == 'partial'
+
+
 def test_policies_are_selected_by_snapshot_family_and_demand(tmp_path):
     first = policy()
     second = first.model_copy(update={'contract': 'FICT-OUTRO', 'family': 'drenagem'})

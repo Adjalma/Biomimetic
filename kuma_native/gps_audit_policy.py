@@ -25,7 +25,8 @@ class AuditRule(BaseModel):
     criterion: str = Field(min_length=1, max_length=80)
     rule_quote: str = Field(min_length=1)
     source: str | None = Field(default=None, min_length=1, max_length=256)
-    operation: Literal['existing_check', 'required_clause', 'not_applicable', 'rollup']
+    operation: Literal['existing_check', 'required_clause', 'not_applicable', 'rollup', 'reference_required']
+    required_reference: str | None = Field(default=None, min_length=1, max_length=256)
     severity: Literal['ALTA', 'MÉDIA', 'BAIXA'] = 'ALTA'
     sections: list[str] = Field(default_factory=list)
     clauses: list[str] = Field(default_factory=list)
@@ -39,11 +40,13 @@ class AuditRule(BaseModel):
                 raise ValueError('Uma cláusula exigida precisa de texto literal e números de seção distintos.')
         elif self.sections or self.clauses:
             raise ValueError('Apenas cláusulas exigidas recebem seções e cláusulas esperadas.')
+        if (self.operation == 'reference_required') != (self.required_reference is not None):
+            raise ValueError('Informe uma referência requerida somente nas regras de fonte pendente.')
         if self.operation == 'rollup' and (self.opinion, self.criterion) != ('p5_especialista', 'riscos'):
             raise ValueError('A consolidação pertence ao critério final do especialista.')
         if self.criterion not in CRITERIA[self.opinion]:
             raise ValueError('Critério desconhecido para o parecer.')
-        if (self.opinion, self.criterion) == ('p5_especialista', 'riscos') and self.operation != 'rollup':
+        if (self.opinion, self.criterion) == ('p5_especialista', 'riscos') and self.operation not in ('rollup', 'reference_required'):
             raise ValueError('O critério final do especialista deve consolidar os demais critérios.')
         if self.opinion == 'p2_quantitativos' and self.operation != 'existing_check':
             raise ValueError('Os critérios quantitativos usam a conferência por cálculo.')
@@ -106,6 +109,10 @@ def apply_audit_policy(policy, et, packets):
             criterion['rule'] = {'source': rule.source or policy.source, 'quote': rule.rule_quote}
             if criterion['result'] == 'finding':
                 criterion['severity'] = rule.severity
+                continue
+            if rule.operation == 'reference_required':
+                criterion.update(result='pending', required_reference=rule.required_reference,
+                                 conclusion='A referência citada precisa de conferência integral para concluir este critério.')
                 continue
             if rule.operation == 'not_applicable':
                 if criterion['result'] == 'pending' and not criterion['evidence']:
