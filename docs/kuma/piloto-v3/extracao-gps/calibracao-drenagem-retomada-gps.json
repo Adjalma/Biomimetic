@@ -13,7 +13,7 @@
   "external_model": false,
   "gps_backend": "Rotas reais de autenticação, chat, sincronização e consulta de procedimentos em FastAPI. PostgreSQL de homologação.",
   "scope": "Importação dos dois pacotes públicos conhecidos, minutas ET e PPU, retomada, auditoria do editor e leitura dos arquivos técnicos gerados. Liberação contratual bloqueada.",
-  "timing_scope": "Uma medição por edital com o provedor carregado. Importação inclui arquivos, minuta e cinco pareceres iniciais. Reauditoria mede o serviço normal do editor sobre a minuta restaurada, sem a exportação.",
+  "timing_scope": "Duas medições por edital com o provedor carregado. Importação inclui arquivos, minuta e cinco pareceres iniciais. Reauditoria mede o serviço normal do editor sobre a minuta restaurada, sem a exportação.",
   "reports": [
     {
       "pncp": "80257355000108-1-000498/2026",
@@ -168,6 +168,20 @@
           "technicalDraftOnly": true
         }
       }
+    }
+  ],
+  "repeat": [
+    {
+      "pncp": "80257355000108-1-000498/2026",
+      "import_ms": 27464.8,
+      "editor_audit_ms": 157.08,
+      "complete_opinions": 2
+    },
+    {
+      "pncp": "46638714000120-1-000387/2026",
+      "import_ms": 22949.74,
+      "editor_audit_ms": 68.46,
+      "complete_opinions": 3
     }
   ]
 }
