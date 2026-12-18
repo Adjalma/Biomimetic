@@ -445,3 +445,31 @@ carregado no ensaio. A publicação contém métricas e identificadores,
 sem reproduzir os procedimentos.
 
 [Medições e cobertura dos cinco pareceres](extracao-gps/calibracao-drenagem-pareceres.json)
+
+### Retomada da homologação após reinício do ambiente
+
+O perfil versionado identifica o checkpoint 500M v3 pelo SHA-256. A
+execução local também usa o adaptador sequencial de pareceres. Esses
+artefatos de execução precisam ser recuperados do armazenamento autorizado
+quando o ambiente volta a um snapshot sem os arquivos locais. Preserve
+as revisões de origem e confira o hash antes do reteste.
+
+As regras de auditoria agora permitem registrar a fonte integral ainda
+necessária para um critério. Uma citação ao padrão no Checklist 43-B
+mantém o critério pendente até a validação da referência. O GPS mostra o
+nome da fonte a conferir ao lado da citação comprovada.
+
+Para retomar os dois casos, os pontos de partida são o PP-1PBR-00230
+vigente e a categorização de risco da demanda para SMS, o PE-1PBR-00449
+vigente e as cláusulas aplicáveis para riscos trabalhistas, e os
+procedimentos técnicos da modalidade para método, conteúdo e critérios de
+aceitação. Para calibração, confirmar a rastreabilidade, a faixa e as
+tolerâncias aplicáveis. Para drenagem, confirmar o método de levantamento,
+a referência geoespacial e o aceite por segmento. O checklist recebido é
+fonte da referência citada. A completude dos cinco pareceres depende da
+validação das fontes e da aplicação à revisão auditada.
+
+Durante esta retomada, a verificação focada passou com cinco testes de
+política e 72 de transporte da auditoria no GPS. A nova execução com
+pesos reais não foi recuperada do ambiente anterior. O último reteste
+integral registrado para as duas demandas permanece no relatório acima.
