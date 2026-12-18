@@ -24,9 +24,11 @@ from .document_evidence import DocumentReview
 from .evidence_learning import features
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
-from .gps_demand_review import draft_review_packets
+from .gps_demand_review import draft_review_packets, review_packets
 from .gps_focused_audit import focused_gps_audit
 from .gps_finding_writer import quantity_explanation
+from .gps_contract import ET_SECTION_CODES
+from .gps_interview import FIELDS as INTERVIEW_FIELDS
 from .gps_long_demand import draft_long_demand
 from .gps_opinion_writer import RANK, ROUTES, checked_opinion, generate_opinions, opinion_prompt
 from .conditioned_procedure import ConditionedProcedure
@@ -108,6 +110,7 @@ class LongDemandRequest(BaseModel):
     contract: str = Field(min_length=1, max_length=100)
     family: str = Field(min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
     confirmed_sections: dict[Literal['1', '2', '3', '4', '5', '7', '8', '9', '10', '12', '13'], str] = Field(default_factory=dict)
+    include_opinions: bool = True
 
 
 def count_context(instruction, user):
@@ -262,22 +265,44 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 body.message, contract=body.contract, context=runtime.model.cfg.context,
                 count=count_context, confirmed_sections=body.confirmed_sections))
             drafted = time.perf_counter()
-            packets = await to_thread.run_sync(draft_review_packets, draft)
+            packets = await to_thread.run_sync(draft_review_packets, draft) if body.include_opinions else None
         except (DocumentReview, ValueError) as error:
             return api_error(400, 'A demanda precisa de revisão antes da minuta local.', str(error))
         checked = time.perf_counter()
-        writer = request.app.state.opinion_writer
-        if writer is not None and packets:
-            routes = [route for route, packet in enumerate(packets) if packet['evidence']]
-            if routes:
-                prompts = [opinion_prompt(route, body.family, packets[route]['result']) for route in routes]
-                raw = await run_inference(request, generate_opinions, runtime, writer, prompts, routes)
-                for route, text in zip(routes, raw or (), strict=raw is not None):
-                    packet = packets[route]
-                    packet['explanation'] = checked_opinion(route, text, packet['evidence']['quote'])
-        return {**draft, 'opinions': packets or [], 'timing_ms': {
+        if packets:
+            await explain_packets(request, packets, body.family)
+        questions = {number: INTERVIEW_FIELDS[field][1] for number in draft['pending']
+                     if number.isdecimal() and (field := {'2': 'objectDescription', '5': 'serviceLocation',
+                         '9': 'serviceDuration'}.get(number, ET_SECTION_CODES[int(number)-1])) in INTERVIEW_FIELDS}
+        return {**draft, 'opinions': packets or [], 'questions': questions, 'timing_ms': {
             'draft': round((drafted - started) * 1000, 2), 'evidence_checks': round((checked - drafted) * 1000, 2),
             'writer_batch': round((time.perf_counter() - checked) * 1000, 2)}}
+
+    async def explain_packets(request, packets, family):
+        writer = request.app.state.opinion_writer
+        routes = [route for route, packet in enumerate(packets) if packet['evidence']]
+        if writer is None or not routes:
+            return
+        prompts = [opinion_prompt(route, family, packets[route]['result']) for route in routes]
+        raw = await run_inference(request, generate_opinions, request.app.state.runtime, writer, prompts, routes)
+        if raw is not None:
+            for route, text in zip(routes, raw, strict=True):
+                packet = packets[route]
+                packet['explanation'] = checked_opinion(route, text, packet['evidence']['quote'])
+
+    @app.post('/v1/gps/audit/opinions')
+    async def evidence_opinions(body: FocusedAuditRequest, request: Request):
+        started = time.perf_counter()
+        try:
+            packets = await to_thread.run_sync(lambda: review_packets(
+                body.et.document, body.ppu.document, et_version=audit_version(body.et.source),
+                ppu_version=audit_version(body.ppu.source)))
+        except DocumentReview as error:
+            return api_error(409, 'Confirme a origem e a revisão da ET e da PPU.', str(error))
+        checked = time.perf_counter()
+        await explain_packets(request, packets, body.family)
+        return {'opinions': packets, 'timing_ms': {'checks': round((checked - started) * 1000, 2),
+                'writer': round((time.perf_counter() - checked) * 1000, 2)}}
 
     @app.post("/v1/gps/context/plan")
     def context_plan(body: ContextPlanRequest, request: Request):

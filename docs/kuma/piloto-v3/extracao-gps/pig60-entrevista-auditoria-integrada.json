@@ -1,0 +1,362 @@
+{
+  "scenario": "PIG-60 fictício",
+  "provider": "Kuma 500M v3 CPU",
+  "real_gps_client_services": true,
+  "isolated_auth_and_procedure_fixture": true,
+  "sections": 13,
+  "parcels": 60,
+  "measurement_links": 60,
+  "totals": {
+    "UN": 48,
+    "KM": 1074
+  },
+  "interview": {
+    "ms": 211.15,
+    "turns": [
+      {
+        "ms": 34.99,
+        "pending_section": "1",
+        "reply": "Identifiquei 60 parcelas. A minuta precisa dos dados restantes da entrevista.\n\nQual necessidade da demanda deve constar na introdução da ET?"
+      },
+      {
+        "ms": 20.21,
+        "pending_section": "3",
+        "reply": "Quais documentos se aplicam e quais são as revisões vigentes?"
+      },
+      {
+        "ms": 16.29,
+        "pending_section": "4",
+        "reply": "Quais termos precisam ser definidos para executar ou verificar o serviço?"
+      },
+      {
+        "ms": 16.05,
+        "pending_section": "7",
+        "reply": "Quais requisitos técnicos e critérios de aceitação devem ser verificados?"
+      },
+      {
+        "ms": 14.93,
+        "pending_section": "8",
+        "reply": "Quais funções, qualificações e responsabilidades a equipe precisa cobrir?"
+      },
+      {
+        "ms": 15.67,
+        "pending_section": "10",
+        "reply": "A subcontratação é permitida nesta demanda e em quais condições?"
+      },
+      {
+        "ms": 14.06,
+        "pending_section": "12",
+        "reply": "Quais entregas e responsabilidades cabem à contratada?"
+      },
+      {
+        "ms": 15.21,
+        "pending_section": "13",
+        "reply": "Quais acessos, informações e responsabilidades cabem à Petrobras?"
+      },
+      {
+        "ms": 63.68,
+        "reply": "Entrevista concluída. A minuta tem 13 seções e 60 parcelas na PPU. A minuta ainda precisa passar pelas verificações técnicas do GPS."
+      }
+    ]
+  },
+  "audit_without_procedures": {
+    "ms": 7552.72,
+    "opinions": {
+      "p1_estrutura": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p2_quantitativos": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: plausibilidade de quantidades contínuas.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p3_checklist": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p4_riscos_mo": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p5_especialista": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+    },
+    "events": [
+      {
+        "id": "p1_estrutura",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p1_estrutura",
+        "status": "running",
+        "output": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p1_estrutura",
+        "status": "done",
+        "output": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "running",
+        "output": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: plausibilidade de quantidades contínuas.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "done",
+        "output": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: plausibilidade de quantidades contínuas.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p3_checklist",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p3_checklist",
+        "status": "running",
+        "output": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p3_checklist",
+        "status": "done",
+        "output": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "running",
+        "output": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "done",
+        "output": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p5_especialista",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p5_especialista",
+        "status": "running",
+        "output": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p5_especialista",
+        "status": "done",
+        "output": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      }
+    ],
+    "provider_calls": [
+      {
+        "path": "/api/v1/chat/kuma-audit-opinions",
+        "status": 200,
+        "ms": 7500.96,
+        "timing_ms": {
+          "checks": 5.37,
+          "writer": 7481.75
+        },
+        "writer_accepts": 5
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 6.79
+      }
+    ],
+    "decisions": []
+  },
+  "audit_with_fictional_procedure": {
+    "ms": 106677.21,
+    "opinions": {
+      "p1_estrutura": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nO parecer integral ficou pendente. Bloco 1/7 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p2_quantitativos": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: plausibilidade de quantidades contínuas.\n\n### Bloco 1/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\n### Bloco 2/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\n### Bloco 3/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSeveridade: ALTA\nVerificação normativa pendente: procedimento aplicável ausente ou conteúdo não verificado. Nenhuma liberação automática.",
+      "p3_checklist": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nO parecer integral ficou pendente. Bloco 1/8 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p4_riscos_mo": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nO parecer integral ficou pendente. Bloco 1/9 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO",
+      "p5_especialista": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nO parecer integral ficou pendente. Bloco 1/10 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+    },
+    "events": [
+      {
+        "id": "p1_estrutura",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p1_estrutura",
+        "status": "running",
+        "output": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p1_estrutura",
+        "status": "done",
+        "output": "13 seções preenchidas\n\nA estrutura conferida está registrada em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: clareza e conteúdo mínimo aplicável de cada seção.\n\nO parecer integral ficou pendente. Bloco 1/7 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "running",
+        "output": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: plausibilidade de quantidades contínuas.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p2_quantitativos",
+        "status": "done",
+        "output": "60/60 quantidades e 60 vínculos de medição\n\nA comparação das quantidades consta em Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2.\n\nET, seção 6: “Item 6.1: Serviço: Qualificação de inspecionabilidade em duto DN 150; Unidade: UN; Quantidade: 2”\n\nPendências: plausibilidade de quantidades contínuas.\n\n### Bloco 1/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\n### Bloco 2/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\n### Bloco 3/3\nConferência quantitativa local: 60/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSeveridade: ALTA\nVerificação normativa pendente: procedimento aplicável ausente ou conteúdo não verificado. Nenhuma liberação automática."
+      },
+      {
+        "id": "p3_checklist",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p3_checklist",
+        "status": "running",
+        "output": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p3_checklist",
+        "status": "done",
+        "output": "Critério de aceite localizado\n\nA evidência de aceite examinada consta em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: SMS, indicadores, interfaces, documentos aplicáveis e garantias.\n\nO parecer integral ficou pendente. Bloco 1/8 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "running",
+        "output": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p4_riscos_mo",
+        "status": "done",
+        "output": "Cláusula da contratada localizada\n\nA cláusula sobre o controle da equipe consta em A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega..\n\nET, seção 12: “A contratada supervisionará seu pessoal, preparará os instrumentos e consolidará os laudos por entrega.”\n\nPendências: aplicabilidade e checagem dos riscos trabalhistas requeridos pelo GPS.\n\nO parecer integral ficou pendente. Bloco 1/9 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p5_especialista",
+        "status": "running",
+        "output": ""
+      },
+      {
+        "id": "p5_especialista",
+        "status": "running",
+        "output": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      {
+        "id": "p5_especialista",
+        "status": "done",
+        "output": "Vínculos ET/PPU conferidos\n\nA coerência entre escopo e medição foi conferida em Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado..\n\nET, seção 11: “Medição do item 6.1: Unidade: UN; Evento: entrega; Evidência: laudo técnico assinado; Aceite: conferência de laudo técnico assinado.”\n\nPendências: coerência técnica transversal, riscos de execução e veredito de liberação.\n\nO parecer integral ficou pendente. Bloco 1/10 da Kuma sem parecer verificável.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO"
+      }
+    ],
+    "provider_calls": [
+      {
+        "path": "/api/v1/chat/kuma-audit-opinions",
+        "status": 200,
+        "ms": 7591.96,
+        "timing_ms": {
+          "checks": 5.46,
+          "writer": 7575.37
+        },
+        "writer_accepts": 5
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 7.59
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 7.78
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.16
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 4.83
+      },
+      {
+        "path": "/api/v1/chat/audit-focused",
+        "status": 200,
+        "ms": 13.4
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.54
+      },
+      {
+        "path": "/api/v1/chat/audit-focused",
+        "status": 200,
+        "ms": 12.19
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.45
+      },
+      {
+        "path": "/api/v1/chat/audit-focused",
+        "status": 200,
+        "ms": 12.46
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.26
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 7.75
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.06
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 3.2
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 15.36
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 1.34
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 3.78
+      },
+      {
+        "path": "/api/v1/chat/audit-context-plan",
+        "status": 200,
+        "ms": 9.84
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 5.02
+      },
+      {
+        "path": "/api/v1/chat/stream",
+        "status": 200,
+        "ms": 3.14
+      }
+    ],
+    "decisions": []
+  }
+}

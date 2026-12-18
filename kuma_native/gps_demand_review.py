@@ -3,20 +3,9 @@ from .gps_contract import gps_document_sha256
 from .gps_focused_audit import focused_gps_audit
 
 
-def draft_review_packets(draft):
-    et, ppu = draft['et'], draft['ppu']
-    if not et or not ppu:
-        return None
+def review_packets(et, ppu, *, et_version, ppu_version):
+    audit = focused_gps_audit(et, ppu, et_version=et_version, ppu_version=ppu_version)
     sections = {row['number']: row['content'] for row in et['content']['sections'] if row['content']}
-    working_et = {**et, 'status': 'approved', 'content': {**et['content'], 'sections': [
-        {'number': number, 'content': content} for number, content in sections.items()]}}
-    ppu_doc = ppu['document']
-
-    def version(doc):
-        return {'expected_id': doc['id'], 'expected_updated_at': doc['updated_at'],
-                'expected_document_sha256': gps_document_sha256(doc), 'source': doc['document_type']}
-
-    audit = focused_gps_audit(working_et, ppu_doc, et_version=version(working_et), ppu_version=version(ppu_doc))
     evidence = []
     for number in ('6', '11', '12'):
         lines = sections.get(number, '').splitlines()
@@ -39,3 +28,18 @@ def draft_review_packets(draft):
     return [{'id': key, 'result': result, 'status': 'partial', 'pending': pending,
              'evidence': by_ref.get(ref), 'findings': audit['findings'] if key in ('p2_quantitativos', 'p5_especialista') else []}
             for key, result, ref, pending in reports]
+
+
+def draft_review_packets(draft):
+    et, ppu = draft['et'], draft['ppu']
+    if not et or not ppu:
+        return None
+    working_et = {**et, 'status': 'approved', 'content': {**et['content'], 'sections': [
+        {'number': row['number'], 'content': row['content']} for row in et['content']['sections'] if row['content']]}}
+    ppu_doc = ppu['document']
+
+    def version(doc):
+        return {'expected_id': doc['id'], 'expected_updated_at': doc['updated_at'],
+                'expected_document_sha256': gps_document_sha256(doc), 'source': doc['document_type']}
+
+    return review_packets(working_et, ppu_doc, et_version=version(working_et), ppu_version=version(ppu_doc))

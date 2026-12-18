@@ -323,3 +323,26 @@ previamente conferidas.
 [Medições do pedido e da minuta](extracao-gps/pig60-pedido-em-blocos.json) ·
 [Treino dos pareceres](extracao-gps/pig60-treino-pareceres-evidencia.json) ·
 [Reteste dos cinco pareceres padrão](extracao-gps/pig60-auditoria-nova-minuta.json)
+
+### Entrevista no chat e redator na auditoria padrão
+
+No PIG-60, o serviço de entrevista usado pelo chat recebeu o pedido e
+oito respostas fictícias em nove turnos. O teste reidratou o contexto
+entre os turnos. A minuta ficou com 13 seções preenchidas e 60 linhas
+corretas na PPU, com 60 vínculos na seção 11. Os totais foram 1.074 km e
+48 unidades. O processamento total da entrevista foi de 211 ms em CPU,
+sem o tempo humano de resposta. O ensaio usou as rotas locais e os
+serviços do cliente do GPS, com autenticação e procedimentos isolados.
+
+A auditoria padrão do GPS acionou o redator em lote para os cinco
+revisores. As cinco notas com citações foram aceitas. Sem procedimentos,
+a execução ficou em 7,55 s e registrou os cinco pareceres como pendentes.
+Com uma regra fictícia do PIG-60, a execução levou 106,68 s. O quantitativo
+confirmou os 60 itens por cálculo e deixou a revisão normativa pendente.
+Estrutura, checklist, riscos trabalhistas e especialista pararam no
+primeiro bloco sem conclusão verificável, preservando as respectivas
+notas com evidência. O resultado foi de 0/5 pareceres integrais e não
+houve deliberação de liberação. A integração usa o redator sequencial
+experimental e o checkpoint de base da Kuma 500M v3.
+
+[Medições da entrevista e da auditoria](extracao-gps/pig60-entrevista-auditoria-integrada.json)
