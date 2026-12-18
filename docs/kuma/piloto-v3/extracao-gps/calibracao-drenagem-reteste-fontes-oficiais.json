@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-18",
+  "kuma_revision": "6f22ff7",
+  "gps_revision": "f34082b5",
+  "local_cpu": true,
+  "external_model": false,
+  "fictitious_demands": true,
+  "authorized_source_count": 7,
+  "procedure_context_sha256": "25a0b03a118f75f956992d7babede8a964e5b72edbbf6632f0f2f44a43ede91e",
+  "references_added_to_policy": 0,
+  "reports": [
+    {
+      "contract": "FICT-CAL-73",
+      "turns": 10,
+      "interview_ms": 410.61,
+      "audit_ms": 17142.3,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 73,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      },
+      "total_client_ms": 17552.91,
+      "api_audit_ms": 14238.25,
+      "criteria_settled": 22,
+      "criteria_total": 43,
+      "literal_explanations": 5,
+      "measurement_links": 73,
+      "total_quantity": "146",
+      "unit": "UN",
+      "controls": {
+        "modified_quantity": {
+          "difference": "996 unidades",
+          "literal_sources": 2,
+          "ms": 15546.8
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 16032.3
+        }
+      }
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "turns": 10,
+      "interview_ms": 337.3,
+      "audit_ms": 13885.91,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 84,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      },
+      "total_client_ms": 14223.21,
+      "api_audit_ms": 19505.39,
+      "criteria_settled": 22,
+      "criteria_total": 43,
+      "literal_explanations": 5,
+      "measurement_links": 84,
+      "total_quantity": "3242.0",
+      "unit": "M",
+      "controls": {
+        "modified_quantity": {
+          "difference": "967,5 M",
+          "literal_sources": 2,
+          "ms": 16395.78
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 16091.96
+        }
+      }
+    }
+  ]
+}

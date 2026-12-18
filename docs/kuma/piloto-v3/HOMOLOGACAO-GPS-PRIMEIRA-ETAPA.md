@@ -640,3 +640,58 @@ completo de cinco por caso. O ensaio completo com protocolos fictícios
 continua registrado separadamente neste histórico.
 
 [Reteste com as fontes disponíveis](extracao-gps/calibracao-drenagem-conferencia-catalogo.json)
+
+### Busca complementar em fontes oficiais
+
+A busca de 18/12/2026 complementou a consulta ao GPS com os códigos
+exatos e os objetos das demandas. A pesquisa pelos códigos no acervo
+conectado também ficou sem resultados. O Canal Fornecedor da Petrobras
+indexou referências ao PP-1PBR-00230 em especificações de embarcações
+RSV e PLSV e ao PE-1PBR-00449 no documento de acostamento de plataformas
+em descomissionamento. Os trechos identificam os padrões citados. A
+revisão vigente e sua aplicação a calibração e drenagem ficaram sem
+confirmação. [Busca por PP-1PBR-00230](https://canalfornecedor.petrobras.com.br/resultado-da-busca?q=PP-1PBR-00230) ·
+[Busca por PE-1PBR-00449](https://canalfornecedor.petrobras.com.br/resultado-da-busca?q=PE-1PBR-00449)
+
+| Fonte pública consultada | Verificação que sustenta | Evidência que falta na demanda |
+|---|---|---|
+| Inmetro, Rede Brasileira de Calibração | Consultar o escopo e a faixa de acreditação de um laboratório identificado | Procedimento de calibração de pressão e temperatura que fixe rastreabilidade, faixas, tolerâncias e aceite da contratação |
+| DNIT, IPR-724, Manual de Drenagem de Rodovias, 2ª edição | Consultar métodos de drenagem rodoviária, objeto do manual listado na coleção vigente | Procedimento de levantamento na unidade industrial que fixe método, referência geoespacial, precisão e aceite por segmento |
+| MTE, NR-1, itens 1.5.8.1 a 1.5.8.4, redação vigente desde 26/05/2026 | Conferir a troca de informações sobre riscos e as medidas de prevenção entre contratante e contratada | Revisão aplicável do PP-1PBR-00230, categorização de SMS e condições de execução da demanda |
+| Lei 6.019/1974, arts. 4º-A e 5º-A | Conferir regras gerais de direção dos empregados da prestadora e obrigações da contratante | Revisão aplicável do PE-1PBR-00449 e cláusulas sobre a organização do trabalho na demanda |
+
+[Inmetro](http://www.inmetro.gov.br/laboratorios/rbc/) ·
+[Coleção vigente do DNIT](https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-manuais/vigentes) ·
+[IPR-724](https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-manuais/vigentes/724_manual_drenagem_rodovias.pdf) ·
+[NR-1](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-1) ·
+[Lei 6.019/1974, texto atualizado na Câmara](https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6019-3-janeiro-1974-357401-normaatualizada-pl.html)
+
+A conferência para homologação requer o texto integral, o identificador
+da revisão e o vínculo de cada procedimento com a demanda. Para uma
+contratação real, o edital e seus anexos permitem conferir esse vínculo.
+As duas demandas de ensaio têm identificadores fictícios. Para usá-las em
+homologação com fontes reais, é preciso receber os procedimentos vigentes
+e as condições autorizadas de aplicação para cada cenário.
+[Conteúdo do edital no Canal Fornecedor](https://canalfornecedor.petrobras.com.br/regras-de-contratacao/o-funcionamento-de-uma-licitacao/conteudo-do-edital)
+
+### Reteste local após a busca complementar
+
+O cliente do GPS executou a entrevista de dez turnos, montou a ET e a
+PPU e solicitou os cinco pareceres à Kuma em CPU. O ensaio usou os pesos
+reconstruídos, o adaptador sequencial e as sete fontes autorizadas da
+rodada anterior. As referências públicas desta busca ficaram como apoio
+documental. Nenhuma sustentou a inclusão de uma nova regra aplicável.
+
+| Demanda | Seções da ET | Vínculos ET–PPU–medição | Critérios resolvidos | Pareceres completos | Entrevista e minutas | Auditoria | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Calibração | 13/13 | 73/73 | 22/43 | 1/5 | 0,41 s | 17,14 s | 17,55 s |
+| Drenagem | 13/13 | 84/84 | 22/43 | 1/5 | 0,34 s | 13,89 s | 14,22 s |
+
+Os tempos são de processamento em uma execução por demanda, excluindo
+a espera pelas respostas e a inicialização da API. Na checagem separada
+das rotas HTTP, as dez explicações tiveram citações literais conferidas.
+Os controles detectaram divergências de 996 unidades e 967,5 m e
+rejeitaram a revisão divergente da política nos dois casos. Estrutura,
+checklist, riscos trabalhistas e especialista ficaram sem verificação
+integral. O quantitativo encerrou sem achados nas duas demandas.
+[Relatório do reteste](extracao-gps/calibracao-drenagem-reteste-fontes-oficiais.json)
