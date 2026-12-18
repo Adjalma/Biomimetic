@@ -1,0 +1,67 @@
+{
+  "request": "Preciso contratar treinamento presencial no Centro Alfa, com conclusão em 60 dias úteis após a ordem de serviço. Serão 8 turmas de Excel de 16 horas, 6 turmas de Power BI de 20 horas e 4 turmas de SQL de 16 horas. Material, avaliação e certificados fazem parte das turmas. O transporte dos participantes fica fora. O aceite exige lista de presença assinada, avaliação registrada e certificados entregues. Prepare a Especificação Técnica e a Planilha de Preços Unitários e confira as duas.",
+  "transcription": "script específico do cenário, sem inferência",
+  "approval": "simulada",
+  "turns": [
+    {
+      "field": "intro",
+      "question": "Qual necessidade da demanda deve constar na introdução da ET?",
+      "answer": "A contratação atende à necessidade de capacitar a equipe na análise de dados."
+    },
+    {
+      "field": "references",
+      "question": "Quais documentos se aplicam e quais são as revisões vigentes?",
+      "answer": "Aplica-se o Plano Interno de Capacitação Alfa, revisão 2, disponibilizado aos fornecedores."
+    },
+    {
+      "field": "definitions",
+      "question": "Quais termos precisam ser definidos para executar ou verificar o serviço?",
+      "answer": "Turma é o grupo de participantes que recebe o conteúdo integral de um dos três cursos."
+    },
+    {
+      "field": "requirements",
+      "question": "Quais requisitos técnicos e critérios de aceitação devem ser verificados?",
+      "answer": "Cada curso deve incluir exercícios práticos e material digital acessível."
+    },
+    {
+      "field": "team",
+      "question": "Quais funções, qualificações e responsabilidades a equipe precisa cobrir?",
+      "answer": "Os instrutores devem comprovar experiência no conteúdo do curso que ministrarem."
+    },
+    {
+      "field": "subcontracting",
+      "question": "A subcontratação é permitida nesta demanda e em quais condições?",
+      "answer": "A subcontratação das atividades de instrução não é permitida."
+    },
+    {
+      "field": "contractor_obligations",
+      "question": "Quais entregas e responsabilidades cabem à contratada?",
+      "answer": "A contratada deve fornecer instrutores, material, avaliações e certificados."
+    },
+    {
+      "field": "petrobras_obligations",
+      "question": "Quais acessos, informações e responsabilidades cabem à Petrobras?",
+      "answer": "A contratante deve fornecer a sala e informar a lista de participantes."
+    }
+  ],
+  "sections_with_evidence": 13,
+  "ppu_linked_rows": 3,
+  "classes": 18,
+  "class_hours": 312,
+  "technical_audit_findings": 0,
+  "control": {
+    "code": "quantity_conflict",
+    "item": "6.2",
+    "source": "gps-ficticio-capacitacao-et",
+    "ref": "6",
+    "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET."
+  },
+  "ms": {
+    "transcricao_fixture_e_entrevista": 2.15,
+    "minuta_et": 0.77,
+    "revisao_simulada_e_ppu": 0.6,
+    "auditoria_tecnica": 0.85,
+    "auditoria_controle_erro": 0.7
+  },
+  "total_ms": 5.1
+}

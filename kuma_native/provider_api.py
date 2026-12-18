@@ -23,6 +23,7 @@ from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
 from .evidence_learning import features
 from .gps_clause_draft import draft_gps_clause
+from .gps_context_plan import ContextBudgetError, plan_gps_context
 from .gps_ppu_preview import preview_gps_ppu
 from .gps_parcel import extract_gps_parcel
 
@@ -55,6 +56,16 @@ class EmbeddingRequest(BaseModel):
 
     model: str
     input: str | list[str] = Field(min_length=1)
+
+
+class ContextPlanRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    instruction: str = Field(min_length=1, max_length=8192)
+    task: str = Field(min_length=1, max_length=1024)
+    source: str = Field(min_length=1, max_length=256)
+    text: str = Field(min_length=1, max_length=2_000_000)
+    output_tokens: int = Field(600, ge=1)
 
 
 class ParcelSource(BaseModel):
@@ -176,6 +187,22 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
     @app.post("/v1/gps/et/ppu-preview")
     def ppu_preview(body: ETRevisionRequest):
         return run_et_operation(body, preview_gps_ppu)
+
+    @app.post("/v1/gps/context/plan")
+    def context_plan(body: ContextPlanRequest, request: Request):
+        context = request.app.state.runtime.model.cfg.context
+
+        def count(instruction, user):
+            messages = [Message(role="system", content=instruction), Message(role="user", content=user)]
+            return len(format_prompt(messages).encode("utf-8")) + 1
+
+        try:
+            parts = plan_gps_context(**body.model_dump(), context=context, count=count)
+        except ContextBudgetError as error:
+            return api_error(400, str(error), "context_length_exceeded")
+        except ValueError as error:
+            return api_error(400, str(error), "invalid_input")
+        return {"context": context, "output_tokens": body.output_tokens, "parts": parts}
 
     def infer(runtime, prompt, limit, temperature, preallocate_cache):
         with runtime.lock, runtime.model.active("generator"):

@@ -157,3 +157,53 @@ O teste pressupõe que as seções 6 e 11 já contenham os dados estruturados.
 A etapa seguinte é obter esses dados no fluxo da demanda, gerar a ET e
 a PPU completas e validar auditoria, revisões e exportação em conjunto.
 [Resultado e controles](extracao-gps/previa-ppu-medicao.json)
+
+## Pedido em linguagem natural, pareceres e documentos longos
+
+O cenário fictício solicitou capacitação em Excel, Power BI e SQL. O
+primeiro turno usou o prompt inicial construído pelo frontend do GPS,
+a rota real de chat do backend e a API local com os pesos da v3. A
+sessão de teste usou acervo vazio e nenhum provedor externo. A entrevista
+parou com 18.484 tokens já formatados, em cerca de 50 ms. A execução de
+controle chamou diretamente o gerador das 13 seções com as informações
+do pedido. Todas as chamadas ultrapassaram a janela, com 8.059 a 12.276
+tokens de entrada, e a tentativa retornou 0/13 seções em cerca de 139 ms.
+Os tempos do fluxo integral medem rejeições antes da inferência.
+
+A reprodução assistida do mesmo pedido usou transcrição específica
+para o cenário, oito respostas fictícias confirmadas e aprovação simulada
+da ET. As funções estruturadas da Kuma produziram 13/13 seções com
+proveniência e 3/3 linhas técnicas de PPU vinculadas a critérios de
+medição. Os quantitativos foram 8, 6 e 4 turmas, com 312 horas-aula.
+A auditoria estrutural detectou a alteração de 6 para 7 turmas no item
+6.2 e preservou os outros itens. As etapas do script somaram cerca de
+5 ms, sem tempo humano. O GPS exportou a ET e a PPU como minutas e
+conferiu Word, PDF de cinco páginas e Excel com os três quantitativos.
+
+O teste separado dos cinco pareceres integrais do GPS usou essas minutas.
+Todos foram recusados pelo contexto, com entradas entre 10.749 e 11.631
+tokens. O tempo somado de recusa foi 115 ms. Em três ensaios curtos, com
+160 a 614 tokens de entrada, os pesos da v3 geraram respostas, mas não
+fizeram a pergunta pertinente da entrevista, não retornaram o total
+de turmas e não identificaram a divergência de quantidade. Os tempos
+dessas três inferências via HTTP foram 9,91 s, 1,93 s e 5,84 s.
+
+`POST /v1/gps/context/plan` calcula os pedidos com a formatação exata
+da API, preserva UTF-8 e mantém os deslocamentos de cada trecho. Ao
+planejar uma fonte sintética de 1.715.932 bytes, cobriu todos os bytes
+em 542 partes, com 600 tokens de saída reservados em cada chamada.
+As fontes sintéticas do tamanho das seções 6 e 11 exigiram 264 e 219
+partes, respectivamente. O teste executou o planejamento, sem realizar
+centenas de inferências. Na integração, o GPS ainda precisa selecionar
+evidências por parcela, executar as verificações em cada lote e combinar
+os resultados com rastreabilidade. A janela ativa segue em 4.096 tokens.
+
+Os resultados mantêm o trabalho em homologação. Falta passar pela
+entrevista, geração integral e cinco pareceres com respostas corretas,
+incluindo uma ET difícil e comparação de desempenho no mesmo hardware.
+
+[Fluxo normal](extracao-gps/jornada-natural-fluxo-normal.json) ·
+[Trilha estruturada](extracao-gps/jornada-natural-estruturada.json) ·
+[Cinco pareceres](extracao-gps/jornada-natural-pareceres.json) ·
+[Ensaios curtos](extracao-gps/jornada-natural-prompts-curtos.json) ·
+[Planejamento de contexto longo](extracao-gps/jornada-contexto-longo.json)

@@ -1,0 +1,204 @@
+{
+  "fictional_request": "Preciso contratar treinamento presencial no Centro Alfa, com conclusão em 60 dias úteis após a ordem de serviço. Serão 8 turmas de Excel de 16 horas, 6 turmas de Power BI de 20 horas e 4 turmas de SQL de 16 horas. Material, avaliação e certificados fazem parte das turmas. O transporte dos participantes fica fora. O aceite exige lista de presença assinada, avaliação registrada e certificados entregues. Prepare a Especificação Técnica e a Planilha de Preços Unitários e confira as duas.",
+  "provider": "kuma-500m-v3",
+  "external_providers_allowed": false,
+  "isolated_session": true,
+  "rag": "empty in this fixture",
+  "start_chat": {
+    "ms": 50.22,
+    "http": 200,
+    "chunks": 0,
+    "error": "context_limit",
+    "calls": [
+      {
+        "http": 400,
+        "tokens_in": 18484,
+        "max_tokens": 4096,
+        "ms": 5.22,
+        "finish": null,
+        "error": "context_length_exceeded"
+      }
+    ]
+  },
+  "direct_section_attempt": {
+    "ms": 138.74,
+    "http": 200,
+    "passed": 0,
+    "total": 13,
+    "sections": [
+      {
+        "section_id": "intro",
+        "success": false,
+        "processing_time": 0.009636
+      },
+      {
+        "section_id": "scope",
+        "success": false,
+        "processing_time": 0.013385
+      },
+      {
+        "section_id": "references",
+        "success": false,
+        "processing_time": 0.024358
+      },
+      {
+        "section_id": "definitions",
+        "success": false,
+        "processing_time": 0.038239
+      },
+      {
+        "section_id": "location",
+        "success": false,
+        "processing_time": 0.036186
+      },
+      {
+        "section_id": "activities",
+        "success": false,
+        "processing_time": 0.033888
+      },
+      {
+        "section_id": "requirements",
+        "success": false,
+        "processing_time": 0.030256
+      },
+      {
+        "section_id": "team",
+        "success": false,
+        "processing_time": 0.030952
+      },
+      {
+        "section_id": "schedule",
+        "success": false,
+        "processing_time": 0.032375
+      },
+      {
+        "section_id": "subcontracting",
+        "success": false,
+        "processing_time": 0.035748
+      },
+      {
+        "section_id": "measurement",
+        "success": false,
+        "processing_time": 0.042624
+      },
+      {
+        "section_id": "contractor_obligations",
+        "success": false,
+        "processing_time": 0.038623
+      },
+      {
+        "section_id": "petrobras_obligations",
+        "success": false,
+        "processing_time": 0.034092
+      }
+    ],
+    "calls": [
+      {
+        "http": 400,
+        "tokens_in": 8206,
+        "max_tokens": 3500,
+        "ms": 3.39,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8160,
+        "max_tokens": 3500,
+        "ms": 2.81,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8520,
+        "max_tokens": 3500,
+        "ms": 3.16,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8413,
+        "max_tokens": 3500,
+        "ms": 5.42,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8826,
+        "max_tokens": 3500,
+        "ms": 2.8,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 12276,
+        "max_tokens": 5200,
+        "ms": 2.68,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8403,
+        "max_tokens": 3500,
+        "ms": 2.5,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8403,
+        "max_tokens": 3500,
+        "ms": 3.23,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8190,
+        "max_tokens": 3500,
+        "ms": 2.59,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8059,
+        "max_tokens": 3500,
+        "ms": 3.15,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8210,
+        "max_tokens": 3500,
+        "ms": 9.11,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8386,
+        "max_tokens": 3500,
+        "ms": 1.94,
+        "finish": null,
+        "error": "context_length_exceeded"
+      },
+      {
+        "http": 400,
+        "tokens_in": 8355,
+        "max_tokens": 3500,
+        "ms": 1.95,
+        "finish": null,
+        "error": "context_length_exceeded"
+      }
+    ]
+  },
+  "ppu": "not_reached",
+  "audit": "not_reached"
+}
