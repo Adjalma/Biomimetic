@@ -40,7 +40,13 @@
           "Riscos de execução e liberação"
         ]
       },
-      "coordinated_et_and_ppu_edit_detected": true
+      "coordinated_et_and_ppu_edit_detected": true,
+      "second_run": {
+        "draft_ms": 9107.39,
+        "audit_ms": 2296.46,
+        "draft_and_audit_ms": 11403.85,
+        "coordinated_edit_cites_published_quantity_and_modified_ppu": true
+      }
     },
     "drainage": {
       "contract": "46638714000120-1-000387/2026",
@@ -71,7 +77,17 @@
           "Riscos de execução e liberação"
         ]
       },
-      "coordinated_et_and_ppu_edit_detected": true
+      "coordinated_et_and_ppu_edit_detected": true,
+      "second_run": {
+        "draft_ms": 7114.96,
+        "audit_ms": 2006.9,
+        "draft_and_audit_ms": 9121.86,
+        "coordinated_edit_cites_published_quantity_and_modified_ppu": true
+      }
     }
+  },
+  "retest_of_pinned_source": {
+    "kuma_commit": "f38a18b",
+    "scope": "Nos dois casos, o teste também alterou a mesma quantidade na ET e na PPU e comprovou que o parecer citou separadamente o número original dos itens publicados e o número registrado na planilha modificada. Os valores a seguir incluem carga de uma rodada de pesquisa na CPU."
   }
 }
