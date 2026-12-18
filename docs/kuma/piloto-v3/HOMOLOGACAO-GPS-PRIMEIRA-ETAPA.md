@@ -695,3 +695,26 @@ rejeitaram a revisão divergente da política nos dois casos. Estrutura,
 checklist, riscos trabalhistas e especialista ficaram sem verificação
 integral. O quantitativo encerrou sem achados nas duas demandas.
 [Relatório do reteste](extracao-gps/calibracao-drenagem-reteste-fontes-oficiais.json)
+
+### Busca de editais com anexos vigentes no GPS
+
+A consulta autenticada de 18/12/2026 cobriu Repositório → Contratos e
+Repositório → Documentos. A base indicava 4.078 contratos com documento
+e 4.200 registros de referência. Os números abaixo descrevem os filtros
+consultados nessa sessão.
+
+| Consulta | Resultado observado |
+|---|---|
+| Contratos por título ou número | `calibra` e `drenagem` retornaram zero. Os filtros das famílias de calibração de instrumentos e de obras de drenagem também retornaram zero. |
+| Busca semântica de contratos | As duas descrições de edital com anexos retornaram zero resultados. A biblioteca indicava índice semântico pendente. |
+| Documentos com `edital` no nome, título ou texto | 68 registros em seis páginas. Os quatro registros com `Edital` no nome tinham o mesmo nome de arquivo. O objeto do edital consultado era inspeção de equipamentos e estruturas com ensaios não destrutivos. |
+| Documentos com `calibração` | 60 registros em cinco páginas. Foram lidos os 12 resultados da primeira página e conferidos os títulos das demais, com leitura adicional de uma ET/PPU e de um contrato assinado. Os anexos técnicos identificados eram de inspeção. `Calibração de instrumentos` e `serviços de calibração` retornaram zero. `Metrologia` retornou dez registros, ligados à contratação de inspeção. |
+| Documentos com `drenagem` | Zero na consulta exata, assim como em `microdrenagem`, `rede pluvial` e `levantamento topográfico`. `Águas pluviais` retornou um instrumento de manejo de flora que menciona contenção de sedimentos. As consultas parciais `dren` e `drenag` retornaram HTTP 502 naquela sessão. |
+
+Nenhum edital de calibração de instrumentos ou de levantamento de
+drenagem com os anexos vigentes foi confirmado pelas consultas. O
+reteste com editais reais ficou pendente nos dois casos. Os tempos e
+os resultados de 1/5 da seção anterior pertencem às demandas fictícias
+executadas com as sete fontes autorizadas. Para iniciar a auditoria de
+uma contratação real, usar o vínculo da oportunidade com o edital, a ET,
+a PPU e os anexos aplicáveis, incluindo as revisões que regem o serviço.
