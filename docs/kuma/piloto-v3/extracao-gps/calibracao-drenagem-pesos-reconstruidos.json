@@ -1,0 +1,394 @@
+{
+  "local_cpu": true,
+  "external_model": false,
+  "fictitious_demands": true,
+  "authorized_source_count": 7,
+  "source_extraction_sha256": [
+    "5ea7c1a6160099e610022868380794403392ad33976625bee90dd90cedc37390",
+    "88158f143640782ab437db5e32efc9217dae1fc8712daeb547a7c3a0e86b5bfc",
+    "01b3f92ca1d8be23f6d4ab32c43885d75a484f611785ebad6bcca024adb8c7c3",
+    "f1802f41acdf86fbc7f29de1daddde1c926b2e2463638a9e6771ab44645e07e6",
+    "e0f01a9fce463a426f8821c0d7e53a4d73439a9ebb068d9d1d0339a62f1d9f31",
+    "9046ae6bd68d6679736a50b5b5b181348b55ca62c2366c33afdc862ecc4a769a",
+    "b266e9a7d57812cb13d92df8665019ad50a3a93a30ea95c00deef5861f287d22"
+  ],
+  "procedures_request_ms": 6.78,
+  "procedures_sha256": "25a0b03a118f75f956992d7babede8a964e5b72edbbf6632f0f2f44a43ede91e",
+  "scope": "Roteadores HTTP do GPS em ambiente isolado e API local da Kuma. Entrevista respondida pelo ensaio. Banco e autenticação isolados.",
+  "reconstruction_and_adapter": "recuperacao-kaggle-redator.json",
+  "reports": [
+    {
+      "contract": "FICT-CAL-73",
+      "family": "calibração",
+      "sections": 13,
+      "ppu_rows": 73,
+      "measurement_links": 73,
+      "request_parts": 2,
+      "unit": "UN",
+      "total": "146",
+      "interview_ms": 251.08,
+      "turns": [
+        {
+          "ms": 43.18,
+          "section": "1"
+        },
+        {
+          "ms": 21.31,
+          "section": "3"
+        },
+        {
+          "ms": 19.32,
+          "section": "4"
+        },
+        {
+          "ms": 28.07,
+          "section": "7"
+        },
+        {
+          "ms": 19.98,
+          "section": "8"
+        },
+        {
+          "ms": 26.02,
+          "section": "10"
+        },
+        {
+          "ms": 26.91,
+          "section": "11"
+        },
+        {
+          "ms": 21.43,
+          "section": "12"
+        },
+        {
+          "ms": 22.62,
+          "section": "13"
+        },
+        {
+          "ms": 22.24,
+          "section": null
+        }
+      ],
+      "audit_ms": 12895.45,
+      "complete_opinions": 1,
+      "opinion_metrics": [
+        {
+          "opinion": "p1_estrutura",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 14,
+          "with_rules": 14,
+          "covered": 13,
+          "missing_source": {
+            "conteudo": "Procedimento aplicável de calibração, com rastreabilidade, faixa, tolerância e aceite"
+          },
+          "pending_criteria": [
+            "conteudo"
+          ]
+        },
+        {
+          "opinion": "p2_quantitativos",
+          "status": "complete",
+          "explanation_verified_literal": true,
+          "criteria": 2,
+          "with_rules": 2,
+          "covered": 2,
+          "missing_source": {},
+          "pending_criteria": []
+        },
+        {
+          "opinion": "p3_checklist",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 10,
+          "with_rules": 7,
+          "covered": 4,
+          "missing_source": {
+            "c": "Procedimento aplicável de calibração, com rastreabilidade, faixa, tolerância e aceite e indicadores contratuais confirmados",
+            "d": "PP-1PBR-00230 vigente e formulário de categorização de risco da demanda",
+            "f": "Procedimento aplicável de calibração, com rastreabilidade, faixa, tolerância e aceite"
+          },
+          "pending_criteria": [
+            "c",
+            "d",
+            "e",
+            "f",
+            "i",
+            "j"
+          ]
+        },
+        {
+          "opinion": "p4_riscos_mo",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 14,
+          "with_rules": 14,
+          "covered": 1,
+          "missing_source": {
+            "1": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "2": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "3": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "4": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "5": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "6": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "7": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "8": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "9": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "10": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "11": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "12": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "qualificacao": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda"
+          },
+          "pending_criteria": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "qualificacao"
+          ]
+        },
+        {
+          "opinion": "p5_especialista",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 3,
+          "with_rules": 2,
+          "covered": 2,
+          "missing_source": {},
+          "pending_criteria": [
+            "riscos"
+          ]
+        }
+      ],
+      "provider_timing_ms": {
+        "checks": 14.75,
+        "writer": 12853.85
+      },
+      "controls": {
+        "modified_quantity": {
+          "difference": "996 unidades",
+          "literal_sources": 2,
+          "ms": 13500.84
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 14080.48
+        }
+      }
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "family": "drenagem",
+      "sections": 13,
+      "ppu_rows": 84,
+      "measurement_links": 84,
+      "request_parts": 2,
+      "unit": "M",
+      "total": "3242.0",
+      "interview_ms": 259.5,
+      "turns": [
+        {
+          "ms": 22.08,
+          "section": "1"
+        },
+        {
+          "ms": 31.9,
+          "section": "3"
+        },
+        {
+          "ms": 27.86,
+          "section": "4"
+        },
+        {
+          "ms": 25.17,
+          "section": "7"
+        },
+        {
+          "ms": 35.31,
+          "section": "8"
+        },
+        {
+          "ms": 27.67,
+          "section": "10"
+        },
+        {
+          "ms": 22.18,
+          "section": "11"
+        },
+        {
+          "ms": 21.91,
+          "section": "12"
+        },
+        {
+          "ms": 21.04,
+          "section": "13"
+        },
+        {
+          "ms": 24.38,
+          "section": null
+        }
+      ],
+      "audit_ms": 11763.55,
+      "complete_opinions": 1,
+      "opinion_metrics": [
+        {
+          "opinion": "p1_estrutura",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 14,
+          "with_rules": 14,
+          "covered": 13,
+          "missing_source": {
+            "conteudo": "Procedimento aplicável de drenagem, com método de levantamento, referência geoespacial e aceite por segmento"
+          },
+          "pending_criteria": [
+            "conteudo"
+          ]
+        },
+        {
+          "opinion": "p2_quantitativos",
+          "status": "complete",
+          "explanation_verified_literal": true,
+          "criteria": 2,
+          "with_rules": 2,
+          "covered": 2,
+          "missing_source": {},
+          "pending_criteria": []
+        },
+        {
+          "opinion": "p3_checklist",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 10,
+          "with_rules": 7,
+          "covered": 4,
+          "missing_source": {
+            "c": "Procedimento aplicável de drenagem, com método de levantamento, referência geoespacial e aceite por segmento e indicadores contratuais confirmados",
+            "d": "PP-1PBR-00230 vigente e formulário de categorização de risco da demanda",
+            "f": "Procedimento aplicável de drenagem, com método de levantamento, referência geoespacial e aceite por segmento"
+          },
+          "pending_criteria": [
+            "c",
+            "d",
+            "e",
+            "f",
+            "i",
+            "j"
+          ]
+        },
+        {
+          "opinion": "p4_riscos_mo",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 14,
+          "with_rules": 14,
+          "covered": 1,
+          "missing_source": {
+            "1": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "2": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "3": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "4": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "5": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "6": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "7": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "8": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "9": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "10": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "11": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "12": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda",
+            "qualificacao": "PE-1PBR-00449 vigente e cláusulas aplicáveis ao regime da demanda"
+          },
+          "pending_criteria": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "qualificacao"
+          ]
+        },
+        {
+          "opinion": "p5_especialista",
+          "status": "partial",
+          "explanation_verified_literal": true,
+          "criteria": 3,
+          "with_rules": 2,
+          "covered": 2,
+          "missing_source": {},
+          "pending_criteria": [
+            "riscos"
+          ]
+        }
+      ],
+      "provider_timing_ms": {
+        "checks": 16.68,
+        "writer": 11723.48
+      },
+      "controls": {
+        "modified_quantity": {
+          "difference": "967,5 M",
+          "literal_sources": 2,
+          "ms": 11853.73
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 12647.12
+        }
+      }
+    }
+  ],
+  "revisions": {
+    "kuma": "b8cad05108d3732e28f270a980ba9df2da59b6b3",
+    "gps": "f34082b599b8189bf508d564fdb31fab1b42fd49"
+  },
+  "gps_client": [
+    {
+      "contract": "FICT-CAL-73",
+      "turns": 10,
+      "interview_ms": 400.33,
+      "audit_ms": 13211.84,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 73,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      }
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "turns": 10,
+      "interview_ms": 284.07,
+      "audit_ms": 13220.61,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 84,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      }
+    }
+  ],
+  "gps_client_scope": "Cliente TypeScript de entrevista e conferência de evidências em execução isolada com HTTP local."
+}

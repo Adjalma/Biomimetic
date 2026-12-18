@@ -508,3 +508,30 @@ autorizado e registre suas somas SHA-256 junto com a revisão executada.
 ```bash
 python -m tools.train_kuma_evidence_opinions perfil-kuma-local.json /caminho/pareceres
 ```
+
+### Reteste após reconstrução dos pesos
+
+O cliente de entrevista do GPS completou dez turnos por demanda e enviou
+as minutas às rotas de auditoria em um ambiente local isolado. Cada ET
+ficou com 13 seções. A calibração preservou 73 parcelas e 146 unidades.
+A drenagem preservou 84 parcelas e 3.242 m. Todos os itens conservaram
+os vínculos de medição. O cliente levou 400 ms na entrevista e 13,21 s na
+auditoria de calibração. Na drenagem, levou 284 ms e 13,22 s. Os tempos
+de processamento da entrevista excluem a espera pelas respostas.
+
+As cinco explicações de cada demanda citaram evidências literais, com
+um parecer completo em cada caso, o quantitativo. A auditoria manteve
+21 dos 43 critérios pendentes. Em 17 deles, a política indica a fonte
+integral que precisa de conferência. O redator respondeu por 11,72 a
+12,85 s nas medições da API. Os controles detectaram divergências de
+996 unidades e 967,5 m com duas fontes cada e rejeitaram a política de
+revisão divergente em ambos os casos.
+
+A reserva de redação curta ficou em 0/15 para a base e 15/15 para cada
+adaptador, sequencial e Reptile. O ensaio usou o sequencial para manter
+o método da rodada anterior. A reserva mede a capacidade de explicar
+um resultado em uma frase com uma referência, enquanto a homologação
+dos cinco pareceres depende das verificações técnicas e documentais.
+
+[Resultados do reteste](extracao-gps/calibracao-drenagem-pesos-reconstruidos.json) ·
+[Medições e hashes dos adaptadores](extracao-gps/recuperacao-kaggle-redator.json)
