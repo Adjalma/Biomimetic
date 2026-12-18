@@ -348,5 +348,152 @@
     "gps_front": 1121,
     "gps_backend": 55,
     "kuma": 182
+  },
+  "training_probe": {
+    "dataset": "fictício, duas famílias inéditas de avaliação, avaliação preliminar",
+    "train_examples": 6,
+    "held_facts": 6,
+    "held_prompt_variants_per_task": 2,
+    "methods": {
+      "base": {
+        "correct": 0,
+        "duration_s": 29.29,
+        "training_s": 0.0,
+        "cases": [
+          {
+            "task": 0,
+            "raw": " O prazo é de [D]. O prazo é de [D].",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 0,
+            "raw": " O processo prevê [L].",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 1,
+            "raw": " O serviço acontece em [L].",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 1,
+            "raw": " O processo de informação informa isso.",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 2,
+            "raw": " O processo de informação informa isso.",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 2,
+            "raw": " O processo de informação informa isso.",
+            "reply": null,
+            "passed": false
+          }
+        ]
+      },
+      "sequential": {
+        "correct": 5,
+        "duration_s": 43.72,
+        "training_s": 2.08,
+        "cases": [
+          {
+            "task": 0,
+            "raw": " Qual é o prazo do serviço de [S] em [L]?",
+            "reply": "Qual é o prazo do serviço de inventário em Pavilhão Nove?",
+            "passed": true
+          },
+          {
+            "task": 0,
+            "raw": " Qual é o prazo do serviço de [S] em [L]?",
+            "reply": "Qual é o prazo do serviço de contagem em Depósito Leste?",
+            "passed": true
+          },
+          {
+            "task": 1,
+            "raw": " A contratada executará [S] em [L] para [Q]. [X] fica fora do escopo e o aceite exige [A].",
+            "reply": "A contratada executará inventário em Pavilhão Nove para 12 bobinas. A embalagem fica fora do escopo e o aceite exige relatório fotográfico.",
+            "passed": true
+          },
+          {
+            "task": 1,
+            "raw": " A contratada executará [S]. [X].",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 2,
+            "raw": " A PPU prevê [D] a mais que a ET. Corrija a PPU para [Q].",
+            "reply": "A PPU prevê 5 bobinas a mais que a ET. Corrija a PPU para 12 bobinas.",
+            "passed": true
+          },
+          {
+            "task": 2,
+            "raw": " A PPU prevê [D] a mais que a ET. Corrija a PPU para [Q].",
+            "reply": "A PPU prevê 2 cartuchos a mais que a ET. Corrija a PPU para 11 cartuchos.",
+            "passed": true
+          }
+        ]
+      },
+      "reptile": {
+        "correct": 4,
+        "duration_s": 46.05,
+        "training_s": 1.28,
+        "cases": [
+          {
+            "task": 0,
+            "raw": " Qual é o prazo do serviço de [S] em [L]?",
+            "reply": "Qual é o prazo do serviço de inventário em Pavilhão Nove?",
+            "passed": true
+          },
+          {
+            "task": 0,
+            "raw": " Qual é o prazo do serviço de [S] em [L]?",
+            "reply": "Qual é o prazo do serviço de contagem em Depósito Leste?",
+            "passed": true
+          },
+          {
+            "task": 1,
+            "raw": " A contratada executará [S] em [L] para [Q] e [X] fica fora do escopo e o aceite exige [A] em [L] para [Q] e [X",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 1,
+            "raw": " A contratada executará [S] em [L] para [Q] em [L] para [Q] em [L] para [Q] para [Q] em [L] para [Q] em [L] par",
+            "reply": null,
+            "passed": false
+          },
+          {
+            "task": 2,
+            "raw": " A PPU prevê [D] a mais que a ET. Corrija a PPU para [Q].",
+            "reply": "A PPU prevê 5 bobinas a mais que a ET. Corrija a PPU para 12 bobinas.",
+            "passed": true
+          },
+          {
+            "task": 2,
+            "raw": " A PPU prevê [D] a mais que a ET. Corrija a PPU para [Q].",
+            "reply": "A PPU prevê 2 cartuchos a mais que a ET. Corrija a PPU para 11 cartuchos.",
+            "passed": true
+          }
+        ]
+      }
+    },
+    "task_order": [
+      "entrevista",
+      "redação de cláusula",
+      "parecer de correção da PPU"
+    ],
+    "checkpoint_frozen": true,
+    "updates_per_adapter": 108,
+    "acceptance": "O modelo escreve uma forma de frase validada. Após a checagem exata, os valores confirmados substituem os marcadores. Respostas incompletas ou duplicadas são rejeitadas.",
+    "limits": "Os fatos são reservados; os formatos de prompt e as três frases-alvo são conhecidos do treino. O ensaio não mede redação livre, retenção global nem evolução da arquitetura em produção.",
+    "promotion": "Nenhum adaptador promovido. A cláusula de ET ainda falhou nas duas abordagens."
   }
 }
