@@ -230,5 +230,57 @@
     "Homologação com demanda inédita e política aplicável de uma família real.",
     "Qualidade da redação técnica livre e profundidade das seções iniciais no GPS.",
     "Desempenho dos fluxos com histórico, referências e anexos reais no ambiente de destino."
-  ]
+  ],
+  "direct_model_generation": {
+    "endpoint": "POST /v1/chat/completions",
+    "checkpoint_sha256": "c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986",
+    "temperature": 0,
+    "max_tokens": 160,
+    "passed": 0,
+    "total": 3,
+    "cases": [
+      {
+        "case": "entrevista",
+        "request": "O serviço de catalogação será no Arquivo Ipê. Ainda falta confirmar o prazo. Responda com uma única pergunta em português para obter o dado faltante.",
+        "reply": " O prazo é de [D]. O prazo é de [D].",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 271,
+          "completion_tokens": 38,
+          "total_tokens": 309
+        },
+        "elapsed_ms": 6914.55,
+        "passed": false,
+        "failure": "Repetiu um marcador de prazo e não formulou a pergunta."
+      },
+      {
+        "case": "redação ET",
+        "request": "Redija duas frases de uma Especificação Técnica. O serviço consiste em digitalizar 6 lotes de mapas. Restauração física fica fora do escopo. O aceite exige inventário assinado. Preserve esses três fatos sem acrescentar outros.",
+        "reply": " O aceite do aceite do aceite do aceite do aceite do aceite do aceite do aceite do aceite do aceite do aceite.",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 350,
+          "completion_tokens": 110,
+          "total_tokens": 460
+        },
+        "elapsed_ms": 17081.2,
+        "passed": false,
+        "failure": "Repetiu parte do enunciado sem preservar os três fatos."
+      },
+      {
+        "case": "parecer técnico",
+        "request": "Redija duas frases de parecer técnico em português. A ET confirma 6 lotes. A PPU prevê 8 lotes. Identifique a diferença de 2 lotes e solicite a correção da PPU.",
+        "reply": " O idea de parecer exclui A Loteirinha e A Loteirinha por ideia.",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 281,
+          "completion_tokens": 64,
+          "total_tokens": 345
+        },
+        "elapsed_ms": 8139.71,
+        "passed": false,
+        "failure": "Não explicou a diferença de dois lotes nem indicou a correção da PPU."
+      }
+    ]
+  }
 }
