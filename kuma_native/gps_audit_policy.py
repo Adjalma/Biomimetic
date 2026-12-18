@@ -1,5 +1,6 @@
 """Evaluate an operator-reviewed audit policy bound to an exact procedures snapshot."""
 from hashlib import sha256
+from pathlib import Path
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
@@ -23,6 +24,7 @@ class AuditRule(BaseModel):
     opinion: Literal['p1_estrutura', 'p2_quantitativos', 'p3_checklist', 'p4_riscos_mo', 'p5_especialista']
     criterion: str = Field(min_length=1, max_length=80)
     rule_quote: str = Field(min_length=1)
+    source: str | None = Field(default=None, min_length=1, max_length=256)
     operation: Literal['existing_check', 'required_clause', 'not_applicable', 'rollup']
     severity: Literal['ALTA', 'MÉDIA', 'BAIXA'] = 'ALTA'
     sections: list[str] = Field(default_factory=list)
@@ -74,6 +76,17 @@ class AuditPolicy(BaseModel):
         return sha256(self.procedures.encode('utf-8')).hexdigest()
 
 
+def load_audit_policies(paths):
+    policies = {}
+    for path in paths:
+        policy = AuditPolicy.model_validate_json(Path(path).read_bytes())
+        key = (policy.digest, policy.family, policy.contract)
+        if key in policies:
+            raise ValueError('Há duas políticas para a mesma revisão, família e demanda.')
+        policies[key] = policy
+    return policies
+
+
 def apply_audit_policy(policy, et, packets):
     """Apply machine-checkable rules. Preserve every local finding and unresolved check."""
     sections = {}
@@ -90,7 +103,7 @@ def apply_audit_policy(policy, et, packets):
             rule = rules.get((packet['id'], criterion['id']))
             if not rule:
                 continue
-            criterion['rule'] = {'source': policy.source, 'quote': rule.rule_quote}
+            criterion['rule'] = {'source': rule.source or policy.source, 'quote': rule.rule_quote}
             if criterion['result'] == 'finding':
                 criterion['severity'] = rule.severity
                 continue

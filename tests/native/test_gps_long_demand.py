@@ -81,3 +81,13 @@ def test_continuous_service_keeps_the_quantity_opinion_pending_even_when_numbers
     quantitative = draft_review_packets(result)[1]
     assert quantitative['criteria'][1]['result'] == 'pending'
     assert not quantitative['checks_passed']
+    assert next(row for row in draft_review_packets(result)[3]['criteria'] if row['id'] == 'postos')['result'] == 'pending'
+
+
+def test_parcel_unit_alone_does_not_exclude_an_explicit_post_in_the_et():
+    result = draft(sample(['Inspeção A | 2 | KM']))
+    opinions = draft_review_packets(result)
+    assert next(row for row in opinions[3]['criteria'] if row['id'] == 'postos')['result'] == 'not_applicable'
+    result['et']['content']['sections'][11]['content'] = 'O posto de serviço deve estar disponível nas instalações.'
+    opinions = draft_review_packets(result)
+    assert next(row for row in opinions[3]['criteria'] if row['id'] == 'postos')['result'] == 'pending'

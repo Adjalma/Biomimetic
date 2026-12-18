@@ -417,3 +417,31 @@ dois casos ainda ficou pendente. O relatório registra a cobertura de cada
 parecer, latência em CPU e identidade das fontes utilizadas.
 
 [Reteste com os materiais fornecidos](extracao-gps/demandas-ineditas-procedimentos-gps.json)
+
+### Reteste por modalidade de calibração e drenagem
+
+A API passou a aceitar mais de uma política local no mesmo processo. A
+seleção exige coincidência do hash do texto integral dos procedimentos,
+da família e do número da demanda. Cada regra pode identificar o item
+específico que está sendo citado.
+
+Nas duas demandas por entrega, o mapeamento vinculou 22 dos 43 critérios
+aos materiais de homologação. O quantitativo ficou completo com base no
+item 101.2 do Checklist 43-B e na checagem dos vínculos de medição. As
+73 parcelas de calibração e 84 parcelas de drenagem conservaram suas
+descrições, quantidades e unidades, com um critério de medição para cada
+parcela. A disposição excepcional de contratação por postos foi
+classificada como inaplicável aos casos testados, a partir das unidades
+de entrega e da verificação das cláusulas da ET.
+
+Em cada demanda, o parecer de estrutura ficou pendente da profundidade e
+suficiência técnica. O checklist ficou pendente de indicadores, SMS,
+qualificação, documentos aplicáveis, garantias e interfaces. O parecer
+trabalhista depende da validação dos riscos e o especialista depende da
+conferência transversal. O Checklist 43-B cita PP-1PBR-00230 no item
+109.1 e PE-1PBR-00449 no item 99.1. Os textos integrais desses padrões e
+as referências específicas de cada serviço não constavam do conjunto
+carregado no ensaio. A publicação contém métricas e identificadores,
+sem reproduzir os procedimentos.
+
+[Medições e cobertura dos cinco pareceres](extracao-gps/calibracao-drenagem-pareceres.json)

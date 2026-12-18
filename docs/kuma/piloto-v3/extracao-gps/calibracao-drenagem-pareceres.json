@@ -1,0 +1,969 @@
+{
+  "sources": [
+    {
+      "sha256": "5ea7c1a6160099e610022868380794403392ad33976625bee90dd90cedc37390"
+    },
+    {
+      "sha256": "88158f143640782ab437db5e32efc9217dae1fc8712daeb547a7c3a0e86b5bfc"
+    },
+    {
+      "sha256": "01b3f92ca1d8be23f6d4ab32c43885d75a484f611785ebad6bcca024adb8c7c3"
+    },
+    {
+      "sha256": "f1802f41acdf86fbc7f29de1daddde1c926b2e2463638a9e6771ab44645e07e6"
+    },
+    {
+      "sha256": "e0f01a9fce463a426f8821c0d7e53a4d73439a9ebb068d9d1d0339a62f1d9f31"
+    },
+    {
+      "sha256": "9046ae6bd68d6679736a50b5b5b181348b55ca62c2366c33afdc862ecc4a769a"
+    },
+    {
+      "sha256": "b266e9a7d57812cb13d92df8665019ad50a3a93a30ea95c00deef5861f287d22"
+    }
+  ],
+  "isolated_gps": true,
+  "external_provider": false,
+  "fictitious_demands": true,
+  "reports": [
+    {
+      "code": "FICT-CAL-73",
+      "title": "calibração de instrumentos de pressão e temperatura",
+      "sections": 13,
+      "rows": 73,
+      "links": 73,
+      "unit": "UN",
+      "total": 146,
+      "turns": [
+        {
+          "ms": 50.46,
+          "next": "1"
+        },
+        {
+          "ms": 15.02,
+          "next": "3"
+        },
+        {
+          "ms": 16.74,
+          "next": "4"
+        },
+        {
+          "ms": 16.85,
+          "next": "7"
+        },
+        {
+          "ms": 17.33,
+          "next": "8"
+        },
+        {
+          "ms": 18.25,
+          "next": "10"
+        },
+        {
+          "ms": 14.77,
+          "next": "11"
+        },
+        {
+          "ms": 16.85,
+          "next": "12"
+        },
+        {
+          "ms": 18.29,
+          "next": "13"
+        },
+        {
+          "ms": 118.96
+        }
+      ],
+      "interview_ms": 303.75,
+      "audit_ms": 8540.06,
+      "opinions": {
+        "p1_estrutura": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p2_quantitativos": "STATUS DE AUDITORIA: SEM ACHADOS",
+        "p3_checklist": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p4_riscos_mo": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p5_especialista": "STATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      "complete": 1,
+      "provider_calls": [
+        {
+          "path": "/api/v1/procedures/context",
+          "status": 200,
+          "ms": 38.51
+        },
+        {
+          "path": "/api/v1/chat/kuma-audit-opinions",
+          "status": 200,
+          "ms": 8419.57,
+          "timing_ms": {
+            "checks": 25.11,
+            "writer": 8354.4
+          },
+          "policy_sha256": "73d1c3202696cd98006b35c42608eb740f3d890885bca8417f6ce5917cf1438c",
+          "writer_accepts": 5,
+          "bound_criteria": 22,
+          "criteria_by_opinion": [
+            {
+              "id": "p1_estrutura",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "1",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "2",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "3",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "4",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "5",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "6",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "7",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "8",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "9",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "10",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "11",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "12",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "13",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "conteudo",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                }
+              ]
+            },
+            {
+              "id": "p2_quantitativos",
+              "status": "complete",
+              "coverage": [
+                {
+                  "id": "vinculos",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 2
+                },
+                {
+                  "id": "prazo",
+                  "result": "not_applicable",
+                  "bound": true,
+                  "evidence_count": 0
+                }
+              ]
+            },
+            {
+              "id": "p3_checklist",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "a",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "b",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "c",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "d",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "e",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "f",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "g",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "h",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "i",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "j",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                }
+              ]
+            },
+            {
+              "id": "p4_riscos_mo",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "1",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "2",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "3",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "4",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "5",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "6",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "7",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "8",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "9",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "10",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "11",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "12",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "qualificacao",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "postos",
+                  "result": "not_applicable",
+                  "bound": true,
+                  "evidence_count": 1
+                }
+              ]
+            },
+            {
+              "id": "p5_especialista",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "coerencia",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 2
+                },
+                {
+                  "id": "precos",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "riscos",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                }
+              ]
+            }
+          ],
+          "pending_criteria": 21
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 4.02
+        }
+      ],
+      "decisions": 0,
+      "policy_citation_count": 22
+    },
+    {
+      "code": "FICT-DRE-84",
+      "title": "levantamento de drenagem superficial",
+      "sections": 13,
+      "rows": 84,
+      "links": 84,
+      "unit": "M",
+      "total": 3242,
+      "turns": [
+        {
+          "ms": 18.57,
+          "next": "1"
+        },
+        {
+          "ms": 15.4,
+          "next": "3"
+        },
+        {
+          "ms": 15.45,
+          "next": "4"
+        },
+        {
+          "ms": 15.31,
+          "next": "7"
+        },
+        {
+          "ms": 16.34,
+          "next": "8"
+        },
+        {
+          "ms": 19.71,
+          "next": "10"
+        },
+        {
+          "ms": 19.28,
+          "next": "11"
+        },
+        {
+          "ms": 18.02,
+          "next": "12"
+        },
+        {
+          "ms": 17.49,
+          "next": "13"
+        },
+        {
+          "ms": 31.44
+        }
+      ],
+      "interview_ms": 187.06,
+      "audit_ms": 8325.63,
+      "opinions": {
+        "p1_estrutura": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p2_quantitativos": "STATUS DE AUDITORIA: SEM ACHADOS",
+        "p3_checklist": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p4_riscos_mo": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p5_especialista": "STATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      "complete": 1,
+      "provider_calls": [
+        {
+          "path": "/api/v1/procedures/context",
+          "status": 200,
+          "ms": 6.01
+        },
+        {
+          "path": "/api/v1/chat/kuma-audit-opinions",
+          "status": 200,
+          "ms": 8260.51,
+          "timing_ms": {
+            "checks": 13.15,
+            "writer": 8229.24
+          },
+          "policy_sha256": "73d1c3202696cd98006b35c42608eb740f3d890885bca8417f6ce5917cf1438c",
+          "writer_accepts": 5,
+          "bound_criteria": 22,
+          "criteria_by_opinion": [
+            {
+              "id": "p1_estrutura",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "1",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "2",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "3",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "4",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "5",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "6",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "7",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "8",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "9",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "10",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "11",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "12",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "13",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "conteudo",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                }
+              ]
+            },
+            {
+              "id": "p2_quantitativos",
+              "status": "complete",
+              "coverage": [
+                {
+                  "id": "vinculos",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 2
+                },
+                {
+                  "id": "prazo",
+                  "result": "not_applicable",
+                  "bound": true,
+                  "evidence_count": 0
+                }
+              ]
+            },
+            {
+              "id": "p3_checklist",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "a",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "b",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "c",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "d",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "e",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "f",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "g",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "h",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "i",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "j",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                }
+              ]
+            },
+            {
+              "id": "p4_riscos_mo",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "1",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "2",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "3",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "4",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "5",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "6",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "7",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "8",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "9",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "10",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "11",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "12",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "qualificacao",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 1
+                },
+                {
+                  "id": "postos",
+                  "result": "not_applicable",
+                  "bound": true,
+                  "evidence_count": 1
+                }
+              ]
+            },
+            {
+              "id": "p5_especialista",
+              "status": "partial",
+              "coverage": [
+                {
+                  "id": "coerencia",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 2
+                },
+                {
+                  "id": "precos",
+                  "result": "verified",
+                  "bound": true,
+                  "evidence_count": 0
+                },
+                {
+                  "id": "riscos",
+                  "result": "pending",
+                  "bound": false,
+                  "evidence_count": 0
+                }
+              ]
+            }
+          ],
+          "pending_criteria": 21
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 4.01
+        }
+      ],
+      "decisions": 0,
+      "policy_citation_count": 22
+    }
+  ],
+  "modeled_rules": [
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "1",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "2",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "3",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "4",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "5",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "6",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "7",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "8",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "9",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "10",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "11",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "12",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p1_estrutura",
+      "criterion": "13",
+      "source": "Rubrica de ETs, linha Completude das seções",
+      "operation": "existing_check",
+      "rule_sha256": "f9eb653a44e73a4556c75830593cb2693188c5a24e4b7c8075ee8e2a7d733e46"
+    },
+    {
+      "opinion": "p2_quantitativos",
+      "criterion": "vinculos",
+      "source": "Checklist 43-B, item 101.2",
+      "operation": "existing_check",
+      "rule_sha256": "669347a31a80934e541806f5bbbf465ed681a6c656f49d04665c737773e38c57"
+    },
+    {
+      "opinion": "p2_quantitativos",
+      "criterion": "prazo",
+      "source": "Checklist 43-B, item 85.2.1",
+      "operation": "existing_check",
+      "rule_sha256": "45315c1020b6399cac3396cda08caff0976dc6e7e75f5fab95d71b4d89b0dbf1"
+    },
+    {
+      "opinion": "p3_checklist",
+      "criterion": "a",
+      "source": "Checklist 43-B, item 85.1",
+      "operation": "existing_check",
+      "rule_sha256": "08a58dd5fe5b233c52dd7298a5b4909b982c663f5ec78b1c57ef7e796b9b6f16"
+    },
+    {
+      "opinion": "p3_checklist",
+      "criterion": "b",
+      "source": "Checklist 43-B, item 96",
+      "operation": "existing_check",
+      "rule_sha256": "c942aa1f44c5635a7363c5f1d47904bb336bc89689fc43f996e25416450d0bd6"
+    },
+    {
+      "opinion": "p3_checklist",
+      "criterion": "g",
+      "source": "Checklist 43-B, item 85.2.1",
+      "operation": "existing_check",
+      "rule_sha256": "45315c1020b6399cac3396cda08caff0976dc6e7e75f5fab95d71b4d89b0dbf1"
+    },
+    {
+      "opinion": "p3_checklist",
+      "criterion": "h",
+      "source": "Checklist 43-B, item 85.2.1",
+      "operation": "existing_check",
+      "rule_sha256": "45315c1020b6399cac3396cda08caff0976dc6e7e75f5fab95d71b4d89b0dbf1"
+    },
+    {
+      "opinion": "p4_riscos_mo",
+      "criterion": "postos",
+      "source": "Checklist 43-B, item 99.2.1",
+      "operation": "existing_check",
+      "rule_sha256": "df712236f985433be4398fbb2598ebbdfbe35fd24b519ac9b05aaff8d312a486"
+    },
+    {
+      "opinion": "p5_especialista",
+      "criterion": "coerencia",
+      "source": "Checklist 43-B, item 101.2",
+      "operation": "existing_check",
+      "rule_sha256": "669347a31a80934e541806f5bbbf465ed681a6c656f49d04665c737773e38c57"
+    },
+    {
+      "opinion": "p5_especialista",
+      "criterion": "precos",
+      "source": "Checklist 43-B, item 101.1",
+      "operation": "existing_check",
+      "rule_sha256": "028efdd6fb972d331f24759377fba27638f9e66411aa861417de24840fd7a98e"
+    }
+  ],
+  "source_limits": {
+    "checklist_references": [
+      "PP-1PBR-00230",
+      "PE-1PBR-00449",
+      "PE-1PBR-01506"
+    ],
+    "scope": "Textos integrais desses padrões e referências específicas por modalidade não estavam entre os sete materiais carregados."
+  },
+  "controls": [
+    {
+      "demand": "FICT-CAL-73",
+      "control": "changed_quantity",
+      "difference": "996 unidades",
+      "numeric_sources": 2,
+      "ms": 9061.14
+    },
+    {
+      "demand": "FICT-DRE-84",
+      "control": "changed_quantity",
+      "difference": "967,5 M",
+      "numeric_sources": 2,
+      "ms": 8391.39
+    },
+    {
+      "control": "different_procedure_hash",
+      "accepted": false,
+      "ms": 7906.72
+    }
+  ]
+}

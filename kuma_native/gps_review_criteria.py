@@ -38,6 +38,7 @@ LABOR = (
 
 DISCRETE_UNITS = frozenset({'un', 'unidade', 'unidades', 'km', 'm', 'm2', 'm²', 'm3', 'm³', 'turma', 'turmas',
                            'lote', 'lotes', 'relatorio', 'relatorios', 'ensaio', 'ensaios', 'peca', 'pecas'})
+LABOR_MODEL = re.compile(r'\bposto[s]?\b|dedicacao exclusiva|humano.hora|homem.hora')
 EXPLICIT_CONFLICTS = {
     '2': r'(?:a contratante|a petrobras) (?:dara|emitira) ordens diretas (?:aos|aos seus) empregados da contratada',
     '4': r'(?:a contratante|a petrobras) pagara diretamente (?:os salarios|a remuneracao) dos empregados da contratada',
@@ -128,6 +129,10 @@ def review_criteria(et, ppu, audit):
                 'ppu_description_mismatch', 'incorporated_activity_separate_ppu') for f in quantities) and coverage_confirmed:
             status = 'verified'
             conclusion = f"A lista da seção 6 identifica os {audit['items']} serviços vinculados à PPU."
+        if key == 'a' and candidates and scope and coverage_confirmed and not quantities:
+            status = 'verified'
+            conclusion = 'A ET identifica as parcelas mensuráveis e explicita um limite de escopo.'
+            candidates = list({(span['ref'], span['quote']): span for span in scope + candidates}.values())
         if key in ('g', 'h') and audit['items']:
             if audit['measurement_links'] == audit['items'] and not incomplete and '11' not in conflicts:
                 status = 'verified'
@@ -146,6 +151,11 @@ def review_criteria(et, ppu, audit):
         if matched:
             labor.append(criterion(key, title, 'finding', 'A cláusula atribui controle direto à contratante. Submeter à revisão e confirmar a redação com as partes.', matched))
         else:
+            if (key == 'postos' and coverage_confirmed and not continuous_or_unknown
+                    and not any(LABOR_MODEL.search(text) for _, text in labor_lines)):
+                labor.append(criterion(key, title, 'not_applicable',
+                                       'As parcelas desta PPU usam unidades de entrega ou dimensão, sem disponibilidade por posto.', scope))
+                continue
             safeguards = [span for span, text in labor_lines if key in EXPLICIT_SAFEGUARDS
                           and re.fullmatch(EXPLICIT_SAFEGUARDS[key] + r'\.?', text.strip())]
             candidates = safeguards or candidate_evidence(index, labor_refs, pattern)

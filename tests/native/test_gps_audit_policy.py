@@ -3,7 +3,7 @@ from copy import deepcopy
 import pytest
 from pydantic import ValidationError
 
-from kuma_native.gps_audit_policy import AuditPolicy, apply_audit_policy
+from kuma_native.gps_audit_policy import AuditPolicy, apply_audit_policy, load_audit_policies
 
 
 def policy(**kwargs):
@@ -49,3 +49,18 @@ def test_policy_rejects_rule_without_literal_normative_evidence():
     data['procedures'] = 'Outra revisão do procedimento.'
     with pytest.raises(ValidationError, match='linha literal'):
         AuditPolicy.model_validate(data)
+
+
+def test_policies_are_selected_by_snapshot_family_and_demand(tmp_path):
+    first = policy()
+    second = first.model_copy(update={'contract': 'FICT-OUTRO', 'family': 'drenagem'})
+    first_path, second_path = tmp_path / 'cal.json', tmp_path / 'dre.json'
+    first_path.write_text(first.model_dump_json())
+    second_path.write_text(second.model_dump_json())
+    policies = load_audit_policies([first_path, second_path])
+    assert policies[first.digest, first.family, first.contract] == first
+    assert policies[second.digest, second.family, second.contract] == second
+    assert policies.get((first.digest, second.family, first.contract)) is None
+    assert policies.get(('0' * 64, first.family, first.contract)) is None
+    with pytest.raises(ValueError, match='duas políticas'):
+        load_audit_policies([first_path, first_path])

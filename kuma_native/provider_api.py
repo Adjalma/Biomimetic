@@ -22,7 +22,7 @@ import uvicorn
 from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
 from .evidence_learning import features
-from .gps_audit_policy import AuditPolicy, apply_audit_policy
+from .gps_audit_policy import apply_audit_policy, load_audit_policies
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
 from .gps_demand_review import draft_review_packets, review_packets
@@ -154,7 +154,7 @@ async def run_inference(request: Request, operation, *args):
 
 
 def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experimental_finding_writer: Path | None = None,
-               experimental_opinion_writer: Path | None = None, audit_policy: Path | None = None) -> FastAPI:
+               experimental_opinion_writer: Path | None = None, audit_policy: Path | list[Path] | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         settings = json.loads(profile.read_bytes())
@@ -166,7 +166,8 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
         app.state.inference_slot = CapacityLimiter(1)
         app.state.finding_writer = None
         app.state.opinion_writer = None
-        app.state.audit_policy = AuditPolicy.model_validate_json(audit_policy.read_bytes()) if audit_policy else None
+        paths = [audit_policy] if isinstance(audit_policy, Path) else audit_policy or []
+        app.state.audit_policies = load_audit_policies(paths)
         if experimental_finding_writer:
             model = app.state.runtime.model
             payload = torch.load(experimental_finding_writer, map_location='cpu', weights_only=True)
@@ -307,14 +308,13 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 ppu_version=audit_version(body.ppu.source)))
         except DocumentReview as error:
             return api_error(409, 'Confirme a origem e a revisão da ET e da PPU.', str(error))
-        policy = request.app.state.audit_policy
-        policy_applies = (policy and body.procedures_sha256 == policy.digest and body.family == policy.family
-                          and body.et.document['content'].get('contract_number') == policy.contract)
-        if policy_applies:
+        policy = request.app.state.audit_policies.get((body.procedures_sha256, body.family,
+                                                      body.et.document['content'].get('contract_number')))
+        if policy:
             await to_thread.run_sync(apply_audit_policy, policy, body.et.document, packets)
         checked = time.perf_counter()
         await explain_packets(request, packets, body.family)
-        return {'opinions': packets, 'policy_sha256': policy.digest if policy_applies else None,
+        return {'opinions': packets, 'policy_sha256': policy.digest if policy else None,
                 'timing_ms': {'checks': round((checked - started) * 1000, 2),
                 'writer': round((time.perf_counter() - checked) * 1000, 2)}}
 
@@ -399,7 +399,7 @@ def main():
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--experimental-finding-writer", type=Path)
     parser.add_argument('--experimental-opinion-writer', type=Path)
-    parser.add_argument('--audit-policy', type=Path)
+    parser.add_argument('--audit-policy', type=Path, action='append', help='Política local. Repita para outras demandas.')
     args = parser.parse_args()
     if args.threads < 1:
         parser.error("--threads deve ser maior que zero.")
