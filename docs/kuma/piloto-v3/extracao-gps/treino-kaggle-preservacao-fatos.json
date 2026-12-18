@@ -11,7 +11,7 @@
     "experiment_sha256": "8f41d005e83065848c9b88d74dad1a44b6ed7ed80dc2e16bf587538f22cc895c",
     "mode": "Checkpoint reconstruído e verificado no próprio notebook, com pesos de base congelados durante a comparação."
   },
-  "full_notebook_seconds": 167.0,
+  "full_notebook_seconds": 167,
   "experiment_encode_seconds": 4.657,
   "training_cases": 384,
   "validation_cases": 24,
@@ -24,15 +24,97 @@
     "scope": "Controles da célula anterior, vinculados à comparação anterior do notebook."
   },
   "arms": {
-    "base": {"validation_correct": 0, "held_correct": 0, "held_wrong_choice": 0},
-    "sequential_shared": {"validation_correct": 13, "held_correct": 22, "held_wrong_choice": 14},
-    "reptile_shared": {"validation_correct": 13, "held_correct": 22, "held_wrong_choice": 14},
-    "sequential_specialized": {"validation_correct": 13, "held_correct": 22, "held_wrong_choice": 14},
-    "reptile_specialized": {"validation_correct": 9, "held_correct": 13, "held_wrong_choice": 23}
+    "base": {
+      "validation_correct": 0,
+      "held_correct": 0,
+      "held_wrong_choice": 0
+    },
+    "sequential_shared": {
+      "validation_correct": 13,
+      "held_correct": 22,
+      "held_wrong_choice": 14
+    },
+    "reptile_shared": {
+      "validation_correct": 13,
+      "held_correct": 22,
+      "held_wrong_choice": 14
+    },
+    "sequential_specialized": {
+      "validation_correct": 13,
+      "held_correct": 22,
+      "held_wrong_choice": 14
+    },
+    "reptile_specialized": {
+      "validation_correct": 9,
+      "held_correct": 13,
+      "held_wrong_choice": 23
+    }
   },
-  "always_answer_a": {"validation_correct": 13, "held_correct": 22},
+  "always_answer_a": {
+    "validation_correct": 13,
+    "held_correct": 22
+  },
   "scope": "Seleção de redação com campos vinculados a fatos, em famílias e formatos de prompt reservados. As formas de frase se repetem entre treino e avaliação.",
   "baseline_note": "O modelo base não produziu escolhas válidas no conjunto reservado. A taxa zero de escolhas erradas não equivale a respostas corretas.",
   "decision": "Nenhum adaptador promovido. A melhor contagem coincide com o classificador constante A e 14 escolhas contrariam os fatos na reserva.",
-  "next_experiment": "Avaliar cada par de redações nas duas ordens. Contar acerto somente se a mesma frase correta for escolhida nas duas apresentações. Comparar com respostas constantes e introduzir distractores e formas de frase inéditos."
+  "next_experiment": "Avaliar cada par de redações nas duas ordens. Contar acerto somente se a mesma frase correta for escolhida nas duas apresentações. Comparar com respostas constantes e introduzir distractores e formas de frase inéditos.",
+  "balanced_retest": {
+    "notebook_version": 8,
+    "version": 384727771,
+    "status": "successful",
+    "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=384727771",
+    "source_sha256": "43288b232bd32843af65616221c5a4e26134df55baafcda728bba18469db1c40",
+    "source_commit": "431292c202c944c2d948f417a73b1ba5ff818038",
+    "execution": "Código do experimento incorporado no notebook privado e verificado por SHA-256. A versão 7 (384726310) falhou antes deste experimento, ao tentar baixar o código do GitHub.",
+    "full_notebook_seconds": 180,
+    "experiment_encode_seconds": 8.644,
+    "elapsed_at_last_experiment_result_seconds": 168.3,
+    "training_presentations": 768,
+    "validation_presentations": 48,
+    "held_presentations": 72,
+    "held_pairs": 36,
+    "updates_per_candidate": 216,
+    "arms": {
+      "base": {
+        "validation_correct": 0,
+        "held_correct": 0,
+        "held_correct_in_both_orders": 0,
+        "held_wrong_choice": 0
+      },
+      "sequential_shared": {
+        "validation_correct": 24,
+        "held_correct": 36,
+        "held_correct_in_both_orders": 0,
+        "held_wrong_choice": 36
+      },
+      "reptile_shared": {
+        "validation_correct": 24,
+        "held_correct": 36,
+        "held_correct_in_both_orders": 0,
+        "held_wrong_choice": 36
+      },
+      "sequential_specialized": {
+        "validation_correct": 24,
+        "held_correct": 36,
+        "held_correct_in_both_orders": 0,
+        "held_wrong_choice": 36
+      },
+      "reptile_specialized": {
+        "validation_correct": 24,
+        "held_correct": 36,
+        "held_correct_in_both_orders": 0,
+        "held_wrong_choice": 36
+      }
+    },
+    "constant_choice": {
+      "held_correct": 36,
+      "held_correct_in_both_orders": 0
+    },
+    "earlier_experiment_controls": {
+      "sequential_preserved": 40,
+      "reptile_preserved": 40,
+      "total": 40
+    },
+    "decision": "Nenhum adaptador aprovado. Os quatro candidatos selecionaram a redação incorreta em metade das apresentações e não preservaram a resposta sob troca de ordem em nenhum par. O teste não cobre redação livre ou o percurso completo no GPS."
+  }
 }
