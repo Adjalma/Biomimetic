@@ -28,7 +28,7 @@ from .gps_context_plan import ContextBudgetError, plan_gps_context
 from .gps_demand_review import draft_review_packets, review_packets
 from .gps_focused_audit import focused_gps_audit
 from .gps_finding_writer import quantity_explanation
-from .gps_contract import ET_SECTION_CODES, canonical_gps_unit, gps_ppu_rows
+from .gps_contract import ET_SECTION_CODES, confirmed_gps_unit, gps_ppu_rows
 from .gps_interview import FIELDS as INTERVIEW_FIELDS
 from .gps_long_demand import draft_long_demand
 from .gps_public_tender import read_public_tender
@@ -107,7 +107,7 @@ class FocusedAuditRequest(BaseModel):
     family: str = Field(default='revisão técnica', min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
 
 
-class PublishedTenderItem(BaseModel):
+class SourceQuantity(BaseModel):
     itemNumber: str
     unit: str
     quantity: str
@@ -116,12 +116,13 @@ class PublishedTenderItem(BaseModel):
 class TenderAuditBasis(BaseModel):
     policy: AuditPolicy
     global_service: bool
-    items: list[PublishedTenderItem] = Field(min_length=1, max_length=1000)
+    items: list[SourceQuantity] = Field(min_length=1, max_length=1000)
 
 
 class AuditOpinionsRequest(FocusedAuditRequest):
     procedures_sha256: str | None = Field(default=None, pattern=r'^[a-f0-9]{64}$')
     tender_basis: TenderAuditBasis | None = None
+    interview_items: list[SourceQuantity] | None = Field(default=None, min_length=1, max_length=1000)
     structured_draft: bool = False
 
 
@@ -164,21 +165,22 @@ def audit_version(source: ParcelSource):
             "expected_document_sha256": source.document_sha256, "source": source.id}
 
 
-def _check_published_quantities(basis: TenderAuditBasis, ppu, packets):
-    expected = {item.itemNumber: (canonical_gps_unit(item.unit), read_quantity(item.quantity, 'pt-BR').value)
-                for item in basis.items}
+def _check_source_quantities(items: list[SourceQuantity], ppu, packets, *, source: str):
+    expected = {item.itemNumber: (confirmed_gps_unit(item.unit), read_quantity(item.quantity, 'pt-BR').value)
+                for item in items}
     rows = gps_ppu_rows(ppu['content'])
-    actual = {str(row.get('itemNumber', '')).strip(): (canonical_gps_unit(row['unit']) if isinstance(row.get('unit'), str) else None,
+    actual = {str(row.get('itemNumber', '')).strip(): (confirmed_gps_unit(row.get('unit')),
                                                      read_quantity(row.get('quantity')).value)
               for row in rows}
-    if len(actual) == len(rows) and expected == actual and all(amount is not None for _, amount in expected.values()):
+    if (len(expected) == len(items) and len(actual) == len(rows) and expected == actual
+            and all(unit is not None and amount is not None for unit, amount in expected.values())):
         return
     affected = sorted(str(key) for key in expected.keys() | actual.keys() if expected.get(key) != actual.get(key))
-    detail = 'A PPU diverge dos itens publicados no PNCP: ' + (', '.join(affected[:20]) or 'numeração duplicada') + '.'
+    detail = f'A PPU diverge {source}: ' + (', '.join(affected[:20]) or 'numeração ou unidade inválida') + '.'
     for index, key in ((1, 'vinculos'), (4, 'coerencia')):
         criterion = next(row for row in packets[index]['criteria'] if row['id'] == key)
         previous = criterion['conclusion'] + ' ' if criterion['result'] == 'finding' else ''
-        criterion.update(result='finding', conclusion=previous + detail)
+        criterion.update(result='finding', severity='ALTA', conclusion=previous + detail)
     packets[1]['checks_passed'] = False
 
 
@@ -425,7 +427,10 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             return api_error(409, 'Confirme a origem e a revisão da ET e da PPU.', str(error))
         policy = basis.policy if basis else request.app.state.audit_policies.get((body.procedures_sha256, body.family, contract))
         if basis:
-            _check_published_quantities(basis, body.ppu.document, packets)
+            _check_source_quantities(basis.items, body.ppu.document, packets, source='dos itens publicados no PNCP')
+        elif body.interview_items:
+            _check_source_quantities(body.interview_items, body.ppu.document, packets,
+                                     source='dos quantitativos confirmados na entrevista')
         if policy:
             await to_thread.run_sync(apply_audit_policy, policy, body.et.document, packets)
         elif body.structured_draft:
