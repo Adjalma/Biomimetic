@@ -80,7 +80,7 @@ def draft_long_demand(text, *, contract, context, count, confirmed_sections):
     section_sources.pop('11', None)
     if (criterion and '\n' not in criterion and '\r' not in criterion and ';' not in criterion
             and not inspect_answer('', criterion, '')['monetary_amount_detected']):
-        sections['11'] = '\n'.join(f"Medição do item {row['id']}: Unidade: {row['unit']}; Evento: entrega; "
+        sections['11'] = '\n'.join(f"Medição do item {row['id']} da PPU: Unidade: {row['unit']}; Evento: entrega; "
                                    f'Evidência: {criterion}; Aceite: conferência de {criterion}.' for row in items)
         section_sources['11'] = {'source': 'entrevista confirmada' if answer else 'pedido',
                                  'quote': answer or accepted[0][0].strip()}

@@ -42,7 +42,7 @@ _SCOPE_HEADERS = {
     'quantidade': 'amount', 'quantitativo': 'amount', 'qtd.': 'amount', 'quantidade estimada': 'amount',
 }
 _MEASUREMENT = re.compile(
-    r'^[ \t]*Medição do item[ \t]+(?P<item>[0-9][0-9a-z.]*)[ \t]*:[ \t]*'
+    r'^[ \t]*Medição do item[ \t]+(?P<item>[0-9][0-9a-z.]*)(?:[ \t]+da PPU)?[ \t]*:[ \t]*'
     r'Unidade[ \t]*:[ \t]*(?P<unit>[^;\r\n]*);[ \t]*'
     r'Evento[ \t]*:[ \t]*(?P<event>[^;\r\n]*);[ \t]*'
     r'Evidência[ \t]*:[ \t]*(?P<evidence>[^;\r\n]*);[ \t]*'

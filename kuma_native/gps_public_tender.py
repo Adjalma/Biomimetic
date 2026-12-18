@@ -151,6 +151,7 @@ def _calibration(evidence, items):
                                        'conforme o serviço, com ateste da fiscalização')
     qualification = evidence.clause('edital', '9.1.5', 'utilizar empregados habilitados')
     labor = evidence.clause('edital', '9.1.6', 'responsabilizar-se por todas as obrigações trabalhistas')
+    schedule = evidence.clause('edital', '9.1.16', 'prestar o serviço no horário')
     controls = evidence.clause('edital', '8.10', 'A gestão e a fiscalização')
     payment = evidence.clause('edital', '9.2.6', 'efetuar o pagamento ao Contratado')
     workforce = evidence.clause('edital', '9.1.1', 'executar os serviços conforme especificações')
@@ -164,7 +165,7 @@ def _calibration(evidence, items):
     source_ref = _rendered(revision, 'Edital final, Anexo I e Errata 01. A retificação do item 23 pertence ao '
                                      'fornecimento de bens. Esta minuta cobre somente o Grupo 1.')
     answers = {'1': [obj], '2': [group], '3': [source_ref], '4': [trace], '5': [place],
-               '7': [trace, deadline, exec_guarantee, warranty], '8': [qualification, trace], '9': [deadline],
+               '7': [trace, deadline, exec_guarantee, warranty], '8': [qualification, trace], '9': [deadline, schedule],
                '10': [subcontract], '11': [acceptance], '12': [labor, safety, workforce],
                '13': [controls, place, payment]}
     mappings = [('p1_estrutura','conteudo',trace,'7'), ('p3_checklist','a',group,'2'),
@@ -172,7 +173,7 @@ def _calibration(evidence, items):
                 ('p3_checklist','e',qualification,'8'), ('p3_checklist','i',exec_guarantee,'7'),
                 ('p3_checklist','j',place,'13'), ('p4_riscos_mo','1',workforce,'12'),
                 ('p4_riscos_mo','4',payment,'13'), ('p4_riscos_mo','11',subcontract,'10'),
-                ('p4_riscos_mo','12',labor,'12'), ('p4_riscos_mo','qualificacao',trace,'8')]
+                ('p4_riscos_mo','10',labor,'12'), ('p4_riscos_mo','12',labor,'12'), ('p4_riscos_mo','qualificacao',trace,'8')]
     return parcels, quantities, answers, mappings, False
 
 
@@ -195,6 +196,7 @@ def _drainage(evidence, items):
     prohibition = evidence.clause('edital', '8.5', 'Não praticar atos de ingerência')
     safety = evidence.clause('edital', '7.6', 'Manter durante a prestação de serviços')
     labor = evidence.clause('edital', '7.4', 'Responsabilizar-se por todos os encargos sociais')
+    consortium = evidence.clause('edital', '2.2.3.3', 'as empresas consorciadas serão responsáveis solidariamente')
     payment = evidence.clause('edital', '5.4', 'Os pagamentos deverão ocorrer através de crédito')
     staffing = evidence.clause('edital', '3.3.1', 'A comprovação de vínculo profissional')
     warranty = evidence.clause('edital', '11.1', 'A garantia das obrigações assumidas',
@@ -227,7 +229,7 @@ def _drainage(evidence, items):
                                      'no termo de referência.')
     answers = {'1': [scope], '2': [scope], '3': [source_ref], '4': [geo], '5': [place],
                '7': [geo, indicator, warranty, *products.values()], '8': [qualification, names], '9': [milestones],
-               '10': [subcontract], '11': [acceptance], '12': [labor, safety, staffing],
+               '10': [subcontract], '11': [acceptance], '12': [labor, safety, staffing, consortium],
                '13': [prohibition, supervision, interface, payment]}
     mappings = [('p1_estrutura','conteudo',geo,'7'), ('p3_checklist','a',scope,'2'),
                 ('p3_checklist','c',indicator,'7'), ('p3_checklist','d',safety,'12'),
@@ -277,6 +279,10 @@ def read_public_tender(*, family, contract, documents, records, items_source, co
               _rule('p5_especialista', 'precos', scope), _rule('p5_especialista', 'riscos', scope, operation='rollup')]
     if family == 'drenagem':
         rules += [_rule('p4_riscos_mo', key, spans['13'][0], section='13') for key in ('2', '9')]
+        labor, _, _, consortium = spans['12']
+        solidarity = _rule('p4_riscos_mo', '10', consortium, section='12')
+        solidarity['clauses'].append(_section_text([labor]))
+        rules.append(solidarity)
     source_data = {'contract': contract, 'family': family, 'documents': documents,
                    'records': records, 'items_source': items_source}
     revision = sha256(json.dumps(source_data, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
