@@ -111,6 +111,26 @@ def test_opinion_summary_describes_the_finding_with_its_own_evidence():
     assert span['quote'] in first['explanation']
 
 
+def test_evidence_prose_preserves_literal_facts_and_rebinds_ppu():
+    from kuma_native.gps_evidence_prose import prose_prompt, write_tender_prose
+    from kuma_native.gps_contract import gps_document_sha256
+
+    request = sample(['Inspeção A | 2 | UN', 'Inspeção B | 3 | UN'])
+    confirmed = {str(n): f'Dado confirmado {n}.' for n in range(1, 14) if n not in (6, 11)}
+    original = draft_long_demand(request, contract='FICT-TESTE', context=4096, count=count,
+                                 confirmed_sections=confirmed)
+    et = original['et']
+    sections = et['content']['sections']
+    source = [row['content'] for row in sections]
+    quantities = original['ppu']['document']['content']['ppu_items'].copy()
+    assert sections[1]['content'] in prose_prompt(sections)
+    write_tender_prose(original, 1)
+    assert [row['content'].split('\n\n', 1)[1] for row in sections] == source
+    assert original['ppu']['document']['content']['ppu_items'] == quantities
+    assert original['ppu']['source_et']['document_sha256'] == gps_document_sha256(et)
+    assert draft_review_packets(original)[1]['checks_passed']
+
+
 def test_measures_each_criterion_and_cites_conflicts_without_releasing_the_draft():
     result = draft(sample(['Inspeção A | 2 | KM', 'Inspeção B | 15 | KM']))
     sections = result['et']['content']['sections']

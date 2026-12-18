@@ -26,12 +26,13 @@ from .gps_audit_policy import AuditPolicy, apply_audit_policy, load_audit_polici
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
 from .gps_demand_review import draft_review_packets, review_packets
+from .gps_evidence_prose import prose_prompt, select_style
 from .gps_focused_audit import focused_gps_audit
 from .gps_finding_writer import quantity_explanation
 from .gps_contract import ET_SECTION_CODES, confirmed_gps_unit, gps_ppu_rows
 from .gps_interview import FIELDS as INTERVIEW_FIELDS
 from .gps_long_demand import draft_long_demand
-from .gps_public_tender import read_public_tender
+from .gps_public_tender import read_public_tender, render_public_tender_prose
 from .gps_tender_files import MAX_TENDER_FILE_BYTES, read_tender_files
 from .gps_opinion_writer import RANK, ROUTES, WORDING, checked_opinion, generate_opinions, opinion_prompt
 from .conditioned_procedure import ConditionedProcedure
@@ -401,7 +402,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                                          experimental_writer=True)
 
     @app.post('/v1/gps/demand/public-tender/files')
-    async def public_tender_files(request: Request, files: list[UploadFile] = File(...)):
+    async def public_tender_files(request: Request, files: list[UploadFile] = File(...), evidence_prose: bool = False):
         started = time.perf_counter()
         if not 3 <= len(files) <= 4:
             return api_error(422, 'Envie o edital, a revisão e os itens do PNCP, junto ao termo de referência quando separado.',
@@ -417,8 +418,19 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                        'Os arquivos não correspondem a um pacote com revisão validada.')
             return api_error(422, message, str(error))
         extracted = time.perf_counter()
-        result = await audit_public_tender(request, arguments, write_explanations=True, started=extracted)
+        result = await audit_public_tender(request, arguments, write_explanations=not evidence_prose, started=extracted)
         if isinstance(result, dict):
+            if evidence_prose:
+                prompt = prose_prompt(result['et']['content']['sections'])
+                writing_started = time.perf_counter()
+                style = await run_inference(request, select_style, request.app.state.runtime, prompt)
+                if style is None:
+                    return api_error(499, 'A chamada foi cancelada antes da redação.', 'request_cancelled')
+                await to_thread.run_sync(render_public_tender_prose, result, style)
+                written = time.perf_counter()
+                _render_evidence_notes(result['opinions'])
+                result['timing_ms']['evidence_prose'] = round((written - writing_started) * 1000, 2)
+                result['timing_ms']['writer'] = round((time.perf_counter() - written) * 1000, 2)
             result['tender'] = {'family': arguments['family'], 'contract': arguments['contract']}
             result['timing_ms']['file_extraction'] = round((extracted - started) * 1000, 2)
         return result

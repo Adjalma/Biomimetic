@@ -9,6 +9,7 @@ from .gps_audit_policy import AuditPolicy, apply_audit_policy
 from .gps_contract import canonical_gps_unit
 from .gps_long_demand import draft_long_demand
 from .gps_demand_review import draft_review_packets
+from .gps_evidence_prose import write_tender_prose
 from .public_procurement import SourceEvidence, pncp_items
 
 
@@ -272,7 +273,6 @@ def read_public_tender(*, family, contract, documents, records, items_source, co
     draft['evidence']['6']['official_items'] = {str(key): {field: asdict(span) for field, span in value.items()}
                                               for key, value in items.items() if key <= len(parcels)}
 
-    packets = draft_review_packets(draft, global_service=global_service)
     rules = [_rule(op, key, span, section=section) for op, key, span, section in mappings]
     rules += [_rule('p1_estrutura', number, values[0]) for number, values in spans.items()]
     scope = spans['2'][0]
@@ -307,12 +307,24 @@ def read_public_tender(*, family, contract, documents, records, items_source, co
     revision = sha256(json.dumps(source_data, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     policy = AuditPolicy(contract=contract, family=family, source='Edital e documentos oficiais',
                          procedures=revision + '\n' + '\n'.join(rule['rule_quote'] for rule in rules), rules=rules)
-    working = {'content': {'sections': [{**row, 'status': 'complete'} for row in draft['et']['content']['sections']]}}
-    apply_audit_policy(policy, working, packets)
-    draft.update(opinions=packets, source_revision=policy.digest, tender_basis={
+    draft.update(source_revision=policy.digest, tender_basis={
         'policy': policy.model_dump(exclude_none=True),
         'global_service': global_service,
         'items': [{'itemNumber': f'6.{key}', 'unit': items[key]['unit'].text,
                    'quantity': items[key]['quantity'].text} for key in range(1, len(parcels) + 1)],
     })
+    audit_tender_draft(draft, policy)
     return draft
+
+
+def audit_tender_draft(draft, policy):
+    basis = draft['tender_basis']
+    packets = draft_review_packets(draft, global_service=basis['global_service'])
+    working = {'content': {'sections': [{**row, 'status': 'complete'} for row in draft['et']['content']['sections']]}}
+    apply_audit_policy(policy, working, packets)
+    draft['opinions'] = packets
+
+
+def render_public_tender_prose(draft, style):
+    write_tender_prose(draft, style)
+    audit_tender_draft(draft, AuditPolicy.model_validate(draft['tender_basis']['policy']))
