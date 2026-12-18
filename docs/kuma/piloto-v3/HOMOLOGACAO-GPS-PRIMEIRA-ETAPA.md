@@ -554,3 +554,34 @@ outro documento, ou um título que identifica mais de um documento, é
 rejeitada. O hash do contexto continua vinculando a execução à revisão
 de origem. A aplicabilidade do procedimento à demanda precisa ser
 confirmada antes de autorizar a política.
+
+### Busca de procedimentos no GPS
+
+A cópia local do GPS continha 268 arquivos nas pastas de dados das duas
+instalações examinadas. A deduplicação por SHA-256 deixou 69 arquivos
+distintos nos formatos TXT, PDF, DOCX, XLSX e XLSM. O catálogo local
+continha o Checklist 43-B. A busca pelo PP-1PBR-00230 encontrou dois
+anexos de SMS em pacotes de outros contratos. Eles têm escopos próprios.
+O PE-1PBR-00449 aparece como referência em três arquivos, sem o texto
+integral do padrão. As ocorrências de calibração e drenagem estavam em
+especificações, respostas de ensaio ou no catálogo de famílias. Faltam
+os procedimentos técnicos aplicáveis aos dois casos e a confirmação de
+sua vigência. A consulta ao catálogo remoto redirecionou para o acesso
+autenticado da homologação.
+
+Em cada demanda, 22 de 43 critérios foram resolvidos no ensaio com as
+fontes atuais. Para os demais, o quadro indica o que falta conferir.
+
+| Parecer | Critérios pendentes | Evidência necessária |
+|---|---:|---|
+| Estrutura | 1 | Procedimento técnico aplicável e conteúdo mínimo da modalidade |
+| Quantitativos | 0 | ET, PPU e medição conferidas por cálculo |
+| Checklist | 6 | Indicadores, categorização de risco e requisitos de SMS, qualificações, documentos aplicáveis, garantias e interfaces confirmadas |
+| Riscos trabalhistas | 13 | Revisão vigente do PE-1PBR-00449 e condições de execução da demanda |
+| Especialista | 1 | Consolidação das verificações técnicas e documentais anteriores |
+
+Na calibração, o procedimento precisa sustentar a rastreabilidade, a
+faixa, as tolerâncias e o aceite. Na drenagem, deve sustentar o método,
+a referência geoespacial e o aceite por segmento. Para SMS, a fonte
+aplicável é a revisão vigente do PP-1PBR-00230 com a categorização da
+demanda. Os anexos históricos servem para localizar as referências.
