@@ -48,5 +48,21 @@
       "held_out_inference_seconds": 9.667
     }
   },
-  "decision": "Preservar o checkpoint atual. A divisão por tarefa ganhou neste teste controlado. Falta confirmar a seleção da tarefa a partir de texto real, testar redações inéditas com casos fora do conjunto de seis tarefas e medir retenção e o fluxo normal do GPS antes de promover novos pesos."
+  "decision": "Preservar o checkpoint atual. A divisão por tarefa ganhou neste teste controlado. Falta confirmar a seleção da tarefa a partir de texto real, testar redações inéditas com casos fora do conjunto de seis tarefas e medir retenção e o fluxo normal do GPS antes de promover novos pesos.",
+  "candidate_reproduction": {
+    "version": 384734933,
+    "notebook_version": 10,
+    "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu/log?scriptVersionId=384734933",
+    "full_notebook_seconds": 235.6,
+    "encoding_seconds": 5.507,
+    "adapter_training_seconds": 1.831,
+    "held_out_inference_seconds": 8.733,
+    "held_out_correct": 36,
+    "parent_sha256": "8f41d005e83065848c9b88d74dad1a44b6ed7ed80dc2e16bf587538f22cc895c",
+    "candidate": {
+      "file": "sequential_specialized.pt",
+      "sha256": "9926a8b699f6acb5b6f75fc6f30282655aea40cc9ca77065a8a51d7d35114e19"
+    },
+    "promotion": "Candidata para teste. Pesos originais preservados."
+  }
 }
