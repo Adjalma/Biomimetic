@@ -585,3 +585,20 @@ faixa, as tolerâncias e o aceite. Na drenagem, deve sustentar o método,
 a referência geoespacial e o aceite por segmento. Para SMS, a fonte
 aplicável é a revisão vigente do PP-1PBR-00230 com a categorização da
 demanda. Os anexos históricos servem para localizar as referências.
+
+### Verificação integral com procedimentos fictícios
+
+A consolidação do especialista agora aguarda a avaliação de todos os
+critérios, independentemente da ordem dos pareceres. A suíte nativa
+passou com 361 testes. Em um ensaio separado, cada uma das duas demandas
+recebeu um procedimento fictício completo para verificar o fluxo da
+entrevista, da ET, da PPU e dos cinco pareceres na API local.
+
+O cliente do GPS concluiu cinco pareceres com citações em cada caso.
+Calibração teve 73 parcelas e auditoria em 15,54 s. Drenagem teve 84
+parcelas e auditoria em 13,06 s. Em ambos, retirar a cláusula de SMS
+produziu um achado no checklist e bloqueou o encaminhamento. Alterar
+a revisão do procedimento deixou os pareceres sem verificação normativa.
+A homologação com os procedimentos vigentes do GPS continua pendente.
+
+[Relatório do ensaio](extracao-gps/calibracao-drenagem-auditoria-integral-ficticia.json)
