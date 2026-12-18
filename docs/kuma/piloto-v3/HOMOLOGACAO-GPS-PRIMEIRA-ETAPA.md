@@ -495,6 +495,11 @@ um perfil local separado e associe o adaptador ao mesmo perfil.
 [Complemento privado](https://www.kaggle.com/datasets/adjalmaaguiar/kuma-500m-v3-complemento-de-pesquisa) ·
 [Validação da reconstrução](transferencia-familias/validacao-reconstrucao.json)
 
+No reteste de recuperação de 18/12, os dois arquivos recuperados
+coincidiram com seus hashes de origem e a reconstrução em CPU conferiu
+os 111 tensores em 6,45 s. O SHA-256 da cópia serializada ficou em
+`c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986`.
+
 Se só o checkpoint for recuperado, o experimento abaixo recria um
 adaptador sequencial e um Reptile sobre a mesma base. A reserva é comum
 aos dois métodos. Guarde os resultados e os pesos no armazenamento
