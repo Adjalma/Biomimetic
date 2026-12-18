@@ -145,6 +145,10 @@ def _calibration(evidence, items):
     trace = evidence.passage('edital', 'Calibração RBC (Rede Brasileira de Calibração) Conjunto',
                              'acreditação da Cgcre/Inmetro.')
     place = evidence.passage('edital', 'Atendimento In Loco:', 'Recursos Hídricos (LABRH/UEPG).')
+    context = evidence.passage('edital', '3.1 A solução proposta para a presente contratação',
+                               'Trabalho e Plano de Aplicação dos recursos.')
+    service_regime = evidence.passage('edital', 'Forma de Execução: Sob demanda', 'chamados técnicos do LABRH/UEPG.')
+    remedies = evidence.clause('edital', '8.4', 'Os produtos ou serviços poderão ser rejeitados')
     deadline = evidence.clause('edital', '8.2.1', 'Os serviços de calibração')
     acceptance = evidence.clause('edital', '8.2.3', 'O recebimento definitivo dos serviços')
     acceptance = _rendered(acceptance, 'Laudos de manutenção e certificados de calibração com selo RBC/Cgcre, '
@@ -164,8 +168,11 @@ def _calibration(evidence, items):
     group = evidence.passage('edital', 'GRUPO 1 - SERVIÇOS TÉCNICOS DE MANUTENÇÃO', 'CORRETIVA E CALIBRAÇÃO')
     source_ref = _rendered(revision, 'Edital final, Anexo I e Errata 01. A retificação do item 23 pertence ao '
                                      'fornecimento de bens. Esta minuta cobre somente o Grupo 1.')
-    answers = {'1': [obj], '2': [group], '3': [source_ref], '4': [trace], '5': [place],
-               '7': [trace, deadline, exec_guarantee, warranty], '8': [qualification, trace], '9': [deadline, schedule],
+    answers = {'1': [context], '2': [group, _rendered(obj, 'O Grupo 1 cobre manutenção preventiva, corretiva e '
+               'calibração metrológica dos instrumentos do LABRH. O ensaio de proficiência do item 13 '
+               'e o fornecimento de bens ficam fora desta minuta.')], '3': [source_ref], '4': [trace], '5': [place],
+               '7': [trace, deadline, remedies, exec_guarantee, warranty], '8': [qualification, trace],
+               '9': [service_regime, deadline, schedule],
                '10': [subcontract], '11': [acceptance], '12': [labor, safety, workforce],
                '13': [controls, place, payment]}
     mappings = [('p1_estrutura','conteudo',trace,'7'), ('p3_checklist','a',group,'2'),
@@ -283,6 +290,18 @@ def read_public_tender(*, family, contract, documents, records, items_source, co
         solidarity = _rule('p4_riscos_mo', '10', consortium, section='12')
         solidarity['clauses'].append(_section_text([labor]))
         rules.append(solidarity)
+    else:
+        safety = spans['12'][1]
+        sms = _rule('p3_checklist', 'd', safety, operation='reference_required')
+        sms['required_reference'] = 'Avaliação de riscos e requisitos de SMS aplicáveis à execução no LABRH. O edital descreve verificações de segurança dos equipamentos.'
+        rules.append(sms)
+    for key, reference in (
+        ('3', 'Cláusula que confirme se há dedicação exclusiva da equipe.'),
+        ('6', 'Regra aplicável ao controle da jornada individual da equipe.'),
+        ('7', 'Documento que confirme a exigência ou dispensa de treinamento exclusivo.'),
+    ):
+        rule = _rule('p4_riscos_mo', key, spans['9'][0], operation='reference_required')
+        rules.append({**rule, 'required_reference': reference})
     source_data = {'contract': contract, 'family': family, 'documents': documents,
                    'records': records, 'items_source': items_source}
     revision = sha256(json.dumps(source_data, ensure_ascii=False, sort_keys=True).encode()).hexdigest()

@@ -358,7 +358,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 packet = packets[route]
                 packet['explanation'] = checked_opinion(route, text, packet['evidence']['quote'])
 
-    async def audit_public_tender(request, arguments, *, write_explanations, started):
+    async def audit_public_tender(request, arguments, *, write_explanations, started, experimental_writer=False):
         context = request.app.state.runtime.model.cfg.context
         try:
             draft = await to_thread.run_sync(lambda: read_public_tender(**arguments, context=context,
@@ -367,7 +367,10 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             return api_error(422, 'O edital ou um anexo requer conferência antes de gerar a minuta.', str(error))
         checked = time.perf_counter()
         if write_explanations:
-            await explain_packets(request, draft['opinions'], arguments['family'])
+            if experimental_writer:
+                await explain_packets(request, draft['opinions'], arguments['family'])
+            else:
+                _render_tender_notes(draft['opinions'])
         draft['timing_ms'] = {'read_draft_and_checks': round((checked - started) * 1000, 2),
                               'writer': round((time.perf_counter() - checked) * 1000, 2)}
         return draft
@@ -375,7 +378,8 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
     @app.post('/v1/gps/demand/public-tender')
     async def public_tender(body: PublicTenderRequest, request: Request):
         return await audit_public_tender(request, body.model_dump(exclude={'write_explanations'}),
-                                         write_explanations=body.write_explanations, started=time.perf_counter())
+                                         write_explanations=body.write_explanations, started=time.perf_counter(),
+                                         experimental_writer=True)
 
     @app.post('/v1/gps/demand/public-tender/files')
     async def public_tender_files(request: Request, files: list[UploadFile] = File(...)):
