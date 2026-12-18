@@ -53,6 +53,11 @@ Em **Repositório → Documentos**, use **Conferir parcela com a Kuma** para
 testar uma linha da seção 6 com a revisão e a evidência registradas.
 [Primeira etapa da homologação](HOMOLOGACAO-GPS-PRIMEIRA-ETAPA.md)
 
+A busca semântica da branch de teste também pode usar a Kuma. Atualize
+ambos os repositórios e reconstrua o índice de referências do GPS. A API
+publica `/v1/embeddings` e identifica o encoder utilizado em `/v1/models`.
+O GPS mantém os índices separados por encoder e checkpoint.
+
 ## Capacidade da versão atual
 
 A API da v3 aceita o formato de geração textual que o GPS já usa. A janela

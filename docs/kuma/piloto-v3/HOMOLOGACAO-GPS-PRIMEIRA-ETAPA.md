@@ -56,3 +56,40 @@ com exclusão e aceite. O GPS pode enviar cada atividade ou subtópico com
 suas evidências selecionadas e registrar a origem da revisão. A geração
 livre das 13 seções, os cinco pareceres e a exportação ainda estão por
 validar com a Kuma.
+
+## Busca local e primeiro ensaio de cláusula
+
+Em um acervo de 12 referências fictícias, a API do GPS indexou vetores
+de 1.536 dimensões produzidos pelo encoder real da 500M v3. A busca
+reabriu o índice após reiniciar a instância do indexador. As consultas
+literais encontraram 12/12 referências em primeiro lugar. Nas paráfrases,
+o resultado ficou em 3/12 em primeiro lugar e 6/12 entre os três primeiros.
+O ensaio executou sem chamadas ao provedor corporativo de embeddings.
+
+Em seis pedidos de redação livre com fontes curtas de 240 a 246 tokens,
+nenhuma resposta preservou a quantidade, a exclusão e a evidência de
+aceite pedidas. As seis respostas terminaram normalmente. Esse resultado
+mede fidelidade da geração em uma tarefa curta. Cada caso permanece como
+controle para uma candidata treinada com exemplos de cláusulas técnicas.
+Os pesos da v3 não foram alterados.
+
+[Busca local](extracao-gps/busca-local-referencias-ficticias.json) ·
+[Redação de cláusula](extracao-gps/redacao-clausula-tres-fatos.json)
+
+### Candidatas com redação vinculada à evidência
+
+Com os pesos-base congelados, quatro adaptadores receberam 24 exemplos
+fictícios e 64 atualizações cada. A comparação cruzou treinamento
+sequencial e Reptile com duas capacidades do adaptador residual. O teste
+usou seis famílias e uma ordem de campos reservadas. As variantes
+sequenciais acertaram 6/6 com 56.064 e 111.360 parâmetros treináveis.
+O modelo sem o adaptador e as duas variantes Reptile ficaram em 0/6.
+
+O ensaio forneceu a quantidade, a exclusão e o aceite em campos já
+verificados e limitou o resultado a duas formulações. Os valores entram
+no texto por vínculo com a fonte. Esses resultados medem a composição
+com evidência pronta. A candidata menor segue para avaliação com fontes
+concorrentes e controles de retenção. O serviço do GPS continua com o
+checkpoint aprovado no piloto.
+
+[Resultados da comparação](extracao-gps/comparacao-redator-tres-fatos.json)

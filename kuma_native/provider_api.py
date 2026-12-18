@@ -15,14 +15,17 @@ from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 import torch
+from torch.nn.functional import normalize
 import uvicorn
 
 from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
+from .evidence_learning import features
 from .gps_parcel import extract_gps_parcel
 
 
 MODEL_ID = "kuma-500m-v3"
+EMBEDDING_FORMAT = "kuma-encoder-mean-last-v1"
 logger = logging.getLogger(__name__)
 
 
@@ -42,6 +45,13 @@ class CompletionRequest(BaseModel):
     temperature: float = Field(default=0.0, ge=0, le=2)
     stream: Literal[False] = False
     reasoning_effort: Literal["none"] = "none"
+
+
+class EmbeddingRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    model: str
+    input: str | list[str] = Field(min_length=1)
 
 
 class ParcelSource(BaseModel):
@@ -92,9 +102,36 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
     async def invalid_request(_request: Request, _error: RequestValidationError):
         return api_error(400, "Os campos informados não seguem o esquema da API da Kuma.", "invalid_request")
 
+    def embedding_space(request: Request) -> str:
+        return f"{EMBEDDING_FORMAT}:{request.app.state.checkpoint_sha256}"
+
     @app.get("/v1/models")
-    def models():
-        return {"object": "list", "data": [{"id": MODEL_ID, "object": "model", "owned_by": "kuma"}]}
+    def models(request: Request):
+        return {"object": "list", "data": [{
+            "id": MODEL_ID, "object": "model", "owned_by": "kuma",
+            "embedding_space": embedding_space(request),
+        }]}
+
+    @app.post("/v1/embeddings")
+    def embeddings(body: EmbeddingRequest, request: Request):
+        if body.model != MODEL_ID:
+            return api_error(404, "Selecione o modelo kuma-500m-v3.", "model_not_found")
+        inputs = [body.input] if isinstance(body.input, str) else body.input
+        if len(inputs) > 32 or any(not item.strip() for item in inputs):
+            return api_error(400, "Envie de 1 a 32 textos não vazios.", "invalid_input")
+        runtime = request.app.state.runtime
+        sizes = [len(item.encode("utf-8")) + 1 for item in inputs]
+        if max(sizes) > runtime.model.cfg.context:
+            return api_error(400, "Um texto excede a janela do encoder.", "context_length_exceeded")
+        data = []
+        for index, item in enumerate(inputs):
+            with runtime.lock, runtime.model.active("encoder"), torch.inference_mode():
+                hidden = features(runtime.model, item)
+                vector = normalize(torch.cat((hidden.mean(0), hidden[-1])), dim=0)
+            data.append({"object": "embedding", "index": index, "embedding": vector.tolist()})
+        return {"object": "list", "data": data, "model": MODEL_ID,
+                "embedding_space": embedding_space(request),
+                "usage": {"prompt_tokens": sum(sizes), "total_tokens": sum(sizes)}}
 
     @app.post("/v1/gps/et/parcel")
     def parcel(body: ParcelRequest):

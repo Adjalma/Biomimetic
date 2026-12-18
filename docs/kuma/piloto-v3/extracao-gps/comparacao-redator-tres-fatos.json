@@ -1,0 +1,102 @@
+{
+  "fictional": true,
+  "checkpoint_sha256": "1586964b1bf7f67af02d27d2bdc9b3fefc85626a4eb3cf99cdb17ee2fe036fa7",
+  "train": 24,
+  "holdout": 6,
+  "updates_per_candidate": 64,
+  "promoted": false,
+  "baseline": [
+    " O a",
+    " O a",
+    " O a",
+    " A",
+    " O a",
+    " A"
+  ],
+  "candidates": {
+    "24-sequential": {
+      "parameters": 56064,
+      "loss": 0.033,
+      "accepted": 6,
+      "drafts": [
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A]."
+      ],
+      "rendered": [
+        "Execute 6 turmas. Exclua deslocamento dos alunos do escopo e aceite a entrega mediante lista de presença assinada.",
+        "Execute 9 relatórios. Exclua locação de equipamentos do escopo e aceite a entrega mediante laudo técnico homologado.",
+        "Execute 4 ensaios. Exclua substituição de bombas do escopo e aceite a entrega mediante certificado de calibração.",
+        "Execute 12 inspeções. Exclua reparo de juntas do escopo e aceite a entrega mediante ficha de verificação assinada.",
+        "Execute 8 coletas. Exclua transporte de reagentes do escopo e aceite a entrega mediante registro de cadeia de custódia.",
+        "Execute 3 vistorias. Exclua pintura das estruturas do escopo e aceite a entrega mediante ata de vistoria aprovada."
+      ]
+    },
+    "24-reptile": {
+      "parameters": 56064,
+      "loss": 0.1985,
+      "accepted": 0,
+      "drafts": [
+        " Execute [Q]. Exclua [S].",
+        " Execute [Q]. Exclua [S].",
+        " Execute [Q]. Exclua [S].",
+        " Execute [Q]. Exclua [S].",
+        " Execute [Q]. Exclua [S].",
+        " Execute [Q]. Exclua [S]."
+      ],
+      "rendered": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "48-sequential": {
+      "parameters": 111360,
+      "loss": 0.0115,
+      "accepted": 6,
+      "drafts": [
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A].",
+        " Execute [Q]. Exclua [S] do escopo e aceite a entrega mediante [A]."
+      ],
+      "rendered": [
+        "Execute 6 turmas. Exclua deslocamento dos alunos do escopo e aceite a entrega mediante lista de presença assinada.",
+        "Execute 9 relatórios. Exclua locação de equipamentos do escopo e aceite a entrega mediante laudo técnico homologado.",
+        "Execute 4 ensaios. Exclua substituição de bombas do escopo e aceite a entrega mediante certificado de calibração.",
+        "Execute 12 inspeções. Exclua reparo de juntas do escopo e aceite a entrega mediante ficha de verificação assinada.",
+        "Execute 8 coletas. Exclua transporte de reagentes do escopo e aceite a entrega mediante registro de cadeia de custódia.",
+        "Execute 3 vistorias. Exclua pintura das estruturas do escopo e aceite a entrega mediante ata de vistoria aprovada."
+      ]
+    },
+    "48-reptile": {
+      "parameters": 111360,
+      "loss": 0.406,
+      "accepted": 0,
+      "drafts": [
+        " O escopo prevê [Q].",
+        " O escopo prevê [Q].",
+        " O escopo prevê [Q].",
+        " O escopo prevê [Q].",
+        " O escopo prevê [Q].",
+        " O escopo prevê [Q]."
+      ],
+      "rendered": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+}
