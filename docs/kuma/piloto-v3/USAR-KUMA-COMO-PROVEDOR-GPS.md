@@ -28,7 +28,7 @@ deve mostrar `kuma-500m-v3`.
 
 ## 2. Configure o GPS de teste
 
-Use a branch [integration/gps-kuma-pilot](https://github.com/Adjalma/gps-data-pilot/tree/integration/gps-kuma-pilot)
+Use a branch [integration/kuma-homologacao](https://github.com/Adjalma/gps-data-pilot/tree/integration/kuma-homologacao)
 na cópia do GPS que você usa para testes. No arquivo de configuração
 dessa instalação, atualize estas chaves. Na versão instalada pelo
 executável o padrão é `%LOCALAPPDATA%\GPS\config.env`. No desenvolvimento
@@ -48,6 +48,10 @@ Reinicie o GPS e entre com sua conta regular. Em **Configurações de IA**,
 confira se aparece **Kuma local** como conectada. Abra **Nova demanda** para
 testar o fluxo normal. O GPS usa a conexão também nas chamadas de geração e
 auditoria que passam pelo provedor configurado.
+
+Em **Repositório → Documentos**, use **Conferir parcela com a Kuma** para
+testar uma linha da seção 6 com a revisão e a evidência registradas.
+[Primeira etapa da homologação](HOMOLOGACAO-GPS-PRIMEIRA-ETAPA.md)
 
 ## Capacidade da versão atual
 

@@ -35,15 +35,11 @@ def _item_draft(item, scope, priced_quotes):
     return row, issues
 
 
-def draft_gps_ppu(et_payload, *, et_version, ppu_id, ppu_updated_at):
-    """Read a named approved ET revision and return a local draft."""
+def approved_et_scope(et_payload, *, et_version):
+    """Bind explicitly structured scope and flag rows from priced tables."""
     et, snapshot = select_gps_snapshot(et_payload, **et_version)
     if et['document_type'] not in ('ET', 'especificacao_tecnica'):
         raise DocumentReview('gps_draft_needs_et')
-    if (not isinstance(ppu_id, str) or not ppu_id.strip() or ppu_id == snapshot['id']
-        or not isinstance(ppu_updated_at, str) or not ppu_updated_at.strip()):
-        raise DocumentReview('gps_invalid_ppu_draft_revision')
-    contract = _contract_number(et)
     content = et['content']
     scope = et_activity_items(content, snapshot['source'])
     if not scope:
@@ -60,6 +56,16 @@ def draft_gps_ppu(et_payload, *, et_version, ppu_id, ppu_updated_at):
         for index, _, heading in _scope_table_rows(visible):
             if inspect_answer('', heading, '')['price_column_detected']:
                 priced_quotes.add((ref, visible[index]))
+    return et, snapshot, scope, priced_quotes
+
+
+def draft_gps_ppu(et_payload, *, et_version, ppu_id, ppu_updated_at):
+    """Read a named approved ET revision and return a local draft."""
+    et, snapshot, scope, priced_quotes = approved_et_scope(et_payload, et_version=et_version)
+    if (not isinstance(ppu_id, str) or not ppu_id.strip() or ppu_id == snapshot['id']
+        or not isinstance(ppu_updated_at, str) or not ppu_updated_at.strip()):
+        raise DocumentReview('gps_invalid_ppu_draft_revision')
+    contract = _contract_number(et)
     rows, findings = [], []
     for item, evidence in scope.items():
         row, issues = _item_draft(item, evidence, priced_quotes)

@@ -3,9 +3,10 @@
 from argparse import ArgumentParser
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 from uuid import uuid4
 import json
+import logging
 import time
 
 from fastapi import FastAPI, Request
@@ -17,9 +18,12 @@ import torch
 import uvicorn
 
 from .unified import UnifiedKuma
+from .document_evidence import DocumentReview
+from .gps_parcel import extract_gps_parcel
 
 
 MODEL_ID = "kuma-500m-v3"
+logger = logging.getLogger(__name__)
 
 
 class Message(BaseModel):
@@ -38,6 +42,22 @@ class CompletionRequest(BaseModel):
     temperature: float = Field(default=0.0, ge=0, le=2)
     stream: Literal[False] = False
     reasoning_effort: Literal["none"] = "none"
+
+
+class ParcelSource(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    id: str = Field(min_length=1, max_length=128)
+    updated_at: str = Field(min_length=1, max_length=64)
+    document_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+
+
+class ParcelRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    document: dict[str, Any]
+    source: ParcelSource
+    item: str = Field(min_length=1, max_length=32)
 
 
 def format_prompt(messages: list[Message]) -> str:
@@ -62,6 +82,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
             raise ValueError("Use um perfil Kuma 500M v3.")
         torch.set_num_threads(threads)
         app.state.runtime = UnifiedKuma.from_profile(profile, settings, device=device)
+        app.state.checkpoint_sha256 = settings["checkpoint_sha256"]
         yield
 
     app = FastAPI(title="Kuma 500M v3", lifespan=lifespan)
@@ -69,11 +90,21 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
 
     @app.exception_handler(RequestValidationError)
     async def invalid_request(_request: Request, _error: RequestValidationError):
-        return api_error(400, "Envie mensagens de texto e stream=false.", "invalid_request")
+        return api_error(400, "Os campos informados não seguem o esquema da API da Kuma.", "invalid_request")
 
     @app.get("/v1/models")
     def models():
         return {"object": "list", "data": [{"id": MODEL_ID, "object": "model", "owned_by": "kuma"}]}
+
+    @app.post("/v1/gps/et/parcel")
+    def parcel(body: ParcelRequest):
+        source = body.source
+        version = {"expected_id": source.id, "expected_updated_at": source.updated_at,
+                   "expected_document_sha256": source.document_sha256, "source": source.id}
+        try:
+            return extract_gps_parcel(body.document, et_version=version, item=body.item)
+        except DocumentReview as error:
+            return api_error(409, "Revise a parcela ou a versão da ET selecionada.", str(error))
 
     @app.post("/v1/chat/completions")
     def completions(body: CompletionRequest, request: Request):
@@ -83,10 +114,14 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
             return api_error(400, "Informe a última mensagem do usuário.", "invalid_messages")
 
         runtime = request.app.state.runtime
+        received = time.perf_counter()
         prompt = format_prompt(body.messages)
         prompt_tokens = len(prompt.encode("utf-8")) + 1
         available = runtime.model.cfg.context - prompt_tokens
         if available < min(128, body.max_tokens):
+            logger.info("kuma_completion model=%s checkpoint=%s input=%d requested=%d context=%d outcome=context_limit",
+                        MODEL_ID, request.app.state.checkpoint_sha256, prompt_tokens, body.max_tokens,
+                        runtime.model.cfg.context)
             return api_error(
                 400,
                 f"Context length da Kuma excedido. Limite de {runtime.model.cfg.context} tokens de byte "
@@ -95,18 +130,27 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
             )
         limit = min(body.max_tokens, available)
         with runtime.lock, runtime.model.active("generator"):
+            inference_started = time.perf_counter()
             answer, ended = runtime.model.complete(prompt, limit, valid_utf8=True, temperature=body.temperature)
+        completion_tokens = len(answer.encode("utf-8"))
+        finish_reason = ("stop" if ended else "length") if answer.strip() else "empty"
+        logger.info(
+            "kuma_completion model=%s checkpoint=%s input=%d requested=%d output=%d budget=%d "
+            "queue_ms=%.0f inference_ms=%.0f outcome=%s",
+            MODEL_ID, request.app.state.checkpoint_sha256, prompt_tokens, body.max_tokens, completion_tokens,
+            limit, (inference_started - received) * 1000, (time.perf_counter() - inference_started) * 1000,
+            finish_reason,
+        )
         if not answer.strip():
             return api_error(502, "A Kuma devolveu uma resposta vazia.", "empty_completion")
 
-        completion_tokens = len(answer.encode("utf-8"))
         return {
             "id": f"chatcmpl-{uuid4().hex}",
             "object": "chat.completion",
             "created": int(time.time()),
             "model": MODEL_ID,
             "choices": [{"index": 0, "message": {"role": "assistant", "content": answer},
-                         "finish_reason": "stop" if ended else "length"}],
+                         "finish_reason": finish_reason}],
             "usage": {"prompt_tokens": prompt_tokens, "completion_tokens": completion_tokens,
                       "total_tokens": prompt_tokens + completion_tokens},
         }
@@ -125,6 +169,8 @@ def main():
         parser.error("--threads deve ser maior que zero.")
     if not 1 <= args.port <= 65535:
         parser.error("--port deve estar entre 1 e 65535.")
+    logger.setLevel(logging.INFO)
+    logger.addHandler(logging.StreamHandler())
     uvicorn.run(create_app(args.profile, threads=args.threads, device=args.device), host="127.0.0.1", port=args.port)
 
 

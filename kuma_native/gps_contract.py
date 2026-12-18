@@ -130,13 +130,14 @@ def gps_sections(content):
         if isinstance(rows, dict):
             if any(not isinstance(value,dict) for value in rows.values()):
                 raise DocumentReview('gps_invalid_document')
-            rows = [{**row,'number':row.get('number',key),'section_key':key} for key,row in rows.items()]
+            rows = [{**row, 'number': row.get('number', row.get('sectionNumber', key)), 'section_key': key}
+                    for key, row in rows.items()]
         if rows is None:
             continue
         representations[name] = rows
     for row in _list(representations, *aliases):
-        explicit = str(row.get('number','')).strip()
-        code = row.get('section_key',row.get('id'))
+        explicit = str(row.get('number', row.get('sectionNumber', ''))).strip()
+        code = row.get('section_key', row.get('id', row.get('sectionId')))
         number = _SECTION_NUMBERS.get(explicit,explicit)
         if isinstance(code,str) and code in _SECTION_NUMBERS:
             by_code = _SECTION_NUMBERS[code]

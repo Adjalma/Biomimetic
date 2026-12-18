@@ -68,14 +68,15 @@ def _incorporated_activities(sections, scope_items):
     for ref, texts in sections.items():
         if ref.split('.')[0] != '6' or len(texts) != 1:
             continue
-        for line in gps_evidence_lines(texts[0]):
+        text, = texts
+        for line in gps_evidence_lines(text):
             quote = line.strip()
             match = _INCORPORATED_ACTIVITY.fullmatch(quote)
             if match is None:
                 continue
             parent = str(_key(match['parent']))
             if parent in scope_items:
-                activity = _normalized(match['activity']).casefold()
+                activity = _service_description(match['activity'])
                 by_activity[activity].setdefault(parent, (ref, quote))
     return by_activity
 
@@ -186,7 +187,7 @@ def audit_gps_workflow(et_payload, ppu_payload, *, et_version, ppu_version):
             add(status,et_source if source else ppu_source,ref,item,action=action,**details)
         if proposal is not None and status == 'unanchored_item':
             description = proposal.get('description')
-            if isinstance(description, str) and (match := incorporated.get(_normalized(description).casefold())):
+            if isinstance(description, str) and (match := incorporated.get(_service_description(description))):
                 if len(match) == 1:
                     (parent, (ref, quote)), = match.items()
                     add('incorporated_activity_separate_ppu', et_source, ref, item, parent_item=parent, quote=quote,
