@@ -1,3 +1,6 @@
+import pytest
+
+from kuma_native.gps_audit_policy import AuditPolicy, apply_audit_policy, load_audit_policies
 from kuma_native.gps_demand_review import draft_review_packets
 from kuma_native.gps_long_demand import draft_long_demand
 
@@ -91,3 +94,56 @@ def test_parcel_unit_alone_does_not_exclude_an_explicit_post_in_the_et():
     result['et']['content']['sections'][11]['content'] = 'O posto de serviço deve estar disponível nas instalações.'
     opinions = draft_review_packets(result)
     assert next(row for row in opinions[3]['criteria'] if row['id'] == 'postos')['result'] == 'pending'
+
+
+@pytest.mark.parametrize(('family', 'contract', 'parcels', 'unit', 'quantity', 'difference'), [
+    ('calibração', 'FICT-CAL-73', 73, 'UN', '2', '996 unidades'),
+    ('drenagem', 'FICT-DRE-84', 84, 'M', '30,5', '967,5 M'),
+])
+def test_long_demands_require_revision_specific_evidence_for_all_five_opinions(
+    tmp_path, family, contract, parcels, unit, quantity, difference,
+):
+    message = (f'Preciso contratar {family} na Unidade Norte, em 180 dias.\n'
+               'Pintura fica fora do escopo.\nEntregas mensuráveis:\n' +
+               '\n'.join(f'Execução de {family} no segmento {i:03d} da Unidade Norte | {quantity} | {unit}'
+                         for i in range(1, parcels + 1)))
+    options = {'contract': contract, 'context': 4096, 'count': count}
+    initial = draft_long_demand(message, **options, confirmed_sections={})
+    assert '11' in initial['pending']
+    answers = {key: f'Condição da seção {key} confirmada para {family}.' for key in initial['pending']}
+    answers['11'] = 'Relatório assinado pelo responsável técnico.'
+    result = draft_long_demand(message, **options, confirmed_sections=answers)
+    assert not result['pending'] and not result['unresolved']
+    assert len(result['plan']['parts']) > 1
+    assert len(result['et']['content']['sections']) == 13
+    items = result['ppu']['document']['content']['ppu_items']
+    assert len(items) == parcels and all(item['unit'] == unit for item in items)
+
+    quote = 'Para concluir SMS, confira o padrão integral de segurança.'
+    quantitative_rule = 'Confira cada parcela entre a ET, a PPU e o critério de medição.'
+    policy = AuditPolicy(contract=contract, family=family, source='Protocolo de teste fictício',
+                         procedures=f'{quantitative_rule}\n{quote}',
+                         rules=[{'opinion': 'p2_quantitativos', 'criterion': criterion, 'rule_quote': quantitative_rule,
+                                 'operation': 'existing_check'} for criterion in ('vinculos', 'prazo')] + [
+                             {'opinion': 'p3_checklist', 'criterion': 'd', 'rule_quote': quote,
+                              'operation': 'reference_required', 'required_reference': 'Padrão fictício de segurança'}])
+    path = tmp_path / 'policy.json'
+    path.write_text(policy.model_dump_json(), encoding='utf-8')
+    policies = load_audit_policies([path])
+    assert policies.get(('0' * 64, family, contract)) is None
+    assert policies.get((policy.digest, family, 'FICT-OUTRA')) is None
+
+    packets = draft_review_packets(result)
+    apply_audit_policy(policies[policy.digest, family, contract], result['et'], packets)
+    assert len(packets) == 5
+    assert [packet['id'] for packet in packets if packet['status'] == 'complete'] == ['p2_quantitativos']
+    assert f'{parcels} vínculos' in packets[1]['criteria'][0]['conclusion']
+    assert {span['ref'] for span in packets[1]['criteria'][0]['evidence']} == {'6', '11'}
+    sms = next(row for row in packets[2]['criteria'] if row['id'] == 'd')
+    assert sms['result'] == 'pending' and sms['rule']['quote'] == quote
+
+    items[0]['quantity'] = '998'
+    packets = draft_review_packets(result)
+    finding = next(row for row in packets[1]['findings'] if row['code'] == 'quantity_conflict')
+    assert finding['calculation']['difference'] == difference
+    assert [span['text'] for span in finding['evidence']] == [quantity, '998']
