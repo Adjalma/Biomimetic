@@ -484,6 +484,17 @@ qualquer cópia existente.
 python -m tools.restore_kuma_checkpoint perfil-kuma-local.json /caminho/kuma-500m-v3-local.zip
 ```
 
+Também há uma rota de recuperação pelos artefatos privados do Kaggle. Use
+`kuma-500m-inicial.pt` da saída 382007434 e `kuma-v3-reconstrucao.pt` da
+versão 1 do complemento. A validação registra os SHA-256 de origem e os
+111 tensores que a reconstrução deve conferir. O arquivo serializado
+reconstruído pode ter outro SHA-256. Para o ensaio, registre esse hash em
+um perfil local separado e associe o adaptador ao mesmo perfil.
+
+[Checkpoint-base no Kaggle](https://www.kaggle.com/code/adjalmaaguiar/kuma-mvp-500m-gpu/output) ·
+[Complemento privado](https://www.kaggle.com/datasets/adjalmaaguiar/kuma-500m-v3-complemento-de-pesquisa) ·
+[Validação da reconstrução](transferencia-familias/validacao-reconstrucao.json)
+
 Se só o checkpoint for recuperado, o experimento abaixo recria um
 adaptador sequencial e um Reptile sobre a mesma base. A reserva é comum
 aos dois métodos. Guarde os resultados e os pesos no armazenamento
