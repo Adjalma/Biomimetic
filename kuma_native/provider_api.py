@@ -184,10 +184,21 @@ def _check_source_quantities(items: list[SourceQuantity], ppu, packets, *, sourc
     packets[1]['checks_passed'] = False
 
 
-def _render_tender_notes(packets):
+def _render_evidence_notes(packets):
     for route, packet in enumerate(packets):
+        finding = next((row for row in packet.get('criteria', ()) if row['result'] == 'finding'), None)
+        if finding:
+            span = next(iter(finding['evidence']), None)
+            if span:
+                packet['evidence'] = span
+                packet['explanation'] = f"{finding['conclusion']} Trecho conferido: “{span['quote']}”"
+            else:
+                packet['explanation'] = None
+            continue
         evidence = packet.get('evidence')
-        if evidence:
+        if evidence and packet['status'] == 'partial':
+            packet['explanation'] = f"A análise ainda tem critérios pendentes. Trecho examinado: “{evidence['quote']}”"
+        elif evidence:
             packet['explanation'] = checked_opinion(route, WORDING[route], evidence['quote'])
 
 
@@ -378,7 +389,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             if experimental_writer:
                 await explain_packets(request, draft['opinions'], arguments['family'])
             else:
-                _render_tender_notes(draft['opinions'])
+                _render_evidence_notes(draft['opinions'])
         draft['timing_ms'] = {'read_draft_and_checks': round((checked - started) * 1000, 2),
                               'writer': round((time.perf_counter() - checked) * 1000, 2)}
         return draft
@@ -442,7 +453,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 packet['status'] = 'partial' if packet['pending'] else 'complete'
         checked = time.perf_counter()
         if basis or body.structured_draft:
-            _render_tender_notes(packets)
+            _render_evidence_notes(packets)
         else:
             await explain_packets(request, packets, body.family)
         return {'opinions': packets, 'policy_sha256': policy.digest if policy else None,

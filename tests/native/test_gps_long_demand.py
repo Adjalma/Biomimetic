@@ -96,6 +96,21 @@ def test_keeps_distinct_acceptance_evidence_for_every_interview_parcel():
         assert '11' in pending['pending']
 
 
+def test_opinion_summary_describes_the_finding_with_its_own_evidence():
+    from kuma_native.provider_api import _render_evidence_notes
+
+    packets = draft_review_packets(draft(sample(['Inspeção A | 2 | UN'])))
+    first = packets[2]
+    _render_evidence_notes(packets)
+    assert 'critérios pendentes' in first['explanation']
+    span = {'source': 'ET', 'ref': '7', 'quote': 'Análise de riscos foi retirada.'}
+    first['criteria'][0].update(result='finding', conclusion='A análise de riscos é obrigatória.', evidence=[span])
+    _render_evidence_notes(packets)
+    assert first['evidence'] == span
+    assert first['criteria'][0]['conclusion'] in first['explanation']
+    assert span['quote'] in first['explanation']
+
+
 def test_measures_each_criterion_and_cites_conflicts_without_releasing_the_draft():
     result = draft(sample(['Inspeção A | 2 | KM', 'Inspeção B | 15 | KM']))
     sections = result['et']['content']['sections']

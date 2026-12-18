@@ -281,6 +281,55 @@
         "passed": false,
         "failure": "Não explicou a diferença de dois lotes nem indicou a correção da PPU."
       }
-    ]
+    ],
+    "with_one_example": {
+      "passed": 0,
+      "total": 3,
+      "requests": "Repetição das três instruções com um exemplo resolvido por tarefa.",
+      "case_replies": [
+        {
+          "case": "entrevista",
+          "example": [
+            "Na Oficina Azul falta confirmar a unidade de medição.",
+            "Qual é a unidade de medição da Oficina Azul?"
+          ],
+          "reply": " O prazo é de [D].",
+          "usage": {
+            "prompt_tokens": 374,
+            "completion_tokens": 19,
+            "total_tokens": 393
+          },
+          "elapsed_ms": 22290.99
+        },
+        {
+          "case": "redação ET",
+          "example": [
+            "Higienizar 3 caixas de croquis. Excluir restauração. Aceite com lista de conferência.",
+            "A contratada higienizará 3 caixas de croquis. A restauração fica fora do escopo e o aceite exige lista de conferência."
+          ],
+          "reply": " O aceite do aceite do igual aceite de ideia.",
+          "usage": {
+            "prompt_tokens": 561,
+            "completion_tokens": 45,
+            "total_tokens": 606
+          },
+          "elapsed_ms": 7977.78
+        },
+        {
+          "case": "parecer técnico",
+          "example": [
+            "A ET informa 3 caixas e a PPU informa 4.",
+            "A PPU prevê 1 caixa a mais que a ET. Corrija a PPU para 3 caixas."
+          ],
+          "reply": " A parecer a quinta para o escopo exclui A para com a [I].",
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 58,
+            "total_tokens": 446
+          },
+          "elapsed_ms": 17518.77
+        }
+      ]
+    }
   }
 }
