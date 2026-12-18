@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from kuma_native.gps_audit_policy import CRITERIA, AuditPolicy, apply_audit_policy, load_audit_policies
+from kuma_native.gps_audit_policy import CRITERIA, AuditPolicy, apply_audit_policy, load_audit_policies, select_audit_policy
 
 
 def policy(**kwargs):
@@ -98,6 +98,23 @@ def test_policies_are_selected_by_snapshot_family_and_demand(tmp_path):
     assert policies.get(('0' * 64, first.family, first.contract)) is None
     with pytest.raises(ValueError, match='duas políticas'):
         load_audit_policies([first_path, first_path])
+
+
+def test_shared_policy_is_bound_to_exact_family_and_source_revision(tmp_path):
+    specific = policy()
+    shared_data = {**specific.model_dump(), 'contract': None}
+    shared = AuditPolicy.model_validate(shared_data)
+    files = [tmp_path / name for name in ('contract.json', 'family.json')]
+    for path, entry in zip(files, (specific, shared)):
+        path.write_text(entry.model_dump_json())
+    policies = load_audit_policies(files)
+    assert select_audit_policy(policies, shared.digest, shared.family, specific.contract) == specific
+    assert select_audit_policy(policies, shared.digest, shared.family, 'OUTRO-CONTRATO') == shared
+    assert select_audit_policy(policies, shared.digest, 'outra família', 'OUTRO-CONTRATO') is None
+    assert select_audit_policy(policies, '0' * 64, shared.family, 'OUTRO-CONTRATO') is None
+    shared_data['rules'][0].update(operation='not_applicable', sections=[], clauses=[])
+    with pytest.raises(ValidationError, match='critérios reutilizáveis'):
+        AuditPolicy.model_validate(shared_data)
 
 
 def test_specialist_consolidates_only_after_all_other_criteria_are_reviewed():

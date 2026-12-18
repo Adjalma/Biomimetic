@@ -22,7 +22,7 @@ import uvicorn
 from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
 from .evidence_learning import features
-from .gps_audit_policy import AuditPolicy, apply_audit_policy, load_audit_policies
+from .gps_audit_policy import AuditPolicy, apply_audit_policy, load_audit_policies, select_audit_policy
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
 from .gps_demand_review import draft_review_packets, review_packets
@@ -427,7 +427,8 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 ppu_version=audit_version(body.ppu.source), global_service=bool(basis and basis.global_service)))
         except DocumentReview as error:
             return api_error(409, 'Confirme a origem e a revisão da ET e da PPU.', str(error))
-        policy = basis.policy if basis else request.app.state.audit_policies.get((body.procedures_sha256, body.family, contract))
+        policy = basis.policy if basis else select_audit_policy(request.app.state.audit_policies, body.procedures_sha256,
+                                                               body.family, contract)
         if basis:
             _check_source_quantities(basis.items, body.ppu.document, packets, source='dos itens publicados no PNCP')
         elif body.interview_items:
@@ -530,7 +531,7 @@ def main():
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--experimental-finding-writer", type=Path)
     parser.add_argument('--experimental-opinion-writer', type=Path)
-    parser.add_argument('--audit-policy', type=Path, action='append', help='Política local. Repita para outras demandas.')
+    parser.add_argument('--audit-policy', type=Path, action='append', help='Política local por demanda ou família. Repita para carregar várias.')
     args = parser.parse_args()
     if args.threads < 1:
         parser.error("--threads deve ser maior que zero.")

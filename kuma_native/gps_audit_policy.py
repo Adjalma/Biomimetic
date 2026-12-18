@@ -60,7 +60,7 @@ class AuditRule(BaseModel):
 class AuditPolicy(BaseModel):
     model_config = ConfigDict(extra='forbid')
 
-    contract: str = Field(min_length=1, max_length=100)
+    contract: str | None = Field(min_length=1, max_length=100)
     family: str = Field(min_length=1, max_length=80)
     source: str = Field(min_length=1, max_length=256)
     procedures: str = Field(min_length=1, max_length=2_000_000)
@@ -68,6 +68,9 @@ class AuditPolicy(BaseModel):
 
     @model_validator(mode='after')
     def validate_rules(self):
+        if self.contract is None and (self.family == 'revisão técnica' or any(
+                rule.operation == 'not_applicable' for rule in self.rules)):
+            raise ValueError('Uma política de família exige classificação e critérios reutilizáveis; a inaplicabilidade exige uma demanda específica.')
         keys = [(rule.opinion, rule.criterion) for rule in self.rules]
         if len(keys) != len(set(keys)):
             raise ValueError('O procedimento tem critérios duplicados.')
@@ -109,6 +112,12 @@ def load_audit_policies(paths):
             raise ValueError('Há duas políticas para a mesma revisão, família e demanda.')
         policies[key] = policy
     return policies
+
+
+def select_audit_policy(policies, digest, family, contract):
+    if not digest or not contract:
+        return None
+    return policies.get((digest, family, contract)) or policies.get((digest, family, None))
 
 
 def apply_audit_policy(policy, et, packets):
