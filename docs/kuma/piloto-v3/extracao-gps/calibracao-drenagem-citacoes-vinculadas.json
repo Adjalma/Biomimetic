@@ -1,0 +1,86 @@
+{
+  "gps_revision": "f34082b599b8189bf508d564fdb31fab1b42fd49",
+  "kuma_revision": "5c8e539",
+  "checkpoint_sha256": "c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986",
+  "cpu_threads": 4,
+  "source_documents_in_test": 7,
+  "remote_catalog_used": false,
+  "fictitious_demands": true,
+  "tests_native_passed": 360,
+  "reports": [
+    {
+      "contract": "FICT-CAL-73",
+      "turns": 10,
+      "interview_ms": 278.84,
+      "audit_ms": 13715.57,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 73,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      },
+      "measurement_links": 73,
+      "criteria_settled": 22,
+      "criteria_total": 43,
+      "literal_explanations": 5,
+      "bound_rules": 39,
+      "api_audit_ms": 14645.05,
+      "provider_timing_ms": {
+        "checks": 26.17,
+        "writer": 14595.68
+      },
+      "controls": {
+        "modified_quantity": {
+          "difference": "996 unidades",
+          "literal_sources": 2,
+          "ms": 11166.69
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 13495.98
+        }
+      }
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "turns": 10,
+      "interview_ms": 442.7,
+      "audit_ms": 16146.75,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 84,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      },
+      "measurement_links": 84,
+      "criteria_settled": 22,
+      "criteria_total": 43,
+      "literal_explanations": 5,
+      "bound_rules": 39,
+      "api_audit_ms": 13140.61,
+      "provider_timing_ms": {
+        "checks": 15.94,
+        "writer": 13101.85
+      },
+      "controls": {
+        "modified_quantity": {
+          "difference": "967,5 M",
+          "literal_sources": 2,
+          "ms": 11347.62
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 17418.57
+        }
+      }
+    }
+  ]
+}
