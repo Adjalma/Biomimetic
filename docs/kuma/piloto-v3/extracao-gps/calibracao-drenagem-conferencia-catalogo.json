@@ -1,0 +1,76 @@
+{
+  "kuma_revision": "44f8d9d",
+  "gps_revision": "f34082b5",
+  "fictitious_demands": true,
+  "authorized_source_count": 7,
+  "remote_catalog_used": false,
+  "local_catalog": {
+    "procedure_records": 1,
+    "with_full_text_in_database": 0,
+    "reference_ET_records": 32
+  },
+  "reports": [
+    {
+      "contract": "FICT-CAL-73",
+      "turns": 10,
+      "interview_ms": 796.94,
+      "audit_ms": 13352.56,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 73,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      },
+      "criteria_settled": 22,
+      "criteria_total": 43,
+      "literal_explanations": 5,
+      "measurement_links": 73,
+      "controls": {
+        "modified_quantity": {
+          "difference": "996 unidades",
+          "literal_sources": 2,
+          "ms": 11292.19
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 12756.85
+        }
+      }
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "turns": 10,
+      "interview_ms": 259.2,
+      "audit_ms": 8865.39,
+      "complete_opinions": 1,
+      "section_count": 13,
+      "parcel_count": 84,
+      "statuses": {
+        "p1_estrutura": "NÃO VERIFICADO",
+        "p2_quantitativos": "SEM ACHADOS",
+        "p3_checklist": "NÃO VERIFICADO",
+        "p4_riscos_mo": "NÃO VERIFICADO",
+        "p5_especialista": "NÃO VERIFICADO"
+      },
+      "criteria_settled": 22,
+      "criteria_total": 43,
+      "literal_explanations": 5,
+      "measurement_links": 84,
+      "controls": {
+        "modified_quantity": {
+          "difference": "967,5 M",
+          "literal_sources": 2,
+          "ms": 12206.58
+        },
+        "wrong_procedure_revision": {
+          "rejected": true,
+          "ms": 12704.33
+        }
+      }
+    }
+  ]
+}
