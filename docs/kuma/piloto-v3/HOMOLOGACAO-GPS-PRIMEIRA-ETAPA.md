@@ -113,6 +113,10 @@ A leitura do contexto domina nos pedidos longos. A fila assíncrona de
 inferência mantém as rotas de inspeção disponíveis e descarta pedidos
 desconectados antes de começarem a inferência. As chamadas em execução
 terminam normalmente. O teste de latência não mede o fluxo integral.
+Mantivemos a precisão original. Uma tentativa com bfloat16 reduziu
+o tempo inicial, mas mudou os tokens gerados no ensaio de 1.024 tokens.
+O reteste de geração livre preservou exatamente as seis respostas do
+ensaio anterior, que continuam sem acertar os três campos solicitados.
 
 No GPS de homologação, **Esboçar cláusula** envia as seções 6 e 11 da
 revisão selecionada. Para uma parcela com os três campos verificados,
@@ -120,10 +124,15 @@ a própria API da Kuma monta a frase em formato fixo, com os trechos de
 origem. Ausência ou conflito retorna uma pendência. O teste via HTTP
 usou 40 parcelas fictícias, com entrega, exclusão e aceite preenchidos
 por item. Foram 40 minutas corretas e quatro controles de recusa ou
-revisão, com mediana de 10,16 ms e percentil 95 de 23,10 ms na última
-execução. O teste
+revisão. A minuta reutiliza o escopo já conferido e analisa a medição
+apenas para o item selecionado. Na última execução, a mediana foi
+7,47 ms e o percentil 95 foi 10,94 ms. O teste
 usou sessão e banco simulados. Esses tempos não incluem o PostgreSQL,
 a interface, a busca no acervo nem a geração livre do modelo.
 
 [Medições do modelo](extracao-gps/latencia-cache-v3.json) ·
 [Conferência das minutas](extracao-gps/minuta-clausula-api-gps.json)
+
+As 165 verificações da bateria de retenção reproduziram os resultados
+arquivados com o mesmo SHA-256 do checkpoint.
+[Referência de retenção](liberacao-v3/retencao-pos-historico.json)

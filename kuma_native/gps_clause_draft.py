@@ -4,7 +4,7 @@ from dataclasses import asdict
 import re
 
 from .contract_evaluation import inspect_answer
-from .gps_contract import _key, bind_gps_contract, gps_evidence_lines, gps_sections, measurement_value_pending
+from .gps_contract import _key, _sections, gps_evidence_lines, gps_sections, measurement_value_pending
 from .gps_parcel import extract_gps_parcel
 from .grounded_reply import render_reply
 from .public_procurement import SourceEvidence
@@ -23,10 +23,12 @@ def draft_gps_clause(document, *, et_version, item):
     if parcel['pendencias']:
         return {'status': 'review', 'atividade': activity, 'pendencias': parcel['pendencias'], 'fonte': parcel['fonte']}
     version = parcel['fonte']
-    (_, items, _), _ = bind_gps_contract(document, **et_version)
     key = _key(item)
-    measurement = items[key].get('acceptance')
     content = document.get('document', document)['content']
+    unit = SourceEvidence(parcel['unidade'], parcel['evidencia'], version['source'], parcel['secao'])
+    item_fields = {'unit': unit}
+    _sections(content, version['source'], {key: item_fields}, has_et_scope=True, include_clauses=False)
+    measurement = item_fields.get('acceptance')
     exclusions = {}
     for ref, section in gps_sections(content):
         text = section.get('content')

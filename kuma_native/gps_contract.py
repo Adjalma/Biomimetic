@@ -405,7 +405,8 @@ def format_gps_measurement_fields(fields):
     return ', '.join(names[:-1]) + ' e ' + names[-1] if len(names) > 1 else ''.join(names)
 
 
-def _sections(content, source, items, *, has_et_scope=False, describe_measurement_review=False):
+def _sections(content, source, items, *, has_et_scope=False, describe_measurement_review=False,
+              include_clauses=True):
     seen, clauses, acceptance, measurements, acceptance_tables = {}, [], {}, {}, {}
     for number,row in gps_sections(content):
         text = row.get('content')
@@ -418,9 +419,10 @@ def _sections(content, source, items, *, has_et_scope=False, describe_measuremen
         if number in seen:
             continue
         seen[number] = text
-        clauses.append(SourceEvidence(text, text, source, number))
-        clauses.extend(SourceEvidence(quote, quote, source, ref)
-                       for _, ref, quote in numbered_clauses(text))
+        if include_clauses:
+            clauses.append(SourceEvidence(text, text, source, number))
+            clauses.extend(SourceEvidence(quote, quote, source, ref)
+                           for _, ref, quote in numbered_clauses(text))
         measurement_section = number.split('.')[0] == '11'
         if has_et_scope and not measurement_section:
             continue
@@ -482,7 +484,7 @@ def _sections(content, source, items, *, has_et_scope=False, describe_measuremen
             span = next(iter(candidates.values()))
             if not measurement_value_pending(span.text):
                 item_fields['acceptance'] = span
-    return clause_fields(clauses)
+    return clause_fields(clauses) if include_clauses else {}
 
 
 def _decimal_paths(value, path=()):

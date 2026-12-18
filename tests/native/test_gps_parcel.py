@@ -98,3 +98,14 @@ def test_clause_returns_a_review_without_inventing_fields(exclusions, acceptance
     result = draft_gps_clause(document, et_version=selected(document), item='6.2')
     assert result['status'] == 'review' and 'clausula' not in result
     assert pending in result['pendencias']
+
+
+def test_clause_uses_localized_unit_for_canonical_measurement_check():
+    document = approved(f'{ITEM}\nExclusão do item 6.2: viagens')
+    sections = document['content']['collectedSections']
+    rule = 'Medição do item 6.2: Unidade: {unit}; Evento: conclusão; Evidência: lista; Aceite: assinatura'
+    sections.append({'number': '11', 'content': rule.format(unit='TURMA')})
+    assert draft_gps_clause(document, et_version=selected(document), item='6.2')['status'] == 'draft'
+    sections[1]['content'] = rule.format(unit='HORA')
+    review = draft_gps_clause(document, et_version=selected(document), item='6.2')
+    assert review['pendencias'] == ['acceptance_unconfirmed']
