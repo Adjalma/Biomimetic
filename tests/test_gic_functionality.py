@@ -49,6 +49,7 @@ Autor: Sistema IA Autoevolutiva
 import sys             # Acesso a funcionalidades do sistema
 import os              # Operações de sistema de arquivos
 import logging         # Sistema de logging avançado
+import pytest
 
 # =============================================================================
 # CONFIGURAÇÃO DO SISTEMA DE LOGGING
@@ -61,7 +62,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-def test_imports():
+def check_imports():
     """Testa se todas as dependências estão disponíveis"""
     try:
         logger.info("Testando importações...")
@@ -95,24 +96,24 @@ def test_imports():
         logger.error(f"✗ Erro nas importações: {e}")
         return False
 
-def test_gic_class():
+def test_imports():
+    assert check_imports()
+
+
+def instantiate_legacy_gic():
     """Testa se a classe GIC pode ser instanciada"""
     try:
         logger.info("Testando classe GIC...")
         
         # Adicionar diretório justifications ao path
-        justifications_path = os.path.join(os.path.dirname(__file__), 'justifications')
-        if justifications_path not in sys.path:
-            sys.path.insert(0, justifications_path)
-        
-        from gic_ia_integrada import GICIAIntegrada
+        from src.app.gic_ia_integrada import GICIAIntegrada
         
         # Tentar instanciar a classe
         gic = GICIAIntegrada()
         logger.info("✓ Classe GIC instanciada com sucesso")
         
         # Testar método de iniciar fluxo
-        resultado = gic.iniciar_fluxo()
+        resultado = gic.iniciar_fluxo_gic()
         logger.info(f"✓ Fluxo iniciado: {type(resultado)}")
         
         return True, gic
@@ -121,7 +122,20 @@ def test_gic_class():
         logger.error(f"✗ Erro ao testar classe GIC: {e}")
         return False, None
 
-def test_justification_generation(gic):
+@pytest.fixture
+def gic():
+    pytest.importorskip('chromadb', reason='O GIC legado depende do armazenamento ChromaDB')
+    pytest.importorskip('faiss', reason='O GIC legado depende do índice FAISS')
+    ok, instance = instantiate_legacy_gic()
+    assert ok and instance is not None
+    return instance
+
+
+def test_gic_class(gic):
+    assert gic.iniciar_fluxo_gic()['status'] == 'iniciado'
+
+
+def generate_legacy_justification(gic):
     """Testa geração de justificativas"""
     try:
         logger.info("Testando geração de justificativas...")
@@ -156,23 +170,27 @@ def test_justification_generation(gic):
         logger.error(f"✗ Erro ao testar geração de justificativas: {e}")
         return False
 
+
+def test_justification_generation(gic):
+    assert generate_legacy_justification(gic)
+
 def main():
     """Função principal de teste"""
     logger.info("=== TESTE DO SISTEMA GIC ===")
     
     # Teste 1: Importações
-    if not test_imports():
+    if not check_imports():
         logger.error("Falha nos testes de importação")
         return False
     
     # Teste 2: Classe GIC
-    success, gic = test_gic_class()
+    success, gic = instantiate_legacy_gic()
     if not success:
         logger.error("Falha no teste da classe GIC")
         return False
     
     # Teste 3: Geração de justificativas
-    if not test_justification_generation(gic):
+    if not generate_legacy_justification(gic):
         logger.error("Falha no teste de geração de justificativas")
         return False
     

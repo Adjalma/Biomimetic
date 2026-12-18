@@ -1,0 +1,344 @@
+{
+  "sources": [
+    {
+      "sha256": "5ea7c1a6160099e610022868380794403392ad33976625bee90dd90cedc37390"
+    },
+    {
+      "sha256": "88158f143640782ab437db5e32efc9217dae1fc8712daeb547a7c3a0e86b5bfc"
+    },
+    {
+      "sha256": "01b3f92ca1d8be23f6d4ab32c43885d75a484f611785ebad6bcca024adb8c7c3"
+    },
+    {
+      "sha256": "f1802f41acdf86fbc7f29de1daddde1c926b2e2463638a9e6771ab44645e07e6"
+    },
+    {
+      "sha256": "e0f01a9fce463a426f8821c0d7e53a4d73439a9ebb068d9d1d0339a62f1d9f31"
+    },
+    {
+      "sha256": "9046ae6bd68d6679736a50b5b5b181348b55ca62c2366c33afdc862ecc4a769a"
+    },
+    {
+      "sha256": "b266e9a7d57812cb13d92df8665019ad50a3a93a30ea95c00deef5861f287d22"
+    }
+  ],
+  "reports": [
+    {
+      "code": "FICT-CAL-73",
+      "title": "calibração de instrumentos de pressão e temperatura",
+      "sections": 13,
+      "rows": 73,
+      "links": 73,
+      "unit": "UN",
+      "total": 146,
+      "turns": [
+        {
+          "ms": 53.21,
+          "next": "1"
+        },
+        {
+          "ms": 16.72,
+          "next": "3"
+        },
+        {
+          "ms": 22.8,
+          "next": "4"
+        },
+        {
+          "ms": 22.26,
+          "next": "7"
+        },
+        {
+          "ms": 20.98,
+          "next": "8"
+        },
+        {
+          "ms": 25.11,
+          "next": "10"
+        },
+        {
+          "ms": 15.68,
+          "next": "11"
+        },
+        {
+          "ms": 17.76,
+          "next": "12"
+        },
+        {
+          "ms": 17.95,
+          "next": "13"
+        },
+        {
+          "ms": 75.92
+        }
+      ],
+      "interview_ms": 288.5,
+      "audit_ms": 42810.78,
+      "opinions": {
+        "p1_estrutura": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p2_quantitativos": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p3_checklist": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p4_riscos_mo": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p5_especialista": "STATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      "complete": 0,
+      "provider_calls": [
+        {
+          "path": "/api/v1/procedures/context",
+          "status": 200,
+          "ms": 20.01
+        },
+        {
+          "path": "/api/v1/chat/kuma-audit-opinions",
+          "status": 200,
+          "ms": 8580.21,
+          "timing_ms": {
+            "checks": 15.82,
+            "writer": 8548.75
+          },
+          "policy_sha256": "73d1c3202696cd98006b35c42608eb740f3d890885bca8417f6ce5917cf1438c",
+          "writer_accepts": 5,
+          "bound_criteria": 18,
+          "pending_criteria": 23
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 2.96
+        },
+        {
+          "path": "/api/v1/chat/audit-context-plan",
+          "status": 200,
+          "ms": 9.04
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.03
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 3.98
+        }
+      ],
+      "decisions": 0,
+      "policy_citation_count": 18
+    },
+    {
+      "code": "FICT-DRE-84",
+      "title": "levantamento de drenagem superficial",
+      "sections": 13,
+      "rows": 84,
+      "links": 84,
+      "unit": "M",
+      "total": 3242,
+      "turns": [
+        {
+          "ms": 37.77,
+          "next": "1"
+        },
+        {
+          "ms": 25.07,
+          "next": "3"
+        },
+        {
+          "ms": 22.62,
+          "next": "4"
+        },
+        {
+          "ms": 22.31,
+          "next": "7"
+        },
+        {
+          "ms": 33.41,
+          "next": "8"
+        },
+        {
+          "ms": 27.69,
+          "next": "10"
+        },
+        {
+          "ms": 21.1,
+          "next": "11"
+        },
+        {
+          "ms": 33.85,
+          "next": "12"
+        },
+        {
+          "ms": 22.15,
+          "next": "13"
+        },
+        {
+          "ms": 38.3
+        }
+      ],
+      "interview_ms": 284.35,
+      "audit_ms": 111933.63,
+      "opinions": {
+        "p1_estrutura": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p2_quantitativos": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p3_checklist": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p4_riscos_mo": "STATUS DE AUDITORIA: NÃO VERIFICADO",
+        "p5_especialista": "STATUS DE AUDITORIA: NÃO VERIFICADO"
+      },
+      "complete": 0,
+      "provider_calls": [
+        {
+          "path": "/api/v1/procedures/context",
+          "status": 200,
+          "ms": 9.87
+        },
+        {
+          "path": "/api/v1/chat/kuma-audit-opinions",
+          "status": 200,
+          "ms": 12654.03,
+          "timing_ms": {
+            "checks": 15.51,
+            "writer": 12598.31
+          },
+          "policy_sha256": null,
+          "writer_accepts": 5,
+          "bound_criteria": 0,
+          "pending_criteria": 23
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 3.31
+        },
+        {
+          "path": "/api/v1/chat/audit-context-plan",
+          "status": 200,
+          "ms": 18.77
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 4.72
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 2.52
+        },
+        {
+          "path": "/api/v1/chat/audit-focused",
+          "status": 200,
+          "ms": 15.81
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.52
+        },
+        {
+          "path": "/api/v1/chat/audit-focused",
+          "status": 200,
+          "ms": 17.39
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.46
+        },
+        {
+          "path": "/api/v1/chat/audit-focused",
+          "status": 200,
+          "ms": 14.95
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.33
+        },
+        {
+          "path": "/api/v1/chat/audit-focused",
+          "status": 200,
+          "ms": 18.34
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.63
+        },
+        {
+          "path": "/api/v1/chat/audit-focused",
+          "status": 200,
+          "ms": 14.77
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.13
+        },
+        {
+          "path": "/api/v1/chat/audit-focused",
+          "status": 200,
+          "ms": 17.6
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.35
+        },
+        {
+          "path": "/api/v1/chat/audit-context-plan",
+          "status": 200,
+          "ms": 8.06
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.05
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 2.77
+        },
+        {
+          "path": "/api/v1/chat/audit-context-plan",
+          "status": 200,
+          "ms": 8.67
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 1.39
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 10.09
+        },
+        {
+          "path": "/api/v1/chat/audit-context-plan",
+          "status": 200,
+          "ms": 15.09
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 4.69
+        },
+        {
+          "path": "/api/v1/chat/stream",
+          "status": 200,
+          "ms": 5.12
+        }
+      ],
+      "decisions": 0,
+      "policy_citation_count": 0
+    }
+  ],
+  "procedure_context": {
+    "sources": 7,
+    "bytes": 444983,
+    "sha256": "73d1c3202696cd98006b35c42608eb740f3d890885bca8417f6ce5917cf1438c"
+  },
+  "simulated_authentication_and_repository": true,
+  "interview_answers": "fictitious",
+  "external_provider": false
+}

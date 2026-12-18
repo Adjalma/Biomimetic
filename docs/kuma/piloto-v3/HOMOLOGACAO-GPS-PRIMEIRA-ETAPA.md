@@ -396,3 +396,24 @@ mesmo redator sequencial.
 
 [Protocolo fictício e regras](extracao-gps/pig60-politica-ficticia.json) ·
 [Resultados e tempos](extracao-gps/pig60-homologacao-politica.json)
+
+### Demandas inéditas com os procedimentos fornecidos para o GPS
+
+O extrator do GPS leu sete arquivos fornecidos para a homologação. O
+checklist corresponde ao SHA-256 do catálogo 43-B. O endpoint de
+procedimentos serviu o conteúdo integral do conjunto em um GPS isolado.
+A política de calibração vinculou 18 critérios aos trechos aplicáveis,
+incluindo estrutura, coerência ET/PPU, medição e ausência de preços na
+planilha técnica. Os critérios abrangidos e as lacunas dependem da
+modalidade e da demanda. O teste não transportou o conteúdo dos arquivos
+para o Git.
+
+Dois pedidos inéditos, de calibração e drenagem, passaram pela entrevista
+do chat com respostas fictícias fornecidas a cada pergunta. Ambos exigiram
+informar o comprovante de aceite durante a entrevista. O GPS montou as
+13 seções de cada ET e conferiu as 157 linhas de PPU e seus 157 vínculos
+de medição, preservando unidades e valores decimais. A auditoria dos
+dois casos ainda ficou pendente. O relatório registra a cobertura de cada
+parecer, latência em CPU e identidade das fontes utilizadas.
+
+[Reteste com os materiais fornecidos](extracao-gps/demandas-ineditas-procedimentos-gps.json)

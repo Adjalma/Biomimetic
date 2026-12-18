@@ -48,6 +48,18 @@ def test_conflicting_acceptance_stays_pending():
     assert draft_review_packets(result)[2]['evidence'] is None
 
 
+def test_interview_acceptance_creates_measurement_for_every_parcel():
+    text = ('Preciso contratar inspeção na Unidade Norte, em 180 dias.\n'
+            'Entregas mensuráveis:\nInspeção A | 1,5 | KM\nInspeção B | 2 | UN')
+    initial = draft(text)
+    assert '11' in initial['pending']
+    result = draft_long_demand(text, contract='FICT-TESTE', context=4096, count=count,
+                               confirmed_sections={'11': 'Relatório assinado pelo responsável técnico.'})
+    assert '11' not in result['pending']
+    assert draft_review_packets(result)[1]['checks_passed']
+    assert result['evidence']['11']['source'] == 'entrevista confirmada'
+
+
 def test_measures_each_criterion_and_cites_conflicts_without_releasing_the_draft():
     result = draft(sample(['Inspeção A | 2 | KM', 'Inspeção B | 15 | KM']))
     sections = result['et']['content']['sections']

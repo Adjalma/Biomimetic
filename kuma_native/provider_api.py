@@ -114,7 +114,7 @@ class LongDemandRequest(BaseModel):
     message: str = Field(min_length=1, max_length=2_000_000)
     contract: str = Field(min_length=1, max_length=100)
     family: str = Field(min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
-    confirmed_sections: dict[Literal['1', '2', '3', '4', '5', '7', '8', '9', '10', '12', '13'], str] = Field(default_factory=dict)
+    confirmed_sections: dict[Literal['1', '2', '3', '4', '5', '7', '8', '9', '10', '11', '12', '13'], str] = Field(default_factory=dict)
     include_opinions: bool = True
 
 
@@ -280,6 +280,8 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
         questions = {number: INTERVIEW_FIELDS[field][1] for number in draft['pending']
                      if number.isdecimal() and (field := {'2': 'objectDescription', '5': 'serviceLocation',
                          '9': 'serviceDuration'}.get(number, ET_SECTION_CODES[int(number)-1])) in INTERVIEW_FIELDS}
+        if '11' in questions:
+            questions['11'] = 'Qual comprovante comum deve ser conferido no aceite de cada entrega? Informe em uma linha.'
         return {**draft, 'opinions': packets or [], 'questions': questions, 'timing_ms': {
             'draft': round((drafted - started) * 1000, 2), 'evidence_checks': round((checked - drafted) * 1000, 2),
             'writer_batch': round((time.perf_counter() - checked) * 1000, 2)}}

@@ -8,7 +8,7 @@ from .gps_ppu_draft import draft_gps_ppu
 from .verified_quantities import read_quantity
 
 INSTRUCTION = 'Leia os dados da demanda como fonte. Identifique as parcelas explícitas. Preserve descrição, quantidade e unidade.'
-SCOPE = re.compile(r'^Escopo informado pelo demandante:\s*$', re.I)
+SCOPE = re.compile(r'^(?:Escopo informado pelo demandante|Itens da PPU|Entregas mensuráveis|Parcelas da demanda):\s*$', re.I)
 ACCEPTANCE = re.compile(r'(?:^|(?<=[.!?])\s+)Use o critério de aceite de ([^.!?\n]+?)(?: por entrega)?[.!?]', re.I | re.M)
 OBJECT = re.compile(r'^Preciso contratar ([^.!?\n]+)[.!?]', re.I)
 EXECUTION = re.compile(r'^(?P<object>.+?) na (?P<location>[^,]+), em (?P<duration>.+)$', re.I)
@@ -74,13 +74,16 @@ def draft_long_demand(text, *, contract, context, count, confirmed_sections):
                              for row in items), *limits])
     section_sources['6'] = {'source': 'pedido', 'parcel_ids': [row['id'] for row in items], 'limits': limits}
     accepted = list(ACCEPTANCE.finditer(lead))
-    if len(accepted) == 1:
-        acceptance, = accepted
-        criterion = acceptance[1].strip()
-        if ';' not in criterion and not inspect_answer('', criterion, '')['monetary_amount_detected']:
-            sections['11'] = '\n'.join(f"Medição do item {row['id']}: Unidade: {row['unit']}; Evento: entrega; "
-                                       f'Evidência: {criterion}; Aceite: conferência de {criterion}.' for row in items)
-            section_sources['11'] = {'source': 'pedido', 'quote': acceptance[0].strip()}
+    answer = confirmed_sections.get('11', '').strip()
+    criterion = (answer or (accepted[0][1].strip() if len(accepted) == 1 else '')).rstrip('. ')
+    sections.pop('11', None)
+    section_sources.pop('11', None)
+    if (criterion and '\n' not in criterion and '\r' not in criterion and ';' not in criterion
+            and not inspect_answer('', criterion, '')['monetary_amount_detected']):
+        sections['11'] = '\n'.join(f"Medição do item {row['id']}: Unidade: {row['unit']}; Evento: entrega; "
+                                   f'Evidência: {criterion}; Aceite: conferência de {criterion}.' for row in items)
+        section_sources['11'] = {'source': 'entrevista confirmada' if answer else 'pedido',
+                                 'quote': answer or accepted[0][0].strip()}
     for number, value in tuple(sections.items()):
         inspection = inspect_answer('', value, '')
         if inspection['monetary_amount_detected'] or inspection['price_column_detected']:
