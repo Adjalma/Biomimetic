@@ -613,3 +613,30 @@ PE-1PBR-00449 em texto de ET, sem registro identificado como o próprio
 procedimento ou como procedimento técnico de calibração ou drenagem.
 A consulta documenta a cobertura desta cópia. O catálogo de homologação
 remoto continuou direcionando o navegador compartilhado à autenticação.
+
+### Conferência na sessão autenticada de homologação
+
+A sessão autenticada exibiu 56 arquivos em Repositório → Procedimentos,
+com dois arquivos protegidos sem texto de auditoria. A busca por `00230`,
+`00449`, `calibra`, `drenagem`, `trabalhist` e `SMS` não encontrou registros
+no catálogo. Também foram conferidos os nomes dos arquivos dos oito grupos.
+
+Em Documentos de Referência, a busca pelo código completo PP-1PBR-00230
+retornou seis registros de ET ou contrato. A busca por `00449` retornou
+uma justificativa para contratação por postos. `Calibração` trouxe 60
+resultados, com ETs e pacotes contratuais na primeira página. `Drenagem`
+não retornou documentos. Essas buscas não confirmaram as revisões dos
+procedimentos aplicáveis aos dois casos.
+
+As diretrizes gerais de elaboração de ET e PPU para serviços estavam
+legíveis na biblioteca. Elas fundamentam verificações gerais de escopo,
+correspondência de itens e medição e pedem complementação conforme o
+objeto. Permanecem pendentes a revisão vigente de SMS com a categorização
+da demanda, a revisão do padrão de riscos trabalhistas e os procedimentos
+técnicos específicos de calibração e drenagem.
+
+O último reteste com as fontes disponíveis permanece em um parecer
+completo de cinco por caso. O ensaio completo com protocolos fictícios
+continua registrado separadamente neste histórico.
+
+[Reteste com as fontes disponíveis](extracao-gps/calibracao-drenagem-conferencia-catalogo.json)
