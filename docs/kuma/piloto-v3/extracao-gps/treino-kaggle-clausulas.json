@@ -1,0 +1,52 @@
+{
+  "version": 384732528,
+  "notebook_version": 9,
+  "status": "successful",
+  "url": "https://www.kaggle.com/code/adjalmaaguiar/kuma-unificada-500m-evolucao-gpu?scriptVersionId=384732528",
+  "code_commit": "e9d5b35",
+  "code_sha256": "bacbcf27f663f9b9fd09ca07f5225be97165d6bc602f4486c0ea84c7e8a1abb9",
+  "allocation": "GPU T4 x2",
+  "device": "cuda:0",
+  "full_notebook_seconds": 239.3,
+  "encoding_seconds": 5.692,
+  "counts": {
+    "train": 576,
+    "validation": 12,
+    "held_out": 36,
+    "optimizer_updates_per_candidate": 576
+  },
+  "scope": "Redação de cláusulas e de justificativas em português em seis tarefas com dados fictícios estruturados. O tipo de tarefa é fornecido ao adaptador, os quantitativos e o aceite são verificados antes da geração, e a saída precisa corresponder a uma das frases aprovadas. As famílias e os pedidos da reserva são inéditos. Os tipos de tarefa e as frases-alvo foram apresentados no treino.",
+  "arms": {
+    "base": {
+      "validation_correct": 0,
+      "held_out_correct": 0,
+      "held_out_valid_markers_unaccepted_prose": 0,
+      "held_out_inference_seconds": 6.007
+    },
+    "sequential_shared": {
+      "validation_correct": 9,
+      "held_out_correct": 32,
+      "held_out_valid_markers_unaccepted_prose": 4,
+      "held_out_inference_seconds": 8.946
+    },
+    "reptile_shared": {
+      "validation_correct": 4,
+      "held_out_correct": 12,
+      "held_out_valid_markers_unaccepted_prose": 7,
+      "held_out_inference_seconds": 11.763
+    },
+    "sequential_specialized": {
+      "validation_correct": 12,
+      "held_out_correct": 36,
+      "held_out_valid_markers_unaccepted_prose": 0,
+      "held_out_inference_seconds": 9.173
+    },
+    "reptile_specialized": {
+      "validation_correct": 12,
+      "held_out_correct": 33,
+      "held_out_valid_markers_unaccepted_prose": 0,
+      "held_out_inference_seconds": 9.667
+    }
+  },
+  "decision": "Preservar o checkpoint atual. A divisão por tarefa ganhou neste teste controlado. Falta confirmar a seleção da tarefa a partir de texto real, testar redações inéditas com casos fora do conjunto de seis tarefas e medir retenção e o fluxo normal do GPS antes de promover novos pesos."
+}
