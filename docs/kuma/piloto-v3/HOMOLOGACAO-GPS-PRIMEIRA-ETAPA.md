@@ -473,3 +473,22 @@ Durante esta retomada, a verificação focada passou com cinco testes de
 política e 72 de transporte da auditoria no GPS. A nova execução com
 pesos reais não foi recuperada do ambiente anterior. O último reteste
 integral registrado para as duas demandas permanece no relatório acima.
+
+Para restaurar os pesos, execute na raiz da branch com Python 3.11 ou
+mais recente. O segundo argumento aceita o instalador original ou o
+arquivo `.pt` de uma origem autorizada. O comando confere o SHA-256
+contra o perfil versionado antes de disponibilizar o arquivo e preserva
+qualquer cópia existente.
+
+```bash
+python -m tools.restore_kuma_checkpoint perfil-kuma-local.json /caminho/kuma-500m-v3-local.zip
+```
+
+Se só o checkpoint for recuperado, o experimento abaixo recria um
+adaptador sequencial e um Reptile sobre a mesma base. A reserva é comum
+aos dois métodos. Guarde os resultados e os pesos no armazenamento
+autorizado e registre suas somas SHA-256 junto com a revisão executada.
+
+```bash
+python -m tools.train_kuma_evidence_opinions perfil-kuma-local.json /caminho/pareceres
+```
