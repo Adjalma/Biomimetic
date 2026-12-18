@@ -117,6 +117,27 @@ def test_shared_policy_is_bound_to_exact_family_and_source_revision(tmp_path):
         AuditPolicy.model_validate(shared_data)
 
 
+def test_tender_catalog_can_supply_missing_rules_and_preserve_existing_evidence():
+    expected = policy()
+    data = expected.model_dump()
+    data['rules'][0]['document_title'] = 'Procedimento vigente'
+    data['procedures'] = '### PROCEDIMENTO: Procedimento vigente\nCategoria: sms\n' + data['procedures']
+    catalog = AuditPolicy.model_validate(data)
+    data = expected.model_dump()
+    data['rules'][0].update(operation='reference_required', required_reference='Manual de segurança vigente', sections=[], clauses=[])
+    missing = AuditPolicy.model_validate(data)
+    et = {'content': {'sections': [{'number': '7', 'content': 'Controle de segurança confirmado.'}]}}
+    for base, supplement, status, source in (
+        (missing, catalog, 'complete', 'Procedimento vigente'),
+        (expected, catalog, 'complete', expected.source),
+        (missing, expected, 'partial', expected.source),
+    ):
+        row = packet()
+        apply_audit_policy(base, et, [row], catalog_policy=supplement)
+        assert row['status'] == status
+        assert row['criteria'][0]['rule']['source'] == source
+
+
 def test_specialist_consolidates_only_after_all_other_criteria_are_reviewed():
     fixture = Path(__file__).resolve().parents[2] / 'docs/kuma/piloto-v3/extracao-gps/pig60-politica-ficticia.json'
     reviewed = AuditPolicy.model_validate_json(fixture.read_bytes())

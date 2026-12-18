@@ -125,6 +125,7 @@ class AuditOpinionsRequest(FocusedAuditRequest):
     tender_basis: TenderAuditBasis | None = None
     interview_items: list[SourceQuantity] | None = Field(default=None, min_length=1, max_length=1000)
     structured_draft: bool = False
+    catalog_sha256: str | None = Field(default=None, pattern=r'^[a-f0-9]{64}$')
 
 
 class LongDemandRequest(BaseModel):
@@ -464,13 +465,14 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             return api_error(409, 'Confirme a origem e a revisão da ET e da PPU.', str(error))
         policy = basis.policy if basis else select_audit_policy(request.app.state.audit_policies, body.procedures_sha256,
                                                                body.family, contract)
+        catalog_policy = request.app.state.audit_policies.get((body.catalog_sha256, body.family, contract)) if basis else None
         if basis:
             _check_source_quantities(basis.items, body.ppu.document, packets, source='dos itens publicados no PNCP')
         elif body.interview_items:
             _check_source_quantities(body.interview_items, body.ppu.document, packets,
                                      source='dos quantitativos confirmados na entrevista')
         if policy:
-            await to_thread.run_sync(apply_audit_policy, policy, body.et.document, packets)
+            await to_thread.run_sync(lambda: apply_audit_policy(policy, body.et.document, packets, catalog_policy=catalog_policy))
         elif body.structured_draft:
             for packet in packets:
                 packet['pending'] = [row['title'] for row in packet['criteria'] if row['result'] == 'pending']
@@ -482,6 +484,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             await explain_packets(request, packets, body.family)
         return {'opinions': packets, 'policy_sha256': policy.digest if policy else None,
                 'structured_checks': body.structured_draft and not basis and not policy,
+                'catalog_policy_sha256': catalog_policy.digest if catalog_policy else None,
                 'timing_ms': {'checks': round((checked - started) * 1000, 2),
                 'writer': round((time.perf_counter() - checked) * 1000, 2)}}
 

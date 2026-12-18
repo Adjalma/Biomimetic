@@ -120,7 +120,7 @@ def select_audit_policy(policies, digest, family, contract):
     return policies.get((digest, family, contract)) or policies.get((digest, family, None))
 
 
-def apply_audit_policy(policy, et, packets):
+def apply_audit_policy(policy, et, packets, *, catalog_policy=None):
     """Apply machine-checkable rules. Preserve every local finding and unresolved check."""
     sections = {}
     for number, section in gps_sections(et['content']):
@@ -128,6 +128,13 @@ def apply_audit_policy(policy, et, packets):
         if (section.get('status') in (None, 'complete', 'approved', 'published') and isinstance(content, str)):
             sections.setdefault(number, set()).update(gps_evidence_lines(content))
     rules = {(rule.opinion, rule.criterion): rule for rule in policy.rules}
+    if catalog_policy:
+        for rule in catalog_policy.rules:
+            key = (rule.opinion, rule.criterion)
+            existing = rules.get(key)
+            if (rule.document_title and rule.operation in ('required_clause', 'not_applicable', 'reference_required')
+                    and (existing is None or existing.operation == 'reference_required')):
+                rules[key] = rule
     snapshot_has_conflict = any(finding['code'] == 'conflicting_et_section' for packet in packets for finding in packet['findings'])
     if snapshot_has_conflict:
         return

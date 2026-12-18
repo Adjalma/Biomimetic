@@ -295,6 +295,14 @@ def read_public_tender(*, family, contract, documents, records, items_source, co
         sms = _rule('p3_checklist', 'd', safety, operation='reference_required')
         sms['required_reference'] = 'Avaliação de riscos e requisitos de SMS aplicáveis à execução no LABRH. O edital descreve verificações de segurança dos equipamentos.'
         rules.append(sms)
+        for key, related_clause, reference in (
+            ('2', spans['13'][0], 'Regra que delimite quem pode dirigir e dar ordens à equipe durante o atendimento no LABRH.'),
+            ('5', safety, 'Avaliação de riscos do atendimento no LABRH e definição de quem fornece os EPIs ou uniformes aplicáveis.'),
+            ('8', spans['8'][0], 'Cláusula que indique se há identificação nominal dos técnicos e em qual etapa.'),
+            ('9', spans['12'][2], 'Regra que delimite a gestão da equipe e sua relação com os fiscais do contrato.'),
+        ):
+            rule = _rule('p4_riscos_mo', key, related_clause, operation='reference_required')
+            rules.append({**rule, 'required_reference': reference})
     for key, reference in (
         ('3', 'Cláusula que confirme se há dedicação exclusiva da equipe.'),
         ('6', 'Regra aplicável ao controle da jornada individual da equipe.'),
