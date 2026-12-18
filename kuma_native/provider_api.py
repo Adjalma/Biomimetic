@@ -10,7 +10,7 @@ import logging
 import time
 
 from anyio import CapacityLimiter, from_thread, to_thread
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, File, Request, UploadFile
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
@@ -32,6 +32,7 @@ from .gps_contract import ET_SECTION_CODES
 from .gps_interview import FIELDS as INTERVIEW_FIELDS
 from .gps_long_demand import draft_long_demand
 from .gps_public_tender import read_public_tender
+from .gps_tender_files import MAX_TENDER_FILE_BYTES, read_tender_files
 from .gps_opinion_writer import RANK, ROUTES, checked_opinion, generate_opinions, opinion_prompt
 from .conditioned_procedure import ConditionedProcedure
 from .gps_ppu_preview import preview_gps_ppu
@@ -318,10 +319,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                 packet = packets[route]
                 packet['explanation'] = checked_opinion(route, text, packet['evidence']['quote'])
 
-    @app.post('/v1/gps/demand/public-tender')
-    async def public_tender(body: PublicTenderRequest, request: Request):
-        started = time.perf_counter()
-        arguments = body.model_dump(exclude={'write_explanations'})
+    async def audit_public_tender(request, arguments, *, write_explanations, started):
         context = request.app.state.runtime.model.cfg.context
         try:
             draft = await to_thread.run_sync(lambda: read_public_tender(**arguments, context=context,
@@ -329,11 +327,39 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
         except DocumentReview as error:
             return api_error(422, 'O edital ou um anexo requer conferência antes de gerar a minuta.', str(error))
         checked = time.perf_counter()
-        if body.write_explanations:
-            await explain_packets(request, draft['opinions'], body.family)
+        if write_explanations:
+            await explain_packets(request, draft['opinions'], arguments['family'])
         draft['timing_ms'] = {'read_draft_and_checks': round((checked - started) * 1000, 2),
                               'writer': round((time.perf_counter() - checked) * 1000, 2)}
         return draft
+
+    @app.post('/v1/gps/demand/public-tender')
+    async def public_tender(body: PublicTenderRequest, request: Request):
+        return await audit_public_tender(request, body.model_dump(exclude={'write_explanations'}),
+                                         write_explanations=body.write_explanations, started=time.perf_counter())
+
+    @app.post('/v1/gps/demand/public-tender/files')
+    async def public_tender_files(request: Request, files: list[UploadFile] = File(...)):
+        started = time.perf_counter()
+        if not 3 <= len(files) <= 4:
+            return api_error(422, 'Envie o edital, a revisão e os itens do PNCP, junto ao termo de referência quando separado.',
+                             'tender_file_count')
+        binaries = [await file.read(MAX_TENDER_FILE_BYTES + 1) for file in files]
+        if any(len(data) > MAX_TENDER_FILE_BYTES for data in binaries):
+            return api_error(413, 'O anexo ultrapassa 10 MB.', 'tender_file_too_large')
+        try:
+            arguments = await to_thread.run_sync(read_tender_files, binaries)
+        except DocumentReview as error:
+            message = ('Instale o Poppler e disponibilize pdftotext no PATH da Kuma.'
+                       if str(error) == 'tender_pdf_extractor_unavailable' else
+                       'Os arquivos não correspondem a um pacote com revisão validada.')
+            return api_error(422, message, str(error))
+        extracted = time.perf_counter()
+        result = await audit_public_tender(request, arguments, write_explanations=True, started=extracted)
+        if isinstance(result, dict):
+            result['tender'] = {'family': arguments['family'], 'contract': arguments['contract']}
+            result['timing_ms']['file_extraction'] = round((extracted - started) * 1000, 2)
+        return result
 
     @app.post('/v1/gps/audit/opinions')
     async def evidence_opinions(body: AuditOpinionsRequest, request: Request):

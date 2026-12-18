@@ -811,3 +811,27 @@ explicações citou um trecho verificado da minuta. Os controles recusaram
 a ausência da revisão e a divergência proposital na quantidade oficial
 em ambos os casos. A redação levou de 11,75 a 11,86 s.
 [Resultados e pendências por parecer](extracao-gps/calibracao-drenagem-leitura-automatica.json)
+
+### Envio dos arquivos pelo cliente do GPS
+
+A branch de homologação do GPS usa a rota `/api/v1/chat/kuma-public-tender`
+para enviar o pacote completo, por multipart, ao provedor local. A
+Kuma identifica os PDFs e o ZIP pelas somas SHA-256 das revisões
+conferidas e o JSON pelo conteúdo canonizado. O extrator usa Poppler.
+A resposta inclui a minuta e os cinco pareceres com seus estados. O
+cliente recusa substituir uma minuta que já tenha conteúdo. A
+aprovação do editor continua sujeita às verificações da revisão.
+
+| Edital | Seções ET | Linhas PPU | Critérios resolvidos | Pareceres concluídos | Tempo do cliente local |
+|---|---:|---:|---:|---:|---:|
+| UEPG | 13/13 | 12/12 | 33/43 | 2/5 | 12,57 s |
+| Tremembé | 13/13 | 1/1 | 38/43 | 3/5 | 12,75 s |
+
+O ensaio executou o serviço TypeScript usado pelo chat, o backend
+FastAPI em homologação isolada e a Kuma em CPU. Ele verificou a
+recusa de itens adulterados e a preservação de uma minuta existente.
+A validação visual da interface e a persistência com autenticação
+real ficaram fora deste ensaio. Pendem SMS para a UEPG, verificações
+trabalhistas para os dois editais e o parecer do especialista em ambos.
+[Relatório do envio pelo GPS](extracao-gps/calibracao-drenagem-upload-gps.json) ·
+[Integração do GPS](https://github.com/Adjalma/gps-data-pilot/commit/6ec7b350253d8f1e9978bbd88ece7ebb837fcd5e)

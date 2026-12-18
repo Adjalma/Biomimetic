@@ -1,0 +1,133 @@
+{
+  "gps_revision": "6ec7b350253d8f1e9978bbd88ece7ebb837fcd5e",
+  "provider": "kuma-500m-v3",
+  "cpu_threads": 4,
+  "local_provider_only": true,
+  "gps_client_service_and_http_routes": true,
+  "browser_ui_tested": false,
+  "isolated_gps_authentication": true,
+  "reports": [
+    {
+      "pncp": "80257355000108-1-000498/2026",
+      "sections": 13,
+      "rows": 12,
+      "quantityTotal": 13,
+      "totalMs": 12568.11,
+      "provider": {
+        "read_draft_and_checks": 40.27,
+        "writer": 11611.93,
+        "file_extraction": 286.01
+      },
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "partial",
+          "criteria": 10,
+          "resolved": 9,
+          "pending": [
+            "Requisitos SMS/HSE"
+          ]
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 6,
+          "pending": [
+            "Subordinação",
+            "Habitualidade",
+            "Fornecimento de EPI ou uniforme",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Exigência de nomes",
+            "Integração hierárquica",
+            "Responsabilidade solidária"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "rejectedChangedSource": true,
+      "preservedExistingDraft": true
+    },
+    {
+      "pncp": "46638714000120-1-000387/2026",
+      "sections": 13,
+      "rows": 1,
+      "quantityTotal": 1,
+      "totalMs": 12745.39,
+      "provider": {
+        "read_draft_and_checks": 21.34,
+        "writer": 12151.79,
+        "file_extraction": 367.98
+      },
+      "opinions": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "complete",
+          "criteria": 10,
+          "resolved": 10,
+          "pending": []
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 10,
+          "pending": [
+            "Habitualidade",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Responsabilidade solidária"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "rejectedChangedSource": true,
+      "preservedExistingDraft": true
+    }
+  ]
+}
