@@ -132,10 +132,12 @@ def test_evidence_prose_preserves_literal_facts_and_rebinds_ppu():
 
 
 def test_measures_each_criterion_and_cites_conflicts_without_releasing_the_draft():
+    from kuma_native.provider_api import _render_evidence_notes
+
     result = draft(sample(['Inspeção A | 2 | KM', 'Inspeção B | 15 | KM']))
     sections = result['et']['content']['sections']
     sections[11]['content'] = 'A contratante controlará o ponto individual dos empregados da contratada.'
-    result['ppu']['document']['content']['ppu_items'][0]['quantity'] = '9'
+    result['ppu']['document']['content']['ppu_items'][1]['quantity'] = '19,5'
     packets = draft_review_packets(result)
     assert {packet['id']: len(packet['criteria']) for packet in packets} == {
         'p1_estrutura': 14, 'p2_quantitativos': 2, 'p3_checklist': 10, 'p4_riscos_mo': 14, 'p5_especialista': 3,
@@ -143,7 +145,13 @@ def test_measures_each_criterion_and_cites_conflicts_without_releasing_the_draft
     labor = packets[3]['criteria'][5]
     assert labor['result'] == 'finding' and labor['evidence'][0]['quote'] == sections[11]['content']
     difference = next(finding for finding in packets[1]['findings'] if finding['code'] == 'quantity_conflict')
-    assert difference['calculation']['difference'] == '7 KM'
+    assert difference['calculation']['difference'] == '4,5 KM'
+    _render_evidence_notes(packets)
+    for packet in (packets[1], packets[4]):
+        assert 'Item 6.2' in packet['explanation']
+        assert 'Diferença de 4,5 KM' in packet['explanation']
+        assert all(span['quote'] in packet['explanation'] for span in difference['evidence'])
+        assert 'Inspeção A' not in packet['explanation']
     assert packets[1]['status'] == 'partial' and packets[4]['status'] == 'partial'
 
 

@@ -108,11 +108,19 @@ def review_criteria(et, ppu, audit, *, global_service=False):
                           and len(ppu_rows) == len(units) == audit['items'] == audit['matched_quantities'] == audit['measurement_links'])
     scope = candidate_evidence(index, ('6',))
     measurement = candidate_evidence(index, ('11',))
+    quantity_details = [finding for finding in quantities if finding['calculation'] and finding['evidence']]
+    evidence = scope + measurement
+    quantitative_text = (f"{audit['matched_quantities']}/{audit['items']} quantidades coincidem. "
+                         f"{audit['measurement_links']} vínculos de medição encontrados.")
+    if quantity_details:
+        first = quantity_details[0]
+        values = first['calculation']
+        quantitative_text += (f" Item {first['item']}: a ET prevê {values['et']} e a PPU registra {values['ppu']}. "
+                              f"Diferença de {values['difference']}. {first['action']}")
+        evidence = first['evidence']
     quantitative = [
         criterion('vinculos', 'Correspondência entre ET, PPU e medição', 'finding' if quantities else (
-            'verified' if coverage_confirmed else 'pending'),
-                  f"{audit['matched_quantities']}/{audit['items']} quantidades coincidem. "
-                  f"{audit['measurement_links']} vínculos de medição encontrados.", scope + measurement),
+            'verified' if coverage_confirmed else 'pending'), quantitative_text, evidence),
         criterion('prazo', 'Plausibilidade de unidades contínuas', 'pending' if continuous_or_unknown or not coverage_confirmed else 'not_applicable',
                   'Confirmar o regime das unidades e a memória de cálculo aplicável.' if continuous_or_unknown else (
                       'A correspondência das unidades ainda precisa ser confirmada.' if not coverage_confirmed else
@@ -167,7 +175,7 @@ def review_criteria(et, ppu, audit, *, global_service=False):
 
     money = any(f['code'] in FINANCIAL_CODES for f in findings)
     expert = [
-        criterion('coerencia', 'Coerência ET e PPU', quantitative[0]['result'], quantitative[0]['conclusion'], scope + measurement),
+        criterion('coerencia', 'Coerência ET e PPU', quantitative[0]['result'], quantitative_text, evidence),
         criterion('precos', 'Documento técnico sem valores comerciais', 'finding' if money else 'verified',
                   'Há campo ou texto financeiro na revisão.' if money else 'A conferência local não encontrou campos preenchidos ou texto monetário.'),
         criterion('riscos', 'Riscos de execução e liberação', 'pending',

@@ -189,10 +189,11 @@ def _render_evidence_notes(packets):
     for route, packet in enumerate(packets):
         finding = next((row for row in packet.get('criteria', ()) if row['result'] == 'finding'), None)
         if finding:
-            span = next(iter(finding['evidence']), None)
-            if span:
-                packet['evidence'] = span
-                packet['explanation'] = f"{finding['conclusion']} Trecho conferido: “{span['quote']}”"
+            evidence = finding['evidence']
+            if evidence:
+                packet['evidence'] = evidence[0]
+                quotes = ' / '.join(f"“{quote}”" for quote in dict.fromkeys(span['quote'] for span in evidence))
+                packet['explanation'] = f"{finding['conclusion']} Evidência: {quotes}"
             else:
                 packet['explanation'] = None
             continue
