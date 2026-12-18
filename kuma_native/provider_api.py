@@ -23,6 +23,7 @@ from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
 from .evidence_learning import features
 from .gps_clause_draft import draft_gps_clause
+from .gps_ppu_preview import preview_gps_ppu
 from .gps_parcel import extract_gps_parcel
 
 
@@ -64,11 +65,14 @@ class ParcelSource(BaseModel):
     document_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
 
 
-class ParcelRequest(BaseModel):
+class ETRevisionRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     document: dict[str, Any]
     source: ParcelSource
+
+
+class ParcelRequest(ETRevisionRequest):
     item: str = Field(min_length=1, max_length=32)
 
 
@@ -152,22 +156,26 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
                 "embedding_space": embedding_space(request),
                 "usage": {"prompt_tokens": sum(sizes), "total_tokens": sum(sizes)}}
 
-    def run_et_operation(body: ParcelRequest, operation):
+    def run_et_operation(body: ETRevisionRequest, operation, **fields):
         source = body.source
         version = {"expected_id": source.id, "expected_updated_at": source.updated_at,
                    "expected_document_sha256": source.document_sha256, "source": source.id}
         try:
-            return operation(body.document, et_version=version, item=body.item)
+            return operation(body.document, et_version=version, **fields)
         except DocumentReview as error:
             return api_error(409, "Revise a parcela ou a versão da ET selecionada.", str(error))
 
     @app.post("/v1/gps/et/parcel")
     def parcel(body: ParcelRequest):
-        return run_et_operation(body, extract_gps_parcel)
+        return run_et_operation(body, extract_gps_parcel, item=body.item)
 
     @app.post("/v1/gps/et/clause")
     def clause(body: ParcelRequest):
-        return run_et_operation(body, draft_gps_clause)
+        return run_et_operation(body, draft_gps_clause, item=body.item)
+
+    @app.post("/v1/gps/et/ppu-preview")
+    def ppu_preview(body: ETRevisionRequest):
+        return run_et_operation(body, preview_gps_ppu)
 
     def infer(runtime, prompt, limit, temperature, preallocate_cache):
         with runtime.lock, runtime.model.active("generator"):

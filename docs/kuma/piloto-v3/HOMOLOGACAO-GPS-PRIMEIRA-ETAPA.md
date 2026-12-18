@@ -136,3 +136,24 @@ a interface, a busca no acervo nem a geração livre do modelo.
 As 165 verificações da bateria de retenção reproduziram os resultados
 arquivados com o mesmo SHA-256 do checkpoint.
 [Referência de retenção](liberacao-v3/retencao-pos-historico.json)
+
+## Prévia da PPU com critérios de medição
+
+No GPS de homologação, **Prévia da PPU** consulta a seção 6 e os critérios
+da seção 11 em uma chamada local. Cada linha apresenta a origem do
+quantitativo e o critério correspondente. A revisão selecionada fica
+vinculada ao hash das duas seções. Mudanças no conteúdo exigem selecionar
+a revisão atual. A prévia é de leitura.
+
+O ensaio refez a prévia de 40 itens em uma ET fictícia estruturada a partir
+da QSMS-40. Conferiu 416 UN e 12 TURMA em totais separados. Testou critérios
+ausentes, divergentes, duplicados e sem parcela, além de atividades
+incorporadas e acesso negado. Alterar a medição de uma parcela preservou
+as outras 39. Em 20 chamadas aquecidas, a mediana foi 20,33 ms e o
+percentil 95 foi 30,06 ms. O ensaio usou sessão e banco simulados, com
+comunicação HTTP local entre os dois backends.
+
+O teste pressupõe que as seções 6 e 11 já contenham os dados estruturados.
+A etapa seguinte é obter esses dados no fluxo da demanda, gerar a ET e
+a PPU completas e validar auditoria, revisões e exportação em conjunto.
+[Resultado e controles](extracao-gps/previa-ppu-medicao.json)
