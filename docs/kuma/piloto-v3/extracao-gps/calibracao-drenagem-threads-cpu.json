@@ -1,0 +1,51 @@
+{
+  "cpu": true,
+  "checkpoint_sha256": "c265aabc208db5e296d969b893a8f860a8f893c6efdced3bc8bcf9f5477e0986",
+  "experimental": true,
+  "samples_per_case_per_threads": 1,
+  "scope": "Inferência isolada do lote de cinco explicações.",
+  "rows": [
+    {
+      "contract": "FICT-CAL-73",
+      "threads": 2,
+      "ms": 12725.34,
+      "literal_explanations": 5,
+      "raw_output_sha256": "6c8173036739e3c9ea3795db3ed4ec6e18a66f8c6998832adaa63943d9f1f3ba"
+    },
+    {
+      "contract": "FICT-CAL-73",
+      "threads": 1,
+      "ms": 16264.18,
+      "literal_explanations": 5,
+      "raw_output_sha256": "6c8173036739e3c9ea3795db3ed4ec6e18a66f8c6998832adaa63943d9f1f3ba"
+    },
+    {
+      "contract": "FICT-CAL-73",
+      "threads": 4,
+      "ms": 9214.64,
+      "literal_explanations": 5,
+      "raw_output_sha256": "6c8173036739e3c9ea3795db3ed4ec6e18a66f8c6998832adaa63943d9f1f3ba"
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "threads": 4,
+      "ms": 8375.54,
+      "literal_explanations": 5,
+      "raw_output_sha256": "6c8173036739e3c9ea3795db3ed4ec6e18a66f8c6998832adaa63943d9f1f3ba"
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "threads": 1,
+      "ms": 14902.91,
+      "literal_explanations": 5,
+      "raw_output_sha256": "6c8173036739e3c9ea3795db3ed4ec6e18a66f8c6998832adaa63943d9f1f3ba"
+    },
+    {
+      "contract": "FICT-DRE-84",
+      "threads": 2,
+      "ms": 11603.16,
+      "literal_explanations": 5,
+      "raw_output_sha256": "6c8173036739e3c9ea3795db3ed4ec6e18a66f8c6998832adaa63943d9f1f3ba"
+    }
+  ]
+}

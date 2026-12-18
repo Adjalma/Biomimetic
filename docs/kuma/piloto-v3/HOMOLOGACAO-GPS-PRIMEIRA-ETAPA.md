@@ -535,3 +535,11 @@ dos cinco pareceres depende das verificações técnicas e documentais.
 
 [Resultados do reteste](extracao-gps/calibracao-drenagem-pesos-reconstruidos.json) ·
 [Medições e hashes dos adaptadores](extracao-gps/recuperacao-kaggle-redator.json)
+
+No ensaio de desempenho do redator local, a opção `--threads 4` reduziu
+o tempo por lote de cinco explicações de 12,73 para 9,21 s na calibração
+e de 11,60 para 8,38 s na drenagem. As saídas foram idênticas com uma,
+duas e quatro threads. Houve uma amostra por configuração e demanda.
+O tempo e a configuração devem ser medidos no computador de destino.
+
+[Medições de inferência em CPU](extracao-gps/calibracao-drenagem-threads-cpu.json)
