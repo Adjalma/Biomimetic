@@ -178,6 +178,13 @@ def run(checkpoint, output, *, device, repetitions, rounds):
             metrics = {'train_seconds': round(perf_counter() - started, 3), 'updates': len(updates),
                        'validation': evaluate(model, validation, writer),
                        'held': evaluate(model, held, writer)}
+            if (writer is not None and metrics['validation']['correct'] == len(validation)
+                    and metrics['held']['correct'] == len(held)):
+                artifact = output / f'{name}.pt'
+                torch.save({'format': 'kuma-conditioned-gps-clauses-v1', 'base_sha256': report['checkpoint_sha256'],
+                            'rank': 192, 'routes': routes, 'state': writer.state_dict()}, artifact)
+                metrics['candidate'] = {'file': artifact.name, 'sha256': file_hash(artifact)}
+                print('Candidata experimental', name, metrics['candidate']['sha256'], flush=True)
             report['arms'][name] = metrics
             write_report(output / 'report.json', report)
             print(name, {split: {key: value for key, value in metrics[split].items() if key != 'answers'}
