@@ -1,0 +1,183 @@
+{
+  "gps_commit": "f2580f4fc717e9b50fd24df187da8a07fd7844c7",
+  "kuma_commit": "1d358e1e444eb8a3d66bf9640f74394a9e867df7",
+  "environment": "Kuma v3 reconstruída, servidor já carregado, CPU de quatro threads e GPS local com PostgreSQL.",
+  "method": "Uma referência com o redator experimental e cinco repetições com a versão otimizada. O tempo de importação inclui o upload, a leitura, as minutas e os pareceres. A reauditoria e a exportação são chamadas separadas.",
+  "sources": "Catálogo PNCP conferido novamente para ambos os editais. A decisão do pregoeiro da UEPG foi consultada e trata da retificação de um item de fornecimento.",
+  "reports": [
+    {
+      "pncp": "80257355000108-1-000498/2026",
+      "baseline_import_ms": 13620.37,
+      "baseline_writer_ms": 13116.54,
+      "optimized_import_ms": [
+        588.37,
+        727.69,
+        762.32,
+        732.2,
+        752.89
+      ],
+      "optimized_import_median_ms": 732.2,
+      "optimized_import_max_ms": 762.32,
+      "optimized_writer_ms": [
+        0.41,
+        0.06,
+        0.11,
+        0.06,
+        0.05
+      ],
+      "optimized_speedup": 18.6,
+      "editor_review_median_ms": 114.97,
+      "criteria_review": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "partial",
+          "criteria": 10,
+          "resolved": 9,
+          "pending": [
+            "Requisitos SMS/HSE"
+          ]
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 7,
+          "pending": [
+            "Subordinação",
+            "Habitualidade",
+            "Fornecimento de EPI ou uniforme",
+            "Controle de jornada",
+            "Treinamentos exclusivos",
+            "Exigência de nomes",
+            "Integração hierárquica"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "editor_quality": {
+        "status": "review",
+        "ppuRebuiltFromSection6": 12,
+        "traceCoverage": 100,
+        "measurementCoverage": 100,
+        "issues": [
+          "INITIAL_DEPTH_REVIEW",
+          "NORM_REVIEW",
+          "NORM_SOURCE_UNVERIFIED"
+        ]
+      }
+    },
+    {
+      "pncp": "46638714000120-1-000387/2026",
+      "baseline_import_ms": 11443.95,
+      "baseline_writer_ms": 10893.16,
+      "optimized_import_ms": [
+        572.88,
+        621.31,
+        599.05,
+        623.41,
+        712.78
+      ],
+      "optimized_import_median_ms": 621.31,
+      "optimized_import_max_ms": 712.78,
+      "optimized_writer_ms": [
+        0.05,
+        0.11,
+        0.08,
+        0.04,
+        0.06
+      ],
+      "optimized_speedup": 18.42,
+      "editor_review_median_ms": 93.3,
+      "criteria_review": [
+        {
+          "id": "p1_estrutura",
+          "status": "complete",
+          "criteria": 14,
+          "resolved": 14,
+          "pending": []
+        },
+        {
+          "id": "p2_quantitativos",
+          "status": "complete",
+          "criteria": 2,
+          "resolved": 2,
+          "pending": []
+        },
+        {
+          "id": "p3_checklist",
+          "status": "complete",
+          "criteria": 10,
+          "resolved": 10,
+          "pending": []
+        },
+        {
+          "id": "p4_riscos_mo",
+          "status": "partial",
+          "criteria": 14,
+          "resolved": 11,
+          "pending": [
+            "Habitualidade",
+            "Controle de jornada",
+            "Treinamentos exclusivos"
+          ]
+        },
+        {
+          "id": "p5_especialista",
+          "status": "partial",
+          "criteria": 3,
+          "resolved": 2,
+          "pending": [
+            "Riscos de execução e liberação"
+          ]
+        }
+      ],
+      "editor_quality": {
+        "status": "ready",
+        "ppuRebuiltFromSection6": 1,
+        "traceCoverage": 100,
+        "measurementCoverage": 100,
+        "issues": []
+      }
+    }
+  ],
+  "phase_comparison": [
+    {
+      "pncp": "80257355000108-1-000498/2026",
+      "full_response_equal_except_timing_and_upload_metadata": true,
+      "validated_citations": 5,
+      "experimental_writer_ms": 23353.02,
+      "deterministic_writer_ms": 0.05
+    },
+    {
+      "pncp": "46638714000120-1-000387/2026",
+      "full_response_equal_except_timing_and_upload_metadata": true,
+      "validated_citations": 5,
+      "experimental_writer_ms": 17226.35,
+      "deterministic_writer_ms": 0.07
+    }
+  ],
+  "phase_comparison_method": "Mesmo checkpoint, mesmo processo da API e mesmos anexos. Ambos os modos aplicam as mesmas regras atualizadas. A resposta integral coincidiu depois de retirar tempos e os campos exclusivos da rota de upload.",
+  "quality_explanation": "Na calibração a minuta inclui contexto, execução sob demanda e rejeição com base no edital. A conferência do editor mantém a revisão de profundidade e de referências. Os critérios pendentes permanecem abertos."
+}
