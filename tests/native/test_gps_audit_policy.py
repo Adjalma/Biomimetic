@@ -51,6 +51,27 @@ def test_policy_rejects_rule_without_literal_normative_evidence():
         AuditPolicy.model_validate(data)
 
 
+def test_policy_binds_quote_to_one_named_gps_document():
+    data = policy().model_dump()
+    rule = data['rules'][0]
+    quote = rule['rule_quote']
+    authority = f'### PROCEDIMENTO: Revisão aplicável\nCategoria: sms\n{quote}\n---\n'
+    other_contract = '### PROCEDIMENTO: Outro contrato\nCategoria: sms\nTexto de outro escopo.\n---\n'
+    data['procedures'] = authority + '\n' + other_contract
+    rule['document_title'] = 'Outro contrato'
+    with pytest.raises(ValidationError, match='pertencer ao documento'):
+        AuditPolicy.model_validate(data)
+
+    rule['document_title'] = 'Revisão aplicável'
+    row = packet()
+    apply_audit_policy(AuditPolicy.model_validate(data), {'content': {'sections': []}}, [row])
+    assert row['criteria'][0]['rule']['source'] == 'Revisão aplicável'
+
+    data['procedures'] += '\n' + authority
+    with pytest.raises(ValidationError, match='único documento'):
+        AuditPolicy.model_validate(data)
+
+
 def test_literal_citation_to_unavailable_reference_keeps_criterion_pending():
     data = policy().model_dump()
     data['rules'][0].update(operation='reference_required', required_reference='Manual de segurança, versão vigente',

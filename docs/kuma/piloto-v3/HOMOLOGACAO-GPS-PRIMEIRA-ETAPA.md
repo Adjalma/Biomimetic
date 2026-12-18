@@ -543,3 +543,14 @@ duas e quatro threads. Houve uma amostra por configuração e demanda.
 O tempo e a configuração devem ser medidos no computador de destino.
 
 [Medições de inferência em CPU](extracao-gps/calibracao-drenagem-threads-cpu.json)
+
+### Vincular uma citação ao documento de origem
+
+Em políticas montadas com o contexto de Repositório → Procedimentos,
+informe `document_title` na regra para conferir a citação dentro do
+documento identificado pelo título do GPS. O campo `source` pode
+identificar também a revisão e o item. Uma citação localizada apenas em
+outro documento, ou um título que identifica mais de um documento, é
+rejeitada. O hash do contexto continua vinculando a execução à revisão
+de origem. A aplicabilidade do procedimento à demanda precisa ser
+confirmada antes de autorizar a política.

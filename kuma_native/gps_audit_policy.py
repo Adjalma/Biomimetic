@@ -1,6 +1,7 @@
 """Evaluate an operator-reviewed audit policy bound to an exact procedures snapshot."""
 from hashlib import sha256
 from pathlib import Path
+import re
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
@@ -17,6 +18,8 @@ CRITERIA = {
     'p5_especialista': {'coerencia', 'precos', 'riscos'},
 }
 
+PROCEDURE_HEADER = re.compile(r'^### PROCEDIMENTO: (.+)\nCategoria: [^\n]+\n', re.MULTILINE)
+
 
 class AuditRule(BaseModel):
     model_config = ConfigDict(extra='forbid')
@@ -25,6 +28,7 @@ class AuditRule(BaseModel):
     criterion: str = Field(min_length=1, max_length=80)
     rule_quote: str = Field(min_length=1)
     source: str | None = Field(default=None, min_length=1, max_length=256)
+    document_title: str | None = Field(default=None, min_length=1, max_length=512)
     operation: Literal['existing_check', 'required_clause', 'not_applicable', 'rollup', 'reference_required']
     required_reference: str | None = Field(default=None, min_length=1, max_length=256)
     severity: Literal['ALTA', 'MÉDIA', 'BAIXA'] = 'ALTA'
@@ -72,6 +76,23 @@ class AuditPolicy(BaseModel):
             raise ValueError('A regra deve citar uma linha literal do procedimento.')
         if 'CONTEÚDO INTEGRAL NÃO VERIFICADO' in self.procedures:
             raise ValueError('A política exige o conteúdo integral dos procedimentos.')
+        titles = {rule.document_title for rule in self.rules if rule.document_title is not None}
+        if titles:
+            snapshot = self.procedures.replace('\r\n', '\n')
+            headers = list(PROCEDURE_HEADER.finditer(snapshot))
+            documents = {}
+            for index, header in enumerate(headers):
+                title = header[1]
+                if title not in titles:
+                    continue
+                if title in documents:
+                    raise ValueError('O título da fonte deve identificar um único documento do GPS.')
+                stop = headers[index + 1].start() if index + 1 < len(headers) else len(snapshot)
+                body = snapshot[header.end():stop].rstrip('\n').removesuffix('\n---')
+                documents[title] = set(body.splitlines())
+            if any(rule.rule_quote not in documents.get(rule.document_title, ()) for rule in self.rules
+                   if rule.document_title is not None):
+                raise ValueError('A linha citada deve pertencer ao documento do GPS identificado pela regra.')
         return self
 
     @property
@@ -106,7 +127,7 @@ def apply_audit_policy(policy, et, packets):
             rule = rules.get((packet['id'], criterion['id']))
             if not rule:
                 continue
-            criterion['rule'] = {'source': rule.source or policy.source, 'quote': rule.rule_quote}
+            criterion['rule'] = {'source': rule.source or rule.document_title or policy.source, 'quote': rule.rule_quote}
             if criterion['result'] == 'finding':
                 criterion['severity'] = rule.severity
                 continue
