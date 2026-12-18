@@ -42,6 +42,20 @@ def test_unresolved_quantity_blocks_ppu_instead_of_dropping_the_parcel():
     assert result['unresolved'][0]['quote'] == 'Inspeção B | a confirmar | KM'
 
 
+def test_interview_parses_confirmed_natural_language_without_guessing_a_second_parcel():
+    request = 'Você pode montar uma ET e PPU para digitalizar o acervo de mapas?'
+    assert draft(request)['pending'] == ['declared_parcel_list']
+    result = draft_long_demand(request, contract='FICT-TESTE', context=4096, count=count,
+                               confirmed_sections={}, confirmed_scope='Serão 4 lotes de digitalização de mapas. São 2 relatórios de controle de qualidade.')
+    assert [(row['quantity'], row['unit']) for row in result['ppu']['document']['content']['ppu_items']] == [
+        ('4', 'lote'), ('2', 'relatório')]
+    assert result['evidence']['6']['source'] == 'entrevista confirmada'
+    ambiguous = draft_long_demand(request, contract='FICT-TESTE', context=4096, count=count,
+                                  confirmed_sections={}, confirmed_scope='Serão 4 lotes de mapas e 2 relatórios.')
+    assert ambiguous['ppu'] is None
+    assert len(ambiguous['unresolved']) == 1
+
+
 def test_conflicting_acceptance_stays_pending():
     text = sample(['Inspeção A | 2 | UN']).replace(
         'Pintura fica fora do escopo.', 'Use o critério de aceite de certificado por entrega.')

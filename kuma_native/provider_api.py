@@ -122,6 +122,7 @@ class TenderAuditBasis(BaseModel):
 class AuditOpinionsRequest(FocusedAuditRequest):
     procedures_sha256: str | None = Field(default=None, pattern=r'^[a-f0-9]{64}$')
     tender_basis: TenderAuditBasis | None = None
+    structured_draft: bool = False
 
 
 class LongDemandRequest(BaseModel):
@@ -132,6 +133,7 @@ class LongDemandRequest(BaseModel):
     family: str = Field(min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
     confirmed_sections: dict[Literal['1', '2', '3', '4', '5', '7', '8', '9', '10', '11', '12', '13'], str] = Field(default_factory=dict)
     include_opinions: bool = True
+    confirmed_scope: str | None = Field(default=None, min_length=1, max_length=40_000)
 
 
 class TenderAttachment(BaseModel):
@@ -329,7 +331,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
         try:
             draft = await to_thread.run_sync(lambda: draft_long_demand(
                 body.message, contract=body.contract, context=runtime.model.cfg.context,
-                count=count_context, confirmed_sections=body.confirmed_sections))
+                count=count_context, confirmed_sections=body.confirmed_sections, confirmed_scope=body.confirmed_scope))
             drafted = time.perf_counter()
             packets = await to_thread.run_sync(draft_review_packets, draft) if body.include_opinions else None
         except (DocumentReview, ValueError) as error:
@@ -342,6 +344,8 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                          '9': 'serviceDuration'}.get(number, ET_SECTION_CODES[int(number)-1])) in INTERVIEW_FIELDS}
         if '11' in questions:
             questions['11'] = 'Qual comprovante comum deve ser conferido no aceite de cada entrega? Informe em uma linha.'
+        if 'declared_parcel_list' in draft['pending'] and not draft['unresolved']:
+            questions['declared_parcel_list'] = 'Quais entregas terão medição própria? Informe a quantidade e a unidade de cada serviço em uma frase por entrega.'
         return {**draft, 'opinions': packets or [], 'questions': questions, 'timing_ms': {
             'draft': round((drafted - started) * 1000, 2), 'evidence_checks': round((checked - drafted) * 1000, 2),
             'writer_batch': round((time.perf_counter() - checked) * 1000, 2)}}
@@ -424,12 +428,17 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
             _check_published_quantities(basis, body.ppu.document, packets)
         if policy:
             await to_thread.run_sync(apply_audit_policy, policy, body.et.document, packets)
+        elif body.structured_draft:
+            for packet in packets:
+                packet['pending'] = [row['title'] for row in packet['criteria'] if row['result'] == 'pending']
+                packet['status'] = 'partial' if packet['pending'] else 'complete'
         checked = time.perf_counter()
-        if basis:
+        if basis or body.structured_draft:
             _render_tender_notes(packets)
         else:
             await explain_packets(request, packets, body.family)
         return {'opinions': packets, 'policy_sha256': policy.digest if policy else None,
+                'structured_checks': body.structured_draft and not basis and not policy,
                 'timing_ms': {'checks': round((checked - started) * 1000, 2),
                 'writer': round((time.perf_counter() - checked) * 1000, 2)}}
 

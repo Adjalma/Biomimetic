@@ -3,7 +3,7 @@ import re
 
 from .contract_evaluation import inspect_answer
 from .gps_context_plan import plan_gps_context
-from .gps_contract import confirmed_gps_unit, gps_document_sha256
+from .gps_contract import canonical_gps_unit, confirmed_gps_unit, gps_document_sha256
 from .gps_ppu_draft import draft_gps_ppu
 from .verified_quantities import read_quantity
 
@@ -13,9 +13,34 @@ ACCEPTANCE = re.compile(r'(?:^|(?<=[.!?])\s+)Use o critério de aceite de ([^.!?
 OBJECT = re.compile(r'^Preciso contratar ([^.!?\n]+)[.!?]', re.I)
 EXECUTION = re.compile(r'^(?P<object>.+?) na (?P<location>[^,]+), em (?P<duration>.+)$', re.I)
 SCOPE_LIMIT = re.compile(r'[^.!?\n]+?\b(?:integra(?:m)? cada entrega|fica(?:m)? fora do escopo)[.!?]', re.I)
+SCOPE_UNIT = r'unidades?|turmas?|relatórios?|ensaios?|lotes?|visitas?|quilômetros?|metros quadrados|metros cúbicos|metros'
+SPOKEN_PARCEL = re.compile(
+    rf'(?:(?:serão|são)\s+|(?:executar|entregar|realizar)\s+)?(?P<amount>\d+(?:,\d+)?)\s+'
+    rf'(?P<unit>{SCOPE_UNIT})\s+(?:de\s+)?(?P<service>[^;|\r\n]+)', re.I)
 
 
-def draft_long_demand(text, *, contract, context, count, confirmed_sections):
+def _interview_parcels(text):
+    items, unresolved = [], []
+    for match in re.finditer(r'[^.!?\n]+[.!?]?', text):
+        quote = match[0].strip()
+        if not quote:
+            continue
+        row = SPOKEN_PARCEL.fullmatch(quote.rstrip('.!? '))
+        # A second quantity or qualification needs a separate confirmation.
+        if (not row or read_quantity(row['amount']).value in (None, 0)
+                or inspect_answer('', quote, '')['monetary_amount_detected']
+                or re.search(r'\be\s+(?:\d|um[as]?\b|dois\b|duas\b|três\b)|\b(?:exceto|opcional|até|aproximadamente|ou)\b',
+                             row['service'], re.I)):
+            unresolved.append({'quote': quote, 'reason': 'unparsed_parcel'})
+            continue
+        unit = canonical_gps_unit(row['unit'].lower())
+        unit = {'unidade': 'UN', 'turma': 'TURMA', 'visitas': 'visita'}.get(unit, unit)
+        items.append({'id': f'6.{len(items)+1}', 'service': row['service'], 'amount': row['amount'],
+                      'unit': unit, 'quote': quote})
+    return items, unresolved
+
+
+def draft_long_demand(text, *, contract, context, count, confirmed_sections, confirmed_scope=None):
     """Read the declared parcel list, with every source span and unparsed line accounted for."""
     parts = plan_gps_context(instruction=INSTRUCTION, task='Conferir demanda de ET e PPU', source='pedido do demandante',
                              text=text, context=context, output_tokens=384, count=count)
@@ -57,7 +82,9 @@ def draft_long_demand(text, *, contract, context, count, confirmed_sections):
                 continue
             items.append({'id': f'6.{len(items) + 1}', 'service': service, 'amount': amount, 'unit': raw_unit,
                           'quote': line, 'start_byte': start, 'end_byte': start + len(raw)})
-    if not in_scope or not items:
+    if not in_scope and confirmed_scope:
+        items, unresolved = _interview_parcels(confirmed_scope)
+    if not items or (not in_scope and not confirmed_scope) or (confirmed_scope and unresolved):
         return {'status': 'pending', 'plan': block_source, 'pending': ['declared_parcel_list'], 'unresolved': unresolved,
                 'et': None, 'ppu': None, 'parcels': items, 'evidence': {}}
     lead = '\n'.join(lead_parts)
@@ -72,7 +99,8 @@ def draft_long_demand(text, *, contract, context, count, confirmed_sections):
     limits = [m[0].strip() for m in SCOPE_LIMIT.finditer(lead)]
     sections['6'] = '\n'.join([*(f"Item {row['id']}: Serviço: {row['service']}; Unidade: {row['unit']}; Quantidade: {row['amount']}"
                              for row in items), *limits])
-    section_sources['6'] = {'source': 'pedido', 'parcel_ids': [row['id'] for row in items], 'limits': limits}
+    section_sources['6'] = {'source': 'entrevista confirmada' if confirmed_scope and not in_scope else 'pedido',
+                            'parcel_ids': [row['id'] for row in items], 'limits': limits}
     accepted = list(ACCEPTANCE.finditer(lead))
     answer = confirmed_sections.get('11', '').strip()
     criterion = (answer or (accepted[0][1].strip() if len(accepted) == 1 else '')).rstrip('. ')
@@ -90,7 +118,8 @@ def draft_long_demand(text, *, contract, context, count, confirmed_sections):
             del sections[number]
             section_sources.pop(number)
     pending = [str(number) for number in range(1, 14) if str(number) not in sections]
-    revision = gps_document_sha256({'request': text, 'confirmed_sections': confirmed_sections, 'contract': contract})
+    revision = gps_document_sha256({'request': text, 'confirmed_sections': confirmed_sections, 'contract': contract,
+                                    **({'confirmed_scope': confirmed_scope} if confirmed_scope else {})})
     et = {'id': f'et-{revision[:16]}', 'updated_at': revision, 'document_type': 'ET', 'status': 'draft',
           'content': {'contract_number': contract, 'sections': [
               {'number': str(i), 'status': 'draft' if str(i) in sections else 'pending', 'content': sections.get(str(i), '')}
