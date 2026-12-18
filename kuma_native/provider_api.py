@@ -345,7 +345,9 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
                      if number.isdecimal() and (field := {'2': 'objectDescription', '5': 'serviceLocation',
                          '9': 'serviceDuration'}.get(number, ET_SECTION_CODES[int(number)-1])) in INTERVIEW_FIELDS}
         if '11' in questions:
-            questions['11'] = 'Qual comprovante comum deve ser conferido no aceite de cada entrega? Informe em uma linha.'
+            questions['11'] = ('Qual comprovante deve ser conferido no aceite de cada entrega? '
+                               'Se for comum, informe em uma linha. Se variar por parcela, use uma linha por item '
+                               'no formato “6.1: comprovante”, seguindo a ordem das entregas.')
         if 'declared_parcel_list' in draft['pending'] and not draft['unresolved']:
             questions['declared_parcel_list'] = 'Quais entregas terão medição própria? Informe a quantidade, a unidade e a descrição de cada serviço.'
         return {**draft, 'opinions': packets or [], 'questions': questions, 'timing_ms': {

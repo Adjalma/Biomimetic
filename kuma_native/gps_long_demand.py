@@ -23,6 +23,24 @@ _NEXT_PARCEL = re.compile(rf'\s*(?:,\s*(?:e\s+)?|\be\s+)(?={SCOPE_AMOUNT}\s+(?:{
 SPOKEN_PARCEL = re.compile(
     rf'(?:(?:serão|são)\s+|(?:executar|entregar|realizar)\s+)?(?P<amount>{SCOPE_AMOUNT})\s+'
     rf'(?P<unit>{SCOPE_UNIT})\s+(?:de\s+)?(?P<service>[^;|\r\n]+)', re.I)
+ITEM_ACCEPTANCE = re.compile(r'^(?:item\s+)?(6\.\d+)\s*[:|]\s*(.+)$', re.I)
+
+
+def _acceptance_by_item(answer, items):
+    lines = [line.strip() for line in answer.splitlines() if line.strip()]
+    expected = {item['id'] for item in items}
+    matches = [ITEM_ACCEPTANCE.fullmatch(line) for line in lines]
+    if len(lines) == 1 and not matches[0] and not re.match(r'^(?:item\s+)?6\.\d+\b', answer.strip(), re.I):
+        criteria = dict.fromkeys(expected, lines[0])
+    elif lines and all(matches):
+        criteria = {match[1]: match[2] for match in matches}
+        if len(criteria) != len(lines) or criteria.keys() != expected:
+            return {}
+    else:
+        return {}
+    criteria = {key: value.rstrip('. ') for key, value in criteria.items()}
+    return criteria if all(value and ';' not in value and not inspect_answer('', value, '')['monetary_amount_detected']
+                           for value in criteria.values()) else {}
 
 
 def _interview_parcels(text):
@@ -110,13 +128,13 @@ def draft_long_demand(text, *, contract, context, count, confirmed_sections, con
                             'parcel_ids': [row['id'] for row in items], 'limits': limits}
     accepted = list(ACCEPTANCE.finditer(lead))
     answer = confirmed_sections.get('11', '').strip()
-    criterion = (answer or (accepted[0][1].strip() if len(accepted) == 1 else '')).rstrip('. ')
+    criteria = _acceptance_by_item(answer or (accepted[0][1] if len(accepted) == 1 else ''), items)
     sections.pop('11', None)
     section_sources.pop('11', None)
-    if (criterion and '\n' not in criterion and '\r' not in criterion and ';' not in criterion
-            and not inspect_answer('', criterion, '')['monetary_amount_detected']):
+    if criteria:
         sections['11'] = '\n'.join(f"Medição do item {row['id']} da PPU: Unidade: {row['unit']}; Evento: entrega; "
-                                   f'Evidência: {criterion}; Aceite: conferência de {criterion}.' for row in items)
+                                   f"Evidência: {criteria[row['id']]}; Aceite: conferência de {criteria[row['id']]}."
+                                   for row in items)
         section_sources['11'] = {'source': 'entrevista confirmada' if answer else 'pedido',
                                  'quote': answer or accepted[0][0].strip()}
     for number, value in tuple(sections.items()):

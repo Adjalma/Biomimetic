@@ -80,6 +80,22 @@ def test_interview_acceptance_creates_measurement_for_every_parcel():
     assert result['evidence']['11']['source'] == 'entrevista confirmada'
 
 
+def test_keeps_distinct_acceptance_evidence_for_every_interview_parcel():
+    text = 'Preciso de uma ET e uma PPU para a digitalização.'
+    scope = 'Serão quatro lotes de digitalização e dois relatórios de qualidade.'
+    choices = '6.2: Laudo de qualidade assinado\nItem 6.1: Termo de entrega com inventário'
+    result = draft_long_demand(text, contract='FICT-TESTE', context=4096, count=count, confirmed_scope=scope,
+                               confirmed_sections={'11': choices})
+    first, second = result['et']['content']['sections'][10]['content'].splitlines()
+    assert '6.1 da PPU' in first and 'Termo de entrega com inventário' in first and 'Laudo' not in first
+    assert '6.2 da PPU' in second and 'Laudo de qualidade assinado' in second and 'inventário' not in second
+    assert draft_review_packets(result)[1]['checks_passed']
+    for incomplete in ('6.2: Laudo assinado', '6.1: Termo\n6.1: Laudo', '6.1: Termo\n6.3: Laudo'):
+        pending = draft_long_demand(text, contract='FICT-TESTE', context=4096, count=count, confirmed_scope=scope,
+                                    confirmed_sections={'11': incomplete})
+        assert '11' in pending['pending']
+
+
 def test_measures_each_criterion_and_cites_conflicts_without_releasing_the_draft():
     result = draft(sample(['Inspeção A | 2 | KM', 'Inspeção B | 15 | KM']))
     sections = result['et']['content']['sections']
