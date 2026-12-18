@@ -3,6 +3,7 @@ from copy import deepcopy
 import pytest
 
 from kuma_native.document_evidence import DocumentReview
+from kuma_native.gps_clause_draft import draft_gps_clause
 from kuma_native.gps_contract import gps_document_sha256
 from kuma_native.gps_parcel import extract_gps_parcel
 
@@ -64,3 +65,36 @@ def test_rejects_stale_hash_draft_and_duplicate_item():
     duplicate = approved(f'{ITEM}\n{ITEM}')
     with pytest.raises(DocumentReview, match='gps_pair_conflicting_et_scope'):
         extract_gps_parcel(duplicate, et_version=selected(duplicate), item='6.2')
+
+
+def test_clause_binds_approved_item_and_ignores_competing_sources():
+    exclusion = 'Exclusão do item 6.2: locação de computadores'
+    approved_acceptance = 'Aceite do item 6.2: lista de presença assinada'
+    document = approved(f'{ITEM}\n{exclusion}\nFora do escopo do item 6.3: horas de consultoria')
+    document['content']['collectedSections'].extend([
+        {'number': '11', 'status': 'complete', 'content': approved_acceptance},
+        {'number': '11.2', 'status': 'draft', 'content': 'Aceite do item 6.2: recibo verbal'},
+    ])
+    result = draft_gps_clause(document, et_version=selected(document), item='6.2')
+    assert result['status'] == 'draft'
+    assert result['clausula'] == ('A contratada deve executar 6 turmas. O escopo exclui locação de computadores. '
+                                  'O aceite exige lista de presença assinada.')
+    assert result['evidencias']['Q']['quote'] == ITEM
+    assert result['evidencias']['S']['quote'] == exclusion
+    assert result['evidencias']['A']['quote'] in approved_acceptance
+    assert result['fonte']['document_sha256'] == gps_document_sha256(document)
+
+
+@pytest.mark.parametrize(('exclusions', 'acceptance', 'pending'), [
+    ('', 'protocolo aprovado', 'exclusion_unconfirmed'),
+    ('Exclusão do item 6.2: a definir', 'protocolo aprovado', 'exclusion_unconfirmed'),
+    ('Exclusão do item 6.2: transporte\nExclusão do item 6.2: montagem', 'protocolo aprovado', 'exclusion_conflict'),
+    ('Exclusão do item 6.2: transporte', 'pendente', 'acceptance_unconfirmed'),
+    ('Exclusão do item 6.2: transporte por R$ 100,00', 'protocolo aprovado', 'scope_has_financial_text'),
+])
+def test_clause_returns_a_review_without_inventing_fields(exclusions, acceptance, pending):
+    document = approved(f'{ITEM}\n{exclusions}')
+    document['content']['collectedSections'].append({'number': '11', 'content': f'Aceite do item 6.2: {acceptance}'})
+    result = draft_gps_clause(document, et_version=selected(document), item='6.2')
+    assert result['status'] == 'review' and 'clausula' not in result
+    assert pending in result['pendencias']

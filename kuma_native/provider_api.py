@@ -9,6 +9,7 @@ import json
 import logging
 import time
 
+from anyio import CapacityLimiter, from_thread, to_thread
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
@@ -21,6 +22,7 @@ import uvicorn
 from .unified import UnifiedKuma
 from .document_evidence import DocumentReview
 from .evidence_learning import features
+from .gps_clause_draft import draft_gps_clause
 from .gps_parcel import extract_gps_parcel
 
 
@@ -84,6 +86,17 @@ def api_error(status: int, message: str, code: str) -> JSONResponse:
     })
 
 
+async def run_inference(request: Request, operation, *args):
+    # Borrow from a dedicated slot before starting a worker. Queued inference
+    # must not exhaust Starlette's worker pool for the evidence routes.
+    def connected_inference():
+        if from_thread.run(request.is_disconnected):
+            return None
+        return operation(*args)
+
+    return await to_thread.run_sync(connected_inference, limiter=request.app.state.inference_slot)
+
+
 def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
@@ -93,6 +106,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
         torch.set_num_threads(threads)
         app.state.runtime = UnifiedKuma.from_profile(profile, settings, device=device)
         app.state.checkpoint_sha256 = settings["checkpoint_sha256"]
+        app.state.inference_slot = CapacityLimiter(1)
         yield
 
     app = FastAPI(title="Kuma 500M v3", lifespan=lifespan)
@@ -112,8 +126,13 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
             "embedding_space": embedding_space(request),
         }]}
 
+    def encode_text(runtime: UnifiedKuma, item: str) -> list[float]:
+        with runtime.lock, runtime.model.active("encoder"), torch.inference_mode():
+            hidden = features(runtime.model, item)
+            return normalize(torch.cat((hidden.mean(0), hidden[-1])), dim=0).tolist()
+
     @app.post("/v1/embeddings")
-    def embeddings(body: EmbeddingRequest, request: Request):
+    async def embeddings(body: EmbeddingRequest, request: Request):
         if body.model != MODEL_ID:
             return api_error(404, "Selecione o modelo kuma-500m-v3.", "model_not_found")
         inputs = [body.input] if isinstance(body.input, str) else body.input
@@ -125,26 +144,40 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
             return api_error(400, "Um texto excede a janela do encoder.", "context_length_exceeded")
         data = []
         for index, item in enumerate(inputs):
-            with runtime.lock, runtime.model.active("encoder"), torch.inference_mode():
-                hidden = features(runtime.model, item)
-                vector = normalize(torch.cat((hidden.mean(0), hidden[-1])), dim=0)
-            data.append({"object": "embedding", "index": index, "embedding": vector.tolist()})
+            vector = await run_inference(request, encode_text, runtime, item)
+            if vector is None:
+                return api_error(499, "A chamada foi cancelada antes da inferência.", "request_cancelled")
+            data.append({"object": "embedding", "index": index, "embedding": vector})
         return {"object": "list", "data": data, "model": MODEL_ID,
                 "embedding_space": embedding_space(request),
                 "usage": {"prompt_tokens": sum(sizes), "total_tokens": sum(sizes)}}
 
-    @app.post("/v1/gps/et/parcel")
-    def parcel(body: ParcelRequest):
+    def run_et_operation(body: ParcelRequest, operation):
         source = body.source
         version = {"expected_id": source.id, "expected_updated_at": source.updated_at,
                    "expected_document_sha256": source.document_sha256, "source": source.id}
         try:
-            return extract_gps_parcel(body.document, et_version=version, item=body.item)
+            return operation(body.document, et_version=version, item=body.item)
         except DocumentReview as error:
             return api_error(409, "Revise a parcela ou a versão da ET selecionada.", str(error))
 
+    @app.post("/v1/gps/et/parcel")
+    def parcel(body: ParcelRequest):
+        return run_et_operation(body, extract_gps_parcel)
+
+    @app.post("/v1/gps/et/clause")
+    def clause(body: ParcelRequest):
+        return run_et_operation(body, draft_gps_clause)
+
+    def infer(runtime, prompt, limit, temperature, preallocate_cache):
+        with runtime.lock, runtime.model.active("generator"):
+            started = time.perf_counter()
+            answer, ended = runtime.model.complete(prompt, limit, valid_utf8=True, temperature=temperature,
+                                                   preallocate_cache=preallocate_cache)
+        return answer, ended, started, time.perf_counter()
+
     @app.post("/v1/chat/completions")
-    def completions(body: CompletionRequest, request: Request):
+    async def completions(body: CompletionRequest, request: Request):
         if body.model != MODEL_ID:
             return api_error(404, "Selecione o modelo kuma-500m-v3.", "model_not_found")
         if body.messages[-1].role != "user" or not body.messages[-1].content.strip():
@@ -166,16 +199,19 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
                 "context_length_exceeded",
             )
         limit = min(body.max_tokens, available)
-        with runtime.lock, runtime.model.active("generator"):
-            inference_started = time.perf_counter()
-            answer, ended = runtime.model.complete(prompt, limit, valid_utf8=True, temperature=body.temperature)
+        result = await run_inference(
+            request, infer, runtime, prompt, limit, body.temperature, prompt_tokens >= 1024,
+        )
+        if result is None:
+            return api_error(499, "A chamada foi cancelada antes da inferência.", "request_cancelled")
+        answer, ended, inference_started, inference_finished = result
         completion_tokens = len(answer.encode("utf-8"))
         finish_reason = ("stop" if ended else "length") if answer.strip() else "empty"
         logger.info(
             "kuma_completion model=%s checkpoint=%s input=%d requested=%d output=%d budget=%d "
             "queue_ms=%.0f inference_ms=%.0f outcome=%s",
             MODEL_ID, request.app.state.checkpoint_sha256, prompt_tokens, body.max_tokens, completion_tokens,
-            limit, (inference_started - received) * 1000, (time.perf_counter() - inference_started) * 1000,
+            limit, (inference_started - received) * 1000, (inference_finished - inference_started) * 1000,
             finish_reason,
         )
         if not answer.strip():

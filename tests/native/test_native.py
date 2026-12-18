@@ -246,3 +246,23 @@ def test_kv_cache_equivalent_to_full_decoder():
         logits, caches = model.forward_cached(ids[:, i:i+1], caches)
         torch.testing.assert_close(logits[:, -1], model(ids[:, :i+1])[:, -1], atol=1e-6, rtol=1e-4)
     assert model.generate('teste', 16) == model.generate('teste', 16, use_cache=False)
+
+
+def test_single_request_cache_reuses_storage_and_matches_cached_decoder():
+    model = tiny().eval()
+    ids = torch.tensor([[1, 34, 89, 45, 12, 9]])
+    logits, cache = model.forward_inference(ids[:, :3], capacity=ids.shape[1])
+    expected, dynamic = model.forward_cached(ids[:, :3])
+    torch.testing.assert_close(logits, expected[:, -1:], atol=1e-6, rtol=1e-4)
+    buffers = [value.data_ptr() for block in cache.buffers for value in block]
+    for position in range(3, ids.shape[1]):
+        token = ids[:, position:position + 1]
+        logits, cache = model.forward_inference(token, cache)
+        expected, dynamic = model.forward_cached(token, dynamic)
+        torch.testing.assert_close(logits, expected, atol=1e-6, rtol=1e-4)
+        assert buffers == [value.data_ptr() for block in cache.buffers for value in block]
+    with pytest.raises(ValueError, match='capacity'):
+        model.forward_inference(ids[:, :1], cache)
+    assert model.complete('Cláusula', 24, valid_utf8=True, preallocate_cache=True) == model.complete(
+        'Cláusula', 24, valid_utf8=True
+    )

@@ -98,7 +98,8 @@ class Block(nn.Module):
         return x + self.feed_forward(z)
 
 
-    def forward_cached(self, x: torch.Tensor, cache=None, *, attention_mask=None):
+    def forward_cached(self, x: torch.Tensor, cache=None, *, attention_mask=None,
+                       cache_position=None, cache_capacity=None):
         """Inference-only KV cache; prefill or one new token per step."""
         b, t, d = x.shape
         if cache is not None and t != 1:
@@ -107,18 +108,35 @@ class Block(nn.Module):
         def heads(layer):
             return layer(z).view(b, t, self.heads, d // self.heads).transpose(1, 2)
         offset = 0 if cache is None else cache[0].shape[-2]
+        if cache_position is not None:
+            offset = cache_position
         q = rotary(heads(self.q), offset)
         k = rotary(heads(self.k), offset)
         v = heads(self.v)
-        if cache is not None:
+        if cache_capacity is not None:
+            if cache is None:
+                shape = (*k.shape[:-2], cache_capacity, k.shape[-1])
+                cache = (k.new_empty(shape), v.new_empty(shape))
+            end = offset + t
+            cache[0][..., offset:end, :].copy_(k)
+            cache[1][..., offset:end, :].copy_(v)
+            k, v = (buffer[..., :end, :] for buffer in cache)
+        elif cache is not None:
             k = torch.cat((cache[0], k), dim=-2)
             v = torch.cat((cache[1], v), dim=-2)
         attention = F.scaled_dot_product_attention(
-            q, k, v, attn_mask=attention_mask, is_causal=cache is None and attention_mask is None
+            q, k, v, attn_mask=attention_mask, is_causal=t > 1 and attention_mask is None
         )
         x = x + self.o(attention.transpose(1, 2).contiguous().view(b, t, d))
         z = self.ffn_norm(x)
-        return x + self.feed_forward(z), (k, v)
+        return x + self.feed_forward(z), cache if cache_capacity is not None else (k, v)
+
+
+@dataclass(frozen=True)
+class InferenceCache:
+    buffers: list[tuple[torch.Tensor, torch.Tensor]]
+    position: int
+    capacity: int
 
 
 class NativeLM(nn.Module):
@@ -188,9 +206,32 @@ class NativeLM(nn.Module):
         text, _ = self.complete(prompt, limit, use_cache=use_cache, valid_utf8=valid_utf8)
         return text
 
+    @torch.inference_mode()
+    def forward_inference(self, ids: torch.Tensor, cache: InferenceCache | None = None, *,
+                          capacity: int | None = None):
+        """Single-request decode with an append-only KV buffer and last-token logits."""
+        if self.training or ids.ndim != 2 or ids.shape[0] != 1 or not ids.shape[1]:
+            raise ValueError("Inference cache requires one nonempty sequence in eval mode")
+        position = 0
+        if cache is not None:
+            if ids.shape[1] != 1:
+                raise ValueError("Cached decode requires one token")
+            position, capacity = cache.position, cache.capacity
+        end = position + ids.shape[1]
+        if capacity is None or not end <= capacity <= self.cfg.context:
+            raise ValueError("Invalid inference cache capacity")
+        x = self.embedding(ids)
+        buffers = []
+        for i, block in enumerate(self.blocks):
+            x, entries = block.forward_cached(x, None if cache is None else cache.buffers[i],
+                                             cache_position=position, cache_capacity=capacity)
+            buffers.append(entries)
+        return self.output(self.norm(x[:, -1:])), InferenceCache(buffers, end, capacity)
+
     @torch.no_grad()
     def complete(self, prompt: str, limit: int, *, use_cache: bool = True,
-                 valid_utf8: bool = False, temperature: float = 0.0) -> tuple[str, bool]:
+                 valid_utf8: bool = False, temperature: float = 0.0,
+                 preallocate_cache: bool = False) -> tuple[str, bool]:
         """Return generated text and whether the model emitted its end token."""
         tokens = [ByteCodec.bos, *ByteCodec.encode(prompt)]
         if not 1 <= limit or len(tokens) + limit > self.cfg.context:
@@ -198,10 +239,13 @@ class NativeLM(nn.Module):
         self.eval()
         result = []
         caches = None
+        capacity = len(tokens) + limit
         utf8 = Utf8Continuation() if valid_utf8 else None
         for index in range(limit):
             batch = torch.tensor([tokens if caches is None else tokens[-1:]], device=self.embedding.weight.device)
-            if use_cache:
+            if use_cache and preallocate_cache:
+                logits, caches = self.forward_inference(batch, caches, capacity=capacity)
+            elif use_cache:
                 logits, caches = self.forward_cached(batch, caches)
             else:
                 logits = self(batch)

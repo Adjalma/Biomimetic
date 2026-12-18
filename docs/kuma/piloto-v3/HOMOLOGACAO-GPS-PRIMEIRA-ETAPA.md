@@ -93,3 +93,37 @@ concorrentes e controles de retenção. O serviço do GPS continua com o
 checkpoint aprovado no piloto.
 
 [Resultados da comparação](extracao-gps/comparacao-redator-tres-fatos.json)
+
+## Latência e conferência da primeira minuta
+
+As medições abaixo usaram os pesos originais da 500M v3, duas threads
+de CPU, uma rodada de aquecimento e a mediana de três repetições, com
+orçamento de 32 tokens de saída. O buffer de atenção reaproveita a
+mesma memória durante a geração. A API usa o buffer pré-alocado a partir
+de 1.024 tokens de entrada. As sequências geradas foram idênticas nos
+três tamanhos testados.
+
+| Entrada | Processamento do contexto antes → depois | Geração antes → depois |
+| ---: | ---: | ---: |
+| 256 | 0,65 s → 0,71 s | 1,56 s → 1,53 s |
+| 1.024 | 2,70 s → 2,69 s | 1,94 s → 1,83 s |
+| 3.072 | 8,76 s → 8,84 s | 2,41 s → 2,01 s |
+
+A leitura do contexto domina nos pedidos longos. A fila assíncrona de
+inferência mantém as rotas de inspeção disponíveis e descarta pedidos
+desconectados antes de começarem a inferência. As chamadas em execução
+terminam normalmente. O teste de latência não mede o fluxo integral.
+
+No GPS de homologação, **Esboçar cláusula** envia as seções 6 e 11 da
+revisão selecionada. Para uma parcela com os três campos verificados,
+a própria API da Kuma monta a frase em formato fixo, com os trechos de
+origem. Ausência ou conflito retorna uma pendência. O teste via HTTP
+usou 40 parcelas fictícias, com entrega, exclusão e aceite preenchidos
+por item. Foram 40 minutas corretas e quatro controles de recusa ou
+revisão, com mediana de 10,16 ms e percentil 95 de 23,10 ms na última
+execução. O teste
+usou sessão e banco simulados. Esses tempos não incluem o PostgreSQL,
+a interface, a busca no acervo nem a geração livre do modelo.
+
+[Medições do modelo](extracao-gps/latencia-cache-v3.json) ·
+[Conferência das minutas](extracao-gps/minuta-clausula-api-gps.json)
