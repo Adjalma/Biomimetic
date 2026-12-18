@@ -1,0 +1,82 @@
+{
+  "clean": {
+    "status": "checks_passed",
+    "sections": 13,
+    "items": 60,
+    "matched_quantities": 60,
+    "measurement_links": 60,
+    "findings": [],
+    "documents": {
+      "et": {
+        "id": "audit-ET",
+        "updated_at": "snapshot",
+        "status": "approved",
+        "source": "audit-ET",
+        "document_sha256": "aeaaf3599e9070e14dee5ee3fb8d73bc445d841c4a708f8414d2b1d208b64250"
+      },
+      "ppu": {
+        "id": "audit-PPU",
+        "updated_at": "snapshot",
+        "status": "draft",
+        "source": "audit-PPU",
+        "document_sha256": "ffb33f74f110764831ed4059078c2f7a9416bea3dbb7796d7e8fbfc5a81b837a"
+      }
+    },
+    "http_ms": 61.98
+  },
+  "altered": {
+    "status": "review",
+    "sections": 13,
+    "items": 60,
+    "matched_quantities": 59,
+    "measurement_links": 60,
+    "findings": [
+      {
+        "code": "quantity_conflict",
+        "item": "6.31",
+        "ref": "6",
+        "source": "audit-ET",
+        "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+        "calculation": {
+          "et": "11 KM",
+          "ppu": "999 KM",
+          "difference": "988 KM"
+        },
+        "evidence": [
+          {
+            "text": "11",
+            "quote": "Item 6.31: Serviço: Inspeção de perda metálica por fuga de fluxo magnético em duto DN 150; Unidade: KM; Quantidade: 11",
+            "source": "audit-ET",
+            "ref": "6",
+            "page": null
+          },
+          {
+            "text": "999",
+            "quote": "999",
+            "source": "audit-PPU",
+            "ref": "Item 6.31 / quantidade",
+            "page": null
+          }
+        ],
+        "explanation": "A ET prevê 11 KM. A PPU indica 999 KM. A diferença é de 988 KM."
+      }
+    ],
+    "documents": {
+      "et": {
+        "id": "audit-ET",
+        "updated_at": "snapshot",
+        "status": "approved",
+        "source": "audit-ET",
+        "document_sha256": "aeaaf3599e9070e14dee5ee3fb8d73bc445d841c4a708f8414d2b1d208b64250"
+      },
+      "ppu": {
+        "id": "audit-PPU",
+        "updated_at": "snapshot",
+        "status": "draft",
+        "source": "audit-PPU",
+        "document_sha256": "c7260cb869ce0cd8431c7550b50a3a4d13d7f99e863ec1f7cfd560bd293b4972"
+      }
+    },
+    "http_ms": 4712.28
+  }
+}

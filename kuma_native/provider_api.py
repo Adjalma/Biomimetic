@@ -24,6 +24,9 @@ from .document_evidence import DocumentReview
 from .evidence_learning import features
 from .gps_clause_draft import draft_gps_clause
 from .gps_context_plan import ContextBudgetError, plan_gps_context
+from .gps_focused_audit import focused_gps_audit
+from .gps_finding_writer import quantity_explanation
+from .conditioned_procedure import ConditionedProcedure
 from .gps_ppu_preview import preview_gps_ppu
 from .gps_parcel import extract_gps_parcel
 
@@ -87,6 +90,19 @@ class ParcelRequest(ETRevisionRequest):
     item: str = Field(min_length=1, max_length=32)
 
 
+class FocusedAuditRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    et: ETRevisionRequest
+    ppu: ETRevisionRequest
+    family: str = Field(default='revisão técnica', min_length=1, max_length=80, pattern=r'^[^\[\]\r\n]+$')
+
+
+def audit_version(source: ParcelSource):
+    return {"expected_id": source.id, "expected_updated_at": source.updated_at,
+            "expected_document_sha256": source.document_sha256, "source": source.id}
+
+
 def format_prompt(messages: list[Message]) -> str:
     """Keep GPS instructions and history in order using Kuma's question format."""
     roles = {"system": "Instruções", "user": "Pergunta", "assistant": "Resposta"}
@@ -112,7 +128,7 @@ async def run_inference(request: Request, operation, *args):
     return await to_thread.run_sync(connected_inference, limiter=request.app.state.inference_slot)
 
 
-def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastAPI:
+def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experimental_finding_writer: Path | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         settings = json.loads(profile.read_bytes())
@@ -122,6 +138,15 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
         app.state.runtime = UnifiedKuma.from_profile(profile, settings, device=device)
         app.state.checkpoint_sha256 = settings["checkpoint_sha256"]
         app.state.inference_slot = CapacityLimiter(1)
+        app.state.finding_writer = None
+        if experimental_finding_writer:
+            model = app.state.runtime.model
+            payload = torch.load(experimental_finding_writer, map_location='cpu', weights_only=True)
+            if payload['checkpoint_sha256'] != settings['checkpoint_sha256']:
+                raise ValueError('O redator experimental pertence a outro checkpoint.')
+            writer = ConditionedProcedure(model.norm, model.cfg.width, 48, (0, 1, 2))
+            writer.load_state_dict(payload['weights'], strict=True)
+            app.state.finding_writer = writer.to(model.embedding.weight).eval().requires_grad_(False)
         yield
 
     app = FastAPI(title="Kuma 500M v3", lifespan=lifespan)
@@ -168,11 +193,8 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
                 "usage": {"prompt_tokens": sum(sizes), "total_tokens": sum(sizes)}}
 
     def run_et_operation(body: ETRevisionRequest, operation, **fields):
-        source = body.source
-        version = {"expected_id": source.id, "expected_updated_at": source.updated_at,
-                   "expected_document_sha256": source.document_sha256, "source": source.id}
         try:
-            return operation(body.document, et_version=version, **fields)
+            return operation(body.document, et_version=audit_version(body.source), **fields)
         except DocumentReview as error:
             return api_error(409, "Revise a parcela ou a versão da ET selecionada.", str(error))
 
@@ -187,6 +209,22 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu") -> FastA
     @app.post("/v1/gps/et/ppu-preview")
     def ppu_preview(body: ETRevisionRequest):
         return run_et_operation(body, preview_gps_ppu)
+
+    @app.post("/v1/gps/audit/focused")
+    async def focused_audit(body: FocusedAuditRequest, request: Request):
+        try:
+            result = await to_thread.run_sync(lambda: focused_gps_audit(
+                body.et.document, body.ppu.document, et_version=audit_version(body.et.source),
+                ppu_version=audit_version(body.ppu.source)))
+        except DocumentReview as error:
+            return api_error(409, "Confirme a origem e a revisão da ET e da PPU.", str(error))
+        writer = request.app.state.finding_writer
+        if writer:
+            for finding in result['findings']:
+                if finding['calculation']:
+                    finding['explanation'] = await run_inference(request, quantity_explanation,
+                        request.app.state.runtime, writer, finding['calculation'], body.family)
+        return result
 
     @app.post("/v1/gps/context/plan")
     def context_plan(body: ContextPlanRequest, request: Request):
@@ -272,6 +310,7 @@ def main():
     parser.add_argument("--port", type=int, default=11435)
     parser.add_argument("--threads", type=int, default=2)
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
+    parser.add_argument("--experimental-finding-writer", type=Path)
     args = parser.parse_args()
     if args.threads < 1:
         parser.error("--threads deve ser maior que zero.")
@@ -279,7 +318,8 @@ def main():
         parser.error("--port deve estar entre 1 e 65535.")
     logger.setLevel(logging.INFO)
     logger.addHandler(logging.StreamHandler())
-    uvicorn.run(create_app(args.profile, threads=args.threads, device=args.device), host="127.0.0.1", port=args.port)
+    uvicorn.run(create_app(args.profile, threads=args.threads, device=args.device,
+                          experimental_finding_writer=args.experimental_finding_writer), host="127.0.0.1", port=args.port)
 
 
 if __name__ == "__main__":

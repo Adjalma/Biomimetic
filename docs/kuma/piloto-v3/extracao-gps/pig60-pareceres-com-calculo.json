@@ -1,0 +1,171 @@
+{
+  "results": [
+    {
+      "id": "p1_estrutura",
+      "ms": 15959,
+      "passed": false,
+      "error": "Error: Bloco 1/10 da Kuma sem parecer verificável.",
+      "calls": [
+        {
+          "tokens": 29817,
+          "ms": 22,
+          "http": 200
+        },
+        {
+          "tokens": 3673,
+          "ms": 3,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p2_quantitativos",
+      "ms": 4546,
+      "passed": false,
+      "result": "Conferência quantitativa local: 59/60 quantidades conferidas. 60 itens com vínculo de medição encontrado.\n\nItem 6.31\nA ET prevê 11 KM. A PPU indica 999 KM. A diferença é de 988 KM.\nET, 6: “Item 6.31: Serviço: Inspeção de perda metálica por fuga de fluxo magnético em duto DN 150; Unidade: KM; Quantidade: 11”\nPPU, Item 6.31 / quantidade: “999”\nCorrija a quantidade da PPU com base no quantitativo confirmado da ET.\nSeveridade: ALTA\n\nA revisão normativa e as verificações fora do cálculo ficam pendentes.\n\nSTATUS DE AUDITORIA: NÃO VERIFICADO\n\nSeveridade: ALTA\nVerificação normativa pendente: procedimento aplicável ausente ou conteúdo não verificado. Nenhuma liberação automática.",
+      "calls": [
+        {
+          "tokens": 29713,
+          "ms": 6,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p3_checklist",
+      "ms": 25332,
+      "passed": false,
+      "error": "Error: Bloco 1/12 da Kuma sem parecer verificável.",
+      "calls": [
+        {
+          "tokens": 30222,
+          "ms": 4,
+          "http": 200
+        },
+        {
+          "tokens": 3701,
+          "ms": 1,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p4_riscos_mo",
+      "ms": 20982,
+      "passed": false,
+      "error": "Error: Bloco 1/13 da Kuma sem parecer verificável.",
+      "calls": [
+        {
+          "tokens": 30356,
+          "ms": 6,
+          "http": 200
+        },
+        {
+          "tokens": 3698,
+          "ms": 2,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "p5_especialista",
+      "ms": 41647,
+      "passed": false,
+      "error": "Error: Falha no provedor de IA: kuma-local: Resposta da IA interrompida pelo limite de saída.. Nada foi gerado neste turno. Código de rastreio: 5bbbde98e3c440e1",
+      "calls": [
+        {
+          "tokens": 29474,
+          "ms": 6,
+          "http": 200
+        },
+        {
+          "tokens": 3678,
+          "ms": 1,
+          "http": 200
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "parts": 10,
+      "max_input": 3701,
+      "ms": 22
+    },
+    {
+      "parts": 12,
+      "max_input": 3710,
+      "ms": 10
+    },
+    {
+      "parts": 13,
+      "max_input": 3710,
+      "ms": 16
+    },
+    {
+      "parts": 9,
+      "max_input": 3709,
+      "ms": 10
+    }
+  ],
+  "focused": [
+    {
+      "ms": 4532,
+      "status": 200,
+      "data": {
+        "status": "review",
+        "sections": 13,
+        "items": 60,
+        "matched_quantities": 59,
+        "measurement_links": 60,
+        "findings": [
+          {
+            "code": "quantity_conflict",
+            "item": "6.31",
+            "ref": "6",
+            "source": "audit-ET",
+            "action": "Corrija a quantidade da PPU com base no quantitativo confirmado da ET.",
+            "calculation": {
+              "et": "11 KM",
+              "ppu": "999 KM",
+              "difference": "988 KM"
+            },
+            "evidence": [
+              {
+                "text": "11",
+                "quote": "Item 6.31: Serviço: Inspeção de perda metálica por fuga de fluxo magnético em duto DN 150; Unidade: KM; Quantidade: 11",
+                "source": "audit-ET",
+                "ref": "6",
+                "page": null
+              },
+              {
+                "text": "999",
+                "quote": "999",
+                "source": "audit-PPU",
+                "ref": "Item 6.31 / quantidade",
+                "page": null
+              }
+            ],
+            "explanation": "A ET prevê 11 KM. A PPU indica 999 KM. A diferença é de 988 KM."
+          }
+        ],
+        "documents": {
+          "et": {
+            "id": "audit-ET",
+            "updated_at": "snapshot",
+            "status": "approved",
+            "source": "audit-ET",
+            "document_sha256": "aeaaf3599e9070e14dee5ee3fb8d73bc445d841c4a708f8414d2b1d208b64250"
+          },
+          "ppu": {
+            "id": "audit-PPU",
+            "updated_at": "snapshot",
+            "status": "draft",
+            "source": "audit-PPU",
+            "document_sha256": "4ec68d20bfde92fedf04953b78b17b8f9bec1d5ac11600cb9123690aaecfbf53"
+          }
+        }
+      }
+    }
+  ]
+}

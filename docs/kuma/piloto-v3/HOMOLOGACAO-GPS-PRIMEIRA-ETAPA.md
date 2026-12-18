@@ -249,3 +249,38 @@ adaptador foi promovido.
 [Cinco pareceres](extracao-gps/pig60-pareceres.json) ·
 [Treino](extracao-gps/pig60-treino-auditoria.json) ·
 [Treino com conferência quantitativa](extracao-gps/pig60-treino-calculo.json)
+
+### Reteste com cálculo e explicação do achado
+
+Com os pesos da Kuma 500M v3 em CPU e os provedores externos desativados,
+o fluxo normal recusou o pedido de 22.520 tokens em 82 ms. Uma tentativa
+direta separada retornou 0/13 seções em 233 ms. A geração autônoma parou
+antes da PPU e dos cinco pareceres.
+
+Sobre a minuta assistida, a conferência por cálculo confirmou 60/60
+quantidades e 60/60 vínculos de medição em 62 ms. No controle alterado,
+confirmou 59/60 quantidades e manteve os 60 vínculos. A ET fixava 11 km
+no item 6.31 e a PPU alterada registrava 999 km. A diferença calculada
+foi de 988 km. A API devolveu a explicação e os dois trechos em 4,71 s.
+
+O adaptador experimental aprendeu a redigir três tipos de achado com
+campos reservados aos valores. Foram 24 exemplos fictícios e 192
+atualizações por método. A avaliação reservada teve 12 casos de quatro
+famílias e mediu correspondência exata da formulação. O treino sequencial
+acertou 12/12. A base e o Reptile ficaram em 0/12. O teste fornece o tipo
+do achado ao redator. A API usa a candidata apenas no ensaio de divergência
+de quantidade e insere os valores após validar a formulação. Os pesos de
+base e a configuração padrão do provedor foram preservados.
+
+Nenhum dos cinco pareceres ficou completo na auditoria da minuta assistida.
+O parecer quantitativo trouxe a divergência calculada com a evidência da
+ET e da PPU em 4,55 s. A revisão normativa permaneceu pendente. Estrutura,
+checklist e riscos de mão de obra pararam no primeiro bloco sem conclusão
+verificável. A resposta do especialista atingiu o limite de saída. A soma
+das cinco tentativas foi de 108,47 s em CPU, sem procedimentos internos
+fornecidos para o cenário fictício. Os tempos medem as tentativas registradas.
+
+[Fluxo normal](extracao-gps/pig60-fluxo-natural-reteste.json) ·
+[Conferência com e sem divergência](extracao-gps/pig60-conferencia-aplicada.json) ·
+[Cinco pareceres](extracao-gps/pig60-pareceres-com-calculo.json) ·
+[Treino dos redatores](extracao-gps/pig60-treino-explicacoes.json)
