@@ -122,6 +122,7 @@ def apply_audit_policy(policy, et, packets):
     snapshot_has_conflict = any(finding['code'] == 'conflicting_et_section' for packet in packets for finding in packet['findings'])
     if snapshot_has_conflict:
         return
+    consolidation = None
     for packet in packets:
         for criterion in packet['criteria']:
             rule = rules.get((packet['id'], criterion['id']))
@@ -149,11 +150,17 @@ def apply_audit_policy(policy, et, packets):
                     criterion.update(result='finding', severity=rule.severity, conclusion='A regra exige cláusula literal nas seções ' +
                                      ', '.join(rule.sections) + '. Ausente: ' + ' / '.join(missing), evidence=matches)
             elif rule.operation == 'rollup':
-                upstream = [row for prior in packets for row in prior['criteria'] if row is not criterion]
-                if all(row.get('rule') and row['result'] != 'pending' for row in upstream):
-                    has_findings = any(row['result'] == 'finding' for row in upstream) or any(row['findings'] for row in packets)
-                    criterion.update(result='finding' if has_findings else 'verified',
-                                     conclusion='Encaminhamento técnico: NÃO LIBERAR enquanto houver achados.' if has_findings else
-                                     'Os critérios da política deste cenário foram conferidos. Encaminhar para decisão humana.')
+                consolidation = criterion
+    if consolidation is not None:
+        upstream = {(packet['id'], row['id']): row for packet in packets for row in packet['criteria']
+                    if row is not consolidation}
+        expected = {(opinion, criterion) for opinion, criteria in CRITERIA.items() for criterion in criteria}
+        expected.remove(('p5_especialista', 'riscos'))
+        if expected <= upstream.keys() and all(row.get('rule') and row['result'] != 'pending' for row in upstream.values()):
+            has_findings = any(row['result'] == 'finding' for row in upstream.values()) or any(packet['findings'] for packet in packets)
+            consolidation.update(result='finding' if has_findings else 'verified',
+                                 conclusion='Encaminhamento técnico: NÃO LIBERAR enquanto houver achados.' if has_findings else
+                                 'Os critérios da política deste cenário foram conferidos. Encaminhar para decisão humana.')
+    for packet in packets:
         packet['pending'] = [row['title'] for row in packet['criteria'] if row['result'] == 'pending' or not row.get('rule')]
         packet['status'] = 'partial' if packet['pending'] else 'complete'

@@ -1,9 +1,10 @@
 from copy import deepcopy
+from pathlib import Path
 
 import pytest
 from pydantic import ValidationError
 
-from kuma_native.gps_audit_policy import AuditPolicy, apply_audit_policy, load_audit_policies
+from kuma_native.gps_audit_policy import CRITERIA, AuditPolicy, apply_audit_policy, load_audit_policies
 
 
 def policy(**kwargs):
@@ -97,3 +98,25 @@ def test_policies_are_selected_by_snapshot_family_and_demand(tmp_path):
     assert policies.get(('0' * 64, first.family, first.contract)) is None
     with pytest.raises(ValueError, match='duas políticas'):
         load_audit_policies([first_path, first_path])
+
+
+def test_specialist_consolidates_only_after_all_other_criteria_are_reviewed():
+    fixture = Path(__file__).resolve().parents[2] / 'docs/kuma/piloto-v3/extracao-gps/pig60-politica-ficticia.json'
+    reviewed = AuditPolicy.model_validate_json(fixture.read_bytes())
+    sections = {}
+    for rule in reviewed.rules:
+        for section in rule.sections:
+            sections.setdefault(section, set()).update(rule.clauses)
+    evidence = {'content': {'sections': [{'number': number, 'content': '\n'.join(sorted(clauses))}
+                                        for number, clauses in sections.items()]}}
+    rows = [{'id': key, 'status': 'partial', 'findings': [], 'criteria': [
+        {'id': item, 'title': item, 'result': 'pending' if (key, item) == ('p5_especialista', 'riscos') else 'verified',
+         'evidence': []} for item in sorted(CRITERIA[key])]} for key in reversed(CRITERIA)]
+    missing = deepcopy(rows[:-1])
+    apply_audit_policy(reviewed, evidence, missing)
+    assert missing[0]['status'] == 'partial'
+
+    apply_audit_policy(reviewed, evidence, rows)
+    assert all(row['status'] == 'complete' for row in rows)
+    consolidation = next(item for item in rows[0]['criteria'] if item['id'] == 'riscos')
+    assert consolidation['result'] == 'verified'
