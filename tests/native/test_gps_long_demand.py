@@ -50,8 +50,11 @@ def test_interview_parses_confirmed_natural_language_without_guessing_a_second_p
     assert [(row['quantity'], row['unit']) for row in result['ppu']['document']['content']['ppu_items']] == [
         ('4', 'lote'), ('2', 'relatório')]
     assert result['evidence']['6']['source'] == 'entrevista confirmada'
+    joined = draft_long_demand(request, contract='FICT-TESTE', context=4096, count=count,
+                               confirmed_sections={}, confirmed_scope='Serão quatro lotes de mapas e dois relatórios de qualidade.')
+    assert [row['quantity'] for row in joined['ppu']['document']['content']['ppu_items']] == ['4', '2']
     ambiguous = draft_long_demand(request, contract='FICT-TESTE', context=4096, count=count,
-                                  confirmed_sections={}, confirmed_scope='Serão 4 lotes de mapas e 2 relatórios.')
+                                  confirmed_sections={}, confirmed_scope='Serão quatro lotes de mapas ou dois relatórios.')
     assert ambiguous['ppu'] is None
     assert len(ambiguous['unresolved']) == 1
 

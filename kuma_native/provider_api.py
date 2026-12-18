@@ -345,7 +345,7 @@ def create_app(profile: Path, *, threads: int = 2, device: str = "cpu", experime
         if '11' in questions:
             questions['11'] = 'Qual comprovante comum deve ser conferido no aceite de cada entrega? Informe em uma linha.'
         if 'declared_parcel_list' in draft['pending'] and not draft['unresolved']:
-            questions['declared_parcel_list'] = 'Quais entregas terão medição própria? Informe a quantidade e a unidade de cada serviço em uma frase por entrega.'
+            questions['declared_parcel_list'] = 'Quais entregas terão medição própria? Informe a quantidade, a unidade e a descrição de cada serviço.'
         return {**draft, 'opinions': packets or [], 'questions': questions, 'timing_ms': {
             'draft': round((drafted - started) * 1000, 2), 'evidence_checks': round((checked - drafted) * 1000, 2),
             'writer_batch': round((time.perf_counter() - checked) * 1000, 2)}}

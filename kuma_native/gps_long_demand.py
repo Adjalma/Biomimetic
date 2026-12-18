@@ -14,28 +14,35 @@ OBJECT = re.compile(r'^Preciso contratar ([^.!?\n]+)[.!?]', re.I)
 EXECUTION = re.compile(r'^(?P<object>.+?) na (?P<location>[^,]+), em (?P<duration>.+)$', re.I)
 SCOPE_LIMIT = re.compile(r'[^.!?\n]+?\b(?:integra(?:m)? cada entrega|fica(?:m)? fora do escopo)[.!?]', re.I)
 SCOPE_UNIT = r'unidades?|turmas?|relatórios?|ensaios?|lotes?|visitas?|quilômetros?|metros quadrados|metros cúbicos|metros'
+SCOPE_COUNTS = {word: count for count, words in enumerate((
+    'um uma', 'dois duas', 'três tres', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez',
+    'onze', 'doze', 'treze', 'catorze quatorze', 'quinze', 'dezesseis', 'dezessete', 'dezoito', 'dezenove', 'vinte',
+), 1) for word in words.split()}
+SCOPE_AMOUNT = rf"(?:\d+(?:,\d+)?|{'|'.join(SCOPE_COUNTS)})"
+_NEXT_PARCEL = re.compile(rf'\s*(?:,\s*(?:e\s+)?|\be\s+)(?={SCOPE_AMOUNT}\s+(?:{SCOPE_UNIT})\s+)', re.I)
 SPOKEN_PARCEL = re.compile(
-    rf'(?:(?:serão|são)\s+|(?:executar|entregar|realizar)\s+)?(?P<amount>\d+(?:,\d+)?)\s+'
+    rf'(?:(?:serão|são)\s+|(?:executar|entregar|realizar)\s+)?(?P<amount>{SCOPE_AMOUNT})\s+'
     rf'(?P<unit>{SCOPE_UNIT})\s+(?:de\s+)?(?P<service>[^;|\r\n]+)', re.I)
 
 
 def _interview_parcels(text):
     items, unresolved = [], []
-    for match in re.finditer(r'[^.!?\n]+[.!?]?', text):
-        quote = match[0].strip()
+    sentences = re.split(r'[.!?;\n]+', text)
+    for quote in (part.strip() for sentence in sentences for part in _NEXT_PARCEL.split(sentence)):
         if not quote:
             continue
         row = SPOKEN_PARCEL.fullmatch(quote.rstrip('.!? '))
         # A second quantity or qualification needs a separate confirmation.
-        if (not row or read_quantity(row['amount']).value in (None, 0)
+        if (not row or read_quantity(SCOPE_COUNTS.get(row['amount'].lower(), row['amount'])).value in (None, 0)
                 or inspect_answer('', quote, '')['monetary_amount_detected']
-                or re.search(r'\be\s+(?:\d|um[as]?\b|dois\b|duas\b|três\b)|\b(?:exceto|opcional|até|aproximadamente|ou)\b',
+                or re.search(rf'\be\s+{SCOPE_AMOUNT}\b|\b(?:exceto|opcional|até|aproximadamente|ou)\b',
                              row['service'], re.I)):
             unresolved.append({'quote': quote, 'reason': 'unparsed_parcel'})
             continue
         unit = canonical_gps_unit(row['unit'].lower())
         unit = {'unidade': 'UN', 'turma': 'TURMA', 'visitas': 'visita'}.get(unit, unit)
-        items.append({'id': f'6.{len(items)+1}', 'service': row['service'], 'amount': row['amount'],
+        amount = str(SCOPE_COUNTS.get(row['amount'].lower(), row['amount']))
+        items.append({'id': f'6.{len(items)+1}', 'service': row['service'], 'amount': amount,
                       'unit': unit, 'quote': quote})
     return items, unresolved
 
